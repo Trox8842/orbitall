@@ -17,11 +17,7 @@
       --border: #2d3343;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -33,28 +29,9 @@
       margin: 0 auto;
     }
 
-    header {
-      margin-bottom: 2rem;
-      text-align: center;
-    }
-
-    h1 {
-      font-size: 1.8rem;
-      font-weight: 700;
-      margin-bottom: 0.4rem;
-      letter-spacing: -0.02em;
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .meta {
-      margin-top: 1rem;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
+    header { margin-bottom: 2rem; text-align: center; }
+    h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .subtitle { color: var(--muted); font-size: 0.95rem; }
 
     .status-bar {
       display: flex;
@@ -70,9 +47,7 @@
       font-size: 0.9rem;
     }
 
-    #last-updated {
-      color: var(--muted);
-    }
+    #last-updated { color: var(--muted); }
 
     button {
       background: var(--accent);
@@ -84,57 +59,38 @@
       cursor: pointer;
       font-size: 0.9rem;
     }
+    button:hover { opacity: 0.9; }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
 
-    button:hover {
-      opacity: 0.9;
-    }
-
-    button:disabled {
-      opacity: 0.5;
-      cursor: not-allowed;
-    }
-
-    .launches {
-      display: grid;
-      gap: 1rem;
-    }
+    .launches { display: grid; gap: 1rem; }
 
     .launch-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 1.25rem;
-      transition: border-color 0.2s;
-    }
-
-    .launch-card:hover {
-      border-color: #3b82f6;
     }
 
     .launch-name {
       font-size: 1.15rem;
       font-weight: 600;
-      margin-bottom: 0.6rem;
+      margin-bottom: 0.7rem;
       color: #f1f5f9;
     }
 
     .details {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 0.6rem 1.2rem;
+      gap: 0.7rem 1.2rem;
       font-size: 0.92rem;
     }
 
     .label {
       color: var(--muted);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.03em;
       margin-bottom: 0.15rem;
-    }
-
-    .value {
-      font-weight: 500;
     }
 
     .status {
@@ -144,7 +100,6 @@
       font-size: 0.8rem;
       font-weight: 600;
     }
-
     .status-go { background: rgba(52, 211, 153, 0.15); color: var(--success); }
     .status-tbd { background: rgba(251, 191, 36, 0.15); color: var(--warning); }
     .status-hold { background: rgba(248, 113, 113, 0.15); color: var(--danger); }
@@ -154,16 +109,12 @@
       background: rgba(248, 113, 113, 0.1);
       border: 1px solid var(--danger);
       color: #fecaca;
-      padding: 1rem;
+      padding: 1.2rem;
       border-radius: 10px;
       text-align: center;
     }
 
-    .loading {
-      text-align: center;
-      padding: 3rem 1rem;
-      color: var(--muted);
-    }
+    .loading { text-align: center; padding: 3rem 1rem; color: var(--muted); }
 
     footer {
       margin-top: 3rem;
@@ -173,11 +124,7 @@
       padding-top: 1.5rem;
       border-top: 1px solid var(--border);
     }
-
-    footer a {
-      color: var(--accent);
-      text-decoration: none;
-    }
+    footer a { color: var(--accent); text-decoration: none; }
 
     @media (max-width: 600px) {
       body { padding: 1rem; }
@@ -202,12 +149,13 @@
   </div>
 
   <footer>
-    Data provided by <a href="https://thespacedevs.com/" target="_blank" rel="noopener">The Space Devs – Launch Library 2</a>.<br>
-    This is a free personal project aggregating public information.
+    Data from <a href="https://thespacedevs.com/" target="_blank" rel="noopener">The Space Devs – Launch Library 2</a><br>
+    Free personal project aggregating public information
   </footer>
 
   <script>
-    const API_URL = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=20&mode=detailed";
+    // Using a simpler endpoint that is more reliable
+    const API_URL = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=15";
 
     async function loadLaunches() {
       const content = document.getElementById("content");
@@ -219,16 +167,16 @@
 
       try {
         const response = await fetch(API_URL);
-
+        
         if (!response.ok) {
-          throw new Error(`API returned ${response.status}`);
+          throw new Error(`Server returned ${response.status}`);
         }
 
         const data = await response.json();
         const launches = data.results || [];
 
         if (launches.length === 0) {
-          content.innerHTML = `<div class="error">No upcoming launches found.</div>`;
+          content.innerHTML = `<div class="error">No upcoming launches found right now.</div>`;
           return;
         }
 
@@ -236,27 +184,26 @@
 
         launches.forEach(launch => {
           const name = launch.name || "Unnamed launch";
-          const net = launch.net ? new Date(launch.net).toLocaleString(undefined, {
-            dateStyle: "medium",
-            timeStyle: "short",
-            timeZoneName: "short"
-          }) : "TBD";
+          
+          const net = launch.net 
+            ? new Date(launch.net).toLocaleString(undefined, {
+                dateStyle: "medium",
+                timeStyle: "short",
+                timeZoneName: "short"
+              })
+            : "TBD";
 
-          const rocket = launch.rocket?.configuration?.full_name || 
-                         launch.rocket?.configuration?.name || 
-                         "Unknown rocket";
+          const rocket = launch.rocket?.configuration?.full_name 
+                      || launch.rocket?.configuration?.name 
+                      || "Unknown rocket";
 
           const statusName = launch.status?.name || "Unknown";
           const statusAbbrev = (launch.status?.abbrev || "").toLowerCase();
 
           let statusClass = "status-other";
-          if (statusAbbrev.includes("go") || statusName.toLowerCase().includes("go")) {
-            statusClass = "status-go";
-          } else if (statusAbbrev.includes("tbd") || statusName.toLowerCase().includes("tbd")) {
-            statusClass = "status-tbd";
-          } else if (statusAbbrev.includes("hold") || statusName.toLowerCase().includes("hold")) {
-            statusClass = "status-hold";
-          }
+          if (statusAbbrev.includes("go")) statusClass = "status-go";
+          else if (statusAbbrev.includes("tbd")) statusClass = "status-tbd";
+          else if (statusAbbrev.includes("hold")) statusClass = "status-hold";
 
           const pad = launch.pad?.name || "Unknown pad";
           const location = launch.pad?.location?.name ? ` • ${launch.pad.location.name}` : "";
@@ -279,7 +226,7 @@
                 </div>
                 <div>
                   <div class="label">Launch Pad</div>
-                  <div class="value">${escapeHtml(pad)}${escapeHtml(location)}</div>
+                  <div class="value">${escapeHtml(pad + location)}</div>
                 </div>
               </div>
             </article>
@@ -289,19 +236,16 @@
         html += `</div>`;
         content.innerHTML = html;
 
-        const now = new Date().toLocaleString();
-        lastUpdated.textContent = `Last updated: ${now} • Showing ${launches.length} launches`;
+        lastUpdated.textContent = `Last updated: ${new Date().toLocaleString()} • ${launches.length} launches`;
 
       } catch (err) {
-        console.error(err);
+        console.error("Error:", err);
         content.innerHTML = `
           <div class="error">
-            <strong>Could not load launch data.</strong><br>
+            <strong>Could not load data</strong><br>
             ${escapeHtml(err.message)}<br><br>
-            The free API has a rate limit (~15 requests/hour). 
-            Wait a few minutes and try again, or refresh later.
-          </div>
-        `;
+            The free API has a rate limit. Wait a couple of minutes and click Refresh.
+          </div>`;
         lastUpdated.textContent = "Update failed";
       } finally {
         btn.disabled = false;
@@ -314,7 +258,7 @@
       return div.innerHTML;
     }
 
-    // Load on page open
+    // Start loading when the page opens
     loadLaunches();
   </script>
 </body>
