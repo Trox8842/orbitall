@@ -154,7 +154,6 @@
   </footer>
 
   <script>
-    // Using a simpler endpoint that is more reliable
     const API_URL = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=15";
 
     async function loadLaunches() {
@@ -185,13 +184,12 @@
         launches.forEach(launch => {
           const name = launch.name || "Unnamed launch";
           
-          const net = launch.net 
-            ? new Date(launch.net).toLocaleString(undefined, {
-                dateStyle: "medium",
-                timeStyle: "short",
-                timeZoneName: "short"
-              })
-            : "TBD";
+          // Safer date formatting (fixes the error you saw)
+          let net = "TBD";
+          if (launch.net) {
+            const date = new Date(launch.net);
+            net = date.toLocaleString();   // simple & reliable
+          }
 
           const rocket = launch.rocket?.configuration?.full_name 
                       || launch.rocket?.configuration?.name 
@@ -258,8 +256,19 @@
       return div.innerHTML;
     }
 
-    // Start loading when the page opens
+    // Load data when page opens
     loadLaunches();
   </script>
 </body>
 </html>
+What to do:
+Go to your repo → open index.html → click the pencil (Edit)
+Delete everything
+Paste the code above
+Commit the changes
+Wait ~30–60 seconds and refresh your live site
+This version uses a simpler and more compatible date format, so the error should disappear.
+
+Let me know once you’ve updated it!
+
+
