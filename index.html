@@ -156,6 +156,23 @@
   <script>
     const API_URL = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=15";
 
+    // Better date formatting function
+    function formatDate(isoString) {
+      if (!isoString) return "TBD";
+      
+      const date = new Date(isoString);
+      
+      // Example result: "Dec 7, 2026, 10:50 AM"
+      return date.toLocaleString("en-US", {
+        month: "short",
+        day: "numeric",
+        year: "numeric",
+        hour: "numeric",
+        minute: "2-digit",
+        hour12: true
+      });
+    }
+
     async function loadLaunches() {
       const content = document.getElementById("content");
       const lastUpdated = document.getElementById("last-updated");
@@ -183,13 +200,7 @@
 
         launches.forEach(launch => {
           const name = launch.name || "Unnamed launch";
-          
-          // Safer date formatting (fixes the error you saw)
-          let net = "TBD";
-          if (launch.net) {
-            const date = new Date(launch.net);
-            net = date.toLocaleString();   // simple & reliable
-          }
+          const net = formatDate(launch.net);
 
           const rocket = launch.rocket?.configuration?.full_name 
                       || launch.rocket?.configuration?.name 
@@ -256,11 +267,7 @@
       return div.innerHTML;
     }
 
-    // Load data when page opens
     loadLaunches();
   </script>
 </body>
 </html>
-
-
-
