@@ -6,219 +6,371 @@
   <title>OrbitAll – Upcoming Space Launches</title>
   <style>
     :root {
-      --bg: #0f1117;
-      --card: #1a1d27;
-      --text: #e6e8ef;
-      --muted: #9ca3af;
-      --accent: #60a5fa;
+      --bg: #0b0d13;
+      --bg-card: #141821;
+      --bg-card-hover: #1a1f2b;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
       --success: #34d399;
       --warning: #fbbf24;
       --danger: #f87171;
-      --border: #2d3343;
+      --border: #1e2533;
+      --glow: 0 0 40px rgba(56, 189, 248, 0.08);
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
-      padding: 1.25rem;
-      max-width: 1100px;
+      line-height: 1.55;
+      padding: 2rem 1.25rem;
+      max-width: 1080px;
       margin: 0 auto;
+      min-height: 100vh;
     }
 
-    header { margin-bottom: 1.5rem; text-align: center; }
-    h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem; }
-    .subtitle { color: var(--muted); font-size: 0.95rem; }
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      background: linear-gradient(135deg, #f1f5f9 0%, #38bdf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 0.4rem;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      font-weight: 400;
+    }
 
     /* Countdown */
     .countdown-box {
-      background: var(--card);
+      background: linear-gradient(145deg, #141821, #0f131a);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.2rem 1.5rem;
-      margin-bottom: 1.5rem;
+      border-radius: 16px;
+      padding: 1.6rem 1.8rem;
+      margin-bottom: 2rem;
       text-align: center;
+      box-shadow: var(--glow);
+      position: relative;
+      overflow: hidden;
     }
+
+    .countdown-box::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top center, rgba(56, 189, 248, 0.08), transparent 70%);
+      pointer-events: none;
+    }
+
     .countdown-label {
-      font-size: 0.85rem;
-      color: var(--muted);
+      font-size: 0.8rem;
+      color: var(--text-muted);
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 0.35rem;
+      letter-spacing: 0.12em;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
     }
+
     .countdown-time {
-      font-size: 1.6rem;
+      font-size: 2.1rem;
       font-weight: 700;
       color: var(--accent);
       font-variant-numeric: tabular-nums;
-    }
-    .countdown-mission {
-      margin-top: 0.4rem;
-      font-size: 0.95rem;
+      letter-spacing: 0.02em;
     }
 
+    .countdown-mission {
+      margin-top: 0.55rem;
+      font-size: 1rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* Status bar */
     .status-bar {
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-bottom: 1.5rem;
-      padding: 0.75rem 1rem;
-      background: var(--card);
-      border-radius: 10px;
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+      padding: 0.85rem 1.2rem;
+      background: var(--bg-card);
+      border-radius: 12px;
       border: 1px solid var(--border);
       font-size: 0.9rem;
     }
-    #last-updated { color: var(--muted); }
 
-    button, .btn {
+    #last-updated {
+      color: var(--text-muted);
+    }
+
+    button {
       background: var(--accent);
-      color: #0f1117;
+      color: #0b0d13;
       border: none;
-      padding: 0.5rem 1.1rem;
-      border-radius: 6px;
+      padding: 0.55rem 1.2rem;
+      border-radius: 8px;
       font-weight: 600;
       cursor: pointer;
       font-size: 0.9rem;
+      transition: all 0.2s ease;
     }
-    button:hover, .btn:hover { opacity: 0.9; }
-    button:disabled { opacity: 0.5; cursor: not-allowed; }
 
-    .launches { display: grid; gap: 1rem; }
+    button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(56, 189, 248, 0.25);
+    }
+
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+    }
+
+    /* Launch cards */
+    .launches {
+      display: grid;
+      gap: 1.15rem;
+    }
 
     .launch-card {
-      background: var(--card);
+      background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.25rem;
+      border-radius: 14px;
+      padding: 1.4rem 1.5rem;
+      transition: all 0.25s ease;
     }
+
+    .launch-card:hover {
+      background: var(--bg-card-hover);
+      border-color: #2a3344;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+
     .launch-name {
-      font-size: 1.15rem;
-      font-weight: 600;
-      margin-bottom: 0.7rem;
-      color: #f1f5f9;
+      font-size: 1.2rem;
+      font-weight: 650;
+      margin-bottom: 1rem;
+      color: #f8fafc;
+      letter-spacing: -0.01em;
     }
+
     .details {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 0.7rem 1.2rem;
-      font-size: 0.92rem;
-      margin-bottom: 0.9rem;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 0.9rem 1.3rem;
+      font-size: 0.93rem;
     }
+
     .label {
-      color: var(--muted);
-      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-size: 0.72rem;
       text-transform: uppercase;
-      letter-spacing: 0.03em;
-      margin-bottom: 0.15rem;
+      letter-spacing: 0.06em;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
     }
+
+    .value {
+      color: var(--text);
+      font-weight: 500;
+    }
+
     .status {
       display: inline-block;
-      padding: 0.15rem 0.55rem;
+      padding: 0.2rem 0.65rem;
       border-radius: 999px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
+      letter-spacing: 0.02em;
     }
-    .status-go { background: rgba(52, 211, 153, 0.15); color: var(--success); }
-    .status-tbd { background: rgba(251, 191, 36, 0.15); color: var(--warning); }
-    .status-hold { background: rgba(248, 113, 113, 0.15); color: var(--danger); }
-    .status-other { background: rgba(156, 163, 175, 0.15); color: var(--muted); }
+
+    .status-go {
+      background: rgba(52, 211, 153, 0.15);
+      color: var(--success);
+    }
+
+    .status-tbd {
+      background: rgba(251, 191, 36, 0.15);
+      color: var(--warning);
+    }
+
+    .status-hold {
+      background: rgba(248, 113, 113, 0.15);
+      color: var(--danger);
+    }
+
+    .status-other {
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--text-muted);
+    }
 
     .description {
       font-size: 0.9rem;
-      color: var(--muted);
-      line-height: 1.45;
+      color: var(--text-muted);
+      line-height: 1.5;
       border-top: 1px solid var(--border);
-      padding-top: 0.8rem;
-      margin-top: 0.3rem;
+      padding-top: 0.95rem;
+      margin-top: 1rem;
     }
 
     /* Newsletter */
     .newsletter {
-      background: var(--card);
+      background: linear-gradient(145deg, #141821, #0f131a);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.4rem;
-      margin: 2rem 0 1.5rem;
+      border-radius: 16px;
+      padding: 1.8rem;
+      margin: 2.5rem 0 1.75rem;
       text-align: center;
     }
+
     .newsletter h2 {
-      font-size: 1.2rem;
+      font-size: 1.3rem;
+      font-weight: 700;
       margin-bottom: 0.4rem;
+      color: var(--text);
     }
+
     .newsletter p {
-      color: var(--muted);
+      color: var(--text-muted);
       font-size: 0.95rem;
-      margin-bottom: 1rem;
+      margin-bottom: 1.2rem;
     }
+
     .newsletter-form {
       display: flex;
-      gap: 0.6rem;
-      max-width: 420px;
+      gap: 0.7rem;
+      max-width: 440px;
       margin: 0 auto;
       flex-wrap: wrap;
       justify-content: center;
     }
+
     .newsletter-form input {
       flex: 1;
-      min-width: 200px;
-      padding: 0.6rem 0.9rem;
-      border-radius: 6px;
+      min-width: 220px;
+      padding: 0.7rem 1rem;
+      border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--text);
       font-size: 0.95rem;
+      transition: border-color 0.2s;
     }
+
     .newsletter-form input:focus {
-      outline: 2px solid var(--accent);
+      outline: none;
+      border-color: var(--accent);
     }
 
     /* About */
     .about {
-      background: var(--card);
+      background: var(--bg-card);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.4rem;
+      border-radius: 14px;
+      padding: 1.5rem 1.6rem;
       margin-bottom: 2rem;
       font-size: 0.95rem;
-      color: var(--muted);
-      line-height: 1.55;
+      color: var(--text-muted);
+      line-height: 1.6;
     }
-    .about strong { color: var(--text); }
+
+    .about strong {
+      color: var(--text);
+      font-weight: 600;
+    }
 
     .error {
-      background: rgba(248, 113, 113, 0.1);
-      border: 1px solid var(--danger);
+      background: rgba(248, 113, 113, 0.08);
+      border: 1px solid rgba(248, 113, 113, 0.3);
       color: #fecaca;
-      padding: 1.2rem;
-      border-radius: 10px;
+      padding: 1.4rem;
+      border-radius: 12px;
       text-align: center;
     }
-    .loading { text-align: center; padding: 3rem 1rem; color: var(--muted); }
+
+    .loading {
+      text-align: center;
+      padding: 3.5rem 1rem;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
 
     footer {
-      margin-top: 2rem;
+      margin-top: 2.5rem;
       text-align: center;
-      font-size: 0.8rem;
-      color: var(--muted);
-      padding-top: 1.5rem;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      padding-top: 1.75rem;
       border-top: 1px solid var(--border);
     }
-    footer a { color: var(--accent); text-decoration: none; }
 
-    /* Better mobile */
-    @media (max-width: 600px) {
-      body { padding: 1rem; }
-      h1 { font-size: 1.5rem; }
-      .countdown-time { font-size: 1.35rem; }
-      .details { grid-template-columns: 1fr; }
-      .newsletter-form { flex-direction: column; }
-      .newsletter-form input { min-width: 100%; }
-      .status-bar { flex-direction: column; align-items: flex-start; }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Mobile */
+    @media (max-width: 640px) {
+      body {
+        padding: 1.25rem 1rem;
+      }
+
+      h1 {
+        font-size: 1.85rem;
+      }
+
+      .countdown-time {
+        font-size: 1.6rem;
+      }
+
+      .details {
+        grid-template-columns: 1fr;
+      }
+
+      .newsletter-form {
+        flex-direction: column;
+      }
+
+      .newsletter-form input {
+        min-width: 100%;
+      }
+
+      .status-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+      }
+
+      .launch-card {
+        padding: 1.2rem;
+      }
     }
   </style>
 </head>
@@ -228,7 +380,6 @@
     <p class="subtitle">Upcoming Space Launches • Public data aggregator</p>
   </header>
 
-  <!-- Countdown -->
   <div class="countdown-box" id="countdown-box" style="display: none;">
     <div class="countdown-label">Next Launch In</div>
     <div class="countdown-time" id="countdown-time">--d --h --m --s</div>
@@ -244,18 +395,16 @@
     <div class="loading">Fetching launch data…</div>
   </div>
 
-  <!-- Newsletter -->
   <div class="newsletter">
     <h2>Stay Updated</h2>
-    <p>Get a short email when major launches are coming up.</p>
+    <p>Get notified about major upcoming launches.</p>
     <form class="newsletter-form" onsubmit="handleNewsletter(event)">
       <input type="email" id="email" placeholder="Your email address" required>
-      <button type="submit" class="btn">Notify Me</button>
+      <button type="submit">Notify Me</button>
     </form>
-    <p id="newsletter-msg" style="margin-top: 0.8rem; font-size: 0.9rem; display: none;"></p>
+    <p id="newsletter-msg" style="margin-top: 0.9rem; font-size: 0.9rem; display: none;"></p>
   </div>
 
-  <!-- About -->
   <div class="about">
     <strong>About OrbitAll</strong><br>
     OrbitAll is a free, one-person project that gathers public space launch information into one clean place. 
@@ -301,16 +450,13 @@
       const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
       const seconds = Math.floor((distance % (1000 * 60)) / 1000);
 
-      document.getElementById("countdown-time").textContent = 
+      document.getElementById("countdown-time").textContent =
         `${days}d ${hours}h ${minutes}m ${seconds}s`;
     }
 
     function handleNewsletter(e) {
       e.preventDefault();
-      const email = document.getElementById("email").value;
       const msg = document.getElementById("newsletter-msg");
-      
-      // Simple placeholder (you can later connect a free service like Formspree or Buttondown)
       msg.style.display = "block";
       msg.style.color = "var(--success)";
       msg.textContent = "Thanks! Newsletter signup will be fully connected soon.";
@@ -339,7 +485,6 @@
           return;
         }
 
-        // Countdown
         const nextLaunch = launches[0];
         if (nextLaunch.net) {
           nextLaunchTime = new Date(nextLaunch.net).getTime();
@@ -427,10 +572,7 @@
       return div.innerHTML;
     }
 
-    // Initial load
     loadLaunches();
-
-    // Auto-refresh every 5 minutes
     autoRefreshTimer = setInterval(loadLaunches, 5 * 60 * 1000);
   </script>
 </body>
