@@ -29,9 +29,40 @@
       margin: 0 auto;
     }
 
-    header { margin-bottom: 2rem; text-align: center; }
+    header { margin-bottom: 1.5rem; text-align: center; }
     h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.4rem; }
     .subtitle { color: var(--muted); font-size: 0.95rem; }
+
+    /* Countdown styles */
+    .countdown-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.2rem 1.5rem;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    .countdown-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.4rem;
+    }
+
+    .countdown-time {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .countdown-mission {
+      margin-top: 0.4rem;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
 
     .status-bar {
       display: flex;
@@ -129,6 +160,7 @@
     @media (max-width: 600px) {
       body { padding: 1rem; }
       h1 { font-size: 1.5rem; }
+      .countdown-time { font-size: 1.35rem; }
       .details { grid-template-columns: 1fr; }
     }
   </style>
@@ -138,6 +170,13 @@
     <h1>OrbitAll</h1>
     <p class="subtitle">Upcoming Space Launches • Public data aggregator</p>
   </header>
+
+  <!-- Countdown Section -->
+  <div class="countdown-box" id="countdown-box" style="display: none;">
+    <div class="countdown-label">Next Launch In</div>
+    <div class="countdown-time" id="countdown-time">--d --h --m --s</div>
+    <div class="countdown-mission" id="countdown-mission"></div>
+  </div>
 
   <div class="status-bar">
     <div id="last-updated">Loading…</div>
@@ -155,14 +194,12 @@
 
   <script>
     const API_URL = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=15";
+    let countdownInterval = null;
+    let nextLaunchTime = null;
 
-    // Better date formatting function
     function formatDate(isoString) {
       if (!isoString) return "TBD";
-      
       const date = new Date(isoString);
-      
-      // Example result: "Dec 7, 2026, 10:50 AM"
       return date.toLocaleString("en-US", {
         month: "short",
         day: "numeric",
@@ -173,10 +210,31 @@
       });
     }
 
+    function updateCountdown() {
+      if (!nextLaunchTime) return;
+
+      const now = new Date().getTime();
+      const distance = nextLaunchTime - now;
+
+      if (distance < 0) {
+        document.getElementById("countdown-time").textContent = "Liftoff!";
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById("countdown-time").textContent = 
+        `${days}d ${hours}h ${minutes}m ${seconds}s`;
+    }
+
     async function loadLaunches() {
       const content = document.getElementById("content");
       const lastUpdated = document.getElementById("last-updated");
       const btn = document.getElementById("refresh-btn");
+      const countdownBox = document.getElementById("countdown-box");
 
       btn.disabled = true;
       content.innerHTML = `<div class="loading">Fetching launch data…</div>`;
@@ -193,7 +251,21 @@
 
         if (launches.length === 0) {
           content.innerHTML = `<div class="error">No upcoming launches found right now.</div>`;
+          countdownBox.style.display = "none";
           return;
+        }
+
+        // Set up countdown for the first (soonest) launch
+        const nextLaunch = launches[0];
+        if (nextLaunch.net) {
+          nextLaunchTime = new Date(nextLaunch.net).getTime();
+          document.getElementById("countdown-mission").textContent = nextLaunch.name || "Next mission";
+          countdownBox.style.display = "block";
+
+          // Clear previous interval and start a new one
+          if (countdownInterval) clearInterval(countdownInterval);
+          updateCountdown();
+          countdownInterval = setInterval(updateCountdown, 1000);
         }
 
         let html = `<div class="launches">`;
@@ -256,6 +328,7 @@
             The free API has a rate limit. Wait a couple of minutes and click Refresh.
           </div>`;
         lastUpdated.textContent = "Update failed";
+        document.getElementById("countdown-box").style.display = "none";
       } finally {
         btn.disabled = false;
       }
