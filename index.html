@@ -33,7 +33,6 @@
     h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.4rem; }
     .subtitle { color: var(--muted); font-size: 0.95rem; }
 
-    /* Countdown styles */
     .countdown-box {
       background: var(--card);
       border: 1px solid var(--border);
@@ -114,6 +113,7 @@
       grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
       gap: 0.7rem 1.2rem;
       font-size: 0.92rem;
+      margin-bottom: 0.9rem;
     }
 
     .label {
@@ -135,6 +135,15 @@
     .status-tbd { background: rgba(251, 191, 36, 0.15); color: var(--warning); }
     .status-hold { background: rgba(248, 113, 113, 0.15); color: var(--danger); }
     .status-other { background: rgba(156, 163, 175, 0.15); color: var(--muted); }
+
+    .description {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.45;
+      border-top: 1px solid var(--border);
+      padding-top: 0.8rem;
+      margin-top: 0.3rem;
+    }
 
     .error {
       background: rgba(248, 113, 113, 0.1);
@@ -171,7 +180,6 @@
     <p class="subtitle">Upcoming Space Launches • Public data aggregator</p>
   </header>
 
-  <!-- Countdown Section -->
   <div class="countdown-box" id="countdown-box" style="display: none;">
     <div class="countdown-label">Next Launch In</div>
     <div class="countdown-time" id="countdown-time">--d --h --m --s</div>
@@ -255,14 +263,13 @@
           return;
         }
 
-        // Set up countdown for the first (soonest) launch
+        // Countdown for the next launch
         const nextLaunch = launches[0];
         if (nextLaunch.net) {
           nextLaunchTime = new Date(nextLaunch.net).getTime();
           document.getElementById("countdown-mission").textContent = nextLaunch.name || "Next mission";
           countdownBox.style.display = "block";
 
-          // Clear previous interval and start a new one
           if (countdownInterval) clearInterval(countdownInterval);
           updateCountdown();
           countdownInterval = setInterval(updateCountdown, 1000);
@@ -278,6 +285,8 @@
                       || launch.rocket?.configuration?.name 
                       || "Unknown rocket";
 
+          const provider = launch.launch_service_provider?.name || "Unknown provider";
+
           const statusName = launch.status?.name || "Unknown";
           const statusAbbrev = (launch.status?.abbrev || "").toLowerCase();
 
@@ -288,6 +297,12 @@
 
           const pad = launch.pad?.name || "Unknown pad";
           const location = launch.pad?.location?.name ? ` • ${launch.pad.location.name}` : "";
+
+          // Mission description (shortened if too long)
+          let description = launch.mission?.description || "";
+          if (description.length > 220) {
+            description = description.substring(0, 220) + "...";
+          }
 
           html += `
             <article class="launch-card">
@@ -302,6 +317,10 @@
                   <div class="value">${escapeHtml(rocket)}</div>
                 </div>
                 <div>
+                  <div class="label">Provider</div>
+                  <div class="value">${escapeHtml(provider)}</div>
+                </div>
+                <div>
                   <div class="label">Status</div>
                   <div class="value"><span class="status ${statusClass}">${escapeHtml(statusName)}</span></div>
                 </div>
@@ -310,6 +329,7 @@
                   <div class="value">${escapeHtml(pad + location)}</div>
                 </div>
               </div>
+              ${description ? `<div class="description">${escapeHtml(description)}</div>` : ""}
             </article>
           `;
         });
