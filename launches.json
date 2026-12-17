@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:04:37Z",
+ "updated": "2026-12-17T19:52:47Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -410,6 +410,25 @@
    "news": []
   },
   {
+   "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+   "slug": "kuaizhou-11-unknown-payload",
+   "name": "Kuaizhou 11 | Unknown Payload",
+   "net": "2026-12-21T18:35:00Z",
+   "precision": "Hour",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Kuaizhou 11",
+   "provider": "ExPace",
+   "mission": "Unknown Payload",
+   "orbit": "Unknown",
+   "description": "Details TBD.",
+   "pad": "Launch Area 95A",
+   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "news": []
+  },
+  {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "slug": "falcon-9-block-5-starlink-group-15-19",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -482,6 +501,63 @@
      "roundup": false
     }
    ]
+  },
+  {
+   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+   "slug": "long-march-2c-unknown-payload",
+   "name": "Long March 2C | Unknown Payload",
+   "net": "2026-12-24T14:25:00Z",
+   "precision": "Hour",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Long March 2C",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "Unknown Payload",
+   "orbit": "Unknown",
+   "description": "Details TBD.",
+   "pad": "Launch Complex 3 (LC-3/LA-1)",
+   "location": "Xichang Satellite Launch Center, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "news": []
+  },
+  {
+   "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+   "slug": "long-march-4b-unknown-payload",
+   "name": "Long March 4B | Unknown Payload",
+   "net": "2026-12-26T10:00:00Z",
+   "precision": "Hour",
+   "status": "To Be Confirmed",
+   "status_abbrev": "TBC",
+   "rocket": "Long March 4B",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "Unknown Payload",
+   "orbit": "Unknown",
+   "description": "Details TBD.",
+   "pad": "Launch Area 94 (SLS-2 / 603)",
+   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "news": []
+  },
+  {
+   "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+   "slug": "long-march-12-satnet-leo-group-tbd",
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "net": "2026-12-28T20:00:00Z",
+   "precision": "Hour",
+   "status": "To Be Confirmed",
+   "status_abbrev": "TBC",
+   "rocket": "Long March 12",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "SatNet LEO Group TBD?",
+   "orbit": "Low Earth Orbit",
+   "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
+   "pad": "Commercial LC-2",
+   "location": "Wenchang Space Launch Site, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "news": []
   },
   {
    "id": "e61d353c-db55-4a57-8184-0fab187231e6",
@@ -712,33 +788,6 @@
    ]
   },
   {
-   "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
-   "slug": "gravity-2-demo-flight",
-   "name": "Gravity-2 | Demo Flight",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Gravity-2",
-   "provider": "Orienspace Technology",
-   "mission": "Demo Flight",
-   "orbit": "Unknown",
-   "description": "First test launch of OrienSpace’s Gravity-2 rocket.",
-   "pad": "Unknown launch location",
-   "location": "Haiyang Oriental Spaceport",
-   "webcast_live": false,
-   "streams": [],
-   "news": [
-    {
-     "title": "Chinese launch startup Orienspace targets IPO, secures funding for reusable Gravity-2 rocket",
-     "url": "https://spacenews.com/chinese-launch-startup-orienspace-targets-ipo-secures-funding-for-reusable-gravity-2-rocket/",
-     "site": "SpaceNews",
-     "published": "2026-08-06T10:48:03Z",
-     "roundup": false
-    }
-   ]
-  },
-  {
    "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
    "slug": "haste-leidos-4",
    "name": "HASTE | Leidos-4",
@@ -772,93 +821,6 @@
    "description": "",
    "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
    "location": "Wallops Flight Facility, Virginia, USA",
-   "webcast_live": false,
-   "streams": [],
-   "news": []
-  },
-  {
-   "id": "84f8dd64-8146-45e1-b34c-7df662a59c65",
-   "slug": "hyperbola-3-demo-flight",
-   "name": "Hyperbola-3 | Demo Flight",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Hyperbola-3",
-   "provider": "i-Space",
-   "mission": "Demo Flight",
-   "orbit": "Unknown",
-   "description": "First test launch of i-Space’s Hyperbola-3 rocket.",
-   "pad": "Commercial LC-2",
-   "location": "Wenchang Space Launch Site, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "news": [
-    {
-     "title": "China’s latest batch of new and reusable rockets are close to launch",
-     "url": "https://spacenews.com/chinas-latest-batch-of-new-and-reusable-rockets-are-close-to-launch/",
-     "site": "SpaceNews",
-     "published": "2026-05-29T09:38:40Z",
-     "roundup": true
-    },
-    {
-     "title": "China prepares cargo, crew, and deep space missions, as commercial sector steps towards reusability",
-     "url": "https://www.nasaspaceflight.com/2026/05/china-cargo-crew-reusability/",
-     "site": "NASASpaceflight",
-     "published": "2026-05-07T21:04:09Z",
-     "roundup": true
-    },
-    {
-     "title": "Sea based rocket net recovery platform enters service for Chinese reusable launchers",
-     "url": "https://www.spacedaily.com/reports/Sea_based_rocket_net_recovery_platform_enters_service_for_Chinese_reusable_launchers_999.html",
-     "site": "SpaceDaily",
-     "published": "2025-12-09T11:57:32Z",
-     "roundup": false
-    }
-   ]
-  },
-  {
-   "id": "8d2a11e2-51e3-4841-a616-d41589373025",
-   "slug": "long-march-10a-demo-flight",
-   "name": "Long March 10A | Demo Flight",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Long March 10A",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Demo Flight",
-   "orbit": "Unknown",
-   "description": "First test launch of CASC/CALT’s Long March 10A rocket. Payload is expected to be a prototype of the Low Earth Orbit mission version of the Mengzhou crew spacecraft.",
-   "pad": "301",
-   "location": "Wenchang Space Launch Site, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "news": [
-    {
-     "title": "China to debut reusable Long March 10-derived rocket in first half of 2026",
-     "url": "https://spacenews.com/china-to-debut-reusable-long-march-10-derived-rocket-in-first-half-of-2026/",
-     "site": "SpaceNews",
-     "published": "2025-12-31T11:01:53Z",
-     "roundup": false
-    }
-   ]
-  },
-  {
-   "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-   "slug": "long-march-12a-flight-2",
-   "name": "Long March 12A | Flight 2",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Long March 12A",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Flight 2",
-   "orbit": "Low Earth Orbit",
-   "description": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
-   "pad": "Long March 12 series Pad",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
    "streams": [],
    "news": []
