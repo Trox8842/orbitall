@@ -244,7 +244,7 @@ def news_html(l):
                     f'{esc(a["title"])}</a> <span class="related-meta">{esc(meta)}</span></li>')
     word = "article" if len(items) == 1 else "articles"
     return (f'\n        <details class="related">\n'
-            f'          <summary>Related news <span class="related-count">{len(items)} {word}</span></summary>\n'
+            f'          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">{len(items)} {word}</span></summary>\n'
             f'          <ul class="related-list">\n' + "\n".join(rows) + "\n          </ul>\n"
             f'          <p class="related-credit">Articles linked to this launch by the '
             f'<a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a></p>\n'

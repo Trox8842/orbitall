@@ -335,6 +335,7 @@
       grid-row: 1;
       display: flex;
       justify-content: center;
+      align-self: start;      /* stays put when the mission briefing opens */
     }
 
     .launch-scene svg {
@@ -625,12 +626,27 @@
       padding-top: 0.8rem;
     }
 
+    /* "Mission briefing": gold, mission-control style so it stands out */
     .related summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
       cursor: pointer;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: #c7d2fe;
       list-style: none;
+      padding: 0.5rem 0.95rem;
+      border: 1px solid rgba(251, 191, 36, 0.55);
+      border-radius: 999px;
+      background: rgba(251, 191, 36, 0.08);
+      color: #fbbf24;
+      transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .related summary:hover,
+    .related summary:focus-visible {
+      background: rgba(251, 191, 36, 0.16);
+      border-color: #fbbf24;
+      box-shadow: 0 0 18px rgba(251, 191, 36, 0.25);
+      outline: none;
     }
 
     .related summary::-webkit-details-marker {
@@ -640,7 +656,7 @@
     .related summary::before {
       content: "▸";
       display: inline-block;
-      width: 1.1em;
+      font-size: 0.85rem;
       transition: transform 0.2s ease;
     }
 
@@ -648,10 +664,31 @@
       transform: rotate(90deg);
     }
 
+    .briefing-label {
+      font-family: 'Michroma', 'Space Grotesk', sans-serif;
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
     .related-count {
-      font-weight: 400;
-      color: var(--muted);
-      margin-left: 0.35rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #fde68a;
+      opacity: 0.85;
+    }
+
+    /* Mission briefing inside the top "Next launch" panel */
+    .countdown-content .related {
+      max-width: 600px;
+      margin: 1.2rem auto 0;
+      border-top: 1px solid rgba(148, 163, 184, 0.15);
+      text-align: center;
+    }
+
+    .countdown-content .related-list,
+    .countdown-content .related-credit {
+      text-align: left;
     }
 
     .related-list {
@@ -2073,6 +2110,13 @@
         badge.textContent = "● LIVE NOW";
         row.append(badge, w.querySelector(".watch-link").cloneNode(true));
         box.append(row);
+      }
+      // And the launch's mission briefing, closed until clicked
+      const brief = next.card.querySelector(".related");
+      if (brief) {
+        const copy = brief.cloneNode(true);
+        copy.open = false;
+        box.append(copy);
       }
     }
 
