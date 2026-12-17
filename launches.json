@@ -1,45 +1,7 @@
 {
- "updated": "2026-12-17T19:52:47Z",
+ "updated": "2026-12-17T20:56:29Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-   "slug": "haste-blizzard",
-   "name": "HASTE | Blizzard",
-   "net": "2026-12-16T20:39:00Z",
-   "precision": "Minute",
-   "status": "Payload Deployed",
-   "status_abbrev": "Deployed",
-   "rocket": "Electron",
-   "provider": "Rocket Lab",
-   "mission": "Blizzard",
-   "orbit": "Suborbital",
-   "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-   "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-   "location": "Wallops Flight Facility, Virginia, USA",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://www.youtube.com/watch?v=DjVaK7Lg6vU",
-     "publisher": "Lets Talk Space-Kyle",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-16T20:33:25Z",
-     "priority": 10
-    }
-   ],
-   "news": [
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
-     "roundup": true
-    }
-   ]
-  },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "slug": "falcon-9-block-5-ussf-491",
@@ -821,6 +783,25 @@
    "description": "",
    "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
    "location": "Wallops Flight Facility, Virginia, USA",
+   "webcast_live": false,
+   "streams": [],
+   "news": []
+  },
+  {
+   "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
+   "slug": "long-march-12a-flight-2",
+   "name": "Long March 12A | Flight 2",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "Year",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Long March 12A",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "Flight 2",
+   "orbit": "Low Earth Orbit",
+   "description": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
+   "pad": "Long March 12 series Pad",
+   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
    "streams": [],
    "news": []
