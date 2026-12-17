@@ -624,6 +624,15 @@
       font-family: 'Inter', sans-serif;
     }
 
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
     .newsletter-form input:focus {
       outline: none;
       border-color: var(--accent);
@@ -1468,10 +1477,14 @@
 
   <div class="newsletter">
     <h2>Stay Updated</h2>
-    <p>Get notified about major upcoming launches.</p>
-    <form class="newsletter-form" onsubmit="handleNewsletter(event)">
-      <input type="email" id="email" placeholder="Your email address" required>
-      <button type="submit">Notify Me</button>
+    <p>A short weekly email with the launches worth watching, explained in plain English.</p>
+    <form class="newsletter-form"
+          action="https://buttondown.com/api/emails/embed-subscribe/Orbitall"
+          method="post" target="_blank" onsubmit="handleNewsletter()">
+      <label for="email" class="visually-hidden">Email address</label>
+      <input type="email" name="email" id="email" placeholder="Your email address" autocomplete="email" required>
+      <input type="hidden" name="embed" value="1">
+      <button type="submit">Subscribe</button>
     </form>
     <p id="newsletter-msg" style="margin-top: 0.9rem; font-size: 0.9rem; display: none;"></p>
   </div>
@@ -1568,13 +1581,13 @@
       box.append(label, time, mission, when);
     }
 
-    function handleNewsletter(e) {
-      e.preventDefault();
+    // The form posts to Buttondown in a new tab; this just shows a note on OrbitAll.
+    function handleNewsletter() {
       const msg = document.getElementById("newsletter-msg");
       msg.style.display = "block";
       msg.style.color = "var(--success)";
-      msg.textContent = "Thanks! Newsletter signup will be fully connected soon.";
-      document.getElementById("email").value = "";
+      msg.textContent = "Almost done! Check your inbox and click the confirmation link to finish signing up.";
+      setTimeout(() => { document.getElementById("email").value = ""; }, 500);
     }
 
     localizeTimes();
