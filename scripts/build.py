@@ -191,7 +191,10 @@ def fetch_news(launch_ids):
 
 
 def group_news(articles, launch_ids):
-    """Map launch ID -> up to MAX_ARTICLES articles, newest first, one roundup at most."""
+    """Map launch ID -> up to MAX_ARTICLES articles, newest first.
+
+    Articles about this launch alone come first; roundups (weekly previews and
+    articles tagged to many launches) only fill the slots that are left."""
     wanted = set(launch_ids)
     by_launch = {i: [] for i in launch_ids}
     for a in articles:
@@ -211,14 +214,11 @@ def group_news(articles, launch_ids):
                 by_launch[lid].append(item)
     for lid, items in by_launch.items():
         items.sort(key=lambda x: x["published"], reverse=True)
-        picked, roundups = [], 0
-        for x in items:
-            if x["roundup"]:
-                if roundups:
-                    continue
-                roundups += 1
-            picked.append(x)
-        by_launch[lid] = picked[:MAX_ARTICLES]
+        specific = [x for x in items if not x["roundup"]]
+        roundups = [x for x in items if x["roundup"]]
+        picked = (specific + roundups)[:MAX_ARTICLES]
+        picked.sort(key=lambda x: x["published"], reverse=True)
+        by_launch[lid] = picked
     return by_launch
 
 
