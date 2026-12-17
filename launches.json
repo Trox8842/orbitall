@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:58:29Z",
+ "updated": "2026-12-17T15:48:23Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -34,7 +34,7 @@
    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated…",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": true
+   "webcast_live": false
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
