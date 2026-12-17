@@ -27,6 +27,9 @@ API_URL = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=25&mode=de
 USER_AGENT = "OrbitAll/1.0 (+https://github.com/Trox8842/orbitall)"
 MAX_DESCRIPTION = 260
 MAX_STREAMS = 2          # watch links shown per launch
+NEWS_URL = "https://api.spaceflightnewsapi.net/v4/articles/"
+MAX_ARTICLES = 4         # related articles shown per launch
+ROUNDUP_SIZE = 4         # an article linked to this many launches or more is a roundup
 
 ROOT = Path(__file__).resolve().parent.parent
 INDEX = ROOT / "index.html"
@@ -172,6 +175,82 @@ def watch_html(l, finished):
             + "\n".join(links) + note + "\n        </div>")
 
 
+def fetch_news(launch_ids):
+    """One request (plus a few pages if needed) for articles about all launches."""
+    from urllib.parse import urlencode
+    url = NEWS_URL + "?" + urlencode({"launch": ",".join(launch_ids), "limit": 100,
+                                       "ordering": "-published_at"})
+    articles = []
+    for _ in range(3):                       # at most 300 articles
+        page = fetch(url)
+        articles += page.get("results", [])
+        url = page.get("next")
+        if not url:
+            break
+    return articles
+
+
+def group_news(articles, launch_ids):
+    """Map launch ID -> up to MAX_ARTICLES articles, newest first, one roundup at most."""
+    wanted = set(launch_ids)
+    by_launch = {i: [] for i in launch_ids}
+    for a in articles:
+        url = (a.get("url") or "").strip()
+        if not url.startswith("https://") or not a.get("title"):
+            continue                          # only safe, secure links
+        linked = [x.get("launch_id") for x in a.get("launches") or []]
+        item = {
+            "title": " ".join(a["title"].split()),
+            "url": url,
+            "site": a.get("news_site") or "",
+            "published": a.get("published_at") or "",
+            "roundup": len(linked) >= ROUNDUP_SIZE,
+        }
+        for lid in linked:
+            if lid in wanted and all(x["url"] != url for x in by_launch[lid]):
+                by_launch[lid].append(item)
+    for lid, items in by_launch.items():
+        items.sort(key=lambda x: x["published"], reverse=True)
+        picked, roundups = [], 0
+        for x in items:
+            if x["roundup"]:
+                if roundups:
+                    continue
+                roundups += 1
+            picked.append(x)
+        by_launch[lid] = picked[:MAX_ARTICLES]
+    return by_launch
+
+
+def previous_news():
+    """News from the last good build, used if the news service is down."""
+    try:
+        old = json.loads(DATA_FILE.read_text("utf-8"))
+        return {l["id"]: l.get("news", []) for l in old.get("launches", [])}
+    except Exception:
+        return {}
+
+
+def news_html(l):
+    items = l.get("news") or []
+    if not items:
+        return ""
+    rows = []
+    for a in items:
+        dt = parse_time(a["published"])
+        date = f"{dt.strftime('%b')} {dt.day}, {dt.year}" if dt else ""
+        meta = " · ".join(x for x in (a["site"], date) if x)
+        rows.append(f'            <li><a href="{esc(a["url"])}" target="_blank" rel="noopener">'
+                    f'{esc(a["title"])}</a> <span class="related-meta">{esc(meta)}</span></li>')
+    word = "article" if len(items) == 1 else "articles"
+    return (f'\n        <details class="related">\n'
+            f'          <summary>Related news <span class="related-count">{len(items)} {word}</span></summary>\n'
+            f'          <ul class="related-list">\n' + "\n".join(rows) + "\n          </ul>\n"
+            f'          <p class="related-credit">Articles linked to this launch by the '
+            f'<a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a></p>\n'
+            f'        </details>')
+
+
 def simplify(launch):
     """Keep only the fields the site uses."""
     rocket = (launch.get("rocket") or {}).get("configuration") or {}
@@ -242,7 +321,7 @@ def card(l, finished=False):
             <div class="label">Launch site</div>
             <div class="value">{esc(pad)}</div>
           </div>{orbit}
-        </div>{desc}{watch_html(l, finished)}
+        </div>{desc}{watch_html(l, finished)}{news_html(l)}
       </article>"""
 
 
@@ -319,6 +398,7 @@ def replace_block(page, name, content):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--from-file", help="use a saved API response instead of fetching")
+    parser.add_argument("--news-file", help="use a saved news response instead of fetching (testing)")
     args = parser.parse_args()
 
     try:
@@ -329,6 +409,18 @@ def main():
     launches = [simplify(l) for l in raw.get("results", [])]
     if not launches:
         sys.exit("The API returned no launches, leaving the site unchanged.")
+
+    # Related news: never lets a news problem break the launch list
+    ids = [l["id"] for l in launches if l["id"]]
+    try:
+        articles = (json.loads(Path(args.news_file).read_text("utf-8")).get("results", [])
+                    if args.news_file else fetch_news(ids))
+        news = group_news(articles, ids)
+    except Exception as err:
+        print(f"News unavailable, keeping the previous articles: {err}")
+        news = previous_news()
+    for l in launches:
+        l["news"] = news.get(l["id"], [])
 
     now = datetime.now(timezone.utc)
     upcoming = [l for l in launches if not is_finished(l, now)]
