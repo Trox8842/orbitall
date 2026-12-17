@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Upcoming Rocket Launch Schedule | OrbitAll</title>
-  <meta name="description" content="Every upcoming rocket launch worldwide in one place: SpaceX, NASA, Rocket Lab, ESA, ISRO, China and more. Launch dates, rockets, launch sites and status, updated several times a day.">
+  <title>Rocket Launch Schedule: Countdowns &amp; Live Streams | OrbitAll</title>
+  <meta name="description" content="Every upcoming rocket launch in one place: SpaceX, NASA, Rocket Lab, ESA and more, with live countdowns and where to watch each launch. Updated hourly.">
   <link rel="canonical" href="https://trox8842.github.io/orbitall/">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#05070f">
@@ -12,8 +12,8 @@
   <!-- Social previews (Reddit, X, Facebook, Discord, iMessage) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OrbitAll">
-  <meta property="og:title" content="Upcoming Rocket Launch Schedule | OrbitAll">
-  <meta property="og:description" content="Every upcoming rocket launch worldwide in one place, updated several times a day.">
+  <meta property="og:title" content="Rocket Launch Schedule: Countdowns &amp; Live Streams | OrbitAll">
+  <meta property="og:description" content="Every upcoming rocket launch, with live countdowns and where to watch. Updated hourly.">
   <meta property="og:url" content="https://trox8842.github.io/orbitall/">
   <meta name="twitter:card" content="summary">
 
@@ -291,12 +291,20 @@
     }
 
     h1 {
+      margin: 0;
+      font-weight: 400;
+    }
+
+    .brand {
+      display: block;
+      width: fit-content;
+      margin: 0 auto 0.4rem;
       font-family: 'Michroma', 'Space Grotesk', sans-serif;
       font-size: 2.4rem;
       font-weight: 400;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 0.4rem;
+      line-height: 1.2;
       background: linear-gradient(120deg, #f0f9ff 0%, #7dd3fc 45%, #a5b4fc 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -304,9 +312,13 @@
     }
 
     .subtitle {
+      display: block;
+      font-family: 'Inter', sans-serif;
       color: var(--muted);
       font-size: 1.05rem;
       font-weight: 400;
+      letter-spacing: normal;
+      line-height: 1.5;
     }
 
     .countdown-box {
@@ -931,7 +943,7 @@
         padding: 1.4rem 1rem;
       }
 
-      h1 {
+      .brand {
         font-size: 1.7rem;
       }
 
@@ -985,8 +997,11 @@
 <body>
   <canvas id="sky" aria-hidden="true"></canvas>
   <header>
-    <h1>OrbitAll</h1>
-    <p class="subtitle">Every upcoming rocket launch, from every space agency and company, in one place</p>
+    <!-- Brand and tagline form one H1 so Google reads them as the main heading -->
+    <h1>
+      <span class="brand">OrbitAll</span>
+      <span class="subtitle">The rocket launch schedule: every upcoming launch, with live countdowns and where to watch</span>
+    </h1>
   </header>
 
   <section class="countdown-box" id="countdown-box" aria-label="Next launch">
