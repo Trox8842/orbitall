@@ -1735,7 +1735,7 @@
           start: now,
           dur: 900 + Math.random() * 600
         };
-        nextShot = now + 7000 + Math.random() * 9000;
+        nextShot = now + 2500 + Math.random() * 3500;   // a new one every 2.5–6 seconds
       }
 
       function draw(now) {
@@ -1798,7 +1798,7 @@
       function start() {
         if (still || running) return;
         running = true;
-        nextShot = performance.now() + 2500;
+        nextShot = performance.now() + 1200;
         requestAnimationFrame(loop);
       }
 
