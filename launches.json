@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:05:15Z",
+ "updated": "2026-12-17T09:55:17Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -25,8 +25,8 @@
    "name": "Falcon 9 Block 5 | USSF-491",
    "net": "2026-12-17T06:19:16Z",
    "precision": "Second",
-   "status": "Launch in Flight",
-   "status_abbrev": "In Flight",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
    "rocket": "Falcon 9 Block 5",
    "provider": "SpaceX",
    "mission": "USSF-491",
