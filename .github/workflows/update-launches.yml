@@ -4,7 +4,7 @@ name: Update launches
 # so the launch list is part of the page that search engines read.
 on:
   schedule:
-    - cron: "17 */3 * * *"   # every 3 hours (8 API calls a day, well under the free limit)
+    - cron: "17 * * * *"     # every hour (24 API calls a day, well under the free limit)
   workflow_dispatch:          # lets you run it by hand from the Actions tab
   push:
     branches: [main]

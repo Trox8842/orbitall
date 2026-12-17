@@ -414,6 +414,78 @@
       gap: 1.2rem;
     }
 
+    /* Watch-live links */
+    .watch {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .watch-link {
+      display: inline-block;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(125, 211, 252, 0.14);
+      border: 1px solid rgba(125, 211, 252, 0.45);
+      color: #e0f2fe;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .watch-link:hover,
+    .watch-link:focus-visible {
+      background: rgba(125, 211, 252, 0.26);
+      border-color: rgba(125, 211, 252, 0.8);
+    }
+
+    .watch-alt {
+      background: transparent;
+      border-color: rgba(148, 163, 184, 0.35);
+      color: var(--muted);
+    }
+
+    .stream-note {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .live-badge {
+      display: none;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(239, 68, 68, 0.18);
+      color: #fca5a5;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .is-live .live-badge {
+      display: inline-block;
+      animation: livepulse 1.6s ease-in-out infinite;
+    }
+
+    .is-live .stream-note {
+      display: none;
+    }
+
+    @keyframes livepulse {
+      50% { opacity: 0.55; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .is-live .live-badge { animation: none; }
+    }
+
+    .countdown-box .watch {
+      justify-content: center;
+      margin-top: 0.9rem;
+    }
+
     .recent {
       margin-top: 2.5rem;
     }
@@ -1512,9 +1584,35 @@
       when.className = "countdown-when";
       when.textContent = timeText;
       box.append(label, time, mission, when);
+      // Copy the launch's first watch link into the countdown box
+      const w = next.card.querySelector(".watch");
+      if (w) {
+        const row = document.createElement("div");
+        row.className = "watch" + (isLive(w) ? " is-live" : "");
+        const badge = document.createElement("span");
+        badge.className = "live-badge";
+        badge.textContent = "● LIVE NOW";
+        row.append(badge, w.querySelector(".watch-link").cloneNode(true));
+        box.append(row);
+      }
     }
 
     // The form posts to Buttondown in a new tab; this just shows a note on OrbitAll.
+    // Marks a stream "LIVE NOW" from its start time until 90 minutes after liftoff
+    function isLive(w) {
+      if (w.dataset.live === "1") return true;
+      const now = Date.now();
+      const net = new Date(w.dataset.net).getTime();
+      const start = w.dataset.streamStart ? new Date(w.dataset.streamStart).getTime() : net - 30 * 60000;
+      return now >= start && now <= net + 90 * 60000;
+    }
+
+    function updateLive() {
+      document.querySelectorAll(".launch-card .watch").forEach(w => {
+        w.classList.toggle("is-live", isLive(w));
+      });
+    }
+
     function handleNewsletter() {
       const msg = document.getElementById("newsletter-msg");
       msg.style.display = "block";
@@ -1524,6 +1622,8 @@
     }
 
     localizeTimes();
+    updateLive();
+    setInterval(updateLive, 30000);
     tick();
     setInterval(tick, 1000);
   </script>

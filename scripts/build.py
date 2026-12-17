@@ -23,9 +23,10 @@ from pathlib import Path
 
 # ---- Settings ---------------------------------------------------------------
 SITE_URL = "https://trox8842.github.io/orbitall/"   # change if you add a custom domain
-API_URL = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=25&mode=normal"
+API_URL = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=25&mode=detailed"   # detailed includes webcast links
 USER_AGENT = "OrbitAll/1.0 (+https://github.com/Trox8842/orbitall)"
 MAX_DESCRIPTION = 260
+MAX_STREAMS = 2          # watch links shown per launch
 
 ROOT = Path(__file__).resolve().parent.parent
 INDEX = ROOT / "index.html"
@@ -94,6 +95,78 @@ STATUS_CLASS = {
 }
 
 
+def pick_streams(vids):
+    """Choose up to MAX_STREAMS watch links: official English streams first."""
+    streams = []
+    for v in vids:
+        url = (v.get("url") or "").strip()
+        if not url.startswith("https://"):
+            continue                      # only safe, secure links
+        kind = ((v.get("type") or {}).get("name") or "")
+        lang = ((v.get("language") or {}).get("code") or "")
+        source = (v.get("source") or "").replace("www.", "")
+        streams.append({
+            "url": url,
+            "publisher": (v.get("publisher") or "").strip(),
+            "source": source,
+            "official": kind.lower().startswith("official"),
+            "language": ((v.get("language") or {}).get("name") or ""),
+            "lang_code": lang,
+            "start": v.get("start_time"),
+            "priority": v.get("priority") if isinstance(v.get("priority"), int) else 99,
+        })
+    streams.sort(key=lambda s: (not s["official"], s["lang_code"] != "en", s["priority"]))
+    seen, picked = set(), []
+    for s in streams:
+        if s["url"] in seen:
+            continue
+        seen.add(s["url"])
+        picked.append(s)
+    return picked[:MAX_STREAMS]
+
+
+SITE_NAMES = {"youtube.com": "YouTube", "youtu.be": "YouTube", "x.com": "X", "twitter.com": "X",
+              "twitch.tv": "Twitch", "facebook.com": "Facebook", "nasa.gov": "NASA+", "plus.nasa.gov": "NASA+"}
+
+
+def stream_label(s, provider):
+    site = SITE_NAMES.get(s["source"], s["source"] or "the web")
+    who = s["publisher"]
+    if who and who.lower() != site.lower():
+        label = f"Watch on {site} · {who}"
+    elif s["official"] and provider and provider != "Unknown provider":
+        label = f"Watch {provider} on {site}"      # e.g. "Watch SpaceX on X"
+    else:
+        label = f"Watch on {site}"
+    extras = []
+    if not s["official"]:
+        extras.append("fan re-stream")
+    if s["lang_code"] and s["lang_code"] != "en" and s["language"]:
+        extras.append(s["language"])
+    return label + (f" ({', '.join(extras)})" if extras else "")
+
+
+def watch_html(l, finished):
+    if not l["streams"] or finished:
+        return ""
+    links = []
+    for s in l["streams"]:
+        cls = "watch-link" + ("" if s["official"] else " watch-alt")
+        links.append(f'          <a class="{cls}" href="{esc(s["url"])}" target="_blank" '
+                     f'rel="noopener nofollow">▶ {esc(stream_label(s, l["provider"]))}</a>')
+    starts = sorted(s["start"] for s in l["streams"] if s["start"])
+    start_attr = f' data-stream-start="{esc(starts[0])}"' if starts else ""
+    note = ""
+    if starts:
+        st = parse_time(starts[0])
+        note = (f'\n          <span class="stream-note">Stream starts <time datetime="{esc(starts[0])}" '
+                f'data-precision="Minute">{esc(describe_when(st, "Minute"))}</time></span>')
+    live = ' data-live="1"' if l["webcast_live"] else ""
+    return (f'\n        <div class="watch"{start_attr} data-net="{esc(l["net"])}"{live}>\n'
+            f'          <span class="live-badge">● LIVE NOW</span>\n'
+            + "\n".join(links) + note + "\n        </div>")
+
+
 def simplify(launch):
     """Keep only the fields the site uses."""
     rocket = (launch.get("rocket") or {}).get("configuration") or {}
@@ -120,10 +193,11 @@ def simplify(launch):
         "pad": pad.get("name") or "Unknown pad",
         "location": (pad.get("location") or {}).get("name") or "",
         "webcast_live": bool(launch.get("webcast_live")),
+        "streams": pick_streams(launch.get("vid_urls") or []),
     }
 
 
-def card(l):
+def card(l, finished=False):
     dt = parse_time(l["net"])
     when = describe_when(dt, l["precision"])
     exact = l["precision"] in EXACT or l["precision"] in NEAR_EXACT
@@ -163,7 +237,7 @@ def card(l):
             <div class="label">Launch site</div>
             <div class="value">{esc(pad)}</div>
           </div>{orbit}
-        </div>{desc}
+        </div>{desc}{watch_html(l, finished)}
       </article>"""
 
 
@@ -182,7 +256,7 @@ def is_finished(l, now):
 def recent_html(recent):
     if not recent:
         return ""
-    cards = "\n".join(card(l) for l in recent)
+    cards = "\n".join(card(l, finished=True) for l in recent)
     return (f'  <section class="recent" aria-label="Recent launches">\n'
             f'    <h2 class="section-title">Recent launches</h2>\n'
             f'    <div class="launches">\n{cards}\n    </div>\n  </section>')
