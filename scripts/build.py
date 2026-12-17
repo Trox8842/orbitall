@@ -167,6 +167,27 @@ def card(l):
       </article>"""
 
 
+# Statuses that mean a launch is still ahead (everything else is a result)
+PENDING = {"go", "tbd", "tbc", "hold"}
+
+
+def is_finished(l, now):
+    """True for launches that already happened (success, failure, deployed...)."""
+    dt = parse_time(l["net"])
+    if dt is None or dt > now:
+        return False
+    return l["status_abbrev"].lower() not in PENDING and l["status_abbrev"].lower() != "in flight"
+
+
+def recent_html(recent):
+    if not recent:
+        return ""
+    cards = "\n".join(card(l) for l in recent)
+    return (f'  <section class="recent" aria-label="Recent launches">\n'
+            f'    <h2 class="section-title">Recent launches</h2>\n'
+            f'    <div class="launches">\n{cards}\n    </div>\n  </section>')
+
+
 def countdown_html(launches, now):
     """Static fallback for the countdown box (JavaScript keeps it ticking)."""
     for l in launches:
@@ -231,16 +252,20 @@ def main():
         sys.exit("The API returned no launches, leaving the site unchanged.")
 
     now = datetime.now(timezone.utc)
+    upcoming = [l for l in launches if not is_finished(l, now)]
+    recent = [l for l in launches if is_finished(l, now)]
+    recent.sort(key=lambda l: l["net"] or "", reverse=True)   # newest first
     stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     readable = f"{now.strftime('%b')} {now.day}, {now.year}, {clock(now)} UTC"
 
     page = INDEX.read_text("utf-8")
-    page = replace_block(page, "LAUNCHES", "\n".join(card(l) for l in launches))
-    page = replace_block(page, "COUNTDOWN", "    " + countdown_html(launches, now))
+    page = replace_block(page, "LAUNCHES", "\n".join(card(l) for l in upcoming))
+    page = replace_block(page, "RECENT", recent_html(recent))
+    page = replace_block(page, "COUNTDOWN", "    " + countdown_html(upcoming, now))
     page = replace_block(page, "UPDATED",
                          f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
-                         f' • {len(launches)} launches')
-    page = replace_block(page, "JSONLD", json_ld(launches))
+                         f' • {len(upcoming)} upcoming launches')
+    page = replace_block(page, "JSONLD", json_ld(upcoming))
     INDEX.write_text(page, "utf-8")
 
     DATA_FILE.write_text(json.dumps({"updated": stamp, "source": "The Space Devs Launch Library 2",
