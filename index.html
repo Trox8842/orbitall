@@ -3,7 +3,121 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>OrbitAll – Upcoming Space Launches</title>
+  <title>Upcoming Rocket Launch Schedule | OrbitAll</title>
+  <meta name="description" content="Every upcoming rocket launch worldwide in one place: SpaceX, NASA, Rocket Lab, ESA, ISRO, China and more. Launch dates, rockets, launch sites and status, updated several times a day.">
+  <link rel="canonical" href="https://trox8842.github.io/orbitall/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#05070f">
+
+  <!-- Social previews (Reddit, X, Facebook, Discord, iMessage) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OrbitAll">
+  <meta property="og:title" content="Upcoming Rocket Launch Schedule | OrbitAll">
+  <meta property="og:description" content="Every upcoming rocket launch worldwide in one place, updated several times a day.">
+  <meta property="og:url" content="https://trox8842.github.io/orbitall/">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='12' fill='%237dd3fc'/%3E%3Cellipse cx='32' cy='32' rx='28' ry='10' fill='none' stroke='%23a5b4fc' stroke-width='4' transform='rotate(-25 32 32)'/%3E%3C/svg%3E">
+
+  <!-- BUILD:JSONLD -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "name": "Upcoming rocket launches",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "item": {
+    "@type": "Event",
+    "name": "Falcon 9 Block 5 | USSF-491",
+    "startDate": "2026-12-17T02:21:00Z",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated…",
+    "location": {
+     "@type": "Place",
+     "name": "Vandenberg SFB, CA, USA",
+     "address": "Vandenberg SFB, CA, USA"
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "SpaceX"
+    },
+    "url": "https://trox8842.github.io/orbitall/#falcon-9-block-5-ussf-491"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "item": {
+    "@type": "Event",
+    "name": "Ariane 62 | Metop-SG B1",
+    "startDate": "2026-12-18T00:36:00Z",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+    "location": {
+     "@type": "Place",
+     "name": "Guiana Space Centre, French Guiana",
+     "address": "Guiana Space Centre, French Guiana"
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Arianespace"
+    },
+    "url": "https://trox8842.github.io/orbitall/#ariane-62-metop-sg-b1"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "item": {
+    "@type": "Event",
+    "name": "Long March 8A | SatNet LEO Group TBD?",
+    "startDate": "2026-12-20T23:00:00Z",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.",
+    "location": {
+     "@type": "Place",
+     "name": "Wenchang Space Launch Site, People's Republic of China",
+     "address": "Wenchang Space Launch Site, People's Republic of China"
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "China Aerospace Science and Technology Corporation"
+    },
+    "url": "https://trox8842.github.io/orbitall/#long-march-8a-satnet-leo-group-tbd"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 4,
+   "item": {
+    "@type": "Event",
+    "name": "Vega-C | IRIDE 1",
+    "startDate": "2026-12-23T00:00:00Z",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
+    "location": {
+     "@type": "Place",
+     "name": "Guiana Space Centre, French Guiana",
+     "address": "Guiana Space Centre, French Guiana"
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Avio S.p.A"
+    },
+    "url": "https://trox8842.github.io/orbitall/#vega-c-iride-1"
+   }
+  }
+ ]
+}
+</script>
+<!-- /BUILD:JSONLD -->
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -133,6 +247,29 @@
       font-weight: 500;
     }
 
+    .countdown-mission a {
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--muted);
+    }
+
+    .countdown-when {
+      margin-top: 0.3rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .tz-note {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
     .status-bar {
       display: flex;
       justify-content: space-between;
@@ -247,6 +384,11 @@
     .status-hold {
       background: rgba(248, 113, 113, 0.15);
       color: var(--danger);
+    }
+
+    .status-flight {
+      background: rgba(125, 211, 252, 0.15);
+      color: var(--accent);
     }
 
     .status-other {
@@ -396,23 +538,264 @@
 <body>
   <header>
     <h1>OrbitAll</h1>
-    <p class="subtitle">Upcoming Space Launches • Public data aggregator</p>
+    <p class="subtitle">Every upcoming rocket launch, from every space agency and company, in one place</p>
   </header>
 
-  <div class="countdown-box" id="countdown-box" style="display: none;">
-    <div class="countdown-label">Next Launch In</div>
-    <div class="countdown-time" id="countdown-time">--d --h --m --s</div>
-    <div class="countdown-mission" id="countdown-mission"></div>
-  </div>
+  <section class="countdown-box" id="countdown-box" aria-label="Next launch">
+<!-- BUILD:COUNTDOWN -->
+    <div class="countdown-label">Next launch</div>
+    <div class="countdown-time" id="countdown-time">Dec 17, 2026, 2:21 AM UTC</div>
+    <div class="countdown-mission" id="countdown-mission"><a href="#falcon-9-block-5-ussf-491">Falcon 9 Block 5 | USSF-491</a></div>
+<!-- /BUILD:COUNTDOWN -->
+  </section>
 
   <div class="status-bar">
-    <div id="last-updated">Loading…</div>
-    <button id="refresh-btn" onclick="loadLaunches()">Refresh</button>
+    <div id="last-updated">
+<!-- BUILD:UPDATED -->
+    Updated <time id="updated-time" datetime="2026-12-17T00:30:22Z">Dec 17, 2026, 12:30 AM UTC</time> • 8 launches
+<!-- /BUILD:UPDATED -->
+    </div>
+    <div class="tz-note" id="tz-note">Times shown in UTC</div>
   </div>
 
-  <div id="content">
-    <div class="loading">Fetching launch data…</div>
-  </div>
+  <main>
+    <h2 class="section-title">Upcoming rocket launches</h2>
+    <div class="launches" id="launches">
+<!-- BUILD:LAUNCHES -->
+      <article class="launch-card" id="falcon-9-block-5-ussf-491" data-exact="1">
+        <h3 class="launch-name">Falcon 9 Block 5 | USSF-491</h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-17T02:21:00Z" data-precision="Minute">Dec 17, 2026, 2:21 AM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value">Falcon 9 Block 5</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value">SpaceX</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Go for Launch</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Space Launch Complex 4E • Vandenberg SFB, CA, USA</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description">A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated…</p>
+      </article>
+      <article class="launch-card" id="ariane-62-metop-sg-b1" data-exact="1">
+        <h3 class="launch-name">Ariane 62 | Metop-SG B1</h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-18T00:36:00Z" data-precision="Minute">Dec 18, 2026, 12:36 AM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value">Ariane 62</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value">Arianespace</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Go for Launch</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Ariane Launch Area 4 • Guiana Space Centre, French Guiana</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Sun-Synchronous Orbit</div>
+          </div>
+        </div>
+        <p class="description">Second of EUMETSAT&#x27;s second generation of Metop weather satellites.</p>
+      </article>
+      <article class="launch-card" id="long-march-8a-satnet-leo-group-tbd" data-exact="1">
+        <h3 class="launch-name">Long March 8A | SatNet LEO Group TBD?</h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-20T23:00:00Z" data-precision="Hour">Dec 20, 2026, around 11 PM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value">Long March 8A</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value">China Aerospace Science and Technology Corporation</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-tbd">To Be Confirmed</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Commercial LC-1 • Wenchang Space Launch Site, People&#x27;s Republic of China</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description">A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.</p>
+      </article>
+      <article class="launch-card" id="vega-c-iride-1">
+        <h3 class="launch-name">Vega-C | IRIDE 1</h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-23T00:00:00Z" data-precision="Day">Dec 23, 2026</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value">Vega-C</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value">Avio S.p.A</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-tbd">To Be Determined</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Ariane Launch Area 1 (ELV) • Guiana Space Centre, French Guiana</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Sun-Synchronous Orbit</div>
+          </div>
+        </div>
+        <p class="description">First dedicated launch for the European Space Agency&#x27;s IRIDE Earth observation constellation, with six satellites onboard.</p>
+      </article>
+      <article class="launch-card" id="starship-starlink-group-31-3-starship-flight-16">
+        <h3 class="launch-name">Starship | Starlink Group 31-3 (Starship Flight 16)</h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-31T00:00:00Z" data-precision="Month">December 2026</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value">Starship V3</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value">SpaceX</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-tbd">To Be Determined</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Orbital Launch Pad 2 • SpaceX Starbase, TX, USA</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description">16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.</p>
+      </article>
+      <article class="launch-card" id="electron-blacksky-gen-3-7">
+        <h3 class="launch-name">Electron | BlackSky Gen-3 7</h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-31T00:00:00Z" data-precision="Quarter 4">Q4 2026</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value">Electron</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value">Rocket Lab</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-tbd">To Be Determined</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Unknown Pad • Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description">BlackSky Gen-3 Earth-imaging satellites</p>
+      </article>
+      <article class="launch-card" id="gravity-2-demo-flight">
+        <h3 class="launch-name">Gravity-2 | Demo Flight</h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-31T00:00:00Z" data-precision="Year">Sometime in 2026</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value">Gravity-2</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value">Orienspace Technology</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-tbd">To Be Determined</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Unknown launch location • Haiyang Oriental Spaceport</div>
+          </div>
+        </div>
+        <p class="description">First test launch of OrienSpace’s Gravity-2 rocket.</p>
+      </article>
+      <article class="launch-card" id="haste-leidos-4">
+        <h3 class="launch-name">HASTE | Leidos-4</h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-31T00:00:00Z" data-precision="Year">Sometime in 2026</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value">Electron</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value">Rocket Lab</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-tbd">To Be Determined</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Rocket Lab Launch Complex 2 (Launch Area 0 C) • Wallops Flight Facility, Virginia, USA</div>
+          </div>
+        </div>
+      </article>
+<!-- /BUILD:LAUNCHES -->
+    </div>
+  </main>
 
   <div class="newsletter">
     <h2>Stay Updated</h2>
@@ -426,8 +809,9 @@
 
   <div class="about">
     <strong>About OrbitAll</strong><br>
-    OrbitAll is a free, one-person project that gathers public space launch information into one clean place. 
-    Data comes from The Space Devs Launch Library 2. No accounts, no tracking, no cost — just useful space information.
+    OrbitAll is a free, one-person project that gathers public space launch information into one clean place.
+    Launch data comes from The Space Devs Launch Library 2 and is refreshed several times a day.
+    "NET" means "no earlier than": launch dates often move, so check the status before you plan around one.
   </div>
 
   <footer>
@@ -436,40 +820,83 @@
   </footer>
 
   <script>
-    const API_URL = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=15";
-    let countdownInterval = null;
-    let nextLaunchTime = null;
+    // The launch list is already in the page (written by scripts/build.py).
+    // This script only adds the live countdown and shows times in the visitor's time zone.
+    const EXACT = ["Second", "Minute"];
+    const NEAR = ["Hour"];
 
-    function formatDate(isoString) {
-      if (!isoString) return "TBD";
-      const date = new Date(isoString);
-      return date.toLocaleString("en-US", {
-        month: "short",
-        day: "numeric",
-        year: "numeric",
-        hour: "numeric",
-        minute: "2-digit",
-        hour12: true
+    function localTime(date, withMinutes) {
+      return date.toLocaleString(undefined, {
+        month: "short", day: "numeric", year: "numeric",
+        hour: "numeric", minute: withMinutes ? "2-digit" : undefined,
+        timeZoneName: "short"
       });
     }
 
-    function updateCountdown() {
-      if (!nextLaunchTime) return;
-      const now = new Date().getTime();
-      const distance = nextLaunchTime - now;
-
-      if (distance < 0) {
-        document.getElementById("countdown-time").textContent = "Liftoff!";
-        return;
+    function localizeTimes() {
+      document.querySelectorAll("time[data-precision]").forEach(el => {
+        const p = el.dataset.precision;
+        const date = new Date(el.getAttribute("datetime"));
+        if (isNaN(date)) return;
+        if (EXACT.includes(p)) el.textContent = localTime(date, true);
+        else if (NEAR.includes(p)) el.textContent = "Around " + localTime(date, false);
+      });
+      const updated = document.getElementById("updated-time");
+      if (updated) {
+        const d = new Date(updated.getAttribute("datetime"));
+        if (!isNaN(d)) {
+          updated.textContent = localTime(d, true);
+          // Warn if the automatic update has stopped for a while
+          if (Date.now() - d.getTime() > 12 * 60 * 60 * 1000) {
+            updated.insertAdjacentText("afterend", " (may be out of date)");
+          }
+        }
       }
+      const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      document.getElementById("tz-note").textContent =
+        "Exact times shown in your time zone" + (zone ? " (" + zone.replace(/_/g, " ") + ")" : "");
+    }
 
-      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+    function nextLaunch() {
+      const now = Date.now();
+      for (const card of document.querySelectorAll(".launch-card[data-exact]")) {
+        const t = card.querySelector("time[datetime]");
+        const when = new Date(t.getAttribute("datetime")).getTime();
+        if (when > now) {
+          return { card, when, approx: NEAR.includes(t.dataset.precision) };
+        }
+      }
+      return null;
+    }
 
-      document.getElementById("countdown-time").textContent =
-        `${days}d ${hours}h ${minutes}m ${seconds}s`;
+    function tick() {
+      const box = document.getElementById("countdown-box");
+      const next = nextLaunch();
+      if (!next) return;
+      const ms = next.when - Date.now();
+      const d = Math.floor(ms / 86400000);
+      const h = Math.floor(ms % 86400000 / 3600000);
+      const m = Math.floor(ms % 3600000 / 60000);
+      const s = Math.floor(ms % 60000 / 1000);
+      const name = next.card.querySelector(".launch-name").textContent;
+      const timeText = next.card.querySelector("time").textContent;
+      box.innerHTML = "";
+      const label = document.createElement("div");
+      label.className = "countdown-label";
+      label.textContent = "Next launch in";
+      const time = document.createElement("div");
+      time.className = "countdown-time";
+      time.textContent = (next.approx ? "~ " : "") + `${d}d ${h}h ${m}m ${s}s`;
+      const mission = document.createElement("div");
+      mission.className = "countdown-mission";
+      const link = document.createElement("a");
+      link.href = "#" + next.card.id;
+      link.textContent = name;
+      mission.appendChild(link);
+      const when = document.createElement("div");
+      when.className = "countdown-when";
+      when.textContent = timeText;
+      box.append(label, time, mission, when);
     }
 
     function handleNewsletter(e) {
@@ -481,117 +908,9 @@
       document.getElementById("email").value = "";
     }
 
-    async function loadLaunches() {
-      const content = document.getElementById("content");
-      const lastUpdated = document.getElementById("last-updated");
-      const btn = document.getElementById("refresh-btn");
-      const countdownBox = document.getElementById("countdown-box");
-
-      btn.disabled = true;
-      content.innerHTML = `<div class="loading">Fetching launch data…</div>`;
-
-      try {
-        const response = await fetch(API_URL);
-        if (!response.ok) throw new Error(`Server returned ${response.status}`);
-
-        const data = await response.json();
-        const launches = data.results || [];
-
-        if (launches.length === 0) {
-          content.innerHTML = `<div class="error">No upcoming launches found right now.</div>`;
-          countdownBox.style.display = "none";
-          return;
-        }
-
-        const nextLaunch = launches[0];
-        if (nextLaunch.net) {
-          nextLaunchTime = new Date(nextLaunch.net).getTime();
-          document.getElementById("countdown-mission").textContent = nextLaunch.name || "Next mission";
-          countdownBox.style.display = "block";
-
-          if (countdownInterval) clearInterval(countdownInterval);
-          updateCountdown();
-          countdownInterval = setInterval(updateCountdown, 1000);
-        }
-
-        let html = `<div class="launches">`;
-
-        launches.forEach(launch => {
-          const name = launch.name || "Unnamed launch";
-          const net = formatDate(launch.net);
-          const rocket = launch.rocket?.configuration?.full_name || launch.rocket?.configuration?.name || "Unknown rocket";
-          const provider = launch.launch_service_provider?.name || "Unknown provider";
-          const statusName = launch.status?.name || "Unknown";
-          const statusAbbrev = (launch.status?.abbrev || "").toLowerCase();
-
-          let statusClass = "status-other";
-          if (statusAbbrev.includes("go")) statusClass = "status-go";
-          else if (statusAbbrev.includes("tbd")) statusClass = "status-tbd";
-          else if (statusAbbrev.includes("hold")) statusClass = "status-hold";
-
-          const pad = launch.pad?.name || "Unknown pad";
-          const location = launch.pad?.location?.name ? ` • ${launch.pad.location.name}` : "";
-
-          let description = launch.mission?.description || "";
-          if (description.length > 220) description = description.substring(0, 220) + "...";
-
-          html += `
-            <article class="launch-card">
-              <div class="launch-name">${escapeHtml(name)}</div>
-              <div class="details">
-                <div>
-                  <div class="label">NET (Date & Time)</div>
-                  <div class="value">${escapeHtml(net)}</div>
-                </div>
-                <div>
-                  <div class="label">Rocket</div>
-                  <div class="value">${escapeHtml(rocket)}</div>
-                </div>
-                <div>
-                  <div class="label">Provider</div>
-                  <div class="value">${escapeHtml(provider)}</div>
-                </div>
-                <div>
-                  <div class="label">Status</div>
-                  <div class="value"><span class="status ${statusClass}">${escapeHtml(statusName)}</span></div>
-                </div>
-                <div>
-                  <div class="label">Launch Pad</div>
-                  <div class="value">${escapeHtml(pad + location)}</div>
-                </div>
-              </div>
-              ${description ? `<div class="description">${escapeHtml(description)}</div>` : ""}
-            </article>
-          `;
-        });
-
-        html += `</div>`;
-        content.innerHTML = html;
-        lastUpdated.textContent = `Last updated: ${new Date().toLocaleString()} • ${launches.length} launches`;
-
-      } catch (err) {
-        console.error("Error:", err);
-        content.innerHTML = `
-          <div class="error">
-            <strong>Could not load data</strong><br>
-            ${escapeHtml(err.message)}<br><br>
-            The free API has a rate limit. Wait a couple of minutes and click Refresh.
-          </div>`;
-        lastUpdated.textContent = "Update failed";
-        document.getElementById("countdown-box").style.display = "none";
-      } finally {
-        btn.disabled = false;
-      }
-    }
-
-    function escapeHtml(text) {
-      const div = document.createElement("div");
-      div.textContent = text;
-      return div.innerHTML;
-    }
-
-    loadLaunches();
-    setInterval(loadLaunches, 5 * 60 * 1000);
+    localizeTimes();
+    tick();
+    setInterval(tick, 1000);
   </script>
 </body>
 </html>

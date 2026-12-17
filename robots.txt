@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trox8842.github.io/orbitall/sitemap.xml
