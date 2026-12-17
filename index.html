@@ -317,6 +317,96 @@
       margin-bottom: 2rem;
       text-align: center;
       box-shadow: 0 0 50px rgba(125, 211, 252, 0.06);
+      /* rocket | countdown | matching space, so the text stays centered */
+      display: grid;
+      grid-template-columns: 130px 1fr 130px;
+      align-items: center;
+      gap: 1rem;
+      overflow: hidden;
+    }
+
+    .countdown-content {
+      grid-column: 2;
+      min-width: 0;
+    }
+
+    .launch-scene {
+      grid-column: 1;
+      grid-row: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .launch-scene svg {
+      width: 120px;
+      height: 200px;
+      overflow: visible;
+    }
+
+    /* Rocket animation: gentle lift, launch shake, flickering flame, billowing smoke */
+    .rk-lift {
+      animation: rk-lift 3.2s ease-in-out infinite alternate;
+    }
+
+    .rk-shake {
+      animation: rk-shake 0.12s linear infinite alternate;
+    }
+
+    .rk-flame {
+      transform-box: fill-box;
+      transform-origin: 50% 0;
+      animation: rk-flicker 0.14s ease-in-out infinite alternate;
+    }
+
+    .rk-core {
+      animation-duration: 0.1s;
+    }
+
+    .rk-glow {
+      animation: rk-glow 0.5s ease-in-out infinite alternate;
+    }
+
+    .puff {
+      fill: url(#rk-puff);
+      opacity: 0.6;
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: rk-puff 2.4s ease-in-out infinite;
+    }
+
+    .p2, .p6 { animation-delay: -0.6s; }
+    .p3 { animation-delay: -1.2s; }
+    .p4, .p7 { animation-delay: -1.8s; }
+    .p5, .p9 { animation-delay: -0.3s; }
+    .p8 { animation-delay: -1.5s; }
+
+    @keyframes rk-lift {
+      from { transform: translateY(4px); }
+      to { transform: translateY(-8px); }
+    }
+
+    @keyframes rk-shake {
+      from { transform: translateX(-0.7px); }
+      to { transform: translateX(0.7px); }
+    }
+
+    @keyframes rk-flicker {
+      from { transform: scale(0.88, 0.82); opacity: 0.85; }
+      to { transform: scale(1.06, 1.12); opacity: 1; }
+    }
+
+    @keyframes rk-glow {
+      from { opacity: 0.6; }
+      to { opacity: 1; }
+    }
+
+    @keyframes rk-puff {
+      0%, 100% { transform: scale(0.85) translateY(0); opacity: 0.45; }
+      50% { transform: scale(1.18) translateY(-3px); opacity: 0.7; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rk-lift, .rk-shake, .rk-flame, .rk-glow, .puff { animation: none; }
     }
 
     .countdown-label {
@@ -337,22 +427,25 @@
     }
 
     .countdown-mission {
-      margin-top: 0.55rem;
-      font-size: 1.02rem;
-      color: var(--text);
-      font-weight: 500;
+      margin-top: 0.6rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.6rem;
+      line-height: 1.25;
+      color: #ffffff;
+      font-weight: 600;
+      letter-spacing: -0.01em;
     }
 
     .countdown-mission a {
-      color: var(--text);
+      color: inherit;
       text-decoration: none;
       border-bottom: 1px dotted var(--muted);
     }
 
     .countdown-when {
-      margin-top: 0.3rem;
-      font-size: 0.88rem;
-      color: var(--muted);
+      margin-top: 0.4rem;
+      font-size: 1rem;
+      color: #c7d2fe;
     }
 
     .section-title {
@@ -736,6 +829,30 @@
         font-size: 1.7rem;
       }
 
+      .countdown-box {
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+        padding: 1.4rem 1.1rem;
+      }
+
+      .countdown-content,
+      .launch-scene {
+        grid-column: 1;
+      }
+
+      .countdown-content {
+        grid-row: 2;
+      }
+
+      .launch-scene svg {
+        width: 78px;
+        height: 130px;
+      }
+
+      .countdown-mission {
+        font-size: 1.35rem;
+      }
+
       .details {
         grid-template-columns: 1fr;
       }
@@ -763,11 +880,78 @@
   </header>
 
   <section class="countdown-box" id="countdown-box" aria-label="Next launch">
+    <div class="launch-scene" aria-hidden="true">
+      <svg viewBox="0 0 120 200" width="120" height="200" role="presentation">
+        <defs>
+          <linearGradient id="rk-body" x1="0" x2="1">
+            <stop offset="0" stop-color="#cbd5e1"/>
+            <stop offset="0.45" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#94a3b8"/>
+          </linearGradient>
+          <linearGradient id="rk-nose" x1="0" x2="1">
+            <stop offset="0" stop-color="#38bdf8"/>
+            <stop offset="0.5" stop-color="#7dd3fc"/>
+            <stop offset="1" stop-color="#0284c7"/>
+          </linearGradient>
+          <linearGradient id="rk-fin" x1="0" x2="1">
+            <stop offset="0" stop-color="#818cf8"/>
+            <stop offset="1" stop-color="#4f46e5"/>
+          </linearGradient>
+          <linearGradient id="rk-flame" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fff7d6"/>
+            <stop offset="0.25" stop-color="#fde047"/>
+            <stop offset="0.6" stop-color="#fb923c"/>
+            <stop offset="1" stop-color="#ef4444" stop-opacity="0"/>
+          </linearGradient>
+          <filter id="rk-soft" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="2.2"/>
+          </filter>
+          <radialGradient id="rk-puff">
+            <stop offset="0" stop-color="#f8fafc"/>
+            <stop offset="0.7" stop-color="#cbd5e1"/>
+            <stop offset="1" stop-color="#94a3b8" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="rk-glow">
+            <stop offset="0" stop-color="#fdba74" stop-opacity="0.55"/>
+            <stop offset="1" stop-color="#fdba74" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle class="rk-glow" cx="60" cy="160" r="46" fill="url(#rk-glow)"/>
+        <g class="rk-smoke" filter="url(#rk-soft)">
+          <circle class="puff p8" cx="6" cy="190" r="12"/>
+          <circle class="puff p1" cx="22" cy="186" r="16"/>
+          <circle class="puff p2" cx="42" cy="190" r="19"/>
+          <circle class="puff p3" cx="62" cy="187" r="21"/>
+          <circle class="puff p4" cx="82" cy="190" r="18"/>
+          <circle class="puff p5" cx="100" cy="186" r="15"/>
+          <circle class="puff p9" cx="116" cy="190" r="11"/>
+          <circle class="puff p6" cx="52" cy="174" r="13"/>
+          <circle class="puff p7" cx="71" cy="173" r="12"/>
+        </g>
+        <g class="rk-lift">
+          <g class="rk-shake">
+            <path class="rk-flame" d="M50 124 Q60 214 70 124 Z" fill="url(#rk-flame)"/>
+            <path class="rk-flame rk-core" d="M54.5 124 Q60 168 65.5 124 Z" fill="#fffbeb"/>
+            <path d="M44 94 L28 124 L44 118 Z" fill="url(#rk-fin)"/>
+            <path d="M76 94 L92 124 L76 118 Z" fill="url(#rk-fin)"/>
+            <path d="M49 116 L71 116 L67 126 L53 126 Z" fill="#475569"/>
+            <path d="M60 14 C71 26 76 40 76 54 L76 112 Q76 118 70 118 L50 118 Q44 118 44 112 L44 54 C44 40 49 26 60 14 Z" fill="url(#rk-body)"/>
+            <path d="M60 14 C71 26 76 40 76 54 L44 54 C44 40 49 26 60 14 Z" fill="url(#rk-nose)"/>
+            <rect x="44" y="54" width="32" height="4" fill="#0f172a" opacity="0.25"/>
+            <circle cx="60" cy="74" r="9" fill="#1e293b" stroke="#e2e8f0" stroke-width="2.5"/>
+            <circle cx="57" cy="71" r="3" fill="#7dd3fc" opacity="0.8"/>
+            <rect x="44" y="98" width="32" height="6" fill="url(#rk-fin)"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <div class="countdown-content" id="countdown-content">
 <!-- BUILD:COUNTDOWN -->
     <div class="countdown-label">Next launch</div>
     <div class="countdown-time" id="countdown-time">Dec 18, 2026, 12:36 AM UTC</div>
     <div class="countdown-mission" id="countdown-mission"><a href="#ariane-62-metop-sg-b1">Ariane 62 | Metop-SG B1</a></div>
 <!-- /BUILD:COUNTDOWN -->
+    </div>
   </section>
 
   <div class="status-bar">
@@ -1625,8 +1809,10 @@
       return null;
     }
 
+    let shownCard = null;
+
     function tick() {
-      const box = document.getElementById("countdown-box");
+      const box = document.getElementById("countdown-content");
       const next = nextLaunch();
       if (!next) return;
       const ms = next.when - Date.now();
@@ -1634,24 +1820,34 @@
       const h = Math.floor(ms % 86400000 / 3600000);
       const m = Math.floor(ms % 3600000 / 60000);
       const s = Math.floor(ms % 60000 / 1000);
-      const name = next.card.querySelector(".launch-name").textContent;
-      const timeText = next.card.querySelector("time").textContent;
+      const clock = (next.approx ? "~ " : "") + `${d}d ${h}h ${m}m ${s}s`;
+
+      // Same launch as last second: only update the numbers and the live badge
+      if (shownCard === next.card) {
+        box.querySelector(".countdown-time").textContent = clock;
+        const row = box.querySelector(".watch");
+        const w = next.card.querySelector(".watch");
+        if (row && w) row.classList.toggle("is-live", isLive(w));
+        return;
+      }
+      shownCard = next.card;
+
       box.innerHTML = "";
       const label = document.createElement("div");
       label.className = "countdown-label";
       label.textContent = "Next launch in";
       const time = document.createElement("div");
       time.className = "countdown-time";
-      time.textContent = (next.approx ? "~ " : "") + `${d}d ${h}h ${m}m ${s}s`;
+      time.textContent = clock;
       const mission = document.createElement("div");
       mission.className = "countdown-mission";
       const link = document.createElement("a");
       link.href = "#" + next.card.id;
-      link.textContent = name;
+      link.textContent = next.card.querySelector(".launch-name").textContent;
       mission.appendChild(link);
       const when = document.createElement("div");
       when.className = "countdown-when";
-      when.textContent = timeText;
+      when.textContent = next.card.querySelector("time").textContent;
       box.append(label, time, mission, when);
       // Copy the launch's first watch link into the countdown box
       const w = next.card.querySelector(".watch");
@@ -1666,7 +1862,6 @@
       }
     }
 
-    // The form posts to Buttondown in a new tab; this just shows a note on OrbitAll.
     // Marks a stream "LIVE NOW" from its start time until 90 minutes after liftoff
     function isLive(w) {
       if (w.dataset.live === "1") return true;
@@ -1682,6 +1877,7 @@
       });
     }
 
+    // The form posts to Buttondown in a new tab; this just shows a note on OrbitAll.
     function handleNewsletter() {
       const msg = document.getElementById("newsletter-msg");
       msg.style.display = "block";
