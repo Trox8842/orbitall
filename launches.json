@@ -1,24 +1,7 @@
 {
- "updated": "2026-12-17T02:08:11Z",
+ "updated": "2026-12-17T03:48:28Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-   "slug": "kinetica-1-2-satellites",
-   "name": "Kinetica 1 | 2 satellites",
-   "net": "2026-12-16T03:21:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Kinetica 1",
-   "provider": "CAS Space",
-   "mission": "2 satellites",
-   "orbit": "Low Earth Orbit",
-   "description": "2 satellites launched on ride-share to 530 km, 55° LEO: * Taijing-6 SAR Earth observation satellite * China Mobile 03 prototype LEO communications satellite",
-   "pad": "Yellow Sea (launch location 6)",
-   "location": "Haiyang Oriental Spaceport",
-   "webcast_live": false
-  },
   {
    "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
    "slug": "haste-blizzard",
@@ -40,7 +23,7 @@
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "slug": "falcon-9-block-5-ussf-491",
    "name": "Falcon 9 Block 5 | USSF-491",
-   "net": "2026-12-17T04:16:56Z",
+   "net": "2026-12-17T06:19:16Z",
    "precision": "Second",
    "status": "Go for Launch",
    "status_abbrev": "Go",
@@ -425,6 +408,23 @@
    "description": "First test launch of CASC/CALT’s Long March 10A rocket. Payload is expected to be a prototype of the Low Earth Orbit mission version of the Mengzhou crew spacecraft.",
    "pad": "301",
    "location": "Wenchang Space Launch Site, People's Republic of China",
+   "webcast_live": false
+  },
+  {
+   "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
+   "slug": "long-march-12a-flight-2",
+   "name": "Long March 12A | Flight 2",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "Year",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Long March 12A",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "Flight 2",
+   "orbit": "Low Earth Orbit",
+   "description": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
+   "pad": "Long March 12 series Pad",
+   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "webcast_live": false
   }
  ]
