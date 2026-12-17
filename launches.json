@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:46:40Z",
+ "updated": "2026-12-17T16:48:24Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -135,13 +135,6 @@
    ],
    "news": [
     {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
-     "roundup": true
-    },
-    {
      "title": "Time to wake up MetOp-SG-B1 weather satellite",
      "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite",
      "site": "ESA",
@@ -160,6 +153,13 @@
      "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp_Second_Generation-B_satellite_spreads_its_wing",
      "site": "ESA",
      "published": "2026-02-25T09:20:00Z",
+     "roundup": false
+    },
+    {
+     "title": "First all-new MetOp complete and sibling in testing",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/First_all-new_MetOp_complete_and_sibling_in_testing",
+     "site": "ESA",
+     "published": "2024-10-10T08:40:00Z",
      "roundup": false
     }
    ]
@@ -235,6 +235,13 @@
      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
      "site": "NASASpaceflight",
      "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    },
+    {
+     "title": "Amazon buys 10 more Falcon 9 launches",
+     "url": "https://spacenews.com/amazon-buys-10-more-falcon-9-launches/",
+     "site": "SpaceNews",
+     "published": "2026-02-02T12:39:03Z",
      "roundup": true
     }
    ]
@@ -538,6 +545,20 @@
      "site": "Arstechnica",
      "published": "2023-11-02T14:14:26Z",
      "roundup": true
+    },
+    {
+     "title": "Space Force awards $2.5 billion in rocket contracts to SpaceX and ULA for 21 launches",
+     "url": "https://www.cnbc.com/2023/11/01/space-force-awards-spacex-ula-with-2point5-billion-for-21-launches.html",
+     "site": "CNBC",
+     "published": "2023-11-01T18:42:00Z",
+     "roundup": true
+    },
+    {
+     "title": "Space Force assigns 21 national security missions to ULA and SpaceX",
+     "url": "https://spacenews.com/space-force-assigns-21-national-security-missions-to-ula-and-spacex/",
+     "site": "SpaceNews",
+     "published": "2023-10-31T18:37:52Z",
+     "roundup": true
     }
    ]
   },
@@ -645,6 +666,20 @@
      "url": "https://arstechnica.com/space/2023/11/after-vulcan-slips-space-force-ends-up-awarding-more-missions-to-spacex/",
      "site": "Arstechnica",
      "published": "2023-11-02T14:14:26Z",
+     "roundup": true
+    },
+    {
+     "title": "Space Force awards $2.5 billion in rocket contracts to SpaceX and ULA for 21 launches",
+     "url": "https://www.cnbc.com/2023/11/01/space-force-awards-spacex-ula-with-2point5-billion-for-21-launches.html",
+     "site": "CNBC",
+     "published": "2023-11-01T18:42:00Z",
+     "roundup": true
+    },
+    {
+     "title": "Space Force assigns 21 national security missions to ULA and SpaceX",
+     "url": "https://spacenews.com/space-force-assigns-21-national-security-missions-to-ula-and-spacex/",
+     "site": "SpaceNews",
+     "published": "2023-10-31T18:37:52Z",
      "roundup": true
     }
    ]
@@ -764,6 +799,13 @@
      "url": "https://spacenews.com/chinas-latest-batch-of-new-and-reusable-rockets-are-close-to-launch/",
      "site": "SpaceNews",
      "published": "2026-05-29T09:38:40Z",
+     "roundup": true
+    },
+    {
+     "title": "China prepares cargo, crew, and deep space missions, as commercial sector steps towards reusability",
+     "url": "https://www.nasaspaceflight.com/2026/05/china-cargo-crew-reusability/",
+     "site": "NASASpaceflight",
+     "published": "2026-05-07T21:04:09Z",
      "roundup": true
     },
     {
