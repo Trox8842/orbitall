@@ -152,6 +152,11 @@ def watch_html(l, finished):
     links = []
     for s in l["streams"]:
         cls = "watch-link" + ("" if s["official"] else " watch-alt")
+        # Brand colors: YouTube red for YouTube links, SpaceX black for SpaceX's own stream
+        if SITE_NAMES.get(s["source"]) == "YouTube":
+            cls += " watch-youtube"
+        elif s["official"] and "spacex" in (l["provider"] + " " + s["publisher"]).lower():
+            cls += " watch-spacex"
         links.append(f'          <a class="{cls}" href="{esc(s["url"])}" target="_blank" '
                      f'rel="noopener nofollow">▶ {esc(stream_label(s, l["provider"]))}</a>')
     starts = sorted(s["start"] for s in l["streams"] if s["start"])

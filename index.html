@@ -448,6 +448,45 @@
       color: var(--muted);
     }
 
+    /* YouTube red (#FF0000): solid for official streams, outlined for fan re-streams */
+    .watch-youtube {
+      background: #ff0000;
+      border-color: #ff0000;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .watch-youtube:hover,
+    .watch-youtube:focus-visible {
+      background: #cc0000;
+      border-color: #cc0000;
+    }
+
+    .watch-youtube.watch-alt {
+      background: transparent;
+      border-color: #ff0000;
+      color: #ff8a8a;
+    }
+
+    .watch-youtube.watch-alt:hover,
+    .watch-youtube.watch-alt:focus-visible {
+      background: rgba(255, 0, 0, 0.15);
+    }
+
+    /* SpaceX black, outlined in white so it shows on the night sky */
+    .watch-spacex {
+      background: #000000;
+      border-color: rgba(255, 255, 255, 0.85);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .watch-spacex:hover,
+    .watch-spacex:focus-visible {
+      background: #1a1a1a;
+      border-color: #ffffff;
+    }
+
     .stream-note {
       font-size: 0.8rem;
       color: var(--muted);
