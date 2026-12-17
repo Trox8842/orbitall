@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:29:49Z",
+ "updated": "2026-12-17T16:46:40Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -28,6 +28,15 @@
      "lang_code": "en",
      "start": "2026-12-16T20:33:25Z",
      "priority": 10
+    }
+   ],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
     }
    ]
   },
@@ -68,6 +77,22 @@
      "start": "2026-12-17T06:34:43Z",
      "priority": 7
     }
+   ],
+   "news": [
+    {
+     "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+     "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-16T00:39:49Z",
+     "roundup": false
+    },
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    }
    ]
   },
   {
@@ -107,6 +132,36 @@
      "start": "2026-12-18T00:10:00Z",
      "priority": 11
     }
+   ],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    },
+    {
+     "title": "Time to wake up MetOp-SG-B1 weather satellite",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite",
+     "site": "ESA",
+     "published": "2026-11-04T09:10:00Z",
+     "roundup": false
+    },
+    {
+     "title": "ESA Acknowledges Ariane 6 Delays Following Reports of Turbopump Issue",
+     "url": "https://europeanspaceflight.com/esa-acknowledges-ariane-6-delays-following-reports-of-turbopump-issue/",
+     "site": "European Spaceflight",
+     "published": "2026-09-21T08:05:18Z",
+     "roundup": false
+    },
+    {
+     "title": "First MetOp Second Generation-B satellite spreads its wing",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp_Second_Generation-B_satellite_spreads_its_wing",
+     "site": "ESA",
+     "published": "2026-02-25T09:20:00Z",
+     "roundup": false
+    }
    ]
   },
   {
@@ -125,7 +180,16 @@
    "pad": "Launch Complex 9A",
    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -163,6 +227,15 @@
      "lang_code": "en",
      "start": "2026-12-19T08:35:00Z",
      "priority": 7
+    }
+   ],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
     }
    ]
   },
@@ -203,6 +276,15 @@
      "start": "2026-12-19T16:22:00Z",
      "priority": 8
     }
+   ],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    }
    ]
   },
   {
@@ -242,6 +324,36 @@
      "start": "2026-12-20T15:00:00Z",
      "priority": 12
     }
+   ],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    },
+    {
+     "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
+     "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+     "site": "Arstechnica",
+     "published": "2026-12-14T21:28:02Z",
+     "roundup": false
+    },
+    {
+     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+     "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-13T13:23:52Z",
+     "roundup": false
+    },
+    {
+     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+     "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-04T21:08:03Z",
+     "roundup": false
+    }
    ]
   },
   {
@@ -260,7 +372,16 @@
    "pad": "Commercial LC-1",
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -278,7 +399,8 @@
    "pad": "Unknown Pad",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": []
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -317,7 +439,8 @@
      "start": "2026-12-21T20:17:00Z",
      "priority": 8
     }
-   ]
+   ],
+   "news": []
   },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -335,7 +458,23 @@
    "pad": "Ariane Launch Area 1 (ELV)",
    "location": "Guiana Space Centre, French Guiana",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
+     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
+     "site": "European Spaceflight",
+     "published": "2026-11-14T06:00:41Z",
+     "roundup": false
+    },
+    {
+     "title": "Arianespace wins Vega contract for Italian imaging satellite constellation",
+     "url": "https://spacenews.com/arianespace-wins-vega-contract-for-italian-imaging-satellite-constellation/",
+     "site": "SpaceNews",
+     "published": "2023-03-17T12:12:34Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "e61d353c-db55-4a57-8184-0fab187231e6",
@@ -353,7 +492,8 @@
    "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": []
   },
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -371,7 +511,8 @@
    "pad": "Unknown Pad",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": []
   },
   {
    "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
@@ -389,7 +530,16 @@
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "After Vulcan slips, Space Force ends up awarding more missions to SpaceX",
+     "url": "https://arstechnica.com/space/2023/11/after-vulcan-slips-space-force-ends-up-awarding-more-missions-to-spacex/",
+     "site": "Arstechnica",
+     "published": "2023-11-02T14:14:26Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
@@ -407,7 +557,16 @@
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
+     "url": "https://spacenews.com/space-force-assigns-12-national-security-missions-to-spacex-and-ula/",
+     "site": "SpaceNews",
+     "published": "2023-06-08T20:52:49Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
@@ -425,7 +584,16 @@
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
+     "url": "https://spacenews.com/space-force-assigns-12-national-security-missions-to-spacex-and-ula/",
+     "site": "SpaceNews",
+     "published": "2023-06-08T20:52:49Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
@@ -443,7 +611,16 @@
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
+     "url": "https://spacenews.com/space-force-assigns-12-national-security-missions-to-spacex-and-ula/",
+     "site": "SpaceNews",
+     "published": "2023-06-08T20:52:49Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "c5783e2b-d458-4b99-9936-4043c236190b",
@@ -461,7 +638,16 @@
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "After Vulcan slips, Space Force ends up awarding more missions to SpaceX",
+     "url": "https://arstechnica.com/space/2023/11/after-vulcan-slips-space-force-ends-up-awarding-more-missions-to-spacex/",
+     "site": "Arstechnica",
+     "published": "2023-11-02T14:14:26Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "4c78e865-8f03-4f47-a081-b507da270d19",
@@ -479,7 +665,16 @@
    "pad": "Unknown Pad",
    "location": "Cape Canaveral SFS, FL, USA",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
+     "url": "https://spacenews.com/space-force-assigns-12-national-security-missions-to-spacex-and-ula/",
+     "site": "SpaceNews",
+     "published": "2023-06-08T20:52:49Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
@@ -497,7 +692,16 @@
    "pad": "Unknown launch location",
    "location": "Haiyang Oriental Spaceport",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "Chinese launch startup Orienspace targets IPO, secures funding for reusable Gravity-2 rocket",
+     "url": "https://spacenews.com/chinese-launch-startup-orienspace-targets-ipo-secures-funding-for-reusable-gravity-2-rocket/",
+     "site": "SpaceNews",
+     "published": "2026-08-06T10:48:03Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
@@ -515,7 +719,8 @@
    "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
    "location": "Wallops Flight Facility, Virginia, USA",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": []
   },
   {
    "id": "71489c66-8ecd-4610-9847-3620a543fd75",
@@ -533,7 +738,8 @@
    "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
    "location": "Wallops Flight Facility, Virginia, USA",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": []
   },
   {
    "id": "84f8dd64-8146-45e1-b34c-7df662a59c65",
@@ -551,7 +757,23 @@
    "pad": "Commercial LC-2",
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "China’s latest batch of new and reusable rockets are close to launch",
+     "url": "https://spacenews.com/chinas-latest-batch-of-new-and-reusable-rockets-are-close-to-launch/",
+     "site": "SpaceNews",
+     "published": "2026-05-29T09:38:40Z",
+     "roundup": true
+    },
+    {
+     "title": "Sea based rocket net recovery platform enters service for Chinese reusable launchers",
+     "url": "https://www.spacedaily.com/reports/Sea_based_rocket_net_recovery_platform_enters_service_for_Chinese_reusable_launchers_999.html",
+     "site": "SpaceDaily",
+     "published": "2025-12-09T11:57:32Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "8d2a11e2-51e3-4841-a616-d41589373025",
@@ -569,7 +791,16 @@
    "pad": "301",
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": [
+    {
+     "title": "China to debut reusable Long March 10-derived rocket in first half of 2026",
+     "url": "https://spacenews.com/china-to-debut-reusable-long-march-10-derived-rocket-in-first-half-of-2026/",
+     "site": "SpaceNews",
+     "published": "2025-12-31T11:01:53Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
@@ -587,7 +818,8 @@
    "pad": "Long March 12 series Pad",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
-   "streams": []
+   "streams": [],
+   "news": []
   }
  ]
 }
