@@ -299,7 +299,7 @@ def card(l, finished=False):
           </div>"""
     desc = f'\n        <p class="description">{esc(l["description"])}</p>' if l["description"] else ""
     return f"""      <article class="launch-card" id="{esc(l["slug"])}"{' data-exact="1"' if exact else ''}>
-        <h3 class="launch-name">{esc(l["name"])}</h3>
+        <h3 class="launch-name notranslate" translate="no">{esc(l["name"])}</h3>
         <div class="details">
           <div>
             <div class="label">Launch date (NET)</div>
@@ -307,11 +307,11 @@ def card(l, finished=False):
           </div>
           <div>
             <div class="label">Rocket</div>
-            <div class="value">{esc(l["rocket"])}</div>
+            <div class="value notranslate" translate="no">{esc(l["rocket"])}</div>
           </div>
           <div>
             <div class="label">Provider</div>
-            <div class="value">{esc(l["provider"])}</div>
+            <div class="value notranslate" translate="no">{esc(l["provider"])}</div>
           </div>
           <div>
             <div class="label">Status</div>
