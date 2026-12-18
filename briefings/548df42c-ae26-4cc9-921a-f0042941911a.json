@@ -1,0 +1,23 @@
+{
+ "launch_id": "548df42c-ae26-4cc9-921a-f0042941911a",
+ "launch_name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+ "why_it_matters": "Rocket Lab put one Earth-imaging satellite into a 470 km orbit for a customer it kept confidential, adding to that customer's constellation. Launch trackers list it as a BlackSky Gen-3 satellite, but neither company has confirmed this.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026",
+   "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and",
+   "site": "Rocket Lab",
+   "published": "2026-12-15T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "A mystery in orbit: Rocket Lab launches satellite for undisclosed customer",
+   "url": "https://aerospaceglobalnews.com/news/rocket-lab-secret-earth-observation-satellite-launch/",
+   "site": "Aerospace Global News",
+   "published": "2026-12-16T00:00:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-18T21:22:00Z"
+}

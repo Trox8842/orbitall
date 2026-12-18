@@ -1,0 +1,30 @@
+{
+ "launch_id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+ "launch_name": "Vega-C | IRIDE 1",
+ "why_it_matters": "Six Italian radar satellites will begin a 12-satellite fleet that regularly images Italy to spot changes on the ground. Public bodies such as Civil Protection plan to use IRIDE data to watch landslide risk, wildfires, coastlines and infrastructure.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "Avio to launch six Nimbus Sar satellites for the Iride program",
+   "url": "https://www.avionews.it/item/1271971-avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program.html",
+   "site": "AVIONEWS",
+   "published": "2026-12-15T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
+   "url": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride",
+   "site": "CNES",
+   "published": "",
+   "angle": "coverage"
+  },
+  {
+   "title": "Moving ahead with Italy's constellation of Earth observation satellites",
+   "url": "https://www.esa.int/Applications/Observing_the_Earth/Moving_ahead_with_Italy_s_constellation_of_Earth_observation_satellites",
+   "site": "ESA",
+   "published": "2024-10-16T00:00:00Z",
+   "angle": "impact"
+  }
+ ],
+ "updated": "2026-12-18T21:22:00Z"
+}

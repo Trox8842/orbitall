@@ -1,0 +1,23 @@
+{
+ "launch_id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+ "launch_name": "Kinetica 1 | 2 satellites",
+ "why_it_matters": "A rocket launched from a ship put two Chinese satellites in orbit: Taijing-6, a radar imager that works day and night in any weather to help with disasters, the environment and infrastructure, and China Mobile-03, which tests phones linking directly to satellites.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "CAS Space launches two satellites in second sea-based rocket mission",
+   "url": "https://www.chinadailyhk.com/article/644346",
+   "site": "China Daily HK",
+   "published": "2026-12-16T06:38:00Z",
+   "angle": "impact"
+  },
+  {
+   "title": "CAS Space's Kinetica-1 completes second sea launch 15 days after first",
+   "url": "https://www.globaltimes.cn/page/202612/1376351.shtml",
+   "site": "Global Times",
+   "published": "2026-12-16T04:30:00Z",
+   "angle": "impact"
+  }
+ ],
+ "updated": "2026-12-18T21:22:00Z"
+}

@@ -1,0 +1,23 @@
+{
+ "launch_id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+ "launch_name": "Long March 12 | SatNet LEO Group 31",
+ "why_it_matters": "China's state-run low-orbit internet network grew again as a Long March 12 placed its 31st group of satellites into the planned orbit. The constellation is being built to provide internet service from space.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "China sends 31st group of low-orbit internet satellites into space",
+   "url": "https://news.cgtn.com/news/2026-12-14/China-sends-31st-group-of-low-orbit-internet-satellites-into-space-1SS0AMhdFwQ/p.html",
+   "site": "CGTN",
+   "published": "2026-12-14T10:21:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "Successful launch",
+   "url": "https://www.globaltimes.cn/page/202612/1376254.shtml",
+   "site": "Global Times",
+   "published": "2026-12-14T16:42:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-18T21:22:00Z"
+}
