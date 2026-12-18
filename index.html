@@ -1019,8 +1019,8 @@
       background: var(--card);
       border: 1px solid var(--card-border);
       border-radius: 16px;
-      padding: 1.9rem;
-      margin: 2.75rem 0 1.8rem;
+      padding: 1.4rem 1.6rem;
+      margin: 0 0 2rem;
       text-align: center;
     }
 
@@ -1270,6 +1270,20 @@
     <div class="countdown-mission" id="countdown-mission"><a href="#long-march-6a-unknown-payload">Long March 6A | Unknown Payload</a></div>
 <!-- /BUILD:COUNTDOWN -->
     </div>
+  </section>
+
+  <section class="newsletter" aria-label="Newsletter signup">
+    <h2>Stay Updated</h2>
+    <p>A short weekly email with the launches worth watching, explained in plain English.</p>
+    <form class="newsletter-form"
+          action="https://buttondown.com/api/emails/embed-subscribe/Orbitall"
+          method="post" target="_blank" onsubmit="handleNewsletter()">
+      <label for="email" class="visually-hidden">Email address</label>
+      <input type="email" name="email" id="email" placeholder="Your email address" autocomplete="email" required>
+      <input type="hidden" name="embed" value="1">
+      <button type="submit">Subscribe</button>
+    </form>
+    <p id="newsletter-msg" style="margin-top: 0.9rem; font-size: 0.9rem; display: none;"></p>
   </section>
 
   <div class="status-bar">
@@ -2519,20 +2533,6 @@
     </div>
   </section>
 <!-- /BUILD:RECENT -->
-
-  <div class="newsletter">
-    <h2>Stay Updated</h2>
-    <p>A short weekly email with the launches worth watching, explained in plain English.</p>
-    <form class="newsletter-form"
-          action="https://buttondown.com/api/emails/embed-subscribe/Orbitall"
-          method="post" target="_blank" onsubmit="handleNewsletter()">
-      <label for="email" class="visually-hidden">Email address</label>
-      <input type="email" name="email" id="email" placeholder="Your email address" autocomplete="email" required>
-      <input type="hidden" name="embed" value="1">
-      <button type="submit">Subscribe</button>
-    </form>
-    <p id="newsletter-msg" style="margin-top: 0.9rem; font-size: 0.9rem; display: none;"></p>
-  </div>
 
   <div class="about">
     <strong>About OrbitAll</strong><br>
