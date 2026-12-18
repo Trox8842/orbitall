@@ -1,0 +1,6 @@
+{
+  "note": "Shared 'Why it matters' for routine Starlink batches on Falcon 9. Starship flights get their own briefing.",
+  "name_contains": ["Starlink Group"],
+  "rocket_contains": ["Falcon 9"],
+  "why_it_matters": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach."
+}

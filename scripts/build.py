@@ -18,12 +18,14 @@ import json
 import re
 import sys
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 # ---- Settings ---------------------------------------------------------------
 SITE_URL = "https://trox8842.github.io/orbitall/"   # change if you add a custom domain
 API_URL = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=25&mode=detailed"   # detailed includes webcast links
+PREVIOUS_URL = "https://ll.thespacedevs.com/2.3.0/launches/previous/?limit=40&mode=detailed&net__gte={since}"
+RECENT_DAYS = 14         # launches stay on the site this many days after liftoff
 USER_AGENT = "OrbitAll/1.0 (+https://github.com/Trox8842/orbitall)"
 MAX_DESCRIPTION = 260
 MAX_STREAMS = 2          # watch links shown per launch
@@ -34,6 +36,8 @@ ROUNDUP_SIZE = 4         # an article linked to this many launches or more is a 
 ROOT = Path(__file__).resolve().parent.parent
 INDEX = ROOT / "index.html"
 DATA_FILE = ROOT / "launches.json"
+FLAGS_DIR = ROOT / "images" / "flags"
+BRIEFINGS_DIR = ROOT / "briefings"
 SITEMAP = ROOT / "sitemap.xml"
 
 # Precision names from Launch Library 2 that mean "the time is known"
@@ -231,24 +235,110 @@ def previous_news():
         return {}
 
 
+def load_briefings():
+    """Research saved by the daily briefing task: briefings/<launch id>.json,
+    plus shared notes in briefings/shared/*.json for repeat missions."""
+    own, shared = {}, []
+    if BRIEFINGS_DIR.exists():
+        for f in BRIEFINGS_DIR.glob("*.json"):
+            try:
+                b = json.loads(f.read_text("utf-8"))
+                if b.get("launch_id"):
+                    own[b["launch_id"]] = b
+            except Exception as err:
+                print(f"Skipping unreadable briefing {f.name}: {err}")
+        for f in (BRIEFINGS_DIR / "shared").glob("*.json"):
+            try:
+                shared.append(json.loads(f.read_text("utf-8")))
+            except Exception as err:
+                print(f"Skipping unreadable shared note {f.name}: {err}")
+    return own, shared
+
+
+def apply_briefing(l, own, shared):
+    b = own.get(l["id"]) or {}
+    why = (b.get("why_it_matters") or "").strip()
+    if not why:
+        for s in shared:
+            names = [x.lower() for x in s.get("name_contains", [])]
+            rockets = [x.lower() for x in s.get("rocket_contains", [])]
+            if (any(x in l["name"].lower() for x in names)
+                    and (not rockets or any(x in l["rocket"].lower() for x in rockets))):
+                why = (s.get("why_it_matters") or "").strip()
+                break
+    l["why"] = why
+    if b.get("classified"):
+        l["classified"] = True
+    picked = []
+    for a in b.get("articles") or []:
+        url = (a.get("url") or "").strip()
+        if url.startswith("https://") and a.get("title"):
+            picked.append({"title": " ".join(a["title"].split()), "url": url,
+                           "site": a.get("site") or "", "published": a.get("published") or "",
+                           "impact": a.get("angle") == "impact"})
+    l["briefing_articles"] = picked
+
+
 def news_html(l):
-    items = l.get("news") or []
-    if not items:
+    """Mission briefing: Why it matters, researched articles first, then space news."""
+    items, seen = [], set()
+    for a in (l.get("briefing_articles") or []) + (l.get("news") or []):
+        if a["url"] not in seen:
+            seen.add(a["url"])
+            items.append(a)
+    why = l.get("why") or ""
+    if not items and not why:
         return ""
     rows = []
     for a in items:
         dt = parse_time(a["published"])
         date = f"{dt.strftime('%b')} {dt.day}, {dt.year}" if dt else ""
         meta = " · ".join(x for x in (a["site"], date) if x)
-        rows.append(f'            <li><a href="{esc(a["url"])}" target="_blank" rel="noopener">'
+        tag = '<span class="impact-tag">Impact</span> ' if a.get("impact") else ""
+        rows.append(f'            <li>{tag}<a href="{esc(a["url"])}" target="_blank" rel="noopener">'
                     f'{esc(a["title"])}</a> <span class="related-meta">{esc(meta)}</span></li>')
-    word = "article" if len(items) == 1 else "articles"
+    parts = []
+    if why:
+        parts.append("Why it matters")
+    if items:
+        parts.append(f'{len(items)} {"article" if len(items) == 1 else "articles"}')
+    why_html = (f'          <p class="why"><span class="why-label">Why it matters</span> {esc(why)}</p>\n'
+                if why else "")
+    list_html = ('          <ul class="related-list">\n' + "\n".join(rows) + "\n          </ul>\n"
+                 if rows else "")
+    credit = ('Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" '
+              'rel="noopener">Spaceflight News API</a>.')
+    if why or l.get("briefing_articles"):
+        credit += " Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources."
     return (f'\n        <details class="related">\n'
-            f'          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">{len(items)} {word}</span></summary>\n'
-            f'          <ul class="related-list">\n' + "\n".join(rows) + "\n          </ul>\n"
-            f'          <p class="related-credit">Articles linked to this launch by the '
-            f'<a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a></p>\n'
+            f'          <summary><span class="briefing-label">Mission briefing</span> '
+            f'<span class="related-count">{" · ".join(parts)}</span></summary>\n'
+            + why_html + list_html +
+            f'          <p class="related-credit">{credit}</p>\n'
             f'        </details>')
+
+
+def flags_for(launch):
+    """Country flags for the rocket: its maker's country, else the launch company's."""
+    rocket = (launch.get("rocket") or {}).get("configuration") or {}
+    countries = ((rocket.get("manufacturer") or {}).get("country")
+                 or (launch.get("launch_service_provider") or {}).get("country") or [])
+    flags = []
+    for c in countries:
+        code = (c.get("alpha_2_code") or "").lower()
+        if code and (FLAGS_DIR / f"{code}.svg").exists() and all(f["code"] != code for f in flags):
+            flags.append({"code": code, "name": c.get("name") or code.upper()})
+    return flags[:3]
+
+
+def is_classified(launch):
+    """Classified missions: tagged Government/Top Secret, or described as classified."""
+    mission = launch.get("mission") or {}
+    kind = mission.get("type") or ""
+    if isinstance(kind, dict):
+        kind = kind.get("name") or ""
+    text = (mission.get("description") or "").lower()
+    return "top secret" in kind.lower() or "classified" in text
 
 
 def simplify(launch):
@@ -278,6 +368,8 @@ def simplify(launch):
         "location": (pad.get("location") or {}).get("name") or "",
         "webcast_live": bool(launch.get("webcast_live")),
         "streams": pick_streams(launch.get("vid_urls") or []),
+        "flags": flags_for(launch),
+        "classified": is_classified(launch),
     }
 
 
@@ -297,9 +389,14 @@ def card(l, finished=False):
             <div class="label">Orbit</div>
             <div class="value">{esc(l["orbit"])}</div>
           </div>"""
-    desc = f'\n        <p class="description">{esc(l["description"])}</p>' if l["description"] else ""
+    badge = '<span class="classified-badge">Classified mission</span> ' if l.get("classified") else ""
+    desc = (f'\n        <p class="description">{badge}{esc(l["description"])}</p>'
+            if (l["description"] or badge) else "")
+    flags = "".join(f'<img class="flag" src="images/flags/{esc(f["code"])}.svg" alt="{esc(f["name"])}" '
+                    f'title="{esc(f["name"])}" width="24" height="18" loading="lazy">'
+                    for f in l.get("flags") or [])
     return f"""      <article class="launch-card" id="{esc(l["slug"])}"{' data-exact="1"' if exact else ''}>
-        <h3 class="launch-name notranslate" translate="no">{esc(l["name"])}</h3>
+        <h3 class="launch-name">{flags}<span class="launch-title notranslate" translate="no">{esc(l["name"])}</span></h3>
         <div class="details">
           <div>
             <div class="label">Launch date (NET)</div>
@@ -406,9 +503,26 @@ def main():
     except Exception as err:  # keep the last good page
         sys.exit(f"Could not get launch data, leaving the site unchanged: {err}")
 
-    launches = [simplify(l) for l in raw.get("results", [])]
+    results = list(raw.get("results", []))
+    # Launches from the last RECENT_DAYS days stay on the site (results and after-launch news)
+    try:
+        if args.from_file:
+            previous = raw.get("previous", [])
+        else:
+            since = (datetime.now(timezone.utc) - timedelta(days=RECENT_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            previous = fetch(PREVIOUS_URL.format(since=since)).get("results", [])
+    except Exception as err:
+        print(f"Recent launches unavailable this time: {err}")
+        previous = []
+    ids_seen = {r.get("id") for r in results}
+    results += [r for r in previous if r.get("id") not in ids_seen]
+
+    launches = [simplify(l) for l in results]
     if not launches:
         sys.exit("The API returned no launches, leaving the site unchanged.")
+    own, shared = load_briefings()
+    for l in launches:
+        apply_briefing(l, own, shared)
 
     # Related news: never lets a news problem break the launch list
     ids = [l["id"] for l in launches if l["id"]]

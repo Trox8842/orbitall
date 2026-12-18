@@ -744,6 +744,75 @@
       margin-top: 0.9rem;
     }
 
+    /* Country flags before the launch name */
+    .flag {
+      width: 1.3em;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 2px;
+      vertical-align: -0.12em;
+      margin-right: 0.45em;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18);
+    }
+
+    .flag + .flag {
+      margin-left: -0.2em;
+    }
+
+    /* Classified missions */
+    .classified-badge {
+      display: inline-block;
+      margin-right: 0.4rem;
+      padding: 0.12rem 0.55rem;
+      border-radius: 4px;
+      background: rgba(148, 163, 184, 0.16);
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      color: #e2e8f0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      vertical-align: 0.1em;
+    }
+
+    /* Why it matters, at the top of each mission briefing */
+    .why {
+      margin: 0.9rem 0 0.3rem;
+      padding: 0.8rem 1rem;
+      border-left: 3px solid #fbbf24;
+      background: rgba(251, 191, 36, 0.06);
+      border-radius: 0 10px 10px 0;
+      color: var(--text);
+      font-size: 0.95rem;
+      line-height: 1.55;
+      text-align: left;
+    }
+
+    .why-label {
+      display: block;
+      margin-bottom: 0.25rem;
+      font-family: 'Michroma', 'Space Grotesk', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #fbbf24;
+    }
+
+    .impact-tag {
+      display: inline-block;
+      margin-right: 0.35rem;
+      padding: 0.05rem 0.45rem;
+      border-radius: 999px;
+      background: rgba(74, 222, 128, 0.14);
+      color: #86efac;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      vertical-align: 0.1em;
+    }
+
     /* Related news under each launch */
     .related {
       margin-top: 1rem;
@@ -2204,7 +2273,8 @@
       mission.setAttribute("translate", "no");
       const link = document.createElement("a");
       link.href = "#" + next.card.id;
-      link.textContent = next.card.querySelector(".launch-name").textContent;
+      next.card.querySelectorAll(".launch-name .flag").forEach(f => mission.appendChild(f.cloneNode(true)));
+      link.textContent = next.card.querySelector(".launch-title").textContent;
       mission.appendChild(link);
       const when = document.createElement("div");
       when.className = "countdown-when";
