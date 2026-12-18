@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:54:16Z",
+ "updated": "2026-12-18T17:49:13Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -151,7 +151,7 @@
      "official": false,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-19T16:22:00Z",
+     "start": "2026-12-20T20:32:00Z",
      "priority": 8
     }
    ],
@@ -1152,8 +1152,8 @@
    "name": "HASTE | Blizzard",
    "net": "2026-12-16T20:39:00Z",
    "precision": "Minute",
-   "status": "Payload Deployed",
-   "status_abbrev": "Deployed",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
    "rocket": "Electron",
    "provider": "Rocket Lab",
    "mission": "Blizzard",
