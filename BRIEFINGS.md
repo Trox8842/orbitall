@@ -66,15 +66,18 @@ that needs a person (or Claude) to search the web.
    The launch ID and name come from `launches.json`. Set `published` to the article's
    date if known (ISO format), otherwise `""`. Set `updated` to the current UTC time.
 
-4. Check and preview before publishing:
+4. Check before publishing:
 
    ```
    python3 scripts/check_briefings.py
-   python3 scripts/build.py
    ```
 
-   Fix anything the checker reports. Then commit only the `briefings/` files and the
-   rebuilt site files, with a message like `Briefings: Metop-SG B1, IRIDE 1`, and push.
+   Fix anything the checker reports. Then commit **only the `briefings/` files**, with a
+   message like `Briefings: Metop-SG B1, IRIDE 1`, and push to `main`. Do not run
+   `scripts/build.py` (it needs network access the task may not have) and do not commit
+   `index.html` or `launches.json`: pushing briefings starts the "Update launches"
+   GitHub Action, which rebuilds the site within a minute or two. If the push is rejected
+   because the hourly update pushed first, `git pull --rebase` and push again.
 
 5. End with a short summary: which launches got briefings, and any that were skipped.
 
