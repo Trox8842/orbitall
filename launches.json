@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:22:23Z",
+ "updated": "2026-12-18T21:52:08Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -332,49 +332,6 @@
    "news": []
   },
   {
-   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-   "slug": "electron-loxsat-1",
-   "name": "Electron | LOXSAT 1",
-   "net": "2026-12-22T01:45:00Z",
-   "precision": "Minute",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Electron",
-   "provider": "Rocket Lab",
-   "mission": "LOXSAT 1",
-   "orbit": "Low Earth Orbit",
-   "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program. The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect…",
-   "pad": "Unknown Pad",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "LOXSAT will spend nine months testing how to store and move super-cold liquid oxygen in orbit. That know-how is needed for refueling depots, 'gas stations in space' that could support long missions to the Moon and Mars.",
-   "briefing_articles": [
-    {
-     "title": "NASA, Industry Prepare Cryogenic Fuel Technology Demo",
-     "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-industry-prepare-cryogenic-fuel-technology-demo/",
-     "site": "NASA",
-     "published": "2026-05-14T00:00:00Z",
-     "impact": true
-    },
-    {
-     "title": "LOXSAT mission page",
-     "url": "https://rocketlabcorp.com/missions/missions-launched/loxsat/",
-     "site": "Rocket Lab",
-     "published": "",
-     "impact": false
-    }
-   ],
-   "news": []
-  },
-  {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "slug": "vega-c-iride-1",
    "name": "Vega-C | IRIDE 1",
@@ -574,21 +531,32 @@
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "slug": "falcon-9-block-5-ussf-xxx-r-9",
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+   "slug": "falcon-9-block-5-ussf-494",
+   "name": "Falcon 9 Block 5 | USSF-494",
    "net": "2026-12-28T01:48:00Z",
    "precision": "Minute",
-   "status": "To Be Confirmed",
-   "status_abbrev": "TBC",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
    "rocket": "Falcon 9 Block 5",
    "provider": "SpaceX",
-   "mission": "USSF-xxx (\"R-9\")",
+   "mission": "USSF-494",
    "orbit": "Low Earth Orbit",
    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated…",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
-   "streams": [],
+   "streams": [
+    {
+     "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
+     "publisher": "X",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-28T01:36:00Z",
+     "priority": 10
+    }
+   ],
    "flags": [
     {
      "code": "us",
@@ -720,6 +688,49 @@
      "roundup": false
     }
    ]
+  },
+  {
+   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+   "slug": "electron-loxsat-1",
+   "name": "Electron | LOXSAT 1",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Electron",
+   "provider": "Rocket Lab",
+   "mission": "LOXSAT 1",
+   "orbit": "Low Earth Orbit",
+   "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program. The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect…",
+   "pad": "Unknown Pad",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "LOXSAT will spend nine months testing how to store and move super-cold liquid oxygen in orbit. That know-how is needed for refueling depots, 'gas stations in space' that could support long missions to the Moon and Mars.",
+   "briefing_articles": [
+    {
+     "title": "NASA, Industry Prepare Cryogenic Fuel Technology Demo",
+     "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-industry-prepare-cryogenic-fuel-technology-demo/",
+     "site": "NASA",
+     "published": "2026-05-14T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "LOXSAT mission page",
+     "url": "https://rocketlabcorp.com/missions/missions-launched/loxsat/",
+     "site": "Rocket Lab",
+     "published": "",
+     "impact": false
+    }
+   ],
+   "news": []
   },
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
