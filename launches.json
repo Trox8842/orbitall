@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:21:46Z",
+ "updated": "2026-12-18T01:29:08Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -40,6 +40,15 @@
      "priority": 7
     }
    ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
@@ -74,6 +83,15 @@
    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -122,6 +140,15 @@
      "priority": 11
     }
    ],
+   "flags": [
+    {
+     "code": "fr",
+     "name": "France"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Time to wake up MetOp-SG-B1 weather satellite",
@@ -191,6 +218,15 @@
      "priority": 7
     }
    ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -246,6 +282,15 @@
      "priority": 8
     }
    ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -294,6 +339,15 @@
      "priority": 12
     }
    ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -342,6 +396,15 @@
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -369,6 +432,15 @@
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": []
   },
   {
@@ -388,6 +460,15 @@
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": []
   },
   {
@@ -428,6 +509,15 @@
      "priority": 8
     }
    ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
+   "briefing_articles": [],
    "news": []
   },
   {
@@ -447,6 +537,15 @@
    "location": "Guiana Space Centre, French Guiana",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "it",
+     "name": "Italy"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
@@ -481,6 +580,15 @@
    "location": "Xichang Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": []
   },
   {
@@ -500,6 +608,15 @@
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": []
   },
   {
@@ -519,6 +636,15 @@
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": []
   },
   {
@@ -538,6 +664,15 @@
    "location": "Cape Canaveral SFS, FL, USA",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": []
   },
   {
@@ -557,6 +692,15 @@
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": []
   },
   {
@@ -576,6 +720,15 @@
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "After Vulcan slips, Space Force ends up awarding more missions to SpaceX",
@@ -617,6 +770,15 @@
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
@@ -644,6 +806,15 @@
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
@@ -671,6 +842,15 @@
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
@@ -698,6 +878,15 @@
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "After Vulcan slips, Space Force ends up awarding more missions to SpaceX",
@@ -739,6 +928,15 @@
    "location": "Cape Canaveral SFS, FL, USA",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
    "news": [
     {
      "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
@@ -766,6 +964,15 @@
    "location": "Wallops Flight Facility, Virginia, USA",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": []
   },
   {
@@ -785,6 +992,15 @@
    "location": "Wallops Flight Facility, Virginia, USA",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": []
   },
   {
@@ -804,7 +1020,626 @@
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
    "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
    "news": []
+  },
+  {
+   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+   "slug": "haste-blizzard",
+   "name": "HASTE | Blizzard",
+   "net": "2026-12-16T20:39:00Z",
+   "precision": "Minute",
+   "status": "Payload Deployed",
+   "status_abbrev": "Deployed",
+   "rocket": "Electron",
+   "provider": "Rocket Lab",
+   "mission": "Blizzard",
+   "orbit": "Suborbital",
+   "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+   "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+   "location": "Wallops Flight Facility, Virginia, USA",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=DjVaK7Lg6vU",
+     "publisher": "Lets Talk Space-Kyle",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-16T20:33:25Z",
+     "priority": 10
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+   "slug": "kinetica-1-2-satellites",
+   "name": "Kinetica 1 | 2 satellites",
+   "net": "2026-12-16T03:21:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Kinetica 1",
+   "provider": "CAS Space",
+   "mission": "2 satellites",
+   "orbit": "Low Earth Orbit",
+   "description": "2 satellites launched on ride-share to 530 km, 55° LEO: * Taijing-6 SAR Earth observation satellite * China Mobile 03 prototype LEO communications satellite",
+   "pad": "Yellow Sea (launch location 6)",
+   "location": "Haiyang Oriental Spaceport",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+   "slug": "electron-insight-in-shining-armor-blacksky-gen-3-6",
+   "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
+   "net": "2026-12-14T12:34:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Electron",
+   "provider": "Rocket Lab",
+   "mission": "Insight In Shining Armor (BlackSky Gen-3 6)",
+   "orbit": "Low Earth Orbit",
+   "description": "Note: Payload and customer identities were not publicly announced. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "pad": "Rocket Lab Launch Complex 1A",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    },
+    {
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-08T19:55:38Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+   "slug": "long-march-12-satnet-leo-group-31",
+   "name": "Long March 12 | SatNet LEO Group 31",
+   "net": "2026-12-14T07:25:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Long March 12",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "SatNet LEO Group 31",
+   "orbit": "Low Earth Orbit",
+   "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
+   "pad": "Commercial LC-2",
+   "location": "Wenchang Space Launch Site, People's Republic of China",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=olmTsPOEWuA",
+     "publisher": "ThatSpaceDogeGuy",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-14T07:03:31Z",
+     "priority": 11
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=f_72kKO26wk",
+     "publisher": "International Rocket Launches",
+     "source": "youtube.com",
+     "official": false,
+     "language": "Chinese",
+     "lang_code": "zn",
+     "start": "2026-12-14T06:24:57Z",
+     "priority": 10
+    }
+   ],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
+   "slug": "falcon-9-block-5-ussf-321",
+   "name": "Falcon 9 Block 5 | USSF-321",
+   "net": "2026-12-14T02:10:58Z",
+   "precision": "Second",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "USSF-321",
+   "orbit": "Polar Orbit",
+   "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program. The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force…",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
+     "publisher": "X",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-14T01:57:55Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XZOgRpGg8hc",
+     "publisher": "The Space Devs",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-14T02:29:39Z",
+     "priority": 7
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+     "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-14T01:15:02Z",
+     "roundup": false
+    },
+    {
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-08T19:55:38Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+   "slug": "falcon-9-block-5-nrol-53",
+   "name": "Falcon 9 Block 5 | NROL-53",
+   "net": "2026-12-11T14:00:00Z",
+   "precision": "Second",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "NROL-53",
+   "orbit": "Unknown",
+   "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://x.com/i/broadcasts/2rJRYjqaenZgAn",
+     "publisher": "X",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-11T13:46:56Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wTJnX7n0Vss",
+     "publisher": "The Space Devs",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-11T14:17:26Z",
+     "priority": 8
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+     "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-10T02:03:43Z",
+     "roundup": false
+    },
+    {
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-08T19:55:38Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+   "slug": "angara-12-kosmos-unknown-payload",
+   "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+   "net": "2026-12-11T10:50:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Angara 1.2",
+   "provider": "Russian Space Forces",
+   "mission": "Kosmos (Unknown Payload)",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "Classified satellite(s) for the Russian military.",
+   "pad": "35/1",
+   "location": "Plesetsk Cosmodrome, Russian Federation",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "ru",
+     "name": "Russia"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "news": []
+  },
+  {
+   "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+   "slug": "long-march-4b-gaofen-7-02",
+   "name": "Long March 4B | Gaofen 7-02",
+   "net": "2026-12-11T03:11:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Long March 4B",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "Gaofen 7-02",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
+   "pad": "Launch Complex 9",
+   "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-08T19:55:38Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
+   "slug": "long-march-4b-yaogan-56-22-to-27",
+   "name": "Long March 4B | Yaogan 56-22 to 27",
+   "net": "2026-12-09T23:27:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Long March 4B",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "Yaogan 56-22 to 27",
+   "orbit": "Low Earth Orbit",
+   "description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
+   "pad": "Launch Area 94 (SLS-2 / 603)",
+   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-08T19:55:38Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+   "slug": "falcon-9-block-5-oneweb-21",
+   "name": "Falcon 9 Block 5 | OneWeb 21",
+   "net": "2026-12-07T15:50:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "OneWeb 21",
+   "orbit": "Polar Orbit",
+   "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg…",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=-vXedsRcBMI",
+     "publisher": "The Space Devs",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-07T17:51:31Z",
+     "priority": 8
+    },
+    {
+     "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy",
+     "publisher": "X",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-07T15:37:05Z",
+     "priority": 10
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-08T19:55:38Z",
+     "roundup": true
+    },
+    {
+     "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
+     "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-07T15:08:07Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
+   "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
+   "slug": "falcon-9-block-5-nrol-132",
+   "name": "Falcon 9 Block 5 | NROL-132",
+   "net": "2026-12-05T21:00:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "NROL-132",
+   "orbit": "Low Earth Orbit",
+   "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
+     "publisher": "X",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-05T20:47:55Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=z-838WHey7A",
+     "publisher": "The Space Devs",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-05T21:16:10Z",
+     "priority": 8
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+     "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-05T18:44:12Z",
+     "roundup": false
+    },
+    {
+     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+     "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+     "site": "NASASpaceflight",
+     "published": "2026-11-30T21:17:30Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
+   "slug": "falcon-9-block-5-chorus",
+   "name": "Falcon 9 Block 5 | CHORUS",
+   "net": "2026-12-04T12:55:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "CHORUS",
+   "orbit": "Low Earth Orbit",
+   "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation,…",
+   "pad": "Space Launch Complex 40",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM",
+     "publisher": "X",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-04T12:40:55Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=jH1r8hpNY78",
+     "publisher": "The Space Devs",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-04T15:26:37Z",
+     "priority": 7
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+     "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-04T21:48:47Z",
+     "roundup": false
+    },
+    {
+     "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+     "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-04T01:38:38Z",
+     "roundup": false
+    },
+    {
+     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+     "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
+     "site": "NASASpaceflight",
+     "published": "2026-11-30T21:17:30Z",
+     "roundup": true
+    }
+   ]
   }
  ]
 }
