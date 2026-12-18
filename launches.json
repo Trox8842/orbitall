@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:01:48Z",
+ "updated": "2026-12-18T04:03:46Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -680,6 +680,34 @@
    "news": []
   },
   {
+   "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+   "slug": "smart-dragon-3-unknown-payload",
+   "name": "Smart Dragon 3 | Unknown Payload",
+   "net": "2026-12-27T00:00:00Z",
+   "precision": "Hour",
+   "status": "To Be Confirmed",
+   "status_abbrev": "TBC",
+   "rocket": "Smart Dragon 3",
+   "provider": "China Rocket Co. Ltd.",
+   "mission": "Unknown Payload",
+   "orbit": "Unknown",
+   "description": "Details TBD.",
+   "pad": "Rizhao offshore launch location",
+   "location": "Haiyang Oriental Spaceport",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": []
+  },
+  {
    "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
    "slug": "long-march-12-satnet-leo-group-tbd",
    "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -1056,34 +1084,6 @@
     {
      "code": "us",
      "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "",
-   "briefing_articles": [],
-   "news": []
-  },
-  {
-   "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-   "slug": "long-march-12a-flight-2",
-   "name": "Long March 12A | Flight 2",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Long March 12A",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Flight 2",
-   "orbit": "Low Earth Orbit",
-   "description": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
-   "pad": "Long March 12 series Pad",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
     }
    ],
    "classified": false,
