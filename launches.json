@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:55:50Z",
+ "updated": "2026-12-18T13:16:37Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -1647,77 +1647,6 @@
      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
      "site": "Spaceflight Now",
      "published": "2026-12-05T18:44:12Z",
-     "roundup": false
-    },
-    {
-     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-     "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-     "site": "NASASpaceflight",
-     "published": "2026-11-30T21:17:30Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-   "slug": "falcon-9-block-5-chorus",
-   "name": "Falcon 9 Block 5 | CHORUS",
-   "net": "2026-12-04T12:55:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "CHORUS",
-   "orbit": "Low Earth Orbit",
-   "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation,…",
-   "pad": "Space Launch Complex 40",
-   "location": "Cape Canaveral SFS, FL, USA",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM",
-     "publisher": "X",
-     "source": "x.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-04T12:40:55Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=jH1r8hpNY78",
-     "publisher": "The Space Devs",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-04T15:26:37Z",
-     "priority": 7
-    }
-   ],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "",
-   "briefing_articles": [],
-   "news": [
-    {
-     "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-     "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-04T21:48:47Z",
-     "roundup": false
-    },
-    {
-     "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-     "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-04T01:38:38Z",
      "roundup": false
     },
     {
