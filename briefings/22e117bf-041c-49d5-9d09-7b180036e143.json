@@ -1,0 +1,23 @@
+{
+ "launch_id": "22e117bf-041c-49d5-9d09-7b180036e143",
+ "launch_name": "Ariane 62 | Metop-SG B1",
+ "why_it_matters": "Europe's newest polar weather satellite uses microwave instruments to measure rain, sea ice, soil moisture and ocean winds, even through clouds. Weather services feed this data into the 12-hour to 10-day forecasts behind storm warnings.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "Europe's new era of weather forecasting to continue with the launch of MetOp-SG B1",
+   "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1",
+   "site": "Airbus",
+   "published": "2026-12-15T00:00:00Z",
+   "angle": "impact"
+  },
+  {
+   "title": "Early exploitation of EUMETSAT's Metop-D satellite",
+   "url": "https://www.ecmwf.int/node/38454",
+   "site": "ECMWF",
+   "published": "2026-11-27T00:00:00Z",
+   "angle": "impact"
+  }
+ ],
+ "updated": "2026-12-18T01:31:40Z"
+}

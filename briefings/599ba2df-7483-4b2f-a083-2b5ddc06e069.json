@@ -1,0 +1,23 @@
+{
+ "launch_id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+ "launch_name": "Electron | LOXSAT 1",
+ "why_it_matters": "LOXSAT will spend nine months testing how to store and move super-cold liquid oxygen in orbit. That know-how is needed for refueling depots, 'gas stations in space' that could support long missions to the Moon and Mars.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "NASA, Industry Prepare Cryogenic Fuel Technology Demo",
+   "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-industry-prepare-cryogenic-fuel-technology-demo/",
+   "site": "NASA",
+   "published": "2026-05-14T00:00:00Z",
+   "angle": "impact"
+  },
+  {
+   "title": "LOXSAT mission page",
+   "url": "https://rocketlabcorp.com/missions/missions-launched/loxsat/",
+   "site": "Rocket Lab",
+   "published": "",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-18T01:31:40Z"
+}

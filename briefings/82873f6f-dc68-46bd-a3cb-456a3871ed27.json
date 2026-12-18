@@ -1,0 +1,23 @@
+{
+ "launch_id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+ "launch_name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+ "why_it_matters": "SpaceX is developing Starship as a fully reusable rocket, which could make reaching space far cheaper. On Flight 16 it plans to deploy 24 Starlink satellites and, for the first time, catch both the booster and the ship at the launch tower.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "SpaceX will try to catch both Starship stages on Sunday, December 20",
+   "url": "https://interestingengineering.com/space/spacex-targets-historic-double-rocket-catch",
+   "site": "Interesting Engineering",
+   "published": "2026-12-15T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "SpaceX Starship Flight 16: Can it finally catch both rocket stages?",
+   "url": "https://aerospaceglobalnews.com/news/spacex-targets-double-starship-catch-flight-16/",
+   "site": "Aerospace Global News",
+   "published": "2026-12-15T14:19:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-18T01:31:40Z"
+}

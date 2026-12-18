@@ -1,0 +1,89 @@
+# Mission briefings: daily research procedure
+
+This is the procedure the daily "OrbitAll mission briefings" scheduled task follows.
+It adds a plain-English **Why it matters** note and a few **Impact** articles to each
+launch's Mission Briefing on the site. Space-news articles from the Spaceflight News API
+are added automatically by `scripts/build.py`; this procedure only covers the research
+that needs a person (or Claude) to search the web.
+
+## Rules set by the owner
+
+- **Window:** research launches from **14 days before liftoff to 14 days after**.
+  After liftoff, look for coverage of how it went and what happened next.
+- **Classified missions stay listed.** The site labels them "Classified mission"
+  automatically. For these, only describe what is publicly known (who it is for and the
+  general purpose). Never speculate about secret capabilities.
+- **Routine Starlink batches on Falcon 9** use the shared note in
+  `briefings/shared/starlink.json`. Do not research them one by one.
+  Starship flights are not routine and get their own briefing.
+
+## Each run
+
+1. Get the latest repo (`git pull`) and list what needs research:
+
+   ```
+   python3 scripts/briefing_queue.py
+   ```
+
+   It prints up to 10 launches, soonest first, that have no briefing yet, have a briefing
+   older than 3 days, or have flown since their briefing was written.
+
+2. For each launch in the queue:
+   - Search the web (2–4 searches) for **why the mission matters to people on Earth**:
+     the satellite's purpose, who uses its data or service, and what it improves
+     (weather forecasts, internet access, navigation, climate monitoring, science,
+     disaster response…). After liftoff, also search for how the launch went.
+   - Pick **2–4 articles**, best first. Good sources: space agencies (NASA, ESA, JAXA,
+     ISRO, CNSA), the satellite operator, universities, national weather services,
+     major news outlets, established space news sites. Prefer articles published within
+     14 days of liftoff; an older article is fine if it is the best explanation of the
+     mission's purpose.
+   - Only use `https://` links. Open each link (WebFetch) to confirm it loads, is about
+     this mission, and is not behind a paywall.
+   - Mark an article `"angle": "impact"` if it is mainly about benefits to people or
+     the planet, otherwise `"angle": "coverage"`.
+   - Write **Why it matters**: 1–2 sentences, at most 300 characters, plain English for a
+     curious beginner, factual and neutral, no hype. Base it only on what the sources say,
+     in your own words; never copy sentences from an article.
+   - If nothing reliable is found, skip the launch this run (do not invent anything).
+
+3. Save one file per launch at `briefings/<launch id>.json`:
+
+   ```json
+   {
+     "launch_id": "22e117bf-041c-49d5-9d09-7b180036e143",
+     "launch_name": "Ariane 62 | Metop-SG B1",
+     "why_it_matters": "One or two plain-English sentences.",
+     "classified": false,
+     "articles": [
+       {"title": "Headline as published", "url": "https://...", "site": "ESA",
+        "published": "2026-12-10T09:00:00Z", "angle": "impact"}
+     ],
+     "updated": "2026-12-18T14:00:00Z"
+   }
+   ```
+
+   The launch ID and name come from `launches.json`. Set `published` to the article's
+   date if known (ISO format), otherwise `""`. Set `updated` to the current UTC time.
+
+4. Check and preview before publishing:
+
+   ```
+   python3 scripts/check_briefings.py
+   python3 scripts/build.py
+   ```
+
+   Fix anything the checker reports. Then commit only the `briefings/` files and the
+   rebuilt site files, with a message like `Briefings: Metop-SG B1, IRIDE 1`, and push.
+
+5. End with a short summary: which launches got briefings, and any that were skipped.
+
+## Shared notes
+
+`briefings/shared/*.json` hold one note reused by many launches:
+
+```json
+{"name_contains": ["Starlink Group"], "rocket_contains": ["Falcon 9"], "why_it_matters": "..."}
+```
+
+A launch uses a shared note only when it has no briefing file of its own.

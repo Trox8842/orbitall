@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - "scripts/build.py"
+      - "briefings/**"
       - ".github/workflows/update-launches.yml"
 
 permissions:

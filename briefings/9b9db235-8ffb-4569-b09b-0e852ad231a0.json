@@ -1,0 +1,23 @@
+{
+ "launch_id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+ "launch_name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+ "why_it_matters": "Each launch adds satellites to Amazon Leo, Amazon's new satellite internet network. It is designed to bring fast broadband to rural homes, businesses and communities beyond the reach of cables and cell towers, as a competitor to Starlink.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "What is Amazon Leo (formerly Project Kuiper)?",
+   "url": "https://cellphoneplans.androidauthority.com/Internet/Guides/what-is-amazon-kuiper",
+   "site": "Android Authority",
+   "published": "",
+   "angle": "impact"
+  },
+  {
+   "title": "Amazon Leo to Launch 'Mid-2026,' CEO Says",
+   "url": "https://broadbandbreakfast.com/amazon-leo-to-launch-mid-2026-ceo-says/",
+   "site": "Broadband Breakfast",
+   "published": "2026-04-09T00:00:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-18T01:31:40Z"
+}
