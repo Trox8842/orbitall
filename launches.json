@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:47:10Z",
+ "updated": "2026-12-18T01:16:43Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -58,13 +58,40 @@
    ]
   },
   {
+   "id": "71b49ac5-941f-4804-9943-e9346877914a",
+   "slug": "long-march-6a-unknown-payload",
+   "name": "Long March 6A | Unknown Payload",
+   "net": "2026-12-18T17:10:00Z",
+   "precision": "Hour",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Long March 6A",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "Unknown Payload",
+   "orbit": "Unknown",
+   "description": "Details TBD.",
+   "pad": "Launch Complex 9A",
+   "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
    "slug": "ariane-62-metop-sg-b1",
    "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-18T00:36:00Z",
-   "precision": "Minute",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
+   "net": "2026-12-19T00:37:05Z",
+   "precision": "Second",
+   "status": "To Be Confirmed",
+   "status_abbrev": "TBC",
    "rocket": "Ariane 62",
    "provider": "Arianespace",
    "mission": "Metop-SG B1",
@@ -81,7 +108,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-18T00:07:00Z",
+     "start": "2026-12-18T00:07:34Z",
      "priority": 10
     },
     {
@@ -91,7 +118,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-18T00:10:00Z",
+     "start": "2026-12-18T00:09:37Z",
      "priority": 11
     }
    ],
@@ -123,33 +150,6 @@
      "site": "ESA",
      "published": "2024-10-10T08:40:00Z",
      "roundup": false
-    }
-   ]
-  },
-  {
-   "id": "71b49ac5-941f-4804-9943-e9346877914a",
-   "slug": "long-march-6a-unknown-payload",
-   "name": "Long March 6A | Unknown Payload",
-   "net": "2026-12-18T17:10:00Z",
-   "precision": "Hour",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Long March 6A",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Unknown Payload",
-   "orbit": "Unknown",
-   "description": "Details TBD.",
-   "pad": "Launch Complex 9A",
-   "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "news": [
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
-     "roundup": true
     }
    ]
   },
@@ -212,7 +212,7 @@
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-19T16:35:00Z",
+   "net": "2026-12-20T20:45:00Z",
    "precision": "Minute",
    "status": "Go for Launch",
    "status_abbrev": "Go",
@@ -232,7 +232,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-19T16:25:00Z",
+     "start": "2026-12-20T20:35:00Z",
      "priority": 10
     },
     {
@@ -358,8 +358,8 @@
    "name": "Electron | LOXSAT 1",
    "net": "2026-12-21T01:45:00Z",
    "precision": "Minute",
-   "status": "To Be Confirmed",
-   "status_abbrev": "TBC",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
    "rocket": "Electron",
    "provider": "Rocket Lab",
    "mission": "LOXSAT 1",
