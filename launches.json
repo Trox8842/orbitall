@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-18T17:49:13Z",
+ "updated": "2026-12-18T19:07:39Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
    "id": "71b49ac5-941f-4804-9943-e9346877914a",
-   "slug": "long-march-6a-unknown-payload",
-   "name": "Long March 6A | Unknown Payload",
-   "net": "2026-12-18T17:10:00Z",
-   "precision": "Hour",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
+   "slug": "long-march-6a-yaogan-50-05",
+   "name": "Long March 6A | Yaogan 50-05",
+   "net": "2026-12-18T17:12:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
    "rocket": "Long March 6A",
    "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Unknown Payload",
-   "orbit": "Unknown",
-   "description": "Details TBD.",
+   "mission": "Yaogan 50-05",
+   "orbit": "Low Earth Orbit",
+   "description": "The Yaogan 50-05 is a Chinese military “remote sensing” satellite of unknown purposes.",
    "pad": "Launch Complex 9A",
    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
@@ -25,7 +25,7 @@
      "name": "China"
     }
    ],
-   "classified": false,
+   "classified": true,
    "why": "",
    "briefing_articles": [],
    "news": [
@@ -375,10 +375,53 @@
    "news": []
   },
   {
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "slug": "vega-c-iride-1",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-23T09:44:25Z",
+   "precision": "Second",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Vega-C",
+   "provider": "Avio S.p.A",
+   "mission": "IRIDE 1",
+   "orbit": "Low Earth Orbit",
+   "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "it",
+     "name": "Italy"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
+     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
+     "site": "European Spaceflight",
+     "published": "2026-11-14T06:00:41Z",
+     "roundup": false
+    },
+    {
+     "title": "Arianespace wins Vega contract for Italian imaging satellite constellation",
+     "url": "https://spacenews.com/arianespace-wins-vega-contract-for-italian-imaging-satellite-constellation/",
+     "site": "SpaceNews",
+     "published": "2023-03-17T12:12:34Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "slug": "falcon-9-block-5-starlink-group-15-19",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "net": "2026-12-22T20:16:00Z",
+   "net": "2026-12-23T20:02:00Z",
    "precision": "Minute",
    "status": "Go for Launch",
    "status_abbrev": "Go",
@@ -422,49 +465,6 @@
    "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
    "briefing_articles": [],
    "news": []
-  },
-  {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "slug": "vega-c-iride-1",
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-23T09:44:25Z",
-   "precision": "Second",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Vega-C",
-   "provider": "Avio S.p.A",
-   "mission": "IRIDE 1",
-   "orbit": "Low Earth Orbit",
-   "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "it",
-     "name": "Italy"
-    }
-   ],
-   "classified": false,
-   "why": "",
-   "briefing_articles": [],
-   "news": [
-    {
-     "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
-     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
-     "site": "European Spaceflight",
-     "published": "2026-11-14T06:00:41Z",
-     "roundup": false
-    },
-    {
-     "title": "Arianespace wins Vega contract for Italian imaging satellite constellation",
-     "url": "https://spacenews.com/arianespace-wins-vega-contract-for-italian-imaging-satellite-constellation/",
-     "site": "SpaceNews",
-     "published": "2023-03-17T12:12:34Z",
-     "roundup": false
-    }
-   ]
   },
   {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
