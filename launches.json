@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:51:25Z",
+ "updated": "2026-12-18T23:47:32Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -135,24 +135,24 @@
    "webcast_live": false,
    "streams": [
     {
-     "url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
      "publisher": "Arianespace",
      "source": "youtube.com",
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-18T00:07:34Z",
+     "start": "2026-12-20T00:07:00Z",
      "priority": 10
     },
     {
-     "url": "https://www.youtube.com/watch?v=bb47_l6WIGs",
-     "publisher": "European Space Agency, ESA",
+     "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
+     "publisher": "Arianespace",
      "source": "youtube.com",
      "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-18T00:09:37Z",
-     "priority": 11
+     "language": "French",
+     "lang_code": "fr",
+     "start": "2026-12-20T00:07:00Z",
+     "priority": 12
     }
    ],
    "flags": [
