@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:55:03Z",
+ "updated": "2026-12-18T21:22:23Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -398,8 +398,30 @@
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
+   "why": "Six Italian radar satellites will begin a 12-satellite fleet that regularly images Italy to spot changes on the ground. Public bodies such as Civil Protection plan to use IRIDE data to watch landslide risk, wildfires, coastlines and infrastructure.",
+   "briefing_articles": [
+    {
+     "title": "Avio to launch six Nimbus Sar satellites for the Iride program",
+     "url": "https://www.avionews.it/item/1271971-avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program.html",
+     "site": "AVIONEWS",
+     "published": "2026-12-15T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
+     "url": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride",
+     "site": "CNES",
+     "published": "",
+     "impact": false
+    },
+    {
+     "title": "Moving ahead with Italy's constellation of Earth observation satellites",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Moving_ahead_with_Italy_s_constellation_of_Earth_observation_satellites",
+     "site": "ESA",
+     "published": "2024-10-16T00:00:00Z",
+     "impact": true
+    }
+   ],
    "news": [
     {
      "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
@@ -1127,8 +1149,23 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "A classified U.S. Space Force mission. The Space Force has not said what it carried; news reports say it added satellites to the Space Data Network Backbone, a planned low-orbit network meant to move military data quickly around the world.",
+   "briefing_articles": [
+    {
+     "title": "SpaceX Launches Classified US Space Force Mission From California",
+     "url": "https://thedefensepost.com/2026/12/17/spacex-classified-us-space-mission/",
+     "site": "The Defense Post",
+     "published": "2026-12-17T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "U.S. Space Force Advances Space Data Network Backbone for Global Warfighter Connectivity",
+     "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4501527/us-space-force-advances-space-data-network-backbone-for-global-warfighter-conne",
+     "site": "Space Systems Command",
+     "published": "",
+     "impact": false
+    }
+   ],
    "news": [
     {
      "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
@@ -1181,8 +1218,16 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "A short suborbital test flight from Virginia for the U.S. Space Force, the first under a new contract for test launches that help check missile-defense hardware in real flight. Rocket Lab says it met all objectives; payload details were not released.",
+   "briefing_articles": [
+    {
+     "title": "Rocket Lab Launches First Mission Under Record $266M Contract with U.S. Space Force",
+     "url": "https://globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html",
+     "site": "Rocket Lab (GlobeNewswire)",
+     "published": "2026-12-18T00:00:00Z",
+     "impact": false
+    }
+   ],
    "news": [
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -1217,8 +1262,23 @@
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
+   "why": "A rocket launched from a ship put two Chinese satellites in orbit: Taijing-6, a radar imager that works day and night in any weather to help with disasters, the environment and infrastructure, and China Mobile-03, which tests phones linking directly to satellites.",
+   "briefing_articles": [
+    {
+     "title": "CAS Space launches two satellites in second sea-based rocket mission",
+     "url": "https://www.chinadailyhk.com/article/644346",
+     "site": "China Daily HK",
+     "published": "2026-12-16T06:38:00Z",
+     "impact": true
+    },
+    {
+     "title": "CAS Space's Kinetica-1 completes second sea launch 15 days after first",
+     "url": "https://www.globaltimes.cn/page/202612/1376351.shtml",
+     "site": "Global Times",
+     "published": "2026-12-16T04:30:00Z",
+     "impact": true
+    }
+   ],
    "news": [
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -1253,8 +1313,23 @@
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
+   "why": "Rocket Lab put one Earth-imaging satellite into a 470 km orbit for a customer it kept confidential, adding to that customer's constellation. Launch trackers list it as a BlackSky Gen-3 satellite, but neither company has confirmed this.",
+   "briefing_articles": [
+    {
+     "title": "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026",
+     "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and",
+     "site": "Rocket Lab",
+     "published": "2026-12-15T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "A mystery in orbit: Rocket Lab launches satellite for undisclosed customer",
+     "url": "https://aerospaceglobalnews.com/news/rocket-lab-secret-earth-observation-satellite-launch/",
+     "site": "Aerospace Global News",
+     "published": "2026-12-16T00:00:00Z",
+     "impact": false
+    }
+   ],
    "news": [
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -1317,8 +1392,23 @@
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
+   "why": "China's state-run low-orbit internet network grew again as a Long March 12 placed its 31st group of satellites into the planned orbit. The constellation is being built to provide internet service from space.",
+   "briefing_articles": [
+    {
+     "title": "China sends 31st group of low-orbit internet satellites into space",
+     "url": "https://news.cgtn.com/news/2026-12-14/China-sends-31st-group-of-low-orbit-internet-satellites-into-space-1SS0AMhdFwQ/p.html",
+     "site": "CGTN",
+     "published": "2026-12-14T10:21:00Z",
+     "impact": false
+    },
+    {
+     "title": "Successful launch",
+     "url": "https://www.globaltimes.cn/page/202612/1376254.shtml",
+     "site": "Global Times",
+     "published": "2026-12-14T16:42:00Z",
+     "impact": false
+    }
+   ],
    "news": [
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -1374,8 +1464,23 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "A classified U.S. Space Force launch. Reports link it to a program building satellites that can track aircraft and missiles from orbit, reducing reliance on surveillance planes; the Space Force has not said what was on board.",
+   "briefing_articles": [
+    {
+     "title": "SpaceX launches latest US military mission to track airborne threats from space",
+     "url": "https://aerospaceglobalnews.com/news/ussf-321-spacex-falcon-9-sb-amti-space-force-launch/",
+     "site": "Aerospace Global News",
+     "published": "2026-12-14T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "SpaceX Launched Another Military Mission For A Satellite Network That Went From Proposal To Orbit In Six Months",
+     "url": "https://dailygalaxy.com/2026/12/spacex-launched-another-military-mission/",
+     "site": "The Daily Galaxy",
+     "published": "2026-12-14T00:00:00Z",
+     "impact": false
+    }
+   ],
    "news": [
     {
      "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
