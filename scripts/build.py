@@ -282,7 +282,12 @@ def apply_briefing(l, own, shared):
 def news_html(l):
     """Mission briefing: Why it matters, researched articles first, then space news."""
     items, seen = [], set()
-    for a in (l.get("briefing_articles") or []) + (l.get("news") or []):
+    news = l.get("news") or []
+    # Weekly roundups (articles tagged to many launches) only fill out a list that already
+    # has articles about this launch; on their own they look unrelated, so they're hidden.
+    if not l.get("briefing_articles") and all(a.get("roundup") for a in news):
+        news = []
+    for a in (l.get("briefing_articles") or []) + news:
         if a["url"] not in seen:
             seen.add(a["url"])
             items.append(a)
