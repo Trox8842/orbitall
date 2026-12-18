@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:09:28Z",
+ "updated": "2026-12-18T14:59:50Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -35,99 +35,6 @@
      "site": "NASASpaceflight",
      "published": "2026-12-14T22:58:33Z",
      "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "slug": "ariane-62-metop-sg-b1",
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-19T00:37:05Z",
-   "precision": "Second",
-   "status": "To Be Confirmed",
-   "status_abbrev": "TBC",
-   "rocket": "Ariane 62",
-   "provider": "Arianespace",
-   "mission": "Metop-SG B1",
-   "orbit": "Sun-Synchronous Orbit",
-   "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-   "pad": "Ariane Launch Area 4",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
-     "publisher": "Arianespace",
-     "source": "youtube.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-18T00:07:34Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=bb47_l6WIGs",
-     "publisher": "European Space Agency, ESA",
-     "source": "youtube.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-18T00:09:37Z",
-     "priority": 11
-    }
-   ],
-   "flags": [
-    {
-     "code": "fr",
-     "name": "France"
-    }
-   ],
-   "classified": false,
-   "why": "Europe's newest polar weather satellite uses microwave instruments to measure rain, sea ice, soil moisture and ocean winds, even through clouds. Weather services feed this data into the 12-hour to 10-day forecasts behind storm warnings.",
-   "briefing_articles": [
-    {
-     "title": "Europe's new era of weather forecasting to continue with the launch of MetOp-SG B1",
-     "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1",
-     "site": "Airbus",
-     "published": "2026-12-15T00:00:00Z",
-     "impact": true
-    },
-    {
-     "title": "Early exploitation of EUMETSAT's Metop-D satellite",
-     "url": "https://www.ecmwf.int/node/38454",
-     "site": "ECMWF",
-     "published": "2026-11-27T00:00:00Z",
-     "impact": true
-    }
-   ],
-   "news": [
-    {
-     "title": "Time to wake up MetOp-SG-B1 weather satellite",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite",
-     "site": "ESA",
-     "published": "2026-11-04T09:10:00Z",
-     "roundup": false
-    },
-    {
-     "title": "ESA Acknowledges Ariane 6 Delays Following Reports of Turbopump Issue",
-     "url": "https://europeanspaceflight.com/esa-acknowledges-ariane-6-delays-following-reports-of-turbopump-issue/",
-     "site": "European Spaceflight",
-     "published": "2026-09-21T08:05:18Z",
-     "roundup": false
-    },
-    {
-     "title": "First MetOp Second Generation-B satellite spreads its wing",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp_Second_Generation-B_satellite_spreads_its_wing",
-     "site": "ESA",
-     "published": "2026-02-25T09:20:00Z",
-     "roundup": false
-    },
-    {
-     "title": "First all-new MetOp complete and sibling in testing",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/First_all-new_MetOp_complete_and_sibling_in_testing",
-     "site": "ESA",
-     "published": "2024-10-10T08:40:00Z",
-     "roundup": false
     }
    ]
   },
@@ -644,6 +551,34 @@
    "news": []
   },
   {
+   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+   "slug": "falcon-9-block-5-ussf-xxx-r-9",
+   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+   "net": "2026-12-28T01:48:00Z",
+   "precision": "Minute",
+   "status": "To Be Confirmed",
+   "status_abbrev": "TBC",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "USSF-xxx (\"R-9\")",
+   "orbit": "Low Earth Orbit",
+   "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated…",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "news": []
+  },
+  {
    "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
    "slug": "long-march-12-satnet-leo-group-tbd",
    "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -672,32 +607,97 @@
    "news": []
   },
   {
-   "id": "e61d353c-db55-4a57-8184-0fab187231e6",
-   "slug": "falcon-9-block-5-globalstar-2-r-mission-2-x-9",
-   "name": "Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9)",
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "slug": "ariane-62-metop-sg-b1",
+   "name": "Ariane 62 | Metop-SG B1",
    "net": "2026-12-31T00:00:00Z",
    "precision": "Month",
    "status": "To Be Determined",
    "status_abbrev": "TBD",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "Globalstar 2-R Mission 2 (x 9)",
-   "orbit": "Low Earth Orbit",
-   "description": "The Globalstar global mobile communications network offers global, digital real time voice, data and fax services via its Low Earth Orbit satellite constellation. The constellation operates in a 1410 km orbit inclined at 52 degrees. In early 2022, Globalstar…",
-   "pad": "Space Launch Complex 40",
-   "location": "Cape Canaveral SFS, FL, USA",
+   "rocket": "Ariane 62",
+   "provider": "Arianespace",
+   "mission": "Metop-SG B1",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "pad": "Ariane Launch Area 4",
+   "location": "Guiana Space Centre, French Guiana",
    "webcast_live": false,
-   "streams": [],
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=hVEwA7QldlU",
+     "publisher": "Arianespace",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-18T00:07:34Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=bb47_l6WIGs",
+     "publisher": "European Space Agency, ESA",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-18T00:09:37Z",
+     "priority": 11
+    }
+   ],
    "flags": [
     {
-     "code": "us",
-     "name": "United States of America"
+     "code": "fr",
+     "name": "France"
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
-   "news": []
+   "why": "Europe's newest polar weather satellite uses microwave instruments to measure rain, sea ice, soil moisture and ocean winds, even through clouds. Weather services feed this data into the 12-hour to 10-day forecasts behind storm warnings.",
+   "briefing_articles": [
+    {
+     "title": "Europe's new era of weather forecasting to continue with the launch of MetOp-SG B1",
+     "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1",
+     "site": "Airbus",
+     "published": "2026-12-15T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "Early exploitation of EUMETSAT's Metop-D satellite",
+     "url": "https://www.ecmwf.int/node/38454",
+     "site": "ECMWF",
+     "published": "2026-11-27T00:00:00Z",
+     "impact": true
+    }
+   ],
+   "news": [
+    {
+     "title": "Time to wake up MetOp-SG-B1 weather satellite",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite",
+     "site": "ESA",
+     "published": "2026-11-04T09:10:00Z",
+     "roundup": false
+    },
+    {
+     "title": "ESA Acknowledges Ariane 6 Delays Following Reports of Turbopump Issue",
+     "url": "https://europeanspaceflight.com/esa-acknowledges-ariane-6-delays-following-reports-of-turbopump-issue/",
+     "site": "European Spaceflight",
+     "published": "2026-09-21T08:05:18Z",
+     "roundup": false
+    },
+    {
+     "title": "First MetOp Second Generation-B satellite spreads its wing",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp_Second_Generation-B_satellite_spreads_its_wing",
+     "site": "ESA",
+     "published": "2026-02-25T09:20:00Z",
+     "roundup": false
+    },
+    {
+     "title": "First all-new MetOp complete and sibling in testing",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/First_all-new_MetOp_complete_and_sibling_in_testing",
+     "site": "ESA",
+     "published": "2024-10-10T08:40:00Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -714,306 +714,6 @@
    "description": "BlackSky Gen-3 Earth-imaging satellites",
    "pad": "Unknown Pad",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "",
-   "briefing_articles": [],
-   "news": []
-  },
-  {
-   "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
-   "slug": "falcon-9-block-5-sda-tranche-1-tracking-layer-a",
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Quarter 4",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "SDA Tranche 1 Tracking Layer A",
-   "orbit": "Polar Orbit",
-   "description": "Tranche 1 Tracking Layer A is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications,…",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "",
-   "briefing_articles": [],
-   "news": [
-    {
-     "title": "After Vulcan slips, Space Force ends up awarding more missions to SpaceX",
-     "url": "https://arstechnica.com/space/2023/11/after-vulcan-slips-space-force-ends-up-awarding-more-missions-to-spacex/",
-     "site": "Arstechnica",
-     "published": "2023-11-02T14:14:26Z",
-     "roundup": true
-    },
-    {
-     "title": "Space Force awards $2.5 billion in rocket contracts to SpaceX and ULA for 21 launches",
-     "url": "https://www.cnbc.com/2023/11/01/space-force-awards-spacex-ula-with-2point5-billion-for-21-launches.html",
-     "site": "CNBC",
-     "published": "2023-11-01T18:42:00Z",
-     "roundup": true
-    },
-    {
-     "title": "Space Force assigns 21 national security missions to ULA and SpaceX",
-     "url": "https://spacenews.com/space-force-assigns-21-national-security-missions-to-ula-and-spacex/",
-     "site": "SpaceNews",
-     "published": "2023-10-31T18:37:52Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
-   "slug": "falcon-9-block-5-sda-tranche-1-tracking-layer-c",
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Quarter 4",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "SDA Tranche 1 Tracking Layer C",
-   "orbit": "Polar Orbit",
-   "description": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications,…",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "",
-   "briefing_articles": [],
-   "news": [
-    {
-     "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
-     "url": "https://spacenews.com/space-force-assigns-12-national-security-missions-to-spacex-and-ula/",
-     "site": "SpaceNews",
-     "published": "2023-06-08T20:52:49Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
-   "slug": "falcon-9-block-5-sda-tranche-1-tracking-layer-d",
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Quarter 4",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "SDA Tranche 1 Tracking Layer D",
-   "orbit": "Polar Orbit",
-   "description": "Tranche 1 Tracking Layer D is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications,…",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "",
-   "briefing_articles": [],
-   "news": [
-    {
-     "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
-     "url": "https://spacenews.com/space-force-assigns-12-national-security-missions-to-spacex-and-ula/",
-     "site": "SpaceNews",
-     "published": "2023-06-08T20:52:49Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
-   "slug": "falcon-9-block-5-sda-tranche-1-transport-layer-d",
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer D",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Quarter 4",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "SDA Tranche 1 Transport Layer D",
-   "orbit": "Polar Orbit",
-   "description": "Tranche 1 Transport Layer D is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient,…",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "",
-   "briefing_articles": [],
-   "news": [
-    {
-     "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
-     "url": "https://spacenews.com/space-force-assigns-12-national-security-missions-to-spacex-and-ula/",
-     "site": "SpaceNews",
-     "published": "2023-06-08T20:52:49Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "c5783e2b-d458-4b99-9936-4043c236190b",
-   "slug": "falcon-9-block-5-sda-tranche-1-transport-layer-f",
-   "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Quarter 4",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "SDA Tranche 1 Transport Layer F",
-   "orbit": "Polar Orbit",
-   "description": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient,…",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "",
-   "briefing_articles": [],
-   "news": [
-    {
-     "title": "After Vulcan slips, Space Force ends up awarding more missions to SpaceX",
-     "url": "https://arstechnica.com/space/2023/11/after-vulcan-slips-space-force-ends-up-awarding-more-missions-to-spacex/",
-     "site": "Arstechnica",
-     "published": "2023-11-02T14:14:26Z",
-     "roundup": true
-    },
-    {
-     "title": "Space Force awards $2.5 billion in rocket contracts to SpaceX and ULA for 21 launches",
-     "url": "https://www.cnbc.com/2023/11/01/space-force-awards-spacex-ula-with-2point5-billion-for-21-launches.html",
-     "site": "CNBC",
-     "published": "2023-11-01T18:42:00Z",
-     "roundup": true
-    },
-    {
-     "title": "Space Force assigns 21 national security missions to ULA and SpaceX",
-     "url": "https://spacenews.com/space-force-assigns-21-national-security-missions-to-ula-and-spacex/",
-     "site": "SpaceNews",
-     "published": "2023-10-31T18:37:52Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "4c78e865-8f03-4f47-a081-b507da270d19",
-   "slug": "falcon-9-block-5-ussf-31",
-   "name": "Falcon 9 Block 5 | USSF-31",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "USSF-31",
-   "orbit": "Geostationary Orbit",
-   "description": "Classified US Space Force carrying two payloads directly to geostationary orbit.",
-   "pad": "Unknown Pad",
-   "location": "Cape Canaveral SFS, FL, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "",
-   "briefing_articles": [],
-   "news": [
-    {
-     "title": "Space Force assigns 12 national security missions to SpaceX and ULA",
-     "url": "https://spacenews.com/space-force-assigns-12-national-security-missions-to-spacex-and-ula/",
-     "site": "SpaceNews",
-     "published": "2023-06-08T20:52:49Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
-   "slug": "haste-leidos-4",
-   "name": "HASTE | Leidos-4",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Electron",
-   "provider": "Rocket Lab",
-   "mission": "",
-   "orbit": "",
-   "description": "",
-   "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-   "location": "Wallops Flight Facility, Virginia, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "",
-   "briefing_articles": [],
-   "news": []
-  },
-  {
-   "id": "71489c66-8ecd-4610-9847-3620a543fd75",
-   "slug": "haste-leidos-5",
-   "name": "HASTE | Leidos-5",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Electron",
-   "provider": "Rocket Lab",
-   "mission": "",
-   "orbit": "",
-   "description": "",
-   "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-   "location": "Wallops Flight Facility, Virginia, USA",
    "webcast_live": false,
    "streams": [],
    "flags": [
@@ -1054,6 +754,333 @@
    "why": "",
    "briefing_articles": [],
    "news": []
+  },
+  {
+   "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
+   "slug": "mir-demo-flight",
+   "name": "Mir | Demo Flight",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "Year",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Mir",
+   "provider": "Agency for Defense Development",
+   "mission": "Demo Flight",
+   "orbit": "Low Earth Orbit",
+   "description": "Note: Launch vehicle name is provisional. First orbital full version launch of the South Korean military small satellite launch vehicle, after 2 sub-orbital tests of individual stages on 30 March and 30 December 2022, and 1 orbital test flight without the 2nd…",
+   "pad": "ADD Offshore launch platform",
+   "location": "Sea Launch",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "kr",
+     "name": "South Korea"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Launch Preview: Starship, Vulcan, and Electron launches scheduled for busy week",
+     "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-11092026/",
+     "site": "NASASpaceflight",
+     "published": "2026-11-09T22:37:05Z",
+     "roundup": true
+    },
+    {
+     "title": "Launch Preview: Falcon 9 to launch USSF missions, China to launch internet satellites",
+     "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-110226/",
+     "site": "NASASpaceflight",
+     "published": "2026-11-02T22:21:38Z",
+     "roundup": true
+    },
+    {
+     "title": "Launch Preview: Swift rescue mission, final Atlas satellite launch",
+     "url": "https://www.nasaspaceflight.com/2026/06/launch-preview-063026/",
+     "site": "NASASpaceflight",
+     "published": "2026-06-30T21:18:24Z",
+     "roundup": true
+    },
+    {
+     "title": "Launch Preview: GPS, Progress, and Starlink missions to launch during busy week",
+     "url": "https://www.nasaspaceflight.com/2026/04/launch-preview-042026/",
+     "site": "NASASpaceflight",
+     "published": "2026-04-20T21:15:09Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+   "slug": "falcon-9-block-5-nrol-195",
+   "name": "Falcon 9 Block 5 | NROL-195",
+   "net": "2027-01-03T08:50:00Z",
+   "precision": "Minute",
+   "status": "To Be Confirmed",
+   "status_abbrev": "TBC",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "NROL-195",
+   "orbit": "Low Earth Orbit",
+   "description": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "news": []
+  },
+  {
+   "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
+   "slug": "h3-30-igs-optical-time-diversification-1",
+   "name": "H3-30 | IGS Optical Time Diversification 1",
+   "net": "2027-01-10T23:00:00Z",
+   "precision": "Minute",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "H3-30",
+   "provider": "Mitsubishi Heavy Industries",
+   "mission": "IGS Optical Time Diversification 1",
+   "orbit": "Low Earth Orbit",
+   "description": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring. The Time…",
+   "pad": "Yoshinobu Launch Complex LP-2",
+   "location": "Tanegashima Space Center, Japan",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "jp",
+     "name": "Japan"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "news": []
+  },
+  {
+   "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
+   "slug": "atlas-v-n22-starliner-1",
+   "name": "Atlas V N22 | Starliner-1",
+   "net": "2027-01-19T19:35:00Z",
+   "precision": "Minute",
+   "status": "To Be Confirmed",
+   "status_abbrev": "TBC",
+   "rocket": "Atlas V N22",
+   "provider": "United Launch Alliance",
+   "mission": "Starliner-1",
+   "orbit": "Low Earth Orbit",
+   "description": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission…",
+   "pad": "Space Launch Complex 41",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "NASA Invites Media to Boeing’s Starliner Launch",
+     "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+     "site": "NASA",
+     "published": "2026-12-14T21:57:22Z",
+     "roundup": false
+    },
+    {
+     "title": "Starliner to Return to Flight by January, Fly Crew in 2028",
+     "url": "https://www.spacescout.info/2026/10/starliner-to-return-to-flight-by-january-fly-crew-in-2028/",
+     "site": "Space Scout",
+     "published": "2026-10-27T12:08:51Z",
+     "roundup": false
+    },
+    {
+     "title": "NASA plans unpiloted Starliner test flight at end of year",
+     "url": "https://spaceflightnow.com/2026/09/29/nasa-plans-unpiloted-starliner-test-flight-at-end-of-year/",
+     "site": "Spaceflight Now",
+     "published": "2026-09-29T01:14:36Z",
+     "roundup": false
+    },
+    {
+     "title": "Boeing \"incredibly excited\" to serve as nation's only astronaut transportation",
+     "url": "https://arstechnica.com/space/2026/09/boeing-incredibly-excited-to-serve-as-nations-only-astronaut-transportation/",
+     "site": "Arstechnica",
+     "published": "2026-09-28T22:24:33Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
+   "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
+   "slug": "kairos-jsdf-sda-demonstration-satellite",
+   "name": "KAIROS | JSDF SDA Demonstration satellite",
+   "net": "2027-01-22T06:00:00Z",
+   "precision": "Minute",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Kii-based Advanced & Instant ROcket System",
+   "provider": "Space One",
+   "mission": "JSDF SDA Demonstration satellite",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
+   "pad": "Space One Launch Pad",
+   "location": "Spaceport Kii, Japan",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "jp",
+     "name": "Japan"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": []
+  },
+  {
+   "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
+   "slug": "electron-aspera",
+   "name": "Electron | Aspera",
+   "net": "2027-01-29T00:00:00Z",
+   "precision": "Day",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Electron",
+   "provider": "Rocket Lab",
+   "mission": "Aspera",
+   "orbit": "Low Earth Orbit",
+   "description": "Aspera houses an ultraviolet telescope and will examine hot gas in the intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures,…",
+   "pad": "Unknown Pad",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Rocket Lab to launch NASA astrophysics smallsat mission",
+     "url": "https://spacenews.com/rocket-lab-to-launch-nasa-astrophysics-smallsat-mission/",
+     "site": "SpaceNews",
+     "published": "2025-05-14T22:42:50Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
+   "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+   "slug": "falcon-9-block-5-amazon-leo-lf-05",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "Amazon Leo (LF-05)",
+   "orbit": "Low Earth Orbit",
+   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276…",
+   "pad": "Unknown Pad",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Amazon buys 10 more Falcon 9 launches",
+     "url": "https://spacenews.com/amazon-buys-10-more-falcon-9-launches/",
+     "site": "SpaceNews",
+     "published": "2026-02-02T12:39:03Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "de3d5d91-f115-4a86-b923-203a91a08735",
+   "slug": "falcon-9-block-5-axiom-space-mission-5",
+   "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "Axiom Space Mission 5",
+   "orbit": "Low Earth Orbit",
+   "description": "This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month.",
+   "pad": "Space Launch Complex 40",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Vast and Axiom awarded new private missions to ISS, continue work on commercial space stations",
+     "url": "https://www.nasaspaceflight.com/2026/02/vast-axiom-2026-pam/",
+     "site": "NASASpaceflight",
+     "published": "2026-02-26T19:17:45Z",
+     "roundup": false
+    },
+    {
+     "title": "NASA books fifth Axiom private astronaut flight to space station",
+     "url": "https://www.spacedaily.com/reports/NASA_books_fifth_Axiom_private_astronaut_flight_to_space_station_999.html",
+     "site": "SpaceDaily",
+     "published": "2026-02-03T04:52:30Z",
+     "roundup": false
+    },
+    {
+     "title": "Axiom wins fifth private astronaut mission to space station",
+     "url": "https://spacenews.com/axiom-wins-fifth-private-astronaut-mission-to-space-station/",
+     "site": "SpaceNews",
+     "published": "2026-01-31T02:20:29Z",
+     "roundup": false
+    },
+    {
+     "title": "NASA Selects Axiom Space for Fifth Private Mission to Space Station",
+     "url": "https://www.nasa.gov/news-release/nasa-selects-axiom-space-for-fifth-private-mission-to-space-station/",
+     "site": "NASA",
+     "published": "2026-01-30T23:33:57Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
