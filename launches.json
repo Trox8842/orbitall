@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:39:43Z",
+ "updated": "2026-12-18T03:01:48Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -461,10 +461,38 @@
    ]
   },
   {
+   "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+   "slug": "kuaizhou-11-unknown-payload",
+   "name": "Kuaizhou 11 | Unknown Payload",
+   "net": "2026-12-21T18:35:00Z",
+   "precision": "Hour",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Kuaizhou 11",
+   "provider": "ExPace",
+   "mission": "Unknown Payload",
+   "orbit": "Unknown",
+   "description": "Details TBD.",
+   "pad": "Launch Area 95A",
+   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": []
+  },
+  {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "slug": "electron-loxsat-1",
    "name": "Electron | LOXSAT 1",
-   "net": "2026-12-21T01:45:00Z",
+   "net": "2026-12-22T01:45:00Z",
    "precision": "Minute",
    "status": "Go for Launch",
    "status_abbrev": "Go",
@@ -501,34 +529,6 @@
      "impact": false
     }
    ],
-   "news": []
-  },
-  {
-   "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-   "slug": "kuaizhou-11-unknown-payload",
-   "name": "Kuaizhou 11 | Unknown Payload",
-   "net": "2026-12-21T18:35:00Z",
-   "precision": "Hour",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Kuaizhou 11",
-   "provider": "ExPace",
-   "mission": "Unknown Payload",
-   "orbit": "Unknown",
-   "description": "Details TBD.",
-   "pad": "Launch Area 95A",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": false,
-   "why": "",
-   "briefing_articles": [],
    "news": []
   },
   {
