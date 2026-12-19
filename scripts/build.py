@@ -503,7 +503,7 @@ def recent_html(recent):
     if not recent:
         return ""
     cards = "\n".join(card(l, finished=True) for l in recent)
-    return (f'  <section class="recent" aria-label="Recent launches">\n'
+    return (f'  <section class="recent" id="recent" aria-label="Recent launches">\n'
             f'    <h2 class="section-title">Recent launches</h2>\n'
             f'    <div class="launches">\n{cards}\n    </div>\n  </section>')
 
