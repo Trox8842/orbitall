@@ -1,0 +1,23 @@
+{
+ "launch_id": "71b49ac5-941f-4804-9943-e9346877914a",
+ "launch_name": "Long March 6A | Yaogan 50-05",
+ "why_it_matters": "China launched the Yaogan-50 05 satellite on December 19 (Beijing time). Official statements say it will be used for land surveys, crop yield estimates and disaster prevention and relief; other details have not been released.",
+ "classified": true,
+ "articles": [
+  {
+   "title": "China launches new remote sensing satellite into orbit",
+   "url": "https://saudigazette.com.sa/article/667082/world/china-launches-new-remote-sensing-satellite-into-orbit",
+   "site": "Saudi Gazette",
+   "published": "2026-12-19T13:22:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "China launches new remote sensing satellite",
+   "url": "https://www.globaltimes.cn/page/202612/1376530.shtml",
+   "site": "Global Times",
+   "published": "2026-12-19T00:57:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-19T21:26:08Z"
+}

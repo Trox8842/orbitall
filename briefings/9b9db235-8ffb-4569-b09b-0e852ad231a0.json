@@ -1,15 +1,22 @@
 {
  "launch_id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
  "launch_name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
- "why_it_matters": "Each launch adds satellites to Amazon Leo, Amazon's new satellite internet network. It is designed to bring fast broadband to rural homes, businesses and communities beyond the reach of cables and cell towers, as a competitor to Starlink.",
+ "why_it_matters": "This launch added 24 satellites to Amazon Leo, Amazon's new satellite internet network meant to bring fast broadband to homes and communities beyond cables and cell towers. Amazon says it now has more than 450 satellites in orbit.",
  "classified": false,
  "articles": [
   {
-   "title": "What is Amazon Leo (formerly Project Kuiper)?",
-   "url": "https://cellphoneplans.androidauthority.com/Internet/Guides/what-is-amazon-kuiper",
-   "site": "Android Authority",
-   "published": "",
+   "title": "Amazon Leo mission updates: More than 450 satellites in orbit after latest mission",
+   "url": "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+   "site": "Amazon",
+   "published": "2026-12-19T00:00:00Z",
    "angle": "impact"
+  },
+  {
+   "title": "SpaceX Closes Space Coast 2026 With Amazon Leo Launch: 10 Fun Facts on the Booster, Satellites and Quiet Year",
+   "url": "https://www.ibtimes.com.au/spacex-launches-amazon-leo-satellites-florida-2026-1881066",
+   "site": "International Business Times Australia",
+   "published": "2026-12-19T13:03:00Z",
+   "angle": "coverage"
   },
   {
    "title": "Amazon Leo to Launch 'Mid-2026,' CEO Says",
@@ -19,5 +26,5 @@
    "angle": "coverage"
   }
  ],
- "updated": "2026-12-18T01:31:40Z"
+ "updated": "2026-12-19T21:26:08Z"
 }

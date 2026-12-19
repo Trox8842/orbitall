@@ -1,0 +1,23 @@
+{
+ "launch_id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+ "launch_name": "Falcon 9 Block 5 | NROL-53",
+ "why_it_matters": "NROL-53 carried a classified payload for the US National Reconnaissance Office, which builds and runs America's spy satellites. It launched successfully on December 11 as the NRO's eighth and final launch of 2026.",
+ "classified": true,
+ "articles": [
+  {
+   "title": "NROL-53 successfully launched",
+   "url": "https://intelligencecommunitynews.com/nrol-53-successfully-launched/",
+   "site": "Intelligence Community News",
+   "published": "2026-12-14T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "SpaceX Launches Classified NROL-53 Mission From California",
+   "url": "https://newspaceeconomy.ca/2026/12/16/spacex-nrol-53-classified-launch-vandenberg-december-11/",
+   "site": "New Space Economy",
+   "published": "2026-12-16T19:01:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-19T21:26:08Z"
+}

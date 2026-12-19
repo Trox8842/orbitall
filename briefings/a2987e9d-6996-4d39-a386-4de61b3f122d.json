@@ -1,0 +1,23 @@
+{
+ "launch_id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+ "launch_name": "Angara 1.2 | Kosmos (Unknown Payload)",
+ "why_it_matters": "Russia's military launched classified satellites on December 11 from Plesetsk. Russia's Defense Ministry said contact was established and their systems work normally, but it has not said how many there are or what they do.",
+ "classified": true,
+ "articles": [
+  {
+   "title": "Russia Launches Secretive Military Satellites as Nuclear Space Weapon Fears Grow",
+   "url": "https://united24media.com/war-in-ukraine/russia-launches-secretive-military-satellites-as-nuclear-space-weapon-fears-grow-25182",
+   "site": "UNITED24 Media",
+   "published": "2026-12-13T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "Russia Launched Angara-1.2 Rocket Carrying Military Satellites",
+   "url": "https://militarnyi.com/en/news/russia-angara-1-2-rocket-military-satellite/",
+   "site": "Militarnyi",
+   "published": "2026-12-11T20:55:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-19T21:26:08Z"
+}
