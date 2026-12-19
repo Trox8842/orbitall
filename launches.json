@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:58:25Z",
+ "updated": "2026-12-19T08:55:33Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -42,7 +42,7 @@
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
    "slug": "falcon-9-block-5-amazon-leo-lf-04",
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "net": "2026-12-19T08:54:00Z",
+   "net": "2026-12-19T10:52:00Z",
    "precision": "Minute",
    "status": "Go for Launch",
    "status_abbrev": "Go",
@@ -53,7 +53,7 @@
    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276…",
    "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA",
-   "webcast_live": false,
+   "webcast_live": true,
    "streams": [
     {
      "url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj",
@@ -62,7 +62,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-19T08:38:00Z",
+     "start": "2026-12-19T10:40:00Z",
      "priority": 10
     },
     {
@@ -72,7 +72,7 @@
      "official": false,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-19T08:35:00Z",
+     "start": "2026-12-19T10:38:00Z",
      "priority": 7
     }
    ],
@@ -145,14 +145,14 @@
      "priority": 10
     },
     {
-     "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
-     "publisher": "Arianespace",
+     "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
+     "publisher": "European Space Agency, ESA",
      "source": "youtube.com",
      "official": true,
-     "language": "French",
-     "lang_code": "fr",
+     "language": "English",
+     "lang_code": "en",
      "start": "2026-12-20T00:07:00Z",
-     "priority": 12
+     "priority": 11
     }
    ],
    "flags": [
