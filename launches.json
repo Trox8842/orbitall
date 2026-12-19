@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:50:17Z",
+ "updated": "2026-12-19T16:54:23Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -44,8 +44,8 @@
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
    "net": "2026-12-19T11:18:00Z",
    "precision": "Minute",
-   "status": "Launch in Flight",
-   "status_abbrev": "In Flight",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
    "rocket": "Falcon 9 Block 5",
    "provider": "SpaceX",
    "mission": "Amazon Leo (LF-04)",
