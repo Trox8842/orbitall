@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:47:34Z",
+ "updated": "2026-12-19T23:44:38Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -85,99 +85,6 @@
      "site": "SpaceNews",
      "published": "2026-02-02T12:39:03Z",
      "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "slug": "ariane-62-metop-sg-b1",
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-20T00:36:00Z",
-   "precision": "Minute",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Ariane 62",
-   "provider": "Arianespace",
-   "mission": "Metop-SG B1",
-   "orbit": "Sun-Synchronous Orbit",
-   "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-   "pad": "Ariane Launch Area 4",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
-     "publisher": "Arianespace",
-     "source": "youtube.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-20T00:07:00Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
-     "publisher": "European Space Agency, ESA",
-     "source": "youtube.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-20T00:07:00Z",
-     "priority": 11
-    }
-   ],
-   "flags": [
-    {
-     "code": "fr",
-     "name": "France"
-    }
-   ],
-   "classified": false,
-   "why": "Europe's newest polar weather satellite uses microwave instruments to measure rain, sea ice, soil moisture and ocean winds, even through clouds. Weather services feed this data into the 12-hour to 10-day forecasts behind storm warnings.",
-   "briefing_articles": [
-    {
-     "title": "Europe's new era of weather forecasting to continue with the launch of MetOp-SG B1",
-     "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1",
-     "site": "Airbus",
-     "published": "2026-12-15T00:00:00Z",
-     "impact": true
-    },
-    {
-     "title": "Early exploitation of EUMETSAT's Metop-D satellite",
-     "url": "https://www.ecmwf.int/node/38454",
-     "site": "ECMWF",
-     "published": "2026-11-27T00:00:00Z",
-     "impact": true
-    }
-   ],
-   "news": [
-    {
-     "title": "Time to wake up MetOp-SG-B1 weather satellite",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite",
-     "site": "ESA",
-     "published": "2026-11-04T09:10:00Z",
-     "roundup": false
-    },
-    {
-     "title": "ESA Acknowledges Ariane 6 Delays Following Reports of Turbopump Issue",
-     "url": "https://europeanspaceflight.com/esa-acknowledges-ariane-6-delays-following-reports-of-turbopump-issue/",
-     "site": "European Spaceflight",
-     "published": "2026-09-21T08:05:18Z",
-     "roundup": false
-    },
-    {
-     "title": "First MetOp Second Generation-B satellite spreads its wing",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp_Second_Generation-B_satellite_spreads_its_wing",
-     "site": "ESA",
-     "published": "2026-02-25T09:20:00Z",
-     "roundup": false
-    },
-    {
-     "title": "First all-new MetOp complete and sibling in testing",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/First_all-new_MetOp_complete_and_sibling_in_testing",
-     "site": "ESA",
-     "published": "2024-10-10T08:40:00Z",
-     "roundup": false
     }
    ]
   },
@@ -409,6 +316,99 @@
    "why": "",
    "briefing_articles": [],
    "news": []
+  },
+  {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "slug": "ariane-62-metop-sg-b1",
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-22T00:36:00Z",
+   "precision": "Minute",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Ariane 62",
+   "provider": "Arianespace",
+   "mission": "Metop-SG B1",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "pad": "Ariane Launch Area 4",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
+     "publisher": "Arianespace",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-22T00:07:00Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
+     "publisher": "European Space Agency, ESA",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-22T00:07:00Z",
+     "priority": 11
+    }
+   ],
+   "flags": [
+    {
+     "code": "fr",
+     "name": "France"
+    }
+   ],
+   "classified": false,
+   "why": "Europe's newest polar weather satellite uses microwave instruments to measure rain, sea ice, soil moisture and ocean winds, even through clouds. Weather services feed this data into the 12-hour to 10-day forecasts behind storm warnings.",
+   "briefing_articles": [
+    {
+     "title": "Europe's new era of weather forecasting to continue with the launch of MetOp-SG B1",
+     "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1",
+     "site": "Airbus",
+     "published": "2026-12-15T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "Early exploitation of EUMETSAT's Metop-D satellite",
+     "url": "https://www.ecmwf.int/node/38454",
+     "site": "ECMWF",
+     "published": "2026-11-27T00:00:00Z",
+     "impact": true
+    }
+   ],
+   "news": [
+    {
+     "title": "Time to wake up MetOp-SG-B1 weather satellite",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite",
+     "site": "ESA",
+     "published": "2026-11-04T09:10:00Z",
+     "roundup": false
+    },
+    {
+     "title": "ESA Acknowledges Ariane 6 Delays Following Reports of Turbopump Issue",
+     "url": "https://europeanspaceflight.com/esa-acknowledges-ariane-6-delays-following-reports-of-turbopump-issue/",
+     "site": "European Spaceflight",
+     "published": "2026-09-21T08:05:18Z",
+     "roundup": false
+    },
+    {
+     "title": "First MetOp Second Generation-B satellite spreads its wing",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp_Second_Generation-B_satellite_spreads_its_wing",
+     "site": "ESA",
+     "published": "2026-02-25T09:20:00Z",
+     "roundup": false
+    },
+    {
+     "title": "First all-new MetOp complete and sibling in testing",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/First_all-new_MetOp_complete_and_sibling_in_testing",
+     "site": "ESA",
+     "published": "2024-10-10T08:40:00Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
