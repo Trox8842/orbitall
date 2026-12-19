@@ -11,6 +11,7 @@ on:
     paths:
       - "scripts/build.py"
       - "briefings/**"
+      - "news/**"
       - ".github/workflows/update-launches.yml"
 
 permissions:

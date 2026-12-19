@@ -38,6 +38,9 @@ INDEX = ROOT / "index.html"
 DATA_FILE = ROOT / "launches.json"
 FLAGS_DIR = ROOT / "images" / "flags"
 BRIEFINGS_DIR = ROOT / "briefings"
+NEWS_DIR = ROOT / "news"     # deep space news stories (see NEWS.md)
+NEWS_DAYS = 30               # stories stay on the site this many days
+NEWS_MAX = 12                # most stories shown at once
 SITEMAP = ROOT / "sitemap.xml"
 
 # Precision names from Launch Library 2 that mean "the time is known"
@@ -323,6 +326,63 @@ def news_html(l):
             f'        </details>')
 
 
+def load_news(now):
+    """Deep space stories saved by the news task: news/*.json, newest first.
+    Only stories from the last NEWS_DAYS days with at least one secure link are shown."""
+    stories = []
+    if not NEWS_DIR.exists():
+        return stories
+    since = now - timedelta(days=NEWS_DAYS)
+    for f in NEWS_DIR.glob("*.json"):
+        try:
+            s = json.loads(f.read_text("utf-8"))
+        except Exception as err:
+            print(f"Skipping unreadable news story {f.name}: {err}")
+            continue
+        dt = parse_time(s.get("date") or "")
+        arts = [a for a in s.get("articles") or []
+                if (a.get("url") or "").startswith("https://") and a.get("title")]
+        summary = (s.get("summary") or "").strip()
+        if not dt or dt < since or dt > now + timedelta(days=1) or not arts or not summary:
+            continue
+        stories.append({"date": dt, "topic": s.get("topic") or "", "summary": summary,
+                        "mission": s.get("mission") or "", "articles": arts})
+    stories.sort(key=lambda s: s["date"], reverse=True)
+    return stories[:NEWS_MAX]
+
+
+def deep_space_html(stories):
+    if not stories:
+        return ""
+    cards = []
+    for s in stories:
+        lead, more = s["articles"][0], s["articles"][1:]
+        date = f"{s['date'].strftime('%b')} {s['date'].day}, {s['date'].year}"
+        meta = " · ".join(x for x in (lead.get("site"), date) if x)
+        tags = "".join(f'<span class="news-tag">{esc(t)}</span>' for t in (s["topic"], s["mission"]) if t)
+        more_html = ""
+        if more:
+            links = ", ".join(f'<a href="{esc(a["url"])}" target="_blank" rel="noopener">'
+                              f'{esc(a.get("site") or "More")}</a>' for a in more)
+            more_html = f'\n        <p class="news-more">Also: {links}</p>'
+        cards.append(
+            f'      <article class="news-card">\n'
+            f'        <div class="news-tags">{tags}</div>\n'
+            f'        <h3 class="news-title"><a href="{esc(lead["url"])}" target="_blank" rel="noopener">'
+            f'{esc(" ".join(lead["title"].split()))}</a></h3>\n'
+            f'        <p class="news-meta">{esc(meta)}</p>\n'
+            f'        <p class="news-summary">{esc(s["summary"])}</p>{more_html}\n'
+            f'      </article>')
+    return (f'  <section class="deep-space" id="deep-space" aria-label="Deep space news">\n'
+            f'    <h2 class="section-title">Deep space news</h2>\n'
+            f'    <p class="section-intro">The Moon, Mars, the planets and beyond: the latest from missions '
+            f'and telescopes exploring past Earth orbit.</p>\n'
+            f'    <div class="news-grid">\n' + "\n".join(cards) + "\n    </div>\n"
+            f'    <p class="related-credit">Stories picked and summarized by OrbitAll with AI help; '
+            f'each links to its original source.</p>\n'
+            f'  </section>')
+
+
 def flags_for(launch):
     """Country flags for the rocket: its maker's country, else the launch company's."""
     rocket = (launch.get("rocket") or {}).get("configuration") or {}
@@ -551,6 +611,7 @@ def main():
     page = INDEX.read_text("utf-8")
     page = replace_block(page, "LAUNCHES", "\n".join(card(l) for l in upcoming))
     page = replace_block(page, "RECENT", recent_html(recent))
+    page = replace_block(page, "DEEPSPACE", deep_space_html(load_news(now)))
     page = replace_block(page, "COUNTDOWN", "    " + countdown_html(upcoming, now))
     page = replace_block(page, "UPDATED",
                          f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'

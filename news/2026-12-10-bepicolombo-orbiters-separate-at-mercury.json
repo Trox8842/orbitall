@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-10T00:00:00Z",
+ "topic": "Planets",
+ "mission": "BepiColombo",
+ "summary": "After an eight-year trip, Europe and Japan's BepiColombo split into two orbiters at Mercury. One will map the surface and hunt for ice in polar craters; the other will study Mercury's magnetic field. Science starts in April 2027.",
+ "articles": [
+  {
+   "title": "Latest updates: BepiColombo's arrival at Mercury",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "site": "ESA",
+   "published": ""
+  },
+  {
+   "title": "After eight years in space, two spacecraft make history at Mercury",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+   "site": "ScienceDaily",
+   "published": "2026-12-11T00:00:00Z"
+  }
+ ],
+ "added": "2026-12-19T03:05:47Z"
+}
