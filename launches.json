@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:51:57Z",
+ "updated": "2026-12-19T21:26:33Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -47,14 +47,21 @@
     }
    ],
    "classified": false,
-   "why": "Each launch adds satellites to Amazon Leo, Amazon's new satellite internet network. It is designed to bring fast broadband to rural homes, businesses and communities beyond the reach of cables and cell towers, as a competitor to Starlink.",
+   "why": "This launch added 24 satellites to Amazon Leo, Amazon's new satellite internet network meant to bring fast broadband to homes and communities beyond cables and cell towers. Amazon says it now has more than 450 satellites in orbit.",
    "briefing_articles": [
     {
-     "title": "What is Amazon Leo (formerly Project Kuiper)?",
-     "url": "https://cellphoneplans.androidauthority.com/Internet/Guides/what-is-amazon-kuiper",
-     "site": "Android Authority",
-     "published": "",
+     "title": "Amazon Leo mission updates: More than 450 satellites in orbit after latest mission",
+     "url": "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+     "site": "Amazon",
+     "published": "2026-12-19T00:00:00Z",
      "impact": true
+    },
+    {
+     "title": "SpaceX Closes Space Coast 2026 With Amazon Leo Launch: 10 Fun Facts on the Booster, Satellites and Quiet Year",
+     "url": "https://www.ibtimes.com.au/spacex-launches-amazon-leo-satellites-florida-2026-1881066",
+     "site": "International Business Times Australia",
+     "published": "2026-12-19T13:03:00Z",
+     "impact": false
     },
     {
      "title": "Amazon Leo to Launch 'Mid-2026,' CEO Says",
@@ -348,8 +355,23 @@
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
+   "why": "This launch is expected to add a batch of satellites to Guowang, China's state-run satellite internet network, which is planned to grow to about 13,000 satellites and offer low-delay internet from orbit, similar to Starlink.",
+   "briefing_articles": [
+    {
+     "title": "China launches 28th internet satellite batch, expands its answer to Starlink",
+     "url": "https://www.rnamedia.in/space/china-launches-28th-internet-satellite-batch-expands-its-answer-to-starlink/25071",
+     "site": "RNA",
+     "published": "2026-10-26T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "China's Long March 8A rocket rolled out for launch on December 20, 2026—what we know",
+     "url": "https://starlust.org/chinas-long-march-8a-rocket-rolled-out-for-launch-on-december-20-2026-what-we-know/",
+     "site": "Starlust",
+     "published": "2026-12-17T08:30:00Z",
+     "impact": false
+    }
+   ],
    "news": [
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -621,8 +643,23 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "USSF-494 is a classified US Space Force mission reported to carry satellites for the Space Data Network Backbone, a planned network of low-orbit satellites linked by lasers to move military data quickly around the world.",
+   "briefing_articles": [
+    {
+     "title": "USSF Gives SpaceX $2.29 Billion for 'Backbone' of New Data Network",
+     "url": "https://www.airandspaceforces.com/ussf-spacex-2-29-billion-space-data-network-backbone/",
+     "site": "Air & Space Forces Magazine",
+     "published": "2026-05-26T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "U.S. Space Force Advances Space Data Network Backbone for Global Warfighter Connectivity",
+     "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4501527/us-space-force-advances-space-data-network-backbone-for-global-warfighter-conne",
+     "site": "Space Systems Command",
+     "published": "",
+     "impact": false
+    }
+   ],
    "news": []
   },
   {
@@ -1139,8 +1176,23 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "China launched the Yaogan-50 05 satellite on December 19 (Beijing time). Official statements say it will be used for land surveys, crop yield estimates and disaster prevention and relief; other details have not been released.",
+   "briefing_articles": [
+    {
+     "title": "China launches new remote sensing satellite into orbit",
+     "url": "https://saudigazette.com.sa/article/667082/world/china-launches-new-remote-sensing-satellite-into-orbit",
+     "site": "Saudi Gazette",
+     "published": "2026-12-19T13:22:00Z",
+     "impact": false
+    },
+    {
+     "title": "China launches new remote sensing satellite",
+     "url": "https://www.globaltimes.cn/page/202612/1376530.shtml",
+     "site": "Global Times",
+     "published": "2026-12-19T00:57:00Z",
+     "impact": false
+    }
+   ],
    "news": [
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -1590,8 +1642,23 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "NROL-53 carried a classified payload for the US National Reconnaissance Office, which builds and runs America's spy satellites. It launched successfully on December 11 as the NRO's eighth and final launch of 2026.",
+   "briefing_articles": [
+    {
+     "title": "NROL-53 successfully launched",
+     "url": "https://intelligencecommunitynews.com/nrol-53-successfully-launched/",
+     "site": "Intelligence Community News",
+     "published": "2026-12-14T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "SpaceX Launches Classified NROL-53 Mission From California",
+     "url": "https://newspaceeconomy.ca/2026/12/16/spacex-nrol-53-classified-launch-vandenberg-december-11/",
+     "site": "New Space Economy",
+     "published": "2026-12-16T19:01:00Z",
+     "impact": false
+    }
+   ],
    "news": [
     {
      "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
@@ -1633,8 +1700,23 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "Russia's military launched classified satellites on December 11 from Plesetsk. Russia's Defense Ministry said contact was established and their systems work normally, but it has not said how many there are or what they do.",
+   "briefing_articles": [
+    {
+     "title": "Russia Launches Secretive Military Satellites as Nuclear Space Weapon Fears Grow",
+     "url": "https://united24media.com/war-in-ukraine/russia-launches-secretive-military-satellites-as-nuclear-space-weapon-fears-grow-25182",
+     "site": "UNITED24 Media",
+     "published": "2026-12-13T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "Russia Launched Angara-1.2 Rocket Carrying Military Satellites",
+     "url": "https://militarnyi.com/en/news/russia-angara-1-2-rocket-military-satellite/",
+     "site": "Militarnyi",
+     "published": "2026-12-11T20:55:00Z",
+     "impact": false
+    }
+   ],
    "news": []
   },
   {
@@ -1770,70 +1852,6 @@
      "site": "Spaceflight Now",
      "published": "2026-12-07T15:08:07Z",
      "roundup": false
-    }
-   ]
-  },
-  {
-   "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "slug": "falcon-9-block-5-nrol-132",
-   "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-05T21:00:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "NROL-132",
-   "orbit": "Low Earth Orbit",
-   "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
-     "publisher": "X",
-     "source": "x.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-05T20:47:55Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=z-838WHey7A",
-     "publisher": "The Space Devs",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-05T21:16:10Z",
-     "priority": 8
-    }
-   ],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "",
-   "briefing_articles": [],
-   "news": [
-    {
-     "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
-     "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-05T18:44:12Z",
-     "roundup": false
-    },
-    {
-     "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-     "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-     "site": "NASASpaceflight",
-     "published": "2026-11-30T21:17:30Z",
-     "roundup": true
     }
    ]
   }
