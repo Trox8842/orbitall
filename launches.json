@@ -1,93 +1,7 @@
 {
- "updated": "2026-12-20T10:50:09Z",
+ "updated": "2026-12-20T11:49:08Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-   "slug": "falcon-9-block-5-amazon-leo-lf-04",
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "net": "2026-12-19T11:18:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "Amazon Leo (LF-04)",
-   "orbit": "Low Earth Orbit",
-   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276…",
-   "pad": "Space Launch Complex 40",
-   "location": "Cape Canaveral SFS, FL, USA",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj",
-     "publisher": "X",
-     "source": "x.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-19T11:05:56Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=8aPGY741lMg",
-     "publisher": "The Space Devs",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-19T11:36:15Z",
-     "priority": 7
-    }
-   ],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "This launch added 24 satellites to Amazon Leo, Amazon's new satellite internet network meant to bring fast broadband to homes and communities beyond cables and cell towers. Amazon says it now has more than 450 satellites in orbit.",
-   "briefing_articles": [
-    {
-     "title": "Amazon Leo mission updates: More than 450 satellites in orbit after latest mission",
-     "url": "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
-     "site": "Amazon",
-     "published": "2026-12-19T00:00:00Z",
-     "impact": true
-    },
-    {
-     "title": "SpaceX Closes Space Coast 2026 With Amazon Leo Launch: 10 Fun Facts on the Booster, Satellites and Quiet Year",
-     "url": "https://www.ibtimes.com.au/spacex-launches-amazon-leo-satellites-florida-2026-1881066",
-     "site": "International Business Times Australia",
-     "published": "2026-12-19T13:03:00Z",
-     "impact": false
-    },
-    {
-     "title": "Amazon Leo to Launch 'Mid-2026,' CEO Says",
-     "url": "https://broadbandbreakfast.com/amazon-leo-to-launch-mid-2026-ceo-says/",
-     "site": "Broadband Breakfast",
-     "published": "2026-04-09T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "news": [
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
-     "roundup": true
-    },
-    {
-     "title": "Amazon buys 10 more Falcon 9 launches",
-     "url": "https://spacenews.com/amazon-buys-10-more-falcon-9-launches/",
-     "site": "SpaceNews",
-     "published": "2026-02-02T12:39:03Z",
-     "roundup": true
-    }
-   ]
-  },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
@@ -1151,6 +1065,120 @@
      "url": "https://spacenews.com/space-force-assigns-21-national-security-missions-to-ula-and-spacex/",
      "site": "SpaceNews",
      "published": "2023-10-31T18:37:52Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "5276b922-e440-466b-9b19-5851a2d67e75",
+   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-f",
+   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "SDA Tranche 2 Transport Layer F",
+   "orbit": "Polar Orbit",
+   "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "news": []
+  },
+  {
+   "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+   "slug": "falcon-9-block-5-amazon-leo-lf-04",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+   "net": "2026-12-19T11:18:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "Amazon Leo (LF-04)",
+   "orbit": "Low Earth Orbit",
+   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276…",
+   "pad": "Space Launch Complex 40",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj",
+     "publisher": "X",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-19T11:05:56Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=8aPGY741lMg",
+     "publisher": "The Space Devs",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-19T11:36:15Z",
+     "priority": 7
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "This launch added 24 satellites to Amazon Leo, Amazon's new satellite internet network meant to bring fast broadband to homes and communities beyond cables and cell towers. Amazon says it now has more than 450 satellites in orbit.",
+   "briefing_articles": [
+    {
+     "title": "Amazon Leo mission updates: More than 450 satellites in orbit after latest mission",
+     "url": "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+     "site": "Amazon",
+     "published": "2026-12-19T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "SpaceX Closes Space Coast 2026 With Amazon Leo Launch: 10 Fun Facts on the Booster, Satellites and Quiet Year",
+     "url": "https://www.ibtimes.com.au/spacex-launches-amazon-leo-satellites-florida-2026-1881066",
+     "site": "International Business Times Australia",
+     "published": "2026-12-19T13:03:00Z",
+     "impact": false
+    },
+    {
+     "title": "Amazon Leo to Launch 'Mid-2026,' CEO Says",
+     "url": "https://broadbandbreakfast.com/amazon-leo-to-launch-mid-2026-ceo-says/",
+     "site": "Broadband Breakfast",
+     "published": "2026-04-09T00:00:00Z",
+     "impact": false
+    }
+   ],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    },
+    {
+     "title": "Amazon buys 10 more Falcon 9 launches",
+     "url": "https://spacenews.com/amazon-buys-10-more-falcon-9-launches/",
+     "site": "SpaceNews",
+     "published": "2026-02-02T12:39:03Z",
      "roundup": true
     }
    ]
