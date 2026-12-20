@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:44:38Z",
+ "updated": "2026-12-20T01:17:46Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -173,14 +173,14 @@
      "priority": 9
     },
     {
-     "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
-     "publisher": "NASASpaceflight",
+     "url": "https://www.youtube.com/watch?v=kzja17_1Lmc",
+     "publisher": "Spaceflight Now",
      "source": "youtube.com",
      "official": false,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-20T15:00:00Z",
-     "priority": 12
+     "start": "2026-12-20T19:00:00Z",
+     "priority": 11
     }
    ],
    "flags": [
@@ -677,6 +677,16 @@
      "lang_code": "en",
      "start": "2026-12-28T01:36:00Z",
      "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=V8VS5QP2HAQ",
+     "publisher": "SPACE AFFAIRS",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-28T01:35:00Z",
+     "priority": 8
     }
    ],
    "flags": [
