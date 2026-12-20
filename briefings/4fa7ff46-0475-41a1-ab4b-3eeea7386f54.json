@@ -1,0 +1,23 @@
+{
+ "launch_id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+ "launch_name": "Long March 4B | Gaofen 7-02",
+ "why_it_matters": "A second stereo mapping satellite for China, launched successfully on Dec. 11. Its 3D imagery is meant to help with detailed maps, land and resource surveys, city planning, transport, environmental protection and emergency response.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "China launches high resolution Earth observation satellite",
+   "url": "https://www.chinadailyhk.com/article/644142",
+   "site": "China Daily HK",
+   "published": "2026-12-11T08:55:00Z",
+   "angle": "impact"
+  },
+  {
+   "title": "China launches new Gaofen satellite",
+   "url": "https://www.bastillepost.com/global/article/6447364-china-launches-new-gaofen-satellite",
+   "site": "Bastille Post",
+   "published": "2026-12-11T06:07:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-20T21:20:00Z"
+}
