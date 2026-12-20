@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:00:24Z",
+ "updated": "2026-12-20T22:59:12Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -18,7 +18,18 @@
    "pad": "Commercial LC-1",
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "webcast_live": false,
-   "streams": [],
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=uTAbVj1D3vQ",
+     "publisher": "ThatSpaceDogeGuy",
+     "source": "youtube.com",
+     "official": false,
+     "language": "Chinese",
+     "lang_code": "zn",
+     "start": "2026-12-21T00:20:00Z",
+     "priority": 10
+    }
+   ],
    "flags": [
     {
      "code": "cn",
@@ -96,7 +107,7 @@
    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch…",
    "pad": "Orbital Launch Pad 2",
    "location": "SpaceX Starbase, TX, USA",
-   "webcast_live": true,
+   "webcast_live": false,
    "streams": [
     {
      "url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
