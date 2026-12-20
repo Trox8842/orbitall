@@ -1,100 +1,7 @@
 {
- "updated": "2026-12-20T19:51:34Z",
+ "updated": "2026-12-20T21:10:55Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "slug": "starship-starlink-group-31-3-starship-flight-16",
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-20T21:01:29Z",
-   "precision": "Second",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Starship V3",
-   "provider": "SpaceX",
-   "mission": "Starlink Group 31-3 (Starship Flight 16)",
-   "orbit": "Low Earth Orbit",
-   "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch…",
-   "pad": "Orbital Launch Pad 2",
-   "location": "SpaceX Starbase, TX, USA",
-   "webcast_live": true,
-   "streams": [
-    {
-     "url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
-     "publisher": "X",
-     "source": "x.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-20T20:18:00Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI",
-     "publisher": "SPACE AFFAIRS",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-20T20:15:00Z",
-     "priority": 9
-    }
-   ],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "SpaceX is developing Starship as a fully reusable rocket, which could make reaching space far cheaper. On Flight 16 it plans to deploy 24 Starlink satellites and, for the first time, catch both the booster and the ship at the launch tower.",
-   "briefing_articles": [
-    {
-     "title": "SpaceX will try to catch both Starship stages on Sunday, December 20",
-     "url": "https://interestingengineering.com/space/spacex-targets-historic-double-rocket-catch",
-     "site": "Interesting Engineering",
-     "published": "2026-12-15T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "SpaceX Starship Flight 16: Can it finally catch both rocket stages?",
-     "url": "https://aerospaceglobalnews.com/news/spacex-targets-double-starship-catch-flight-16/",
-     "site": "Aerospace Global News",
-     "published": "2026-12-15T14:19:00Z",
-     "impact": false
-    }
-   ],
-   "news": [
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
-     "roundup": true
-    },
-    {
-     "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
-     "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-     "site": "Arstechnica",
-     "published": "2026-12-14T21:28:02Z",
-     "roundup": false
-    },
-    {
-     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-     "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-13T13:23:52Z",
-     "roundup": false
-    },
-    {
-     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
-     "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-04T21:08:03Z",
-     "roundup": false
-    }
-   ]
-  },
   {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
    "slug": "long-march-8a-satnet-leo-group-tbd",
@@ -173,6 +80,99 @@
    "why": "",
    "briefing_articles": [],
    "news": []
+  },
+  {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "slug": "starship-starlink-group-31-3-starship-flight-16",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-21T21:00:00Z",
+   "precision": "Minute",
+   "status": "To Be Confirmed",
+   "status_abbrev": "TBC",
+   "rocket": "Starship V3",
+   "provider": "SpaceX",
+   "mission": "Starlink Group 31-3 (Starship Flight 16)",
+   "orbit": "Low Earth Orbit",
+   "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch…",
+   "pad": "Orbital Launch Pad 2",
+   "location": "SpaceX Starbase, TX, USA",
+   "webcast_live": true,
+   "streams": [
+    {
+     "url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
+     "publisher": "X",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-20T20:28:44Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xf5Wf5uXIdI",
+     "publisher": "SPACE AFFAIRS",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-20T20:23:53Z",
+     "priority": 9
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "SpaceX is developing Starship as a fully reusable rocket, which could make reaching space far cheaper. On Flight 16 it plans to deploy 24 Starlink satellites and, for the first time, catch both the booster and the ship at the launch tower.",
+   "briefing_articles": [
+    {
+     "title": "SpaceX will try to catch both Starship stages on Sunday, December 20",
+     "url": "https://interestingengineering.com/space/spacex-targets-historic-double-rocket-catch",
+     "site": "Interesting Engineering",
+     "published": "2026-12-15T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "SpaceX Starship Flight 16: Can it finally catch both rocket stages?",
+     "url": "https://aerospaceglobalnews.com/news/spacex-targets-double-starship-catch-flight-16/",
+     "site": "Aerospace Global News",
+     "published": "2026-12-15T14:19:00Z",
+     "impact": false
+    }
+   ],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    },
+    {
+     "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
+     "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+     "site": "Arstechnica",
+     "published": "2026-12-14T21:28:02Z",
+     "roundup": false
+    },
+    {
+     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+     "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-13T13:23:52Z",
+     "roundup": false
+    },
+    {
+     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+     "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-04T21:08:03Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -399,7 +399,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-20T20:49:00Z",
+     "start": "2026-12-23T19:52:00Z",
      "priority": 10
     },
     {
@@ -409,7 +409,7 @@
      "official": false,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-20T20:47:00Z",
+     "start": "2026-12-23T19:49:00Z",
      "priority": 8
     }
    ],
