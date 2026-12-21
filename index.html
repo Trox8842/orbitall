@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rocket Launch Schedule: Countdowns &amp; Live Streams | OrbitAll</title>
-  <meta name="description" content="Every upcoming rocket launch in one place: SpaceX, NASA, Rocket Lab, ESA and more, with live countdowns and where to watch each launch. Updated hourly.">
+  <title>Rocket Launch Schedule &amp; Deep Space News | OrbitAll</title>
+  <meta name="description" content="Every upcoming rocket launch in one place: SpaceX, NASA, Rocket Lab, ESA and more, with live countdowns and where to watch. Plus the latest deep space news from the Moon, Mars and beyond.">
   <link rel="canonical" href="https://trox8842.github.io/orbitall/">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#05070f">
@@ -12,8 +12,8 @@
   <!-- Social previews (Reddit, X, Facebook, Discord, iMessage) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OrbitAll">
-  <meta property="og:title" content="Rocket Launch Schedule: Countdowns &amp; Live Streams | OrbitAll">
-  <meta property="og:description" content="Every upcoming rocket launch, with live countdowns and where to watch. Updated hourly.">
+  <meta property="og:title" content="Rocket Launch Schedule &amp; Deep Space News | OrbitAll">
+  <meta property="og:description" content="Every upcoming rocket launch with live countdowns and where to watch, plus the latest news from the Moon, Mars and deep space.">
   <meta property="og:url" content="https://trox8842.github.io/orbitall/">
   <meta property="og:image" content="https://trox8842.github.io/orbitall/images/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -1034,27 +1034,42 @@
     }
 
     .jump-nav a {
-      padding: 0.45rem 1rem;
-      border: 1px solid var(--card-border);
+      padding: 0.6rem 1.25rem;
+      border: 1.5px solid rgba(125, 211, 252, 0.6);
       border-radius: 999px;
-      background: var(--card);
-      color: var(--text);
-      font-size: 0.9rem;
-      font-weight: 500;
+      background: rgba(125, 211, 252, 0.12);
+      color: #bae6fd;
+      font-family: 'Space Grotesk', 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
       text-decoration: none;
-      transition: border-color 0.2s ease, color 0.2s ease;
+      box-shadow: 0 0 16px rgba(125, 211, 252, 0.15);
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .jump-nav a:hover,
     .jump-nav a:focus-visible {
-      border-color: var(--accent);
-      color: var(--accent);
+      background: rgba(125, 211, 252, 0.24);
+      border-color: #7dd3fc;
+      color: #ffffff;
+      box-shadow: 0 0 22px rgba(125, 211, 252, 0.35);
       outline: none;
     }
 
     .jump-nav a[href="#deep-space"] {
-      border-color: rgba(167, 139, 250, 0.55);
-      color: #c4b5fd;
+      border-color: rgba(167, 139, 250, 0.75);
+      background: rgba(167, 139, 250, 0.18);
+      color: #ddd6fe;
+      box-shadow: 0 0 16px rgba(167, 139, 250, 0.25);
+    }
+
+    .jump-nav a[href="#deep-space"]:hover,
+    .jump-nav a[href="#deep-space"]:focus-visible {
+      background: rgba(167, 139, 250, 0.32);
+      border-color: #a78bfa;
+      color: #ffffff;
+      box-shadow: 0 0 22px rgba(167, 139, 250, 0.4);
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1265,6 +1280,10 @@
       margin-bottom: 0.6rem;
     }
 
+    .newsletter-second {
+      margin: 2.5rem 0 0;
+    }
+
     .newsletter p {
       color: var(--muted);
       font-size: 0.95rem;
@@ -1428,7 +1447,7 @@
                width="560" height="688" fetchpriority="high">
         </picture>
       </span>
-      <span class="subtitle"><strong>The rocket launch schedule:</strong> every upcoming launch, with live countdowns and where to watch</span>
+      <span class="subtitle"><strong>The rocket launch schedule and deep space news:</strong> every upcoming launch with live countdowns and where to watch, plus the latest from the Moon, Mars and beyond</span>
     </h1>
   </header>
 
@@ -2414,6 +2433,20 @@
   </section>
 <!-- /BUILD:DEEPSPACE -->
 
+  <section class="newsletter newsletter-second" aria-label="Newsletter signup">
+    <h2>Get your weekly mission briefing</h2>
+    <p>Launches, where to watch, and the week's biggest deep space stories, in one short email every Monday.</p>
+    <form class="newsletter-form"
+          action="https://buttondown.com/api/emails/embed-subscribe/Orbitall"
+          method="post" target="_blank" onsubmit="handleNewsletter('2')">
+      <label for="email2" class="visually-hidden">Email address</label>
+      <input type="email" name="email" id="email2" placeholder="Your email address" autocomplete="email" required>
+      <input type="hidden" name="embed" value="1">
+      <button type="submit">Subscribe</button>
+    </form>
+    <p id="newsletter-msg2" style="margin-top: 0.9rem; font-size: 0.9rem; display: none;"></p>
+  </section>
+
 <!-- BUILD:RECENT -->
   <section class="recent" id="recent" aria-label="Recent launches">
     <h2 class="section-title">Recent launches</h2>
@@ -3084,12 +3117,12 @@
     }
 
     // The form posts to Buttondown in a new tab; this just shows a note on OrbitAll.
-    function handleNewsletter() {
-      const msg = document.getElementById("newsletter-msg");
+    function handleNewsletter(n = "") {
+      const msg = document.getElementById("newsletter-msg" + n);
       msg.style.display = "block";
       msg.style.color = "var(--success)";
       msg.textContent = "Almost done! Check your inbox and spam folder, then click the confirmation link to finish signing up.";
-      setTimeout(() => { document.getElementById("email").value = ""; }, 500);
+      setTimeout(() => { document.getElementById("email" + n).value = ""; }, 500);
     }
 
     localizeTimes();
