@@ -1072,6 +1072,28 @@
       box-shadow: 0 0 22px rgba(167, 139, 250, 0.4);
     }
 
+    .jump-nav a[href="spacex/"],
+    .jump-nav a[href="./"] {
+      border-color: rgba(226, 232, 240, 0.75);
+      background: rgba(226, 232, 240, 0.14);
+      color: #f8fafc;
+      box-shadow: 0 0 16px rgba(226, 232, 240, 0.2);
+    }
+
+    #starship {
+      scroll-margin-top: 1.5rem;
+    }
+
+    .starship-label {
+      display: inline-block;
+      min-width: 7.5em;
+      color: #c4b5fd;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
@@ -1455,6 +1477,7 @@
     <a href="#launches">Upcoming launches</a>
     <a href="#deep-space">Deep space news</a>
     <a href="#recent">Recent launches</a>
+    <a href="spacex/">SpaceX</a>
   </nav>
 
   <section class="countdown-box" id="countdown-box" aria-label="Next launch">

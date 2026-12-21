@@ -15,3 +15,7 @@ Test locally with `python scripts/build.py` (no packages needed).
 - Stories about the Moon, Mars, the planets and beyond live in `news/*.json`, one file per story.
   `scripts/build.py` shows the newest 12 from the last 30 days in the **Deep space news** section.
 - The research procedure is in `NEWS.md`; check files with `python3 scripts/check_news.py`.
+
+## SpaceX page
+- `scripts/build.py` also writes `spacex/index.html` from the finished home page, keeping only SpaceX launches,
+  with its own title, description and a Starship summary. Edit the home page design and both pages follow.
