@@ -43,6 +43,11 @@ NEWS_DAYS = 30               # stories stay on the site this many days
 NEWS_MAX = 12                # most stories shown at once
 SITEMAP = ROOT / "sitemap.xml"
 SPACEX_PAGE = ROOT / "spacex" / "index.html"   # made from index.html, SpaceX launches only
+NEWS_PAGE = ROOT / "deep-space-news" / "index.html"
+RECENT_PAGE = ROOT / "recent-launches" / "index.html"
+HOME_TEASER = 3              # stories and results previewed on the home page
+NEWS_PAGE_DAYS = 90          # the Deep space news page keeps stories this long
+NEWS_PAGE_MAX = 60
 
 # Precision names from Launch Library 2 that mean "the time is known"
 EXACT = {"Second", "Minute"}
@@ -327,13 +332,13 @@ def news_html(l):
             f'        </details>')
 
 
-def load_news(now):
+def load_news(now, days=NEWS_DAYS, limit=NEWS_MAX):
     """Deep space stories saved by the news task: news/*.json, newest first.
     Only stories from the last NEWS_DAYS days with at least one secure link are shown."""
     stories = []
     if not NEWS_DIR.exists():
         return stories
-    since = now - timedelta(days=NEWS_DAYS)
+    since = now - timedelta(days=days)
     for f in NEWS_DIR.glob("*.json"):
         try:
             s = json.loads(f.read_text("utf-8"))
@@ -349,10 +354,10 @@ def load_news(now):
         stories.append({"date": dt, "topic": s.get("topic") or "", "summary": summary,
                         "mission": s.get("mission") or "", "articles": arts})
     stories.sort(key=lambda s: s["date"], reverse=True)
-    return stories[:NEWS_MAX]
+    return stories[:limit]
 
 
-def deep_space_html(stories):
+def deep_space_html(stories, more=""):
     if not stories:
         return ""
     cards = []
@@ -379,7 +384,8 @@ def deep_space_html(stories):
             f'    <p class="section-intro">The Moon, Mars, the planets and beyond: the latest from missions '
             f'and telescopes exploring past Earth orbit.</p>\n'
             f'    <div class="news-grid">\n' + "\n".join(cards) + "\n    </div>\n"
-            f'    <p class="related-credit">Stories picked and summarized by OrbitAll with AI help; '
+            + (f'    <p class="see-all"><a href="{more}">See all deep space news →</a></p>\n' if more else "")
+            + f'    <p class="related-credit">Stories picked and summarized by OrbitAll with AI help; '
             f'each links to its original source.</p>\n'
             f'  </section>')
 
@@ -500,13 +506,15 @@ def is_finished(l, now):
     return l["status_abbrev"].lower() not in PENDING and l["status_abbrev"].lower() != "in flight"
 
 
-def recent_html(recent, title="Recent launches"):
+def recent_html(recent, title="Recent launches", more=""):
     if not recent:
         return ""
     cards = "\n".join(card(l, finished=True) for l in recent)
     return (f'  <section class="recent" id="recent" aria-label="Recent launches">\n'
             f'    <h2 class="section-title">{esc(title)}</h2>\n'
-            f'    <div class="launches">\n{cards}\n    </div>\n  </section>')
+            f'    <div class="launches">\n{cards}\n    </div>\n'
+            + (f'    <p class="see-all"><a href="{more}">See all recent launches →</a></p>\n' if more else "")
+            + '  </section>')
 
 
 def countdown_html(launches, now):
@@ -554,13 +562,46 @@ def json_ld(launches, name="Upcoming rocket launches", page_url=SITE_URL):
 SPACEX_TITLE = "SpaceX Launch Schedule: Falcon 9 &amp; Starship Countdowns | OrbitAll"
 SPACEX_DESC = ("When is the next SpaceX launch? Live countdowns for every Falcon 9 and Starship flight, "
                "where to watch the webcast, and how recent missions went.")
-SPACEX_NAV = ('  <nav class="jump-nav" aria-label="Sections">\n'
-              '    <a href="../">All launches</a>\n'
-              '    <a href="#launches">Upcoming SpaceX</a>\n'
-              '    <a href="#starship">Starship</a>\n'
-              '    <a href="#recent">Recent SpaceX</a>\n'
-              '    <a href="../#deep-space">Deep space news</a>\n'
-              '  </nav>')
+PAGES = [("../", "All launches"), ("../spacex/", "SpaceX"),
+         ("../deep-space-news/", "Deep space news"), ("../recent-launches/", "Recent launches")]
+
+
+def nav_html(current):
+    """Buttons under the logo on a sub-page; the page you're on is marked."""
+    mark = ' aria-current="page"'
+    links = "\n".join(f'    <a href="{h}"{mark if h == current else ""}>{t}</a>' for h, t in PAGES)
+    return f'  <nav class="jump-nav" aria-label="Pages">\n{links}\n  </nav>'
+
+
+def subpage(home, folder, title, desc, subtitle, blocks, drop=()):
+    """A page one folder down, made from the finished home page so it shares its design.
+    blocks: BUILD block name -> new content. drop: regexes of home-page parts to leave out."""
+    url = SITE_URL + folder + "/"
+    page = home
+    for name, content in blocks.items():
+        page = replace_block(page, name, content)
+    for pat in drop:
+        page, n = re.subn(pat, "", page, count=1, flags=re.S)
+        if not n:
+            sys.exit(f"{folder} page: could not find {pat}")
+    subs = [
+        (r"<title>.*?</title>", f"<title>{title}</title>"),
+        (r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{desc}">'),
+        (r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">'),
+        (r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{title}">'),
+        (r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{desc}">'),
+        (r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">'),
+        (r'<span class="subtitle">.*?</span>', f'<span class="subtitle">{subtitle}</span>'),
+        (r'  <nav class="jump-nav" aria-label="Sections">.*?</nav>', nav_html(f"../{folder}/")),
+    ]
+    for pat, rep in subs:
+        page, n = re.subn(pat, lambda m: rep, page, count=1, flags=re.S)
+        if not n:
+            sys.exit(f"{folder} page: could not find {pat}")
+    # The page lives one folder down, so local images and page links need ../
+    page = re.sub(r'(src|srcset|href)="images/', r'\1="../images/', page)
+    page = re.sub(r'href="(spacex|deep-space-news|recent-launches)/"', r'href="../\1/"', page)
+    return page
 
 
 def is_spacex(l):
@@ -590,42 +631,66 @@ def starship_html(upcoming, recent):
 
 
 def spacex_page(home, upcoming, recent, now, stamp, readable):
-    """The SpaceX page: the finished home page with SpaceX launches only and its own title."""
+    """The SpaceX page: SpaceX launches only, a Starship summary and its own title."""
     up = [l for l in upcoming if is_spacex(l)]
     rec = [l for l in recent if is_spacex(l)]
-    url = SITE_URL + "spacex/"
-    page = home
-    page = replace_block(page, "LAUNCHES", "\n".join(card(l) for l in up)
-                         or '      <p class="section-intro">No SpaceX launch is scheduled right now.</p>')
-    page = replace_block(page, "RECENT", recent_html(rec, "Recent SpaceX launches"))
-    page = replace_block(page, "DEEPSPACE", starship_html(up, rec))
-    page = replace_block(page, "COUNTDOWN", "    " + countdown_html(up, now).replace("Next launch", "Next SpaceX launch"))
-    page = replace_block(page, "UPDATED",
-                         f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
-                         f' • {len(up)} upcoming SpaceX launches')
-    page = replace_block(page, "JSONLD", json_ld(up, "Upcoming SpaceX launches", url))
-    subs = [
-        (r"<title>.*?</title>", f"<title>{SPACEX_TITLE}</title>"),
-        (r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{SPACEX_DESC}">'),
-        (r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">'),
-        (r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{SPACEX_TITLE}">'),
-        (r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{SPACEX_DESC}">'),
-        (r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">'),
-        (r'<span class="subtitle">.*?</span>',
-         '<span class="subtitle"><strong>The SpaceX launch schedule:</strong> every upcoming Falcon 9, '
-         'Falcon Heavy and Starship launch, with live countdowns and where to watch</span>'),
-        (r'  <nav class="jump-nav" aria-label="Sections">.*?</nav>', SPACEX_NAV),
-        (r'<h2 class="section-title">Upcoming rocket launches</h2>',
-         '<h2 class="section-title">Upcoming SpaceX launches</h2>'),
-    ]
-    for pat, rep in subs:
-        page, n = re.subn(pat, lambda m: rep, page, count=1, flags=re.S)
-        if not n:
-            sys.exit(f"SpaceX page: could not find {pat}")
-    # The page lives one folder down, so local images need ../
-    page = re.sub(r'(src|srcset|href)="images/', r'\1="../images/', page)
-    page = page.replace('<a href="spacex/"', '<a href="./"')
-    return page
+    page = subpage(home, "spacex", SPACEX_TITLE, SPACEX_DESC,
+                   '<strong>The SpaceX launch schedule:</strong> every upcoming Falcon 9, '
+                   'Falcon Heavy and Starship launch, with live countdowns and where to watch', {
+        "LAUNCHES": "\n".join(card(l) for l in up)
+                    or '      <p class="section-intro">No SpaceX launch is scheduled right now.</p>',
+        "RECENT": recent_html(rec, "Recent SpaceX launches"),
+        "DEEPSPACE": starship_html(up, rec),
+        "COUNTDOWN": "    " + countdown_html(up, now).replace("Next launch", "Next SpaceX launch"),
+        "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
+                   f' • {len(up)} upcoming SpaceX launches',
+        "JSONLD": json_ld(up, "Upcoming SpaceX launches", SITE_URL + "spacex/"),
+    })
+    return page.replace('<h2 class="section-title">Upcoming rocket launches</h2>',
+                        '<h2 class="section-title">Upcoming SpaceX launches</h2>', 1)
+
+
+NEWS_TITLE = "Deep Space News: Moon, Mars &amp; Beyond | OrbitAll"
+NEWS_DESC = ("The latest deep space news in plain English: Moon missions, Mars rovers, planetary probes, "
+             "asteroids and telescope discoveries, with links to every source.")
+RECENT_TITLE = "Recent Rocket Launches &amp; Results | OrbitAll"
+RECENT_DESC = ("Rocket launches from the last two weeks and how they went: successes, failures and what "
+               "each mission carried, plus mission briefings and news.")
+# Home-page parts the news and results pages leave out (they have no upcoming launches)
+NO_UPCOMING = (r'  <section class="countdown-box".*?</section>\n', r'  <main>.*?</main>\n')
+
+
+def news_jsonld(stories):
+    items = [{"@type": "ListItem", "position": i, "url": s["articles"][0]["url"],
+              "name": " ".join(s["articles"][0]["title"].split())} for i, s in enumerate(stories, 1)]
+    data = {"@context": "https://schema.org", "@type": "ItemList", "name": "Deep space news",
+            "itemListElement": items}
+    text = json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
+    return f'<script type="application/ld+json">\n{text}\n</script>'
+
+
+def news_page(home, stories, stamp, readable):
+    return subpage(home, "deep-space-news", NEWS_TITLE, NEWS_DESC,
+                   "<strong>Deep space news:</strong> the latest from the Moon, Mars, the planets and beyond, "
+                   "in plain English with links to every source", {
+        "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "",
+        "DEEPSPACE": deep_space_html(stories),
+        "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
+                   f' • {len(stories)} stories',
+        "JSONLD": news_jsonld(stories),
+    }, NO_UPCOMING)
+
+
+def recent_page(home, recent, stamp, readable):
+    return subpage(home, "recent-launches", RECENT_TITLE, RECENT_DESC,
+                   "<strong>Recent rocket launches:</strong> every launch from the last two weeks and "
+                   "how it went, with mission briefings and news", {
+        "LAUNCHES": "", "DEEPSPACE": "", "COUNTDOWN": "",
+        "RECENT": recent_html(recent),
+        "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
+                   f' • {len(recent)} launches in the last {RECENT_DAYS} days',
+        "JSONLD": "",
+    }, NO_UPCOMING)
 
 
 def replace_block(page, name, content):
@@ -688,16 +753,20 @@ def main():
 
     page = INDEX.read_text("utf-8")
     page = replace_block(page, "LAUNCHES", "\n".join(card(l) for l in upcoming))
-    page = replace_block(page, "RECENT", recent_html(recent))
-    page = replace_block(page, "DEEPSPACE", deep_space_html(load_news(now)))
+    page = replace_block(page, "RECENT", recent_html(recent[:HOME_TEASER], more="recent-launches/"))
+    page = replace_block(page, "DEEPSPACE", deep_space_html(load_news(now)[:HOME_TEASER], more="deep-space-news/"))
     page = replace_block(page, "COUNTDOWN", "    " + countdown_html(upcoming, now))
     page = replace_block(page, "UPDATED",
                          f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
                          f' • {len(upcoming)} upcoming launches')
     page = replace_block(page, "JSONLD", json_ld(upcoming))
     INDEX.write_text(page, "utf-8")
-    SPACEX_PAGE.parent.mkdir(exist_ok=True)
-    SPACEX_PAGE.write_text(spacex_page(page, upcoming, recent, now, stamp, readable), "utf-8")
+    for path, html_text in (
+            (SPACEX_PAGE, spacex_page(page, upcoming, recent, now, stamp, readable)),
+            (NEWS_PAGE, news_page(page, load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX), stamp, readable)),
+            (RECENT_PAGE, recent_page(page, recent, stamp, readable))):
+        path.parent.mkdir(exist_ok=True)
+        path.write_text(html_text, "utf-8")
 
     DATA_FILE.write_text(json.dumps({"updated": stamp, "source": "The Space Devs Launch Library 2",
                                      "launches": launches}, ensure_ascii=False, indent=1) + "\n", "utf-8")
@@ -705,7 +774,8 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f'  <url><loc>{SITE_URL}</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
-        f'  <url><loc>{SITE_URL}spacex/</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
+        + "".join(f'  <url><loc>{SITE_URL}{p}/</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
+                  for p in ("spacex", "deep-space-news", "recent-launches")) +
         '</urlset>\n', "utf-8")
     print(f"Wrote {len(launches)} launches at {stamp}")
 

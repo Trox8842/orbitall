@@ -16,6 +16,9 @@ Test locally with `python scripts/build.py` (no packages needed).
   `scripts/build.py` shows the newest 12 from the last 30 days in the **Deep space news** section.
 - The research procedure is in `NEWS.md`; check files with `python3 scripts/check_news.py`.
 
-## SpaceX page
-- `scripts/build.py` also writes `spacex/index.html` from the finished home page, keeping only SpaceX launches,
+## Extra pages
+- `scripts/build.py` also writes `spacex/`, `deep-space-news/` and `recent-launches/` (each an `index.html`)
+  from the finished home page, each with its own title and description. The home page previews the 3 newest
+  stories and results with "See all" links.
+- The SpaceX page, `spacex/index.html`, from the finished home page, keeping only SpaceX launches,
   with its own title, description and a Starship summary. Edit the home page design and both pages follow.

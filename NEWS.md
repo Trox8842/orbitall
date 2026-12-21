@@ -89,5 +89,6 @@ satellites, routine ISS news, company finance, and opinion pieces. A deep-space 
 
 ## On the site
 
-The home page shows the newest 12 stories from the last 30 days, between the upcoming and
-recent launches. Older files can stay in `news/`; they simply stop showing.
+The home page previews the 3 newest stories, and the Deep space news page
+(`deep-space-news/`) shows up to 60 from the last 90 days. Older files can stay in `news/`;
+they simply stop showing.
