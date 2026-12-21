@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:57:13Z",
+ "updated": "2026-12-21T20:58:12Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -66,17 +66,17 @@
   },
   {
    "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-   "slug": "kuaizhou-11-unknown-payload",
-   "name": "Kuaizhou 11 | Unknown Payload",
-   "net": "2026-12-21T18:35:00Z",
-   "precision": "Hour",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Kuaizhou 11",
+   "slug": "kuaizhou-1a-centispace-1-group-07-01-02",
+   "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+   "net": "2026-12-21T18:37:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Kuaizhou 1A",
    "provider": "ExPace",
-   "mission": "Unknown Payload",
-   "orbit": "Unknown",
-   "description": "Details TBD.",
+   "mission": "CentiSpace-1 Group 07-01 & 02",
+   "orbit": "Low Earth Orbit",
+   "description": "2 Chinese commercial small satellites by Beijing-based company Future Navigation for providing GNSS augmentation signals services from LEO. They are part of a planned 160 satellites constellation.",
    "pad": "Launch Area 95A",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
@@ -116,7 +116,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-21T20:27:00Z",
+     "start": "2026-12-21T20:27:03Z",
      "priority": 10
     },
     {
@@ -126,7 +126,7 @@
      "official": false,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-21T20:23:00Z",
+     "start": "2026-12-21T20:22:40Z",
      "priority": 9
     }
    ],
@@ -209,7 +209,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-22T00:07:00Z",
+     "start": "2026-12-23T00:07:00Z",
      "priority": 10
     },
     {
@@ -219,7 +219,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-22T00:07:00Z",
+     "start": "2026-12-23T00:07:00Z",
      "priority": 11
     }
    ],
