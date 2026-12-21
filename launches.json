@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:08:12Z",
+ "updated": "2026-12-21T16:03:24Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -1875,92 +1875,6 @@
      "site": "NASASpaceflight",
      "published": "2026-12-08T19:55:38Z",
      "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-   "slug": "falcon-9-block-5-oneweb-21",
-   "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-07T15:50:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "OneWeb 21",
-   "orbit": "Polar Orbit",
-   "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg…",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://www.youtube.com/watch?v=-vXedsRcBMI",
-     "publisher": "The Space Devs",
-     "source": "youtube.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-07T17:51:31Z",
-     "priority": 8
-    },
-    {
-     "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy",
-     "publisher": "X",
-     "source": "x.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-07T15:37:05Z",
-     "priority": 10
-    }
-   ],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "The first 32 of 669 new satellites that will replace Eutelsat's ageing OneWeb internet fleet, keeping service going for airlines, ships, governments and telecom firms. All 32 were deployed and made contact after the Dec. 7 launch.",
-   "briefing_articles": [
-    {
-     "title": "Eutelsat's OneWeb Renewal Program Lifts Off in First Launch",
-     "url": "https://www.satellitetoday.com/connectivity/2026/12/07/eutelsats-oneweb-renewal-program-lifts-off-in-first-launch/",
-     "site": "Via Satellite",
-     "published": "2026-12-07T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "Falcon 9 kicks off OneWeb's fleet renewal",
-     "url": "https://www.astronomy.com/whats-launching-this-week/falcon-9-kicks-off-onewebs-fleet-renewal/",
-     "site": "Astronomy",
-     "published": "2026-12-07T00:00:00Z",
-     "impact": true
-    },
-    {
-     "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
-     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
-     "site": "Space.com",
-     "published": "2026-12-07T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "news": [
-    {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-08T19:55:38Z",
-     "roundup": true
-    },
-    {
-     "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-     "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-07T15:08:07Z",
-     "roundup": false
     }
    ]
   }
