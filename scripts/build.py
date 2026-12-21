@@ -552,8 +552,8 @@ def json_ld(launches, name="Upcoming rocket launches", page_url=SITE_URL):
 
 
 SPACEX_TITLE = "SpaceX Launch Schedule: Falcon 9 &amp; Starship Countdowns | OrbitAll"
-SPACEX_DESC = ("Every upcoming SpaceX launch in one place: Falcon 9, Falcon Heavy and Starship, "
-               "with live countdowns, where to watch, and how recent missions went.")
+SPACEX_DESC = ("When is the next SpaceX launch? Live countdowns for every Falcon 9 and Starship flight, "
+               "where to watch the webcast, and how recent missions went.")
 SPACEX_NAV = ('  <nav class="jump-nav" aria-label="Sections">\n'
               '    <a href="../">All launches</a>\n'
               '    <a href="#launches">Upcoming SpaceX</a>\n'
