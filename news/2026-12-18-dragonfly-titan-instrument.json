@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-18T12:00:00Z",
+  "topic": "Planets",
+  "mission": "Dragonfly",
+  "summary": "NASA's Dragonfly, a rotorcraft bound for Saturn's moon Titan, now has its gamma-ray and neutron spectrometer on board, a tool for working out which elements are in the ground. Launch is planned for July 2028, with arrival in late 2034.",
+  "articles": [
+    {
+      "title": "NASA's Dragonfly Gears Up to Probe Titan, Element by Element",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "site": "NASA",
+      "published": "2026-12-18T12:00:00Z"
+    },
+    {
+      "title": "NASA's Dragonfly Gears Up to Probe Titan, Element by Element",
+      "url": "https://www.jhuapl.edu/news/news-releases/261218-dragonfly-dragns-delivered",
+      "site": "Johns Hopkins APL",
+      "published": "2026-12-18T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-21T19:50:00Z"
+}

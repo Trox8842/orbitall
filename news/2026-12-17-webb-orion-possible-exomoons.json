@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17T12:00:00Z",
+  "topic": "Exoplanets",
+  "mission": "James Webb Space Telescope",
+  "summary": "A Webb survey of the Orion Nebula found three possible moons around STORM 58, a young Jupiter-like world. If confirmed, they would be the first known moons outside our solar system, but passing dust could also explain the signal.",
+  "articles": [
+    {
+      "title": "Young worlds and possible moons revealed in Webb's Orion Nebula survey",
+      "url": "https://earthsky.org/space/young-worlds-substellar-objects-exoplanets-exomoons-webb-survey-orion-nebula/",
+      "site": "EarthSky",
+      "published": "2026-12-17T12:00:00Z"
+    },
+    {
+      "title": "3 newborn exomoons orbiting a giant planet in the Orion Nebula?",
+      "url": "https://earthsky.org/space/newborn-exomoons-storm-58-orion-nebula-webb-space-telescope/",
+      "site": "EarthSky",
+      "published": "2026-12-13T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-21T19:50:00Z"
+}

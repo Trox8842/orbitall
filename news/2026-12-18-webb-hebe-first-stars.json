@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-18T13:00:00Z",
+  "topic": "Telescopes",
+  "mission": "James Webb Space Telescope",
+  "summary": "Webb may have given the first look at the universe's earliest stars. Researchers say Hebe, a galaxy seen about 440 million years after the Big Bang, likely holds many of them, with an average mass that may top 100 Suns.",
+  "articles": [
+    {
+      "title": "Evidence Stacks Up: NASA's Webb Details Some of First Stars to Form",
+      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+      "site": "NASA",
+      "published": "2026-12-18T13:00:00Z"
+    },
+    {
+      "title": "Webb Offers a Possible First Look at the Universe's Oldest, Most Massive Stars",
+      "url": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/",
+      "site": "PetaPixel",
+      "published": "2026-12-18T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-21T19:50:00Z"
+}

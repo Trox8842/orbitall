@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17T12:00:00Z",
+  "topic": "Asteroids & comets",
+  "mission": "Hera",
+  "summary": "ESA's Hera has begun its detailed survey of the asteroids Didymos and Dimorphos, flying 13 to 25 km away. Its images show the crater left on Dimorphos by NASA's DART impact in 2022, and two small CubeSats are due to go closer in January.",
+  "articles": [
+    {
+      "title": "Hera closes in on worldlet in motion",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+      "site": "ESA",
+      "published": "2026-12-17T12:00:00Z"
+    },
+    {
+      "title": "Hera mission shares 2 cool new pics of asteroid and its moonlet",
+      "url": "https://earthsky.org/space/hera-mission-dart-asteroid-impact/",
+      "site": "EarthSky",
+      "published": "2026-12-15T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-21T19:50:00Z"
+}
