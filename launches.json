@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:51:10Z",
+ "updated": "2026-12-21T19:57:13Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -330,71 +330,6 @@
    ]
   },
   {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "slug": "vega-c-iride-1",
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-23T09:44:25Z",
-   "precision": "Second",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Vega-C",
-   "provider": "Avio S.p.A",
-   "mission": "IRIDE 1",
-   "orbit": "Low Earth Orbit",
-   "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "it",
-     "name": "Italy"
-    }
-   ],
-   "classified": false,
-   "why": "Six Italian radar satellites will begin a 12-satellite fleet that regularly images Italy to spot changes on the ground. Public bodies such as Civil Protection plan to use IRIDE data to watch landslide risk, wildfires, coastlines and infrastructure.",
-   "briefing_articles": [
-    {
-     "title": "Avio to launch six Nimbus Sar satellites for the Iride program",
-     "url": "https://www.avionews.it/item/1271971-avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program.html",
-     "site": "AVIONEWS",
-     "published": "2026-12-15T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
-     "url": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride",
-     "site": "CNES",
-     "published": "",
-     "impact": false
-    },
-    {
-     "title": "Moving ahead with Italy's constellation of Earth observation satellites",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Moving_ahead_with_Italy_s_constellation_of_Earth_observation_satellites",
-     "site": "ESA",
-     "published": "2024-10-16T00:00:00Z",
-     "impact": true
-    }
-   ],
-   "news": [
-    {
-     "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
-     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
-     "site": "European Spaceflight",
-     "published": "2026-11-14T06:00:41Z",
-     "roundup": false
-    },
-    {
-     "title": "Arianespace wins Vega contract for Italian imaging satellite constellation",
-     "url": "https://spacenews.com/arianespace-wins-vega-contract-for-italian-imaging-satellite-constellation/",
-     "site": "SpaceNews",
-     "published": "2023-03-17T12:12:34Z",
-     "roundup": false
-    }
-   ]
-  },
-  {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -478,6 +413,71 @@
    "why": "",
    "briefing_articles": [],
    "news": []
+  },
+  {
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "slug": "vega-c-iride-1",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-26T09:44:25Z",
+   "precision": "Second",
+   "status": "To Be Confirmed",
+   "status_abbrev": "TBC",
+   "rocket": "Vega-C",
+   "provider": "Avio S.p.A",
+   "mission": "IRIDE 1",
+   "orbit": "Low Earth Orbit",
+   "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "it",
+     "name": "Italy"
+    }
+   ],
+   "classified": false,
+   "why": "Six Italian radar satellites will begin a 12-satellite fleet that regularly images Italy to spot changes on the ground. Public bodies such as Civil Protection plan to use IRIDE data to watch landslide risk, wildfires, coastlines and infrastructure.",
+   "briefing_articles": [
+    {
+     "title": "Avio to launch six Nimbus Sar satellites for the Iride program",
+     "url": "https://www.avionews.it/item/1271971-avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program.html",
+     "site": "AVIONEWS",
+     "published": "2026-12-15T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
+     "url": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride",
+     "site": "CNES",
+     "published": "",
+     "impact": false
+    },
+    {
+     "title": "Moving ahead with Italy's constellation of Earth observation satellites",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Moving_ahead_with_Italy_s_constellation_of_Earth_observation_satellites",
+     "site": "ESA",
+     "published": "2024-10-16T00:00:00Z",
+     "impact": true
+    }
+   ],
+   "news": [
+    {
+     "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
+     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
+     "site": "European Spaceflight",
+     "published": "2026-11-14T06:00:41Z",
+     "roundup": false
+    },
+    {
+     "title": "Arianespace wins Vega contract for Italian imaging satellite constellation",
+     "url": "https://spacenews.com/arianespace-wins-vega-contract-for-italian-imaging-satellite-constellation/",
+     "site": "SpaceNews",
+     "published": "2023-03-17T12:12:34Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
