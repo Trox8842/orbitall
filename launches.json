@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:58:12Z",
+ "updated": "2026-12-21T21:27:40Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -37,21 +37,28 @@
     }
    ],
    "classified": false,
-   "why": "This launch is expected to add a batch of satellites to Guowang, China's state-run satellite internet network, which is planned to grow to about 13,000 satellites and offer low-delay internet from orbit, similar to Starlink.",
+   "why": "This successful Dec 21 launch added the 32nd batch of satellites to Guowang, China's state-run satellite internet network, which is planned to grow to about 13,000 satellites offering broadband from low orbit, similar to Starlink.",
    "briefing_articles": [
     {
-     "title": "China launches 28th internet satellite batch, expands its answer to Starlink",
-     "url": "https://www.rnamedia.in/space/china-launches-28th-internet-satellite-batch-expands-its-answer-to-starlink/25071",
-     "site": "RNA",
-     "published": "2026-10-26T00:00:00Z",
-     "impact": true
+     "title": "China launches new internet satellites",
+     "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
+     "site": "China Daily (Xinhua)",
+     "published": "2026-12-21T06:05:00Z",
+     "impact": false
     },
     {
-     "title": "China's Long March 8A rocket rolled out for launch on December 20, 2026—what we know",
-     "url": "https://starlust.org/chinas-long-march-8a-rocket-rolled-out-for-launch-on-december-20-2026-what-we-know/",
-     "site": "Starlust",
-     "published": "2026-12-17T08:30:00Z",
+     "title": "Long March 8A orbits the 32nd group of internet satellites",
+     "url": "https://www.ventureatlas.org/news/2026-12-21-casc-satnet-leo-32",
+     "site": "Venture Atlas",
+     "published": "2026-12-21T00:46:00Z",
      "impact": false
+    },
+    {
+     "title": "China launches 1st set of spacecraft for planned 13,000-satellite broadband constellation (photo)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/china-launches-1st-set-of-spacecraft-for-planned-13-000-satellite-broadband-constellation-photo",
+     "site": "Space.com",
+     "published": "2024-12-17T00:00:00Z",
+     "impact": true
     }
    ],
    "news": [
@@ -88,18 +95,33 @@
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
+   "why": "These two small satellites joined CentiSpace, a planned Chinese constellation that boosts satellite-navigation signals such as BeiDou from low orbit, aiming at faster, more precise positioning for uses like connected devices, power grids and disaster response.",
+   "briefing_articles": [
+    {
+     "title": "Navigation Satellite Pair Deployed via Jiuquan Mission [Kuaizhou-1A]",
+     "url": "https://www.china-in-space.com/p/navigation-satellite-pair-deployed",
+     "site": "China in Space",
+     "published": "2026-12-21T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "Performance Evaluation of CentiSpace Navigation Augmentation Experiment Satellites",
+     "url": "https://www.mdpi.com/1424-8220/23/12/5704",
+     "site": "Sensors (MDPI)",
+     "published": "2023-06-19T00:00:00Z",
+     "impact": true
+    }
+   ],
    "news": []
   },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "slug": "starship-starlink-group-31-3-starship-flight-16",
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-21T21:10:35Z",
+   "net": "2026-12-21T21:13:56Z",
    "precision": "Second",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
+   "status": "Launch in Flight",
+   "status_abbrev": "In Flight",
    "rocket": "Starship V3",
    "provider": "SpaceX",
    "mission": "Starlink Group 31-3 (Starship Flight 16)",
@@ -137,20 +159,27 @@
     }
    ],
    "classified": false,
-   "why": "SpaceX is developing Starship as a fully reusable rocket, which could make reaching space far cheaper. On Flight 16 it plans to deploy 24 Starlink satellites and, for the first time, catch both the booster and the ship at the launch tower.",
+   "why": "SpaceX is building Starship as a fully reusable rocket to make spaceflight much cheaper; it is also NASA's planned Moon lander. Flight 16 aims to deploy 24 Starlink satellites and catch both stages at the tower, a first full recovery of an orbital rocket.",
    "briefing_articles": [
     {
-     "title": "SpaceX will try to catch both Starship stages on Sunday, December 20",
-     "url": "https://interestingengineering.com/space/spacex-targets-historic-double-rocket-catch",
-     "site": "Interesting Engineering",
-     "published": "2026-12-15T00:00:00Z",
+     "title": "Live coverage: SpaceX aims to launch Starship Flight 16 following 'significant leak' in propellant loading system",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-20T20:24:00Z",
      "impact": false
     },
     {
-     "title": "SpaceX Starship Flight 16: Can it finally catch both rocket stages?",
-     "url": "https://aerospaceglobalnews.com/news/spacex-targets-double-starship-catch-flight-16/",
-     "site": "Aerospace Global News",
-     "published": "2026-12-15T14:19:00Z",
+     "title": "Starship flight 16: SpaceX will try again for a historic double catch",
+     "url": "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353",
+     "site": "ABC News",
+     "published": "2026-12-19T11:30:00Z",
+     "impact": true
+    },
+    {
+     "title": "Starship Flight 16 aims to catch both booster and ship for the first time in history",
+     "url": "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
+     "site": "Teslarati",
+     "published": "2026-12-21T00:00:00Z",
      "impact": false
     }
    ],
@@ -240,11 +269,11 @@
      "impact": true
     },
     {
-     "title": "Early exploitation of EUMETSAT's Metop-D satellite",
-     "url": "https://www.ecmwf.int/node/38454",
-     "site": "ECMWF",
-     "published": "2026-11-27T00:00:00Z",
-     "impact": true
+     "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+     "site": "ESA",
+     "published": "2026-12-20T00:00:00Z",
+     "impact": false
     }
    ],
    "news": [
@@ -305,14 +334,14 @@
    "why": "LOXSAT will spend nine months testing how to store and move super-cold liquid oxygen in orbit. That know-how is needed for refueling depots, 'gas stations in space' that could support long missions to the Moon and Mars.",
    "briefing_articles": [
     {
-     "title": "NASA, Industry Prepare Cryogenic Fuel Technology Demo",
-     "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-industry-prepare-cryogenic-fuel-technology-demo/",
+     "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+     "url": "https://nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
      "site": "NASA",
-     "published": "2026-05-14T00:00:00Z",
+     "published": "2026-12-18T20:21:49Z",
      "impact": true
     },
     {
-     "title": "LOXSAT mission page",
+     "title": "LOX'd & Loaded (LOXSAT) mission page",
      "url": "https://rocketlabcorp.com/missions/missions-launched/loxsat/",
      "site": "Rocket Lab",
      "published": "",
@@ -623,8 +652,23 @@
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
+   "why": "This launch is expected to carry another batch of satellites for Guowang, China's state-run satellite internet network, planned to grow to about 13,000 satellites offering broadband from low orbit, similar to Starlink.",
+   "briefing_articles": [
+    {
+     "title": "China launches 1st set of spacecraft for planned 13,000-satellite broadband constellation (photo)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/china-launches-1st-set-of-spacecraft-for-planned-13-000-satellite-broadband-constellation-photo",
+     "site": "Space.com",
+     "published": "2024-12-17T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "China launches new internet satellites",
+     "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
+     "site": "China Daily (Xinhua)",
+     "published": "2026-12-21T06:05:00Z",
+     "impact": false
+    }
+   ],
    "news": []
   },
   {
@@ -700,8 +744,23 @@
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
+   "why": "BlackSky's Gen-3 satellites take sharp Earth photos, showing details about 35 cm across, and deliver them within hours. The company sells the images and AI analysis mainly to defense and intelligence agencies to track changes on the ground.",
+   "briefing_articles": [
+    {
+     "title": "BlackSky's Fifth Gen-3 Attains First Light in Hours, Expanding Constellation Capacity and Decision-Making Speed for Customers",
+     "url": "https://www.businesswire.com/news/home/20260913076796/en/",
+     "site": "BlackSky (Business Wire)",
+     "published": "2026-09-13T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "BlackSky Beams Gen-3 Images Home at Record Speed",
+     "url": "https://payloadspace.com/blacksky-beams-gen-3-images-home-at-record-speed/",
+     "site": "Payload",
+     "published": "2025-11-25T00:00:00Z",
+     "impact": false
+    }
+   ],
    "news": []
   },
   {
