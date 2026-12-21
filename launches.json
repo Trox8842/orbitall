@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:59:48Z",
+ "updated": "2026-12-21T13:26:05Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -156,31 +156,31 @@
    ],
    "news": [
     {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-20T14:24:25Z",
+     "roundup": false
+    },
+    {
+     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
      "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
-     "roundup": true
+     "published": "2026-12-20T04:17:49Z",
+     "roundup": false
+    },
+    {
+     "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-19T06:01:22Z",
+     "roundup": false
     },
     {
      "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
      "site": "Arstechnica",
      "published": "2026-12-14T21:28:02Z",
-     "roundup": false
-    },
-    {
-     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-     "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-13T13:23:52Z",
-     "roundup": false
-    },
-    {
-     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
-     "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-04T21:08:03Z",
      "roundup": false
     }
    ]
@@ -249,31 +249,31 @@
    ],
    "news": [
     {
+     "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-20T23:40:59Z",
+     "roundup": false
+    },
+    {
+     "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+     "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-17T22:42:01Z",
+     "roundup": false
+    },
+    {
+     "title": "Ariane 6 to launch MetOp-SGB1 weather satellite",
+     "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-17T22:29:45Z",
+     "roundup": false
+    },
+    {
      "title": "Time to wake up MetOp-SG-B1 weather satellite",
      "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite",
      "site": "ESA",
      "published": "2026-11-04T09:10:00Z",
-     "roundup": false
-    },
-    {
-     "title": "ESA Acknowledges Ariane 6 Delays Following Reports of Turbopump Issue",
-     "url": "https://europeanspaceflight.com/esa-acknowledges-ariane-6-delays-following-reports-of-turbopump-issue/",
-     "site": "European Spaceflight",
-     "published": "2026-09-21T08:05:18Z",
-     "roundup": false
-    },
-    {
-     "title": "First MetOp Second Generation-B satellite spreads its wing",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp_Second_Generation-B_satellite_spreads_its_wing",
-     "site": "ESA",
-     "published": "2026-02-25T09:20:00Z",
-     "roundup": false
-    },
-    {
-     "title": "First all-new MetOp complete and sibling in testing",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/First_all-new_MetOp_complete_and_sibling_in_testing",
-     "site": "ESA",
-     "published": "2024-10-10T08:40:00Z",
      "roundup": false
     }
    ]
@@ -319,7 +319,15 @@
      "impact": false
     }
    ],
-   "news": []
+   "news": [
+    {
+     "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+     "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+     "site": "NASA",
+     "published": "2026-12-18T20:21:49Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -1178,6 +1186,13 @@
     }
    ],
    "news": [
+    {
+     "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+     "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-18T22:46:37Z",
+     "roundup": false
+    },
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
