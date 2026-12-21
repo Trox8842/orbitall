@@ -1,0 +1,2092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recent Rocket Launches &amp; Results | OrbitAll</title>
+  <meta name="description" content="Rocket launches from the last two weeks and how they went: successes, failures and what each mission carried, plus mission briefings and news.">
+  <link rel="canonical" href="https://trox8842.github.io/orbitall/recent-launches/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#05070f">
+
+  <!-- Social previews (Reddit, X, Facebook, Discord, iMessage) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OrbitAll">
+  <meta property="og:title" content="Recent Rocket Launches &amp; Results | OrbitAll">
+  <meta property="og:description" content="Rocket launches from the last two weeks and how they went: successes, failures and what each mission carried, plus mission briefings and news.">
+  <meta property="og:url" content="https://trox8842.github.io/orbitall/recent-launches/">
+  <meta property="og:image" content="https://trox8842.github.io/orbitall/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OrbitAll logo: a blue planet with orbit rings">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://trox8842.github.io/orbitall/images/og-image.png">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../images/favicon-48.png">
+  <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+
+  <!-- BUILD:JSONLD -->
+
+<!-- /BUILD:JSONLD -->
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Michroma&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #05070f;
+      --card: rgba(12, 16, 32, 0.80);
+      --card-border: rgba(100, 140, 255, 0.12);
+      --text: #e8eefc;
+      --muted: #8b9dc3;
+      --accent: #7dd3fc;
+      --accent-glow: rgba(125, 211, 252, 0.25);
+      --success: #4ade80;
+      --warning: #fbbf24;
+      --danger: #f87171;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background: #03040b;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      padding: 2rem 1.25rem;
+      max-width: 1060px;
+      margin: 0 auto;
+
+    }
+
+    /* Night sky (drawn by the starfield script at the end of the page) */
+    #sky {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      pointer-events: none;
+      display: block;
+    }
+
+    /* Headings use Space Grotesk */
+    h2, .launch-name, .countdown-time {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 1.6rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-weight: 400;
+    }
+
+    .logo-container {
+      display: block;
+      text-align: center;
+      margin-bottom: 0.6rem;
+    }
+
+    .logo {
+      max-width: 220px;
+      width: 100%;
+      height: auto;
+      display: inline-block;
+    }
+
+    .brand {
+      display: block;
+      width: fit-content;
+      margin: 0 auto 0.4rem;
+      font-family: 'Michroma', 'Space Grotesk', sans-serif;
+      font-size: 2.4rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      line-height: 1.2;
+      background: linear-gradient(120deg, #f0f9ff 0%, #7dd3fc 45%, #a5b4fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .subtitle strong {
+      color: #e0f2fe;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      color: var(--muted);
+      font-size: 1.05rem;
+      font-weight: 400;
+      letter-spacing: normal;
+      line-height: 1.5;
+    }
+
+    .countdown-box {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 1.7rem 1.8rem;
+      margin-bottom: 2rem;
+      text-align: center;
+      box-shadow: 0 0 50px rgba(125, 211, 252, 0.06);
+      /* rocket | countdown | matching space, so the text stays centered */
+      display: grid;
+      grid-template-columns: 130px 1fr 130px;
+      align-items: center;
+      gap: 1rem;
+      overflow: hidden;
+    }
+
+    .countdown-content {
+      grid-column: 2;
+      min-width: 0;
+    }
+
+    .launch-scene {
+      grid-column: 1;
+      grid-row: 1;
+      display: flex;
+      justify-content: center;
+      align-self: start;      /* stays put when the mission briefing opens */
+    }
+
+    .launch-scene svg {
+      width: 120px;
+      height: 200px;
+      overflow: visible;
+    }
+
+    /* Rocket animation: gentle lift, launch shake, flickering flame, billowing smoke */
+    .rk-lift {
+      animation: rk-lift 3.2s ease-in-out infinite alternate;
+    }
+
+    .rk-shake {
+      animation: rk-shake 0.12s linear infinite alternate;
+    }
+
+    .rk-flame {
+      transform-box: fill-box;
+      transform-origin: 50% 0;
+      animation: rk-flicker 0.14s ease-in-out infinite alternate;
+    }
+
+    .rk-core {
+      animation-duration: 0.1s;
+    }
+
+    .rk-glow {
+      animation: rk-glow 0.5s ease-in-out infinite alternate;
+    }
+
+    .puff {
+      fill: url(#rk-puff);
+      opacity: 0.6;
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: rk-puff 2.4s ease-in-out infinite;
+    }
+
+    .p2, .p6 { animation-delay: -0.6s; }
+    .p3 { animation-delay: -1.2s; }
+    .p4, .p7 { animation-delay: -1.8s; }
+    .p5, .p9 { animation-delay: -0.3s; }
+    .p8 { animation-delay: -1.5s; }
+
+    @keyframes rk-lift {
+      from { transform: translateY(4px); }
+      to { transform: translateY(-8px); }
+    }
+
+    @keyframes rk-shake {
+      from { transform: translateX(-0.7px); }
+      to { transform: translateX(0.7px); }
+    }
+
+    @keyframes rk-flicker {
+      from { transform: scale(0.88, 0.82); opacity: 0.85; }
+      to { transform: scale(1.06, 1.12); opacity: 1; }
+    }
+
+    @keyframes rk-glow {
+      from { opacity: 0.6; }
+      to { opacity: 1; }
+    }
+
+    @keyframes rk-puff {
+      0%, 100% { transform: scale(0.85) translateY(0); opacity: 0.45; }
+      50% { transform: scale(1.18) translateY(-3px); opacity: 0.7; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rk-lift, .rk-shake, .rk-flame, .rk-glow, .puff { animation: none; }
+    }
+
+    .countdown-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .countdown-time {
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      text-shadow: 0 0 30px var(--accent-glow);
+    }
+
+    .countdown-mission {
+      margin-top: 0.6rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.6rem;
+      line-height: 1.25;
+      color: #ffffff;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .countdown-mission a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px dotted var(--muted);
+    }
+
+    .countdown-when {
+      margin-top: 0.4rem;
+      font-size: 1rem;
+      color: #c7d2fe;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .tz-note {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.8rem;
+      padding: 0.9rem 1.25rem;
+      background: var(--card);
+      border-radius: 14px;
+      border: 1px solid var(--card-border);
+      font-size: 0.9rem;
+    }
+
+    #last-updated {
+      color: var(--muted);
+    }
+
+    button {
+      background: linear-gradient(135deg, #38bdf8, #818cf8);
+      color: #05070f;
+      border: none;
+      padding: 0.55rem 1.25rem;
+      border-radius: 9px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-family: 'Inter', sans-serif;
+      transition: all 0.2s ease;
+    }
+
+    button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(56, 189, 248, 0.3);
+    }
+
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+    }
+
+    .launches {
+      display: grid;
+      gap: 1.2rem;
+    }
+
+    /* Watch-live links */
+    .watch {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .watch-link {
+      display: inline-block;
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(125, 211, 252, 0.14);
+      border: 1px solid rgba(125, 211, 252, 0.45);
+      color: #e0f2fe;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .watch-link:hover,
+    .watch-link:focus-visible {
+      background: rgba(125, 211, 252, 0.26);
+      border-color: rgba(125, 211, 252, 0.8);
+    }
+
+    .watch-alt {
+      background: transparent;
+      border-color: rgba(148, 163, 184, 0.35);
+      color: var(--muted);
+    }
+
+    /* YouTube red (#FF0000): solid for official streams, outlined for fan re-streams */
+    .watch-youtube {
+      background: #ff0000;
+      border-color: #ff0000;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .watch-youtube:hover,
+    .watch-youtube:focus-visible {
+      background: #cc0000;
+      border-color: #cc0000;
+    }
+
+    .watch-youtube.watch-alt {
+      background: transparent;
+      border-color: #ff0000;
+      color: #ff8a8a;
+    }
+
+    .watch-youtube.watch-alt:hover,
+    .watch-youtube.watch-alt:focus-visible {
+      background: rgba(255, 0, 0, 0.15);
+    }
+
+    /* SpaceX black, outlined in white so it shows on the night sky */
+    .watch-spacex {
+      background: #000000;
+      border-color: rgba(255, 255, 255, 0.85);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .watch-spacex:hover,
+    .watch-spacex:focus-visible {
+      background: #1a1a1a;
+      border-color: #ffffff;
+    }
+
+    .stream-note {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .live-badge {
+      display: none;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(239, 68, 68, 0.18);
+      color: #fca5a5;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .is-live .live-badge {
+      display: inline-block;
+      animation: livepulse 1.6s ease-in-out infinite;
+    }
+
+    .is-live .stream-note {
+      display: none;
+    }
+
+    @keyframes livepulse {
+      50% { opacity: 0.55; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .is-live .live-badge { animation: none; }
+    }
+
+    .countdown-box .watch {
+      justify-content: center;
+      margin-top: 0.9rem;
+    }
+
+    /* Country flags before the launch name */
+    .flag {
+      width: 1.3em;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 2px;
+      vertical-align: -0.12em;
+      margin-right: 0.45em;
+      box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18);
+    }
+
+    .flag + .flag {
+      margin-left: -0.2em;
+    }
+
+    /* Classified missions */
+    .classified-badge {
+      display: inline-block;
+      margin-right: 0.4rem;
+      padding: 0.12rem 0.55rem;
+      border-radius: 4px;
+      background: rgba(148, 163, 184, 0.16);
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      color: #e2e8f0;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      vertical-align: 0.1em;
+    }
+
+    /* Why it matters, at the top of each mission briefing */
+    .why {
+      margin: 0.9rem 0 0.3rem;
+      padding: 0.8rem 1rem;
+      border-left: 3px solid #fbbf24;
+      background: rgba(251, 191, 36, 0.06);
+      border-radius: 0 10px 10px 0;
+      color: var(--text);
+      font-size: 0.95rem;
+      line-height: 1.55;
+      text-align: left;
+    }
+
+    .why-label {
+      display: block;
+      margin-bottom: 0.25rem;
+      font-family: 'Michroma', 'Space Grotesk', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #fbbf24;
+    }
+
+    .impact-tag {
+      display: inline-block;
+      margin-right: 0.35rem;
+      padding: 0.05rem 0.45rem;
+      border-radius: 999px;
+      background: rgba(74, 222, 128, 0.14);
+      color: #86efac;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      vertical-align: 0.1em;
+    }
+
+    /* Related news under each launch */
+    .related {
+      margin-top: 1rem;
+      border-top: 1px solid rgba(148, 163, 184, 0.15);
+      padding-top: 0.8rem;
+    }
+
+    /* "Mission briefing": gold, mission-control style so it stands out */
+    .related summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      cursor: pointer;
+      list-style: none;
+      padding: 0.5rem 0.95rem;
+      border: 1px solid rgba(251, 191, 36, 0.55);
+      border-radius: 999px;
+      background: rgba(251, 191, 36, 0.08);
+      color: #fbbf24;
+      transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .related summary:hover,
+    .related summary:focus-visible {
+      background: rgba(251, 191, 36, 0.16);
+      border-color: #fbbf24;
+      box-shadow: 0 0 18px rgba(251, 191, 36, 0.25);
+      outline: none;
+    }
+
+    .related summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .related summary::before {
+      content: "▸";
+      display: inline-block;
+      font-size: 0.85rem;
+      transition: transform 0.2s ease;
+    }
+
+    .related[open] summary::before {
+      transform: rotate(90deg);
+    }
+
+    .briefing-label {
+      font-family: 'Michroma', 'Space Grotesk', sans-serif;
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .related-count {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #fde68a;
+      opacity: 0.85;
+    }
+
+    /* Mission briefing inside the top "Next launch" panel */
+    .countdown-content .related {
+      max-width: 600px;
+      margin: 1.2rem auto 0;
+      border-top: 1px solid rgba(148, 163, 184, 0.15);
+      text-align: center;
+    }
+
+    .countdown-content .related-list,
+    .countdown-content .related-credit {
+      text-align: left;
+    }
+
+    .related-list {
+      list-style: none;
+      margin: 0.7rem 0 0.4rem;
+      padding: 0;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .related-list a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.92rem;
+      line-height: 1.4;
+    }
+
+    .related-list a:hover,
+    .related-list a:focus-visible {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .related-meta {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+
+    .related-credit {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .related-credit a {
+      color: var(--muted);
+    }
+
+    .recent {
+      margin-top: 2.5rem;
+    }
+
+    /* Section links under the logo */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    #launches,
+    #deep-space,
+    #recent {
+      scroll-margin-top: 1.5rem;
+    }
+
+    .jump-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      margin: 0 0 1.5rem;
+    }
+
+    .jump-nav a {
+      padding: 0.6rem 1.25rem;
+      border: 1.5px solid rgba(125, 211, 252, 0.6);
+      border-radius: 999px;
+      background: rgba(125, 211, 252, 0.12);
+      color: #bae6fd;
+      font-family: 'Space Grotesk', 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      box-shadow: 0 0 16px rgba(125, 211, 252, 0.15);
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .jump-nav a:hover,
+    .jump-nav a:focus-visible {
+      background: rgba(125, 211, 252, 0.24);
+      border-color: #7dd3fc;
+      color: #ffffff;
+      box-shadow: 0 0 22px rgba(125, 211, 252, 0.35);
+      outline: none;
+    }
+
+    .jump-nav a[href$="deep-space-news/"] {
+      border-color: rgba(167, 139, 250, 0.75);
+      background: rgba(167, 139, 250, 0.18);
+      color: #ddd6fe;
+      box-shadow: 0 0 16px rgba(167, 139, 250, 0.25);
+    }
+
+    .jump-nav a[href$="deep-space-news/"]:hover,
+    .jump-nav a[href$="deep-space-news/"]:focus-visible {
+      background: rgba(167, 139, 250, 0.32);
+      border-color: #a78bfa;
+      color: #ffffff;
+      box-shadow: 0 0 22px rgba(167, 139, 250, 0.4);
+    }
+
+    .jump-nav a[aria-current="page"] {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+
+    .see-all {
+      margin: 0.4rem 0 0.8rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .see-all a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .see-all a:hover,
+    .see-all a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .recent .see-all {
+      margin-top: 1rem;
+    }
+
+    .jump-nav a[href$="spacex/"] {
+      border-color: rgba(226, 232, 240, 0.75);
+      background: rgba(226, 232, 240, 0.14);
+      color: #f8fafc;
+      box-shadow: 0 0 16px rgba(226, 232, 240, 0.2);
+    }
+
+    #starship {
+      scroll-margin-top: 1.5rem;
+    }
+
+    .starship-label {
+      display: inline-block;
+      min-width: 7.5em;
+      color: #c4b5fd;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    /* Deep space news (written by scripts/build.py from news/*.json) */
+    .deep-space {
+      margin-top: 2.5rem;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: -0.5rem 0 1rem;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .news-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-left: 3px solid #a78bfa;
+      border-radius: 16px;
+      padding: 1.15rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      min-width: 0;
+    }
+
+    .news-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .news-tag {
+      padding: 0.08rem 0.55rem;
+      border-radius: 999px;
+      background: rgba(167, 139, 250, 0.14);
+      color: #c4b5fd;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .news-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+
+    .news-title a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .news-title a:hover,
+    .news-title a:focus-visible {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .news-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .news-summary {
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    .news-more {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .news-more a {
+      color: var(--accent);
+    }
+
+    @media (max-width: 640px) {
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .recent .launch-card {
+      opacity: 0.8;
+    }
+
+    .launch-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 1.45rem 1.55rem;
+      transition: all 0.25s ease;
+    }
+
+    .launch-card:hover {
+      border-color: rgba(125, 211, 252, 0.22);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .launch-name {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 1.05rem;
+      color: #f1f5ff;
+      letter-spacing: -0.01em;
+    }
+
+    .details {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+      gap: 0.9rem 1.3rem;
+      font-size: 0.93rem;
+    }
+
+    .label {
+      color: var(--muted);
+      font-size: 0.71rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+
+    .value {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .status {
+      display: inline-block;
+      padding: 0.2rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 600;
+    }
+
+    .status-go {
+      background: rgba(74, 222, 128, 0.15);
+      color: var(--success);
+    }
+
+    .status-tbd {
+      background: rgba(251, 191, 36, 0.15);
+      color: var(--warning);
+    }
+
+    .status-hold {
+      background: rgba(248, 113, 113, 0.15);
+      color: var(--danger);
+    }
+
+    .status-flight {
+      background: rgba(125, 211, 252, 0.15);
+      color: var(--accent);
+    }
+
+    .status-other {
+      background: rgba(139, 157, 195, 0.12);
+      color: var(--muted);
+    }
+
+    .description {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.5;
+      border-top: 1px solid rgba(100, 140, 255, 0.1);
+      padding-top: 1rem;
+      margin-top: 1.05rem;
+    }
+
+    .newsletter {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 1.4rem 1.6rem;
+      margin: 0 0 2rem;
+      text-align: center;
+      border-color: rgba(251, 191, 36, 0.35);
+    }
+
+    .newsletter h2 {
+      /* Gold mission-control style, matching the Mission Briefing buttons */
+      font-family: 'Michroma', 'Space Grotesk', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #fbbf24;
+      text-shadow: 0 0 18px rgba(251, 191, 36, 0.25);
+      margin-bottom: 0.6rem;
+    }
+
+    .newsletter-second {
+      margin: 2.5rem 0 0;
+    }
+
+    .newsletter p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 0.7rem;
+      max-width: 440px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      min-width: 220px;
+      padding: 0.7rem 1rem;
+      border-radius: 9px;
+      border: 1px solid rgba(100, 140, 255, 0.18);
+      background: rgba(5, 7, 15, 0.6);
+      color: var(--text);
+      font-size: 0.95rem;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    .newsletter-form input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .about {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 1.5rem 1.65rem;
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .about strong {
+      color: var(--text);
+    }
+
+    .error {
+      background: rgba(248, 113, 113, 0.08);
+      border: 1px solid rgba(248, 113, 113, 0.25);
+      color: #fecaca;
+      padding: 1.4rem;
+      border-radius: 14px;
+      text-align: center;
+    }
+
+    .loading {
+      text-align: center;
+      padding: 3.5rem 1rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    footer {
+      margin-top: 2.5rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding-top: 1.8rem;
+      border-top: 1px solid rgba(100, 140, 255, 0.1);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 1.4rem 1rem;
+      }
+
+      .brand {
+        font-size: 1.7rem;
+      }
+
+      .logo {
+        max-width: 170px;
+      }
+
+      .countdown-time {
+        font-size: 1.7rem;
+      }
+
+      .countdown-box {
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+        padding: 1.4rem 1.1rem;
+      }
+
+      .countdown-content,
+      .launch-scene {
+        grid-column: 1;
+      }
+
+      .countdown-content {
+        grid-row: 2;
+      }
+
+      .launch-scene svg {
+        width: 78px;
+        height: 130px;
+      }
+
+      .countdown-mission {
+        font-size: 1.35rem;
+      }
+
+      .details {
+        grid-template-columns: 1fr;
+      }
+
+      .newsletter-form {
+        flex-direction: column;
+      }
+
+      .newsletter-form input {
+        min-width: 100%;
+      }
+
+      .status-bar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <header>
+    <!-- Brand and tagline form one H1 so Google reads them as the main heading -->
+    <h1>
+      <!-- OrbitAll Logo -->
+      <span class="logo-container">
+        <picture>
+          <source srcset="../images/orbitall-logo.webp" type="image/webp">
+          <img src="../images/orbitall-logo.png" alt="OrbitAll" class="logo notranslate" translate="no"
+               width="560" height="688" fetchpriority="high">
+        </picture>
+      </span>
+      <span class="subtitle"><strong>Recent rocket launches:</strong> every launch from the last two weeks and how it went, with mission briefings and news</span>
+    </h1>
+  </header>
+
+  <nav class="jump-nav" aria-label="Pages">
+    <a href="../">All launches</a>
+    <a href="../spacex/">SpaceX</a>
+    <a href="../deep-space-news/">Deep space news</a>
+    <a href="../recent-launches/" aria-current="page">Recent launches</a>
+  </nav>
+
+
+  <section class="newsletter" aria-label="Newsletter signup">
+    <h2>Get your weekly mission briefing</h2>
+    <p>Five minutes a week to know what's launching, where to watch, and what it means for us here on Earth.</p>
+    <form class="newsletter-form"
+          action="https://buttondown.com/api/emails/embed-subscribe/Orbitall"
+          method="post" target="_blank" onsubmit="handleNewsletter()">
+      <label for="email" class="visually-hidden">Email address</label>
+      <input type="email" name="email" id="email" placeholder="Your email address" autocomplete="email" required>
+      <input type="hidden" name="embed" value="1">
+      <button type="submit">Subscribe</button>
+    </form>
+    <p id="newsletter-msg" style="margin-top: 0.9rem; font-size: 0.9rem; display: none;"></p>
+  </section>
+
+  <div class="status-bar">
+    <div id="last-updated">
+<!-- BUILD:UPDATED -->
+    Updated <time id="updated-time" datetime="2026-12-21T18:29:08Z">Dec 21, 2026, 6:29 PM UTC</time> • 13 launches in the last 14 days
+<!-- /BUILD:UPDATED -->
+    </div>
+    <div class="tz-note" id="tz-note">Times shown in UTC</div>
+  </div>
+
+
+<!-- BUILD:DEEPSPACE -->
+
+<!-- /BUILD:DEEPSPACE -->
+
+  <section class="newsletter newsletter-second" aria-label="Newsletter signup">
+    <h2>Get your weekly mission briefing</h2>
+    <p>Launches, where to watch, and the week's biggest deep space stories, in one short email every Monday.</p>
+    <form class="newsletter-form"
+          action="https://buttondown.com/api/emails/embed-subscribe/Orbitall"
+          method="post" target="_blank" onsubmit="handleNewsletter('2')">
+      <label for="email2" class="visually-hidden">Email address</label>
+      <input type="email" name="email" id="email2" placeholder="Your email address" autocomplete="email" required>
+      <input type="hidden" name="embed" value="1">
+      <button type="submit">Subscribe</button>
+    </form>
+    <p id="newsletter-msg2" style="margin-top: 0.9rem; font-size: 0.9rem; display: none;"></p>
+  </section>
+
+<!-- BUILD:RECENT -->
+  <section class="recent" id="recent" aria-label="Recent launches">
+    <h2 class="section-title">Recent launches</h2>
+    <div class="launches">
+      <article class="launch-card" id="long-march-8a-satnet-leo-group-32" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/cn.svg" alt="China" title="China" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Long March 8A | SatNet LEO Group 32</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-21T00:46:00Z" data-precision="Minute">Dec 21, 2026, 12:46 AM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Long March 8A</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">China Aerospace Science and Technology Corporation</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Commercial LC-1 • Wenchang Space Launch Site, People&#x27;s Republic of China</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description">A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 3 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> This launch is expected to add a batch of satellites to Guowang, China&#x27;s state-run satellite internet network, which is planned to grow to about 13,000 satellites and offer low-delay internet from orbit, similar to Starlink.</p>
+          <ul class="related-list">
+            <li><span class="impact-tag">Impact</span> <a href="https://www.rnamedia.in/space/china-launches-28th-internet-satellite-batch-expands-its-answer-to-starlink/25071" target="_blank" rel="noopener">China launches 28th internet satellite batch, expands its answer to Starlink</a> <span class="related-meta">RNA · Oct 26, 2026</span></li>
+            <li><a href="https://starlust.org/chinas-long-march-8a-rocket-rolled-out-for-launch-on-december-20-2026-what-we-know/" target="_blank" rel="noopener">China&#x27;s Long March 8A rocket rolled out for launch on December 20, 2026—what we know</a> <span class="related-meta">Starlust · Dec 17, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" target="_blank" rel="noopener">Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week</a> <span class="related-meta">NASASpaceflight · Dec 14, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="falcon-9-block-5-amazon-leo-lf-04" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/us.svg" alt="United States of America" title="United States of America" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Falcon 9 Block 5 | Amazon Leo (LF-04)</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-19T11:18:00Z" data-precision="Minute">Dec 19, 2026, 11:18 AM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Falcon 9 Block 5</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">SpaceX</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Space Launch Complex 40 • Cape Canaveral SFS, FL, USA</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description">Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276…</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 6 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> This launch added 24 satellites to Amazon Leo, Amazon&#x27;s new satellite internet network meant to bring fast broadband to homes and communities beyond cables and cell towers. Amazon says it now has more than 450 satellites in orbit.</p>
+          <ul class="related-list">
+            <li><span class="impact-tag">Impact</span> <a href="https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates" target="_blank" rel="noopener">Amazon Leo mission updates: More than 450 satellites in orbit after latest mission</a> <span class="related-meta">Amazon · Dec 19, 2026</span></li>
+            <li><a href="https://www.ibtimes.com.au/spacex-launches-amazon-leo-satellites-florida-2026-1881066" target="_blank" rel="noopener">SpaceX Closes Space Coast 2026 With Amazon Leo Launch: 10 Fun Facts on the Booster, Satellites and Quiet Year</a> <span class="related-meta">International Business Times Australia · Dec 19, 2026</span></li>
+            <li><a href="https://broadbandbreakfast.com/amazon-leo-to-launch-mid-2026-ceo-says/" target="_blank" rel="noopener">Amazon Leo to Launch &#x27;Mid-2026,&#x27; CEO Says</a> <span class="related-meta">Broadband Breakfast · Apr 9, 2026</span></li>
+            <li><a href="https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/" target="_blank" rel="noopener">Live coverage: SpaceX to launch Amazon Leo satellites from Florida</a> <span class="related-meta">Spaceflight Now · Dec 18, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" target="_blank" rel="noopener">Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week</a> <span class="related-meta">NASASpaceflight · Dec 14, 2026</span></li>
+            <li><a href="https://spacenews.com/amazon-buys-10-more-falcon-9-launches/" target="_blank" rel="noopener">Amazon buys 10 more Falcon 9 launches</a> <span class="related-meta">SpaceNews · Feb 2, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="long-march-6a-yaogan-50-05" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/cn.svg" alt="China" title="China" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Long March 6A | Yaogan 50-05</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-18T17:12:00Z" data-precision="Minute">Dec 18, 2026, 5:12 PM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Long March 6A</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">China Aerospace Science and Technology Corporation</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Launch Complex 9A • Taiyuan Satellite Launch Center, People&#x27;s Republic of China</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description"><span class="classified-badge">Classified mission</span> The Yaogan 50-05 is a Chinese military “remote sensing” satellite of unknown purposes.</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 3 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> China launched the Yaogan-50 05 satellite on December 19 (Beijing time). Official statements say it will be used for land surveys, crop yield estimates and disaster prevention and relief; other details have not been released.</p>
+          <ul class="related-list">
+            <li><a href="https://saudigazette.com.sa/article/667082/world/china-launches-new-remote-sensing-satellite-into-orbit" target="_blank" rel="noopener">China launches new remote sensing satellite into orbit</a> <span class="related-meta">Saudi Gazette · Dec 19, 2026</span></li>
+            <li><a href="https://www.globaltimes.cn/page/202612/1376530.shtml" target="_blank" rel="noopener">China launches new remote sensing satellite</a> <span class="related-meta">Global Times · Dec 19, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" target="_blank" rel="noopener">Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week</a> <span class="related-meta">NASASpaceflight · Dec 14, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="falcon-9-block-5-ussf-491" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/us.svg" alt="United States of America" title="United States of America" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Falcon 9 Block 5 | USSF-491</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-17T06:19:16Z" data-precision="Second">Dec 17, 2026, 6:19 AM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Falcon 9 Block 5</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">SpaceX</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Space Launch Complex 4E • Vandenberg SFB, CA, USA</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description"><span class="classified-badge">Classified mission</span> A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated…</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 4 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> A classified U.S. Space Force mission. The Space Force has not said what it carried; news reports say it added satellites to the Space Data Network Backbone, a planned low-orbit network meant to move military data quickly around the world.</p>
+          <ul class="related-list">
+            <li><a href="https://thedefensepost.com/2026/12/17/spacex-classified-us-space-mission/" target="_blank" rel="noopener">SpaceX Launches Classified US Space Force Mission From California</a> <span class="related-meta">The Defense Post · Dec 17, 2026</span></li>
+            <li><a href="https://www.ssc.spaceforce.mil/Newsroom/Article/4501527/us-space-force-advances-space-data-network-backbone-for-global-warfighter-conne" target="_blank" rel="noopener">U.S. Space Force Advances Space Data Network Backbone for Global Warfighter Connectivity</a> <span class="related-meta">Space Systems Command</span></li>
+            <li><a href="https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/" target="_blank" rel="noopener">Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force</a> <span class="related-meta">Spaceflight Now · Dec 16, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" target="_blank" rel="noopener">Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week</a> <span class="related-meta">NASASpaceflight · Dec 14, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="haste-blizzard" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/us.svg" alt="United States of America" title="United States of America" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">HASTE | Blizzard</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-16T20:39:00Z" data-precision="Minute">Dec 16, 2026, 8:39 PM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Electron</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">Rocket Lab</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Rocket Lab Launch Complex 2 (Launch Area 0 C) • Wallops Flight Facility, Virginia, USA</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Suborbital</div>
+          </div>
+        </div>
+        <p class="description"><span class="classified-badge">Classified mission</span> Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 2 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> A short suborbital test flight from Virginia for the U.S. Space Force, the first under a new contract for test launches that help check missile-defense hardware in real flight. Rocket Lab says it met all objectives; payload details were not released.</p>
+          <ul class="related-list">
+            <li><a href="https://globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html" target="_blank" rel="noopener">Rocket Lab Launches First Mission Under Record $266M Contract with U.S. Space Force</a> <span class="related-meta">Rocket Lab (GlobeNewswire) · Dec 18, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" target="_blank" rel="noopener">Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week</a> <span class="related-meta">NASASpaceflight · Dec 14, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="kinetica-1-2-satellites" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/cn.svg" alt="China" title="China" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Kinetica 1 | 2 satellites</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-16T03:21:00Z" data-precision="Minute">Dec 16, 2026, 3:21 AM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Kinetica 1</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">CAS Space</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Yellow Sea (launch location 6) • Haiyang Oriental Spaceport</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description">2 satellites launched on ride-share to 530 km, 55° LEO: * Taijing-6 SAR Earth observation satellite * China Mobile 03 prototype LEO communications satellite</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 3 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> A rocket launched from a ship put two Chinese satellites in orbit: Taijing-6, a radar imager that works day and night in any weather to help with disasters, the environment and infrastructure, and China Mobile-03, which tests phones linking directly to satellites.</p>
+          <ul class="related-list">
+            <li><span class="impact-tag">Impact</span> <a href="https://www.chinadailyhk.com/article/644346" target="_blank" rel="noopener">CAS Space launches two satellites in second sea-based rocket mission</a> <span class="related-meta">China Daily HK · Dec 16, 2026</span></li>
+            <li><span class="impact-tag">Impact</span> <a href="https://www.globaltimes.cn/page/202612/1376351.shtml" target="_blank" rel="noopener">CAS Space&#x27;s Kinetica-1 completes second sea launch 15 days after first</a> <span class="related-meta">Global Times · Dec 16, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" target="_blank" rel="noopener">Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week</a> <span class="related-meta">NASASpaceflight · Dec 14, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="electron-insight-in-shining-armor-blacksky-gen-3-6" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/us.svg" alt="United States of America" title="United States of America" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Electron | Insight In Shining Armor (BlackSky Gen-3 6)</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-14T12:34:00Z" data-precision="Minute">Dec 14, 2026, 12:34 PM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Electron</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">Rocket Lab</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Rocket Lab Launch Complex 1A • Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description">Note: Payload and customer identities were not publicly announced. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 4 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> Rocket Lab put one Earth-imaging satellite into a 470 km orbit for a customer it kept confidential, adding to that customer&#x27;s constellation. Launch trackers list it as a BlackSky Gen-3 satellite, but neither company has confirmed this.</p>
+          <ul class="related-list">
+            <li><a href="https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and" target="_blank" rel="noopener">MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026</a> <span class="related-meta">Rocket Lab · Dec 15, 2026</span></li>
+            <li><a href="https://aerospaceglobalnews.com/news/rocket-lab-secret-earth-observation-satellite-launch/" target="_blank" rel="noopener">A mystery in orbit: Rocket Lab launches satellite for undisclosed customer</a> <span class="related-meta">Aerospace Global News · Dec 16, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" target="_blank" rel="noopener">Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week</a> <span class="related-meta">NASASpaceflight · Dec 14, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/" target="_blank" rel="noopener">Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled</a> <span class="related-meta">NASASpaceflight · Dec 8, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="long-march-12-satnet-leo-group-31" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/cn.svg" alt="China" title="China" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Long March 12 | SatNet LEO Group 31</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-14T07:25:00Z" data-precision="Minute">Dec 14, 2026, 7:25 AM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Long March 12</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">China Aerospace Science and Technology Corporation</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Commercial LC-2 • Wenchang Space Launch Site, People&#x27;s Republic of China</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description">A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 3 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> China&#x27;s state-run low-orbit internet network grew again as a Long March 12 placed its 31st group of satellites into the planned orbit. The constellation is being built to provide internet service from space.</p>
+          <ul class="related-list">
+            <li><a href="https://news.cgtn.com/news/2026-12-14/China-sends-31st-group-of-low-orbit-internet-satellites-into-space-1SS0AMhdFwQ/p.html" target="_blank" rel="noopener">China sends 31st group of low-orbit internet satellites into space</a> <span class="related-meta">CGTN · Dec 14, 2026</span></li>
+            <li><a href="https://www.globaltimes.cn/page/202612/1376254.shtml" target="_blank" rel="noopener">Successful launch</a> <span class="related-meta">Global Times · Dec 14, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/" target="_blank" rel="noopener">Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week</a> <span class="related-meta">NASASpaceflight · Dec 14, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="falcon-9-block-5-ussf-321" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/us.svg" alt="United States of America" title="United States of America" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Falcon 9 Block 5 | USSF-321</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-14T02:10:58Z" data-precision="Second">Dec 14, 2026, 2:10 AM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Falcon 9 Block 5</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">SpaceX</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Space Launch Complex 4E • Vandenberg SFB, CA, USA</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Polar Orbit</div>
+          </div>
+        </div>
+        <p class="description"><span class="classified-badge">Classified mission</span> A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program. The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force…</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 4 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> A classified U.S. Space Force launch. Reports link it to a program building satellites that can track aircraft and missiles from orbit, reducing reliance on surveillance planes; the Space Force has not said what was on board.</p>
+          <ul class="related-list">
+            <li><a href="https://aerospaceglobalnews.com/news/ussf-321-spacex-falcon-9-sb-amti-space-force-launch/" target="_blank" rel="noopener">SpaceX launches latest US military mission to track airborne threats from space</a> <span class="related-meta">Aerospace Global News · Dec 14, 2026</span></li>
+            <li><a href="https://dailygalaxy.com/2026/12/spacex-launched-another-military-mission/" target="_blank" rel="noopener">SpaceX Launched Another Military Mission For A Satellite Network That Went From Proposal To Orbit In Six Months</a> <span class="related-meta">The Daily Galaxy · Dec 14, 2026</span></li>
+            <li><a href="https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/" target="_blank" rel="noopener">Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets</a> <span class="related-meta">Spaceflight Now · Dec 14, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/" target="_blank" rel="noopener">Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled</a> <span class="related-meta">NASASpaceflight · Dec 8, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="falcon-9-block-5-nrol-53" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/us.svg" alt="United States of America" title="United States of America" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Falcon 9 Block 5 | NROL-53</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-11T14:00:00Z" data-precision="Second">Dec 11, 2026, 2:00 PM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Falcon 9 Block 5</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">SpaceX</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Space Launch Complex 4E • Vandenberg SFB, CA, USA</div>
+          </div>
+        </div>
+        <p class="description"><span class="classified-badge">Classified mission</span> Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 4 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> NROL-53 carried a classified payload for the US National Reconnaissance Office, which builds and runs America&#x27;s spy satellites. It launched successfully on December 11 as the NRO&#x27;s eighth and final launch of 2026.</p>
+          <ul class="related-list">
+            <li><a href="https://intelligencecommunitynews.com/nrol-53-successfully-launched/" target="_blank" rel="noopener">NROL-53 successfully launched</a> <span class="related-meta">Intelligence Community News · Dec 14, 2026</span></li>
+            <li><a href="https://newspaceeconomy.ca/2026/12/16/spacex-nrol-53-classified-launch-vandenberg-december-11/" target="_blank" rel="noopener">SpaceX Launches Classified NROL-53 Mission From California</a> <span class="related-meta">New Space Economy · Dec 16, 2026</span></li>
+            <li><a href="https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/" target="_blank" rel="noopener">Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office</a> <span class="related-meta">Spaceflight Now · Dec 10, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/" target="_blank" rel="noopener">Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled</a> <span class="related-meta">NASASpaceflight · Dec 8, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="angara-12-kosmos-unknown-payload" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/ru.svg" alt="Russia" title="Russia" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Angara 1.2 | Kosmos (Unknown Payload)</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-11T10:50:00Z" data-precision="Minute">Dec 11, 2026, 10:50 AM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Angara 1.2</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">Russian Space Forces</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">35/1 • Plesetsk Cosmodrome, Russian Federation</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Sun-Synchronous Orbit</div>
+          </div>
+        </div>
+        <p class="description"><span class="classified-badge">Classified mission</span> Classified satellite(s) for the Russian military.</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 2 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> Russia&#x27;s military launched classified satellites on December 11 from Plesetsk. Russia&#x27;s Defense Ministry said contact was established and their systems work normally, but it has not said how many there are or what they do.</p>
+          <ul class="related-list">
+            <li><a href="https://united24media.com/war-in-ukraine/russia-launches-secretive-military-satellites-as-nuclear-space-weapon-fears-grow-25182" target="_blank" rel="noopener">Russia Launches Secretive Military Satellites as Nuclear Space Weapon Fears Grow</a> <span class="related-meta">UNITED24 Media · Dec 13, 2026</span></li>
+            <li><a href="https://militarnyi.com/en/news/russia-angara-1-2-rocket-military-satellite/" target="_blank" rel="noopener">Russia Launched Angara-1.2 Rocket Carrying Military Satellites</a> <span class="related-meta">Militarnyi · Dec 11, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="long-march-4b-gaofen-7-02" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/cn.svg" alt="China" title="China" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Long March 4B | Gaofen 7-02</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-11T03:11:00Z" data-precision="Minute">Dec 11, 2026, 3:11 AM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Long March 4B</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">China Aerospace Science and Technology Corporation</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Launch Complex 9 • Taiyuan Satellite Launch Center, People&#x27;s Republic of China</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Sun-Synchronous Orbit</div>
+          </div>
+        </div>
+        <p class="description">Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 3 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> A second stereo mapping satellite for China, launched successfully on Dec. 11. Its 3D imagery is meant to help with detailed maps, land and resource surveys, city planning, transport, environmental protection and emergency response.</p>
+          <ul class="related-list">
+            <li><span class="impact-tag">Impact</span> <a href="https://www.chinadailyhk.com/article/644142" target="_blank" rel="noopener">China launches high resolution Earth observation satellite</a> <span class="related-meta">China Daily HK · Dec 11, 2026</span></li>
+            <li><a href="https://www.bastillepost.com/global/article/6447364-china-launches-new-gaofen-satellite" target="_blank" rel="noopener">China launches new Gaofen satellite</a> <span class="related-meta">Bastille Post · Dec 11, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/" target="_blank" rel="noopener">Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled</a> <span class="related-meta">NASASpaceflight · Dec 8, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+      <article class="launch-card" id="long-march-4b-yaogan-56-22-to-27" data-exact="1">
+        <h3 class="launch-name"><img class="flag" src="../images/flags/cn.svg" alt="China" title="China" width="24" height="18" loading="lazy"><span class="launch-title notranslate" translate="no">Long March 4B | Yaogan 56-22 to 27</span></h3>
+        <div class="details">
+          <div>
+            <div class="label">Launch date (NET)</div>
+            <div class="value"><time datetime="2026-12-09T23:27:00Z" data-precision="Minute">Dec 9, 2026, 11:27 PM UTC</time></div>
+          </div>
+          <div>
+            <div class="label">Rocket</div>
+            <div class="value notranslate" translate="no">Long March 4B</div>
+          </div>
+          <div>
+            <div class="label">Provider</div>
+            <div class="value notranslate" translate="no">China Aerospace Science and Technology Corporation</div>
+          </div>
+          <div>
+            <div class="label">Status</div>
+            <div class="value"><span class="status status-go">Launch Successful</span></div>
+          </div>
+          <div>
+            <div class="label">Launch site</div>
+            <div class="value">Launch Area 94 (SLS-2 / 603) • Jiuquan Satellite Launch Center, People&#x27;s Republic of China</div>
+          </div>
+          <div>
+            <div class="label">Orbit</div>
+            <div class="value">Low Earth Orbit</div>
+          </div>
+        </div>
+        <p class="description"><span class="classified-badge">Classified mission</span> 6 Chinese military “remote sensing” satellite of unknown purposes.</p>
+        <details class="related">
+          <summary><span class="briefing-label">Mission briefing</span> <span class="related-count">Why it matters · 3 articles</span></summary>
+          <p class="why"><span class="why-label">Why it matters</span> Six more Chinese Yaogan remote sensing satellites reached orbit on Dec. 10. Chinese state media say they will support science experiments, land and resource surveys, crop yield estimates and disaster prevention; few other details are public.</p>
+          <ul class="related-list">
+            <li><a href="https://news.cgtn.com/news/2026-12-10/China-launches-satellites-22-27-of-Yaogan-56-group-1SL26dUa5IQ/share_amp.html" target="_blank" rel="noopener">China launches satellites 22–27 of Yaogan-56 group</a> <span class="related-meta">CGTN · Dec 10, 2026</span></li>
+            <li><a href="https://www.ecns.cn/cns-wire/2026-12-10/detail-ihfnvnhe3782491.shtml" target="_blank" rel="noopener">China launches Yaogan-56 satellites 22–27</a> <span class="related-meta">ECNS (China News Service) · Dec 10, 2026</span></li>
+            <li><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/" target="_blank" rel="noopener">Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled</a> <span class="related-meta">NASASpaceflight · Dec 8, 2026</span></li>
+          </ul>
+          <p class="related-credit">Space news linked by the <a href="https://spaceflightnewsapi.net/" target="_blank" rel="noopener">Spaceflight News API</a>. Why it matters and Impact articles are researched by OrbitAll with AI help; check the sources.</p>
+        </details>
+      </article>
+    </div>
+  </section>
+<!-- /BUILD:RECENT -->
+
+  <div class="about">
+    <strong>About OrbitAll</strong><br>
+    OrbitAll is a free, one-person project that gathers public space launch information, and the latest news from
+    the Moon, Mars and deep space, into one clean place.
+    Launch data comes from The Space Devs Launch Library 2 and is refreshed several times a day.
+    "NET" means "no earlier than": launch dates often move, so check the status before you plan around one.
+  </div>
+
+  <footer>
+    Data from <a href="https://thespacedevs.com/" target="_blank" rel="noopener">The Space Devs – Launch Library 2</a><br>
+    Built as a free personal project
+  </footer>
+
+  <script>
+    // The launch list is already in the page (written by scripts/build.py).
+    // This script only adds the live countdown and shows times in the visitor's time zone.
+    const EXACT = ["Second", "Minute"];
+    const NEAR = ["Hour"];
+
+    function localTime(date, withMinutes) {
+      return date.toLocaleString(undefined, {
+        month: "short", day: "numeric", year: "numeric",
+        hour: "numeric", minute: withMinutes ? "2-digit" : undefined,
+        timeZoneName: "short"
+      });
+    }
+
+    function localizeTimes() {
+      document.querySelectorAll("time[data-precision]").forEach(el => {
+        const p = el.dataset.precision;
+        const date = new Date(el.getAttribute("datetime"));
+        if (isNaN(date)) return;
+        if (EXACT.includes(p)) el.textContent = localTime(date, true);
+        else if (NEAR.includes(p)) el.textContent = "Around " + localTime(date, false);
+      });
+      const updated = document.getElementById("updated-time");
+      if (updated) {
+        const d = new Date(updated.getAttribute("datetime"));
+        if (!isNaN(d)) {
+          updated.textContent = localTime(d, true);
+          // Warn if the automatic update has stopped for a while
+          if (Date.now() - d.getTime() > 12 * 60 * 60 * 1000) {
+            updated.insertAdjacentText("afterend", " (may be out of date)");
+          }
+        }
+      }
+      const zone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      document.getElementById("tz-note").textContent =
+        "Exact times shown in your time zone" + (zone ? " (" + zone.replace(/_/g, " ") + ")" : "");
+    }
+
+    function nextLaunch() {
+      const now = Date.now();
+      for (const card of document.querySelectorAll(".launch-card[data-exact]")) {
+        const t = card.querySelector("time[datetime]");
+        const when = new Date(t.getAttribute("datetime")).getTime();
+        if (when > now) {
+          return { card, when, approx: NEAR.includes(t.dataset.precision) };
+        }
+      }
+      return null;
+    }
+
+    let shownCard = null;
+
+    function tick() {
+      const box = document.getElementById("countdown-content");
+      const next = nextLaunch();
+      if (!next) return;
+      const ms = next.when - Date.now();
+      const d = Math.floor(ms / 86400000);
+      const h = Math.floor(ms % 86400000 / 3600000);
+      const m = Math.floor(ms % 3600000 / 60000);
+      const s = Math.floor(ms % 60000 / 1000);
+      const clock = (next.approx ? "~ " : "") + `${d}d ${h}h ${m}m ${s}s`;
+
+      // Same launch as last second: only update the numbers and the live badge
+      if (shownCard === next.card) {
+        box.querySelector(".countdown-time").textContent = clock;
+        const row = box.querySelector(".watch");
+        const w = next.card.querySelector(".watch");
+        if (row && w) row.classList.toggle("is-live", isLive(w));
+        return;
+      }
+      shownCard = next.card;
+
+      box.innerHTML = "";
+      const label = document.createElement("div");
+      label.className = "countdown-label";
+      label.textContent = "Next launch in";
+      const time = document.createElement("div");
+      time.className = "countdown-time";
+      time.textContent = clock;
+      const mission = document.createElement("div");
+      mission.className = "countdown-mission notranslate";
+      mission.setAttribute("translate", "no");
+      const link = document.createElement("a");
+      link.href = "#" + next.card.id;
+      next.card.querySelectorAll(".launch-name .flag").forEach(f => mission.appendChild(f.cloneNode(true)));
+      link.textContent = next.card.querySelector(".launch-title").textContent;
+      mission.appendChild(link);
+      const when = document.createElement("div");
+      when.className = "countdown-when";
+      when.textContent = next.card.querySelector("time").textContent;
+      box.append(label, time, mission, when);
+      // Copy the launch's first watch link into the countdown box
+      const w = next.card.querySelector(".watch");
+      if (w) {
+        const row = document.createElement("div");
+        row.className = "watch" + (isLive(w) ? " is-live" : "");
+        const badge = document.createElement("span");
+        badge.className = "live-badge";
+        badge.textContent = "● LIVE NOW";
+        row.append(badge, w.querySelector(".watch-link").cloneNode(true));
+        box.append(row);
+      }
+      // And the launch's mission briefing, closed until clicked
+      const brief = next.card.querySelector(".related");
+      if (brief) {
+        const copy = brief.cloneNode(true);
+        copy.open = false;
+        box.append(copy);
+      }
+    }
+
+    // Marks a stream "LIVE NOW" from its start time until 90 minutes after liftoff
+    function isLive(w) {
+      if (w.dataset.live === "1") return true;
+      const now = Date.now();
+      const net = new Date(w.dataset.net).getTime();
+      const start = w.dataset.streamStart ? new Date(w.dataset.streamStart).getTime() : net - 30 * 60000;
+      return now >= start && now <= net + 90 * 60000;
+    }
+
+    function updateLive() {
+      document.querySelectorAll(".launch-card .watch").forEach(w => {
+        w.classList.toggle("is-live", isLive(w));
+      });
+    }
+
+    // The form posts to Buttondown in a new tab; this just shows a note on OrbitAll.
+    function handleNewsletter(n = "") {
+      const msg = document.getElementById("newsletter-msg" + n);
+      msg.style.display = "block";
+      msg.style.color = "var(--success)";
+      msg.textContent = "Almost done! Check your inbox and spam folder, then click the confirmation link to finish signing up.";
+      setTimeout(() => { document.getElementById("email" + n).value = ""; }, 500);
+    }
+
+    localizeTimes();
+    updateLive();
+    setInterval(updateLive, 30000);
+    tick();
+    setInterval(tick, 1000);
+  </script>
+  <script>
+    // ---- Night sky background --------------------------------------------
+    // Nebulae, a Milky Way band and stars are painted once; only the bright
+    // stars twinkle and the occasional shooting star is drawn each frame.
+    (function () {
+      const canvas = document.getElementById("sky");
+      if (!canvas || !canvas.getContext) return;
+      const ctx = canvas.getContext("2d");
+      const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let W = 0, H = 0, dpr = 1, sky = null, twinklers = [], shooting = null;
+      let nextShot = 0, last = 0, running = false;
+
+      // Same sky on every visit (seeded random numbers)
+      function rng(seed) {
+        return function () {
+          seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+          let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+          t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+          return ((t ^ t >>> 14) >>> 0) / 4294967296;
+        };
+      }
+      function gauss(r) { return (r() + r() + r() + r() - 2) / 2; }
+
+      const STAR_COLORS = [
+        [255, 255, 255], [255, 255, 255], [255, 255, 255], [226, 234, 255],
+        [202, 215, 255], [176, 196, 255], [255, 240, 214], [255, 222, 180], [255, 196, 170]
+      ];
+      function starColor(r) { return STAR_COLORS[Math.floor(r() * STAR_COLORS.length)]; }
+
+      function blob(g, x, y, rx, ry, rgba) {
+        g.save();
+        g.translate(x, y);
+        g.scale(1, ry / rx);
+        const grad = g.createRadialGradient(0, 0, 0, 0, 0, rx);
+        grad.addColorStop(0, rgba);
+        grad.addColorStop(1, rgba.replace(/[\d.]+\)$/, "0)"));
+        g.fillStyle = grad;
+        g.beginPath();
+        g.arc(0, 0, rx, 0, Math.PI * 2);
+        g.fill();
+        g.restore();
+      }
+
+      function dot(g, x, y, size, c, a) {
+        g.fillStyle = `rgba(${c[0]},${c[1]},${c[2]},${a})`;
+        g.beginPath();
+        g.arc(x, y, size, 0, Math.PI * 2);
+        g.fill();
+      }
+
+      function paintSky() {
+        const r = rng(8842);
+        const off = document.createElement("canvas");
+        off.width = W * dpr; off.height = H * dpr;
+        const g = off.getContext("2d");
+        g.scale(dpr, dpr);
+        const big = Math.max(W, H);
+
+        // Deep-space base
+        const base = g.createLinearGradient(0, 0, 0, H);
+        base.addColorStop(0, "#060a1c");
+        base.addColorStop(0.55, "#03040b");
+        base.addColorStop(1, "#08051a");
+        g.fillStyle = base;
+        g.fillRect(0, 0, W, H);
+
+        // Nebula clouds: a large glow plus many small puffs for texture
+        g.globalCompositeOperation = "lighter";
+        const nebulae = [
+          { x: 0.12, y: 0.22, s: 0.55, c: [110, 60, 210], a: 0.16 },
+          { x: 0.88, y: 0.12, s: 0.45, c: [30, 140, 210], a: 0.13 },
+          { x: 0.78, y: 0.82, s: 0.5, c: [190, 55, 150], a: 0.10 },
+          { x: 0.25, y: 0.95, s: 0.45, c: [50, 80, 210], a: 0.12 }
+        ];
+        nebulae.forEach(n => {
+          const cx = n.x * W, cy = n.y * H, rad = n.s * big;
+          blob(g, cx, cy, rad, rad * 0.65, `rgba(${n.c.join(",")},${n.a})`);
+          for (let i = 0; i < 45; i++) {
+            const px = cx + gauss(r) * rad * 0.7, py = cy + gauss(r) * rad * 0.45;
+            const pr = rad * (0.08 + r() * 0.22);
+            blob(g, px, py, pr, pr * (0.5 + r() * 0.5), `rgba(${n.c.join(",")},${(n.a * 0.35 * r()).toFixed(3)})`);
+          }
+        });
+
+        // Milky Way: a soft diagonal band with a dense river of tiny stars
+        const x1 = -0.1 * W, y1 = 0.92 * H, x2 = 1.1 * W, y2 = 0.05 * H;
+        const len = Math.hypot(x2 - x1, y2 - y1);
+        const nx = -(y2 - y1) / len, ny = (x2 - x1) / len;
+        const width = Math.min(W, H) * 0.16;
+        for (let i = 0; i < 160; i++) {
+          const t = r(), off2 = gauss(r) * width;
+          const x = x1 + (x2 - x1) * t + nx * off2, y = y1 + (y2 - y1) * t + ny * off2;
+          const pr = width * (0.5 + r() * 0.9);
+          blob(g, x, y, pr, pr * 0.6, `rgba(170,180,255,${(0.012 + r() * 0.018).toFixed(3)})`);
+        }
+        g.globalCompositeOperation = "source-over";
+        // Dark dust lane through the band
+        for (let i = 0; i < 70; i++) {
+          const t = r(), off2 = width * 0.15 + gauss(r) * width * 0.25;
+          const x = x1 + (x2 - x1) * t + nx * off2, y = y1 + (y2 - y1) * t + ny * off2;
+          const pr = width * (0.2 + r() * 0.35);
+          blob(g, x, y, pr, pr * 0.5, `rgba(3,4,11,${(0.05 + r() * 0.08).toFixed(3)})`);
+        }
+        const bandStars = Math.round(W * H / 700);
+        for (let i = 0; i < bandStars; i++) {
+          const t = r(), off2 = gauss(r) * width * 1.1;
+          const x = x1 + (x2 - x1) * t + nx * off2, y = y1 + (y2 - y1) * t + ny * off2;
+          dot(g, x, y, 0.25 + r() * 0.45, starColor(r), (0.25 + r() * 0.5).toFixed(2));
+        }
+
+        // Field stars across the whole sky
+        const field = Math.round(W * H / 1800);
+        for (let i = 0; i < field; i++) {
+          const big2 = r() < 0.06;
+          dot(g, r() * W, r() * H, big2 ? 0.9 + r() * 0.7 : 0.3 + r() * 0.6,
+              starColor(r), (big2 ? 0.7 + r() * 0.3 : 0.3 + r() * 0.5).toFixed(2));
+        }
+
+        // A few bright stars with a glow and light spikes
+        const bright = Math.max(5, Math.round(W * H / 160000));
+        g.globalCompositeOperation = "lighter";
+        for (let i = 0; i < bright; i++) {
+          const x = r() * W, y = r() * H, c = starColor(r), s = 1.2 + r() * 1.2;
+          blob(g, x, y, s * 9, s * 9, `rgba(${c.join(",")},0.16)`);
+          g.strokeStyle = `rgba(${c.join(",")},0.35)`;
+          g.lineWidth = 0.6;
+          g.beginPath();
+          g.moveTo(x - s * 9, y); g.lineTo(x + s * 9, y);
+          g.moveTo(x, y - s * 9); g.lineTo(x, y + s * 9);
+          g.stroke();
+          dot(g, x, y, s, c, 1);
+        }
+        g.globalCompositeOperation = "source-over";
+
+        // Stars that twinkle (drawn live)
+        twinklers = [];
+        const tw = Math.min(160, Math.round(W * H / 9000));
+        for (let i = 0; i < tw; i++) {
+          twinklers.push({
+            x: r() * W, y: r() * H, s: 0.7 + r() * 1.1, c: starColor(r),
+            a: 0.55 + r() * 0.45, speed: 0.6 + r() * 1.8, phase: r() * Math.PI * 2
+          });
+        }
+        sky = off;
+      }
+
+      function launchShootingStar(now) {
+        // Starts in the upper sky and falls down to the right or left
+        const fromLeft = Math.random() < 0.5;
+        const angle = 0.35 + Math.random() * 0.35;
+        shooting = {
+          x: fromLeft ? Math.random() * W * 0.6 : W * 0.4 + Math.random() * W * 0.6,
+          y: Math.random() * H * 0.45,
+          dx: (fromLeft ? 1 : -1) * Math.cos(angle),
+          dy: Math.sin(angle),
+          len: 140 + Math.random() * 140,
+          dist: 380 + Math.random() * 320,
+          start: now,
+          dur: 900 + Math.random() * 600
+        };
+        nextShot = now + 2500 + Math.random() * 3500;   // a new one every 2.5–6 seconds
+      }
+
+      function draw(now) {
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.drawImage(sky, 0, 0);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const t = now / 1000;
+        for (const s of twinklers) {
+          const a = still ? s.a * 0.8 : s.a * (0.45 + 0.55 * (0.5 + 0.5 * Math.sin(t * s.speed + s.phase)));
+          dot(ctx, s.x, s.y, s.s, s.c, a.toFixed(3));
+        }
+        if (shooting) {
+          const p = (now - shooting.start) / shooting.dur;
+          if (p >= 1) { shooting = null; }
+          else {
+            const ease = 1 - Math.pow(1 - p, 2);
+            const hx = shooting.x + shooting.dx * shooting.dist * ease;
+            const hy = shooting.y + shooting.dy * shooting.dist * ease;
+            const tail = shooting.len * Math.min(1, p * 3) * (1 - p * 0.5);
+            const tx = hx - shooting.dx * tail, ty = hy - shooting.dy * tail;
+            const fade = p < 0.8 ? 1 : (1 - p) / 0.2;
+            const grad = ctx.createLinearGradient(tx, ty, hx, hy);
+            grad.addColorStop(0, "rgba(180,210,255,0)");
+            grad.addColorStop(1, `rgba(235,245,255,${0.9 * fade})`);
+            ctx.strokeStyle = grad;
+            ctx.lineWidth = 1.6;
+            ctx.lineCap = "round";
+            ctx.beginPath();
+            ctx.moveTo(tx, ty);
+            ctx.lineTo(hx, hy);
+            ctx.stroke();
+            dot(ctx, hx, hy, 1.4, [255, 255, 255], fade);
+          }
+        }
+      }
+
+      function loop(now) {
+        if (!running) return;
+        if (now - last > 33) {          // about 30 frames a second is plenty
+          if (!shooting && now > nextShot) launchShootingStar(now);
+          draw(now);
+          last = now;
+        }
+        requestAnimationFrame(loop);
+      }
+
+      function resize() {
+        const nw = window.innerWidth;
+        const nh = Math.max(window.innerHeight, document.documentElement.clientHeight);
+        // Phones resize slightly as the address bar hides; skip small height changes
+        if (sky && nw === W && Math.abs(nh - H) < 120) return;
+        W = nw; H = nh;
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = W * dpr;
+        canvas.height = H * dpr;
+        paintSky();
+        draw(performance.now());
+      }
+
+      function start() {
+        if (still || running) return;
+        running = true;
+        nextShot = performance.now() + 1200;
+        requestAnimationFrame(loop);
+      }
+
+      let resizeTimer;
+      window.addEventListener("resize", () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(resize, 200);
+      });
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) running = false; else start();
+      });
+      resize();
+      start();
+    })();
+  </script>
+</body>
+</html>

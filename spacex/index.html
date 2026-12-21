@@ -793,23 +793,47 @@
       outline: none;
     }
 
-    .jump-nav a[href="#deep-space"] {
+    .jump-nav a[href$="deep-space-news/"] {
       border-color: rgba(167, 139, 250, 0.75);
       background: rgba(167, 139, 250, 0.18);
       color: #ddd6fe;
       box-shadow: 0 0 16px rgba(167, 139, 250, 0.25);
     }
 
-    .jump-nav a[href="#deep-space"]:hover,
-    .jump-nav a[href="#deep-space"]:focus-visible {
+    .jump-nav a[href$="deep-space-news/"]:hover,
+    .jump-nav a[href$="deep-space-news/"]:focus-visible {
       background: rgba(167, 139, 250, 0.32);
       border-color: #a78bfa;
       color: #ffffff;
       box-shadow: 0 0 22px rgba(167, 139, 250, 0.4);
     }
 
-    .jump-nav a[href="spacex/"],
-    .jump-nav a[href="./"] {
+    .jump-nav a[aria-current="page"] {
+      outline: 2px solid currentColor;
+      outline-offset: 2px;
+    }
+
+    .see-all {
+      margin: 0.4rem 0 0.8rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .see-all a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .see-all a:hover,
+    .see-all a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .recent .see-all {
+      margin-top: 1rem;
+    }
+
+    .jump-nav a[href$="spacex/"] {
       border-color: rgba(226, 232, 240, 0.75);
       background: rgba(226, 232, 240, 0.14);
       color: #f8fafc;
@@ -1209,12 +1233,11 @@
     </h1>
   </header>
 
-  <nav class="jump-nav" aria-label="Sections">
+  <nav class="jump-nav" aria-label="Pages">
     <a href="../">All launches</a>
-    <a href="#launches">Upcoming SpaceX</a>
-    <a href="#starship">Starship</a>
-    <a href="#recent">Recent SpaceX</a>
-    <a href="../#deep-space">Deep space news</a>
+    <a href="../spacex/" aria-current="page">SpaceX</a>
+    <a href="../deep-space-news/">Deep space news</a>
+    <a href="../recent-launches/">Recent launches</a>
   </nav>
 
   <section class="countdown-box" id="countdown-box" aria-label="Next launch">
@@ -1309,7 +1332,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-21T18:24:27Z">Dec 21, 2026, 6:24 PM UTC</time> • 10 upcoming SpaceX launches
+    Updated <time id="updated-time" datetime="2026-12-21T18:29:08Z">Dec 21, 2026, 6:29 PM UTC</time> • 10 upcoming SpaceX launches
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
