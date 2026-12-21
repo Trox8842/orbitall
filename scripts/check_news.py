@@ -15,7 +15,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NEWS_DIR = ROOT / "news"
 MAX_SUMMARY = 280
-TOPICS = {"Moon", "Mars", "Planets", "Asteroids & comets", "Sun", "Telescopes", "Deep space", "Exoplanets"}
+TOPICS = {"Moon", "Mars", "Planets", "Asteroids & comets", "Sun", "Telescopes", "Deep space", "Exoplanets",
+          "SpaceX"}
 NAME = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.json$")
 
 

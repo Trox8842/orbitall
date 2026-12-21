@@ -16,9 +16,13 @@ of the home page, so OrbitAll covers more than the launch schedule.
 | `Telescopes` | JWST, Hubble, Roman, Euclid, Chandra, Rubin and similar discoveries |
 | `Exoplanets` | Planets around other stars, atmospheres, habitability findings |
 | `Deep space` | Voyager, New Horizons, interstellar space, deep-space networks, anything else beyond the Moon |
+| `SpaceX` | Starship test flights and milestones, SpaceX's Moon lander for NASA's Artemis, Falcon Heavy deep-space launches, Mars plans, major firsts (e.g. booster reuse records) |
 
-**Leave out:** launch schedules (the launch list covers them), Starlink and other Earth-orbit
-satellites, routine ISS news, company finance, and opinion pieces. A deep-space mission's
+**Leave out:** launch schedules (the launch list covers them), routine Starlink batches and other
+Earth-orbit satellites, routine ISS news, company finance, opinion pieces, and Elon Musk's
+personal or political news. `SpaceX` stories are the exception to the Earth-orbit rule: Starship
+test flights count even when they don't leave Earth orbit. At most 2 `SpaceX` stories per run, so
+the section stays about deep space as a whole. A deep-space mission's
 *launch* is fine as a story once it has flown (e.g. "Mars probe on its way").
 
 ## Each run
@@ -89,6 +93,7 @@ satellites, routine ISS news, company finance, and opinion pieces. A deep-space 
 
 ## On the site
 
+`SpaceX` stories also appear in the SpaceX news section of the SpaceX page (`spacex/`).
 The home page previews the 3 newest stories, and the Deep space news page
 (`deep-space-news/`) shows up to 60 from the last 90 days. Older files can stay in `news/`;
 they simply stop showing.

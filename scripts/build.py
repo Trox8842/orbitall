@@ -357,7 +357,9 @@ def load_news(now, days=NEWS_DAYS, limit=NEWS_MAX):
     return stories[:limit]
 
 
-def deep_space_html(stories, more=""):
+def deep_space_html(stories, more="", sid="deep-space", title="Deep space news",
+                    intro="The Moon, Mars, the planets and beyond: the latest from missions "
+                          "and telescopes exploring past Earth orbit."):
     if not stories:
         return ""
     cards = []
@@ -379,10 +381,9 @@ def deep_space_html(stories, more=""):
             f'        <p class="news-meta">{esc(meta)}</p>\n'
             f'        <p class="news-summary">{esc(s["summary"])}</p>{more_html}\n'
             f'      </article>')
-    return (f'  <section class="deep-space" id="deep-space" aria-label="Deep space news">\n'
-            f'    <h2 class="section-title">Deep space news</h2>\n'
-            f'    <p class="section-intro">The Moon, Mars, the planets and beyond: the latest from missions '
-            f'and telescopes exploring past Earth orbit.</p>\n'
+    return (f'  <section class="deep-space" id="{sid}" aria-label="{esc(title)}">\n'
+            f'    <h2 class="section-title">{esc(title)}</h2>\n'
+            f'    <p class="section-intro">{esc(intro)}</p>\n'
             f'    <div class="news-grid">\n' + "\n".join(cards) + "\n    </div>\n"
             + (f'    <p class="see-all"><a href="{more}">See all deep space news →</a></p>\n' if more else "")
             + f'    <p class="related-credit">Stories picked and summarized by OrbitAll with AI help; '
@@ -630,7 +631,7 @@ def starship_html(upcoming, recent):
             + '  </section>')
 
 
-def spacex_page(home, upcoming, recent, now, stamp, readable):
+def spacex_page(home, upcoming, recent, now, stamp, readable, stories=()):
     """The SpaceX page: SpaceX launches only, a Starship summary and its own title."""
     up = [l for l in upcoming if is_spacex(l)]
     rec = [l for l in recent if is_spacex(l)]
@@ -640,7 +641,10 @@ def spacex_page(home, upcoming, recent, now, stamp, readable):
         "LAUNCHES": "\n".join(card(l) for l in up)
                     or '      <p class="section-intro">No SpaceX launch is scheduled right now.</p>',
         "RECENT": recent_html(rec, "Recent SpaceX launches"),
-        "DEEPSPACE": starship_html(up, rec),
+        "DEEPSPACE": starship_html(up, rec) + "\n" + deep_space_html(
+            [s for s in stories if s["topic"] == "SpaceX"][:9], more="../deep-space-news/",
+            sid="spacex-news", title="SpaceX news",
+            intro="Starship test flights, SpaceX's Moon lander for NASA, Mars plans and other big SpaceX milestones."),
         "COUNTDOWN": "    " + countdown_html(up, now).replace("Next launch", "Next SpaceX launch"),
         "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
                    f' • {len(up)} upcoming SpaceX launches',
@@ -762,7 +766,8 @@ def main():
     page = replace_block(page, "JSONLD", json_ld(upcoming))
     INDEX.write_text(page, "utf-8")
     for path, html_text in (
-            (SPACEX_PAGE, spacex_page(page, upcoming, recent, now, stamp, readable)),
+            (SPACEX_PAGE, spacex_page(page, upcoming, recent, now, stamp, readable,
+                                      load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX))),
             (NEWS_PAGE, news_page(page, load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX), stamp, readable)),
             (RECENT_PAGE, recent_page(page, recent, stamp, readable))):
         path.parent.mkdir(exist_ok=True)
