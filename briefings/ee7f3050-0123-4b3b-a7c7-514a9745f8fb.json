@@ -1,0 +1,23 @@
+{
+ "launch_id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+ "launch_name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+ "why_it_matters": "These two small satellites joined CentiSpace, a planned Chinese constellation that boosts satellite-navigation signals such as BeiDou from low orbit, aiming at faster, more precise positioning for uses like connected devices, power grids and disaster response.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "Navigation Satellite Pair Deployed via Jiuquan Mission [Kuaizhou-1A]",
+   "url": "https://www.china-in-space.com/p/navigation-satellite-pair-deployed",
+   "site": "China in Space",
+   "published": "2026-12-21T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "Performance Evaluation of CentiSpace Navigation Augmentation Experiment Satellites",
+   "url": "https://www.mdpi.com/1424-8220/23/12/5704",
+   "site": "Sensors (MDPI)",
+   "published": "2023-06-19T00:00:00Z",
+   "angle": "impact"
+  }
+ ],
+ "updated": "2026-12-21T21:27:05Z"
+}

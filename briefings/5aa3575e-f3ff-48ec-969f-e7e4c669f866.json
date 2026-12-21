@@ -1,0 +1,23 @@
+{
+ "launch_id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+ "launch_name": "Electron | BlackSky Gen-3 7",
+ "why_it_matters": "BlackSky's Gen-3 satellites take sharp Earth photos, showing details about 35 cm across, and deliver them within hours. The company sells the images and AI analysis mainly to defense and intelligence agencies to track changes on the ground.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "BlackSky's Fifth Gen-3 Attains First Light in Hours, Expanding Constellation Capacity and Decision-Making Speed for Customers",
+   "url": "https://www.businesswire.com/news/home/20260913076796/en/",
+   "site": "BlackSky (Business Wire)",
+   "published": "2026-09-13T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "BlackSky Beams Gen-3 Images Home at Record Speed",
+   "url": "https://payloadspace.com/blacksky-beams-gen-3-images-home-at-record-speed/",
+   "site": "Payload",
+   "published": "2025-11-25T00:00:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-21T21:27:05Z"
+}

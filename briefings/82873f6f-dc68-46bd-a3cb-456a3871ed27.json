@@ -1,23 +1,30 @@
 {
  "launch_id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
  "launch_name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
- "why_it_matters": "SpaceX is developing Starship as a fully reusable rocket, which could make reaching space far cheaper. On Flight 16 it plans to deploy 24 Starlink satellites and, for the first time, catch both the booster and the ship at the launch tower.",
+ "why_it_matters": "SpaceX is building Starship as a fully reusable rocket to make spaceflight much cheaper; it is also NASA's planned Moon lander. Flight 16 aims to deploy 24 Starlink satellites and catch both stages at the tower, a first full recovery of an orbital rocket.",
  "classified": false,
  "articles": [
   {
-   "title": "SpaceX will try to catch both Starship stages on Sunday, December 20",
-   "url": "https://interestingengineering.com/space/spacex-targets-historic-double-rocket-catch",
-   "site": "Interesting Engineering",
-   "published": "2026-12-15T00:00:00Z",
+   "title": "Live coverage: SpaceX aims to launch Starship Flight 16 following 'significant leak' in propellant loading system",
+   "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+   "site": "Spaceflight Now",
+   "published": "2026-12-20T20:24:00Z",
    "angle": "coverage"
   },
   {
-   "title": "SpaceX Starship Flight 16: Can it finally catch both rocket stages?",
-   "url": "https://aerospaceglobalnews.com/news/spacex-targets-double-starship-catch-flight-16/",
-   "site": "Aerospace Global News",
-   "published": "2026-12-15T14:19:00Z",
+   "title": "Starship flight 16: SpaceX will try again for a historic double catch",
+   "url": "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353",
+   "site": "ABC News",
+   "published": "2026-12-19T11:30:00Z",
+   "angle": "impact"
+  },
+  {
+   "title": "Starship Flight 16 aims to catch both booster and ship for the first time in history",
+   "url": "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
+   "site": "Teslarati",
+   "published": "2026-12-21T00:00:00Z",
    "angle": "coverage"
   }
  ],
- "updated": "2026-12-18T01:31:40Z"
+ "updated": "2026-12-21T21:27:05Z"
 }

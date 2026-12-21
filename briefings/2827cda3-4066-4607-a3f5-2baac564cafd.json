@@ -1,0 +1,23 @@
+{
+ "launch_id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+ "launch_name": "Long March 12 | SatNet LEO Group TBD?",
+ "why_it_matters": "This launch is expected to carry another batch of satellites for Guowang, China's state-run satellite internet network, planned to grow to about 13,000 satellites offering broadband from low orbit, similar to Starlink.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "China launches 1st set of spacecraft for planned 13,000-satellite broadband constellation (photo)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/china-launches-1st-set-of-spacecraft-for-planned-13-000-satellite-broadband-constellation-photo",
+   "site": "Space.com",
+   "published": "2024-12-17T00:00:00Z",
+   "angle": "impact"
+  },
+  {
+   "title": "China launches new internet satellites",
+   "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
+   "site": "China Daily (Xinhua)",
+   "published": "2026-12-21T06:05:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-21T21:27:05Z"
+}

@@ -1,23 +1,30 @@
 {
  "launch_id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
- "launch_name": "Long March 8A | SatNet LEO Group TBD?",
- "why_it_matters": "This launch is expected to add a batch of satellites to Guowang, China's state-run satellite internet network, which is planned to grow to about 13,000 satellites and offer low-delay internet from orbit, similar to Starlink.",
+ "launch_name": "Long March 8A | SatNet LEO Group 32",
+ "why_it_matters": "This successful Dec 21 launch added the 32nd batch of satellites to Guowang, China's state-run satellite internet network, which is planned to grow to about 13,000 satellites offering broadband from low orbit, similar to Starlink.",
  "classified": false,
  "articles": [
   {
-   "title": "China launches 28th internet satellite batch, expands its answer to Starlink",
-   "url": "https://www.rnamedia.in/space/china-launches-28th-internet-satellite-batch-expands-its-answer-to-starlink/25071",
-   "site": "RNA",
-   "published": "2026-10-26T00:00:00Z",
-   "angle": "impact"
+   "title": "China launches new internet satellites",
+   "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
+   "site": "China Daily (Xinhua)",
+   "published": "2026-12-21T06:05:00Z",
+   "angle": "coverage"
   },
   {
-   "title": "China's Long March 8A rocket rolled out for launch on December 20, 2026—what we know",
-   "url": "https://starlust.org/chinas-long-march-8a-rocket-rolled-out-for-launch-on-december-20-2026-what-we-know/",
-   "site": "Starlust",
-   "published": "2026-12-17T08:30:00Z",
+   "title": "Long March 8A orbits the 32nd group of internet satellites",
+   "url": "https://www.ventureatlas.org/news/2026-12-21-casc-satnet-leo-32",
+   "site": "Venture Atlas",
+   "published": "2026-12-21T00:46:00Z",
    "angle": "coverage"
+  },
+  {
+   "title": "China launches 1st set of spacecraft for planned 13,000-satellite broadband constellation (photo)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/china-launches-1st-set-of-spacecraft-for-planned-13-000-satellite-broadband-constellation-photo",
+   "site": "Space.com",
+   "published": "2024-12-17T00:00:00Z",
+   "angle": "impact"
   }
  ],
- "updated": "2026-12-19T21:26:08Z"
+ "updated": "2026-12-21T21:27:05Z"
 }
