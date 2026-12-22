@@ -162,6 +162,9 @@ def stream_label(s, provider):
     return label + (f" ({', '.join(extras)})" if extras else "")
 
 
+STREAM_LEAD_HOURS = 8     # coverage never starts earlier than this before liftoff
+
+
 def watch_html(l, finished):
     if not l["streams"] or finished:
         return ""
@@ -175,7 +178,11 @@ def watch_html(l, finished):
             cls += " watch-spacex"
         links.append(f'          <a class="{cls}" href="{esc(s["url"])}" target="_blank" '
                      f'rel="noopener nofollow">▶ {esc(stream_label(s, l["provider"]))}</a>')
-    starts = sorted(s["start"] for s in l["streams"] if s["start"])
+    # When a launch slips, its streams can keep the old start time for days. Ignore those,
+    # or the page would say "LIVE NOW" long before the launch.
+    net = parse_time(l["net"])
+    starts = sorted(s["start"] for s in l["streams"]
+                    if s["start"] and net and parse_time(s["start"]) >= net - timedelta(hours=STREAM_LEAD_HOURS))
     start_attr = f' data-stream-start="{esc(starts[0])}"' if starts else ""
     note = ""
     if starts:
@@ -364,14 +371,14 @@ def deep_space_html(stories, more="", sid="deep-space", title="Deep space news",
         return ""
     cards = []
     for s in stories:
-        lead, more = s["articles"][0], s["articles"][1:]
+        lead, others = s["articles"][0], s["articles"][1:]
         date = f"{s['date'].strftime('%b')} {s['date'].day}, {s['date'].year}"
         meta = " · ".join(x for x in (lead.get("site"), date) if x)
         tags = "".join(f'<span class="news-tag">{esc(t)}</span>' for t in (s["topic"], s["mission"]) if t)
         more_html = ""
-        if more:
+        if others:
             links = ", ".join(f'<a href="{esc(a["url"])}" target="_blank" rel="noopener">'
-                              f'{esc(a.get("site") or "More")}</a>' for a in more)
+                              f'{esc(a.get("site") or "More")}</a>' for a in others)
             more_html = f'\n        <p class="news-more">Also: {links}</p>'
         cards.append(
             f'      <article class="news-card">\n'
@@ -560,7 +567,7 @@ def json_ld(launches, name="Upcoming rocket launches", page_url=SITE_URL):
     return f'<script type="application/ld+json">\n{text}\n</script>'
 
 
-SPACEX_TITLE = "SpaceX Launch Schedule: Falcon 9 &amp; Starship Countdowns | OrbitAll"
+SPACEX_TITLE = "SpaceX Launch Schedule: Next Falcon 9 &amp; Starship | OrbitAll"
 SPACEX_DESC = ("When is the next SpaceX launch? Live countdowns for every Falcon 9 and Starship flight, "
                "where to watch the webcast, and how recent missions went.")
 PAGES = [("../", "All launches"), ("../spacex/", "SpaceX"),
@@ -650,7 +657,7 @@ def spacex_page(home, upcoming, recent, now, stamp, readable, stories=()):
                    f' • {len(up)} upcoming SpaceX launches',
         "JSONLD": json_ld(up, "Upcoming SpaceX launches", SITE_URL + "spacex/"),
     })
-    return page.replace('<h2 class="section-title">Upcoming rocket launches</h2>',
+    return page.replace('<h2 class="section-title">Rocket launch schedule: upcoming launches</h2>',
                         '<h2 class="section-title">Upcoming SpaceX launches</h2>', 1)
 
 
