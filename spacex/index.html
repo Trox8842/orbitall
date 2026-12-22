@@ -1141,6 +1141,72 @@
       color: #ffffff;
     }
 
+    .rocket-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      margin: 0 0 1.4rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .rocket-links a {
+      padding: 0.35rem 0.9rem;
+      border: 1px solid rgba(125, 211, 252, 0.35);
+      border-radius: 999px;
+      color: #bae6fd;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .rocket-links a:hover,
+    .rocket-links a:focus-visible,
+    .rocket-links a[aria-current="page"] {
+      background: rgba(125, 211, 252, 0.2);
+      color: #ffffff;
+    }
+
+    .next-line { color: var(--text); font-size: 1.02rem; }
+
+    .rocket-guide { margin-top: 2.5rem; }
+
+    .guide-box {
+      background: rgba(10, 14, 28, 0.72);
+      border: 1px solid rgba(100, 140, 255, 0.14);
+      border-radius: 16px;
+      padding: 1.4rem 1.5rem;
+      margin-bottom: 2rem;
+      line-height: 1.65;
+    }
+
+    .guide-box p { margin: 0 0 0.9rem; }
+
+    .rocket-facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.9rem 1.4rem;
+      margin: 1.2rem 0 0;
+    }
+
+    .rocket-facts dt { color: var(--muted); font-size: 0.8rem; }
+    .rocket-facts dd { margin: 0.1rem 0 0; font-weight: 600; }
+
+    .rocket-faq h3 { font-size: 1.02rem; margin: 0 0 0.3rem; }
+
+    .rocket-history { list-style: none; margin: 0; padding: 0; }
+
+    .rocket-history li {
+      padding: 0.9rem 0;
+      border-bottom: 1px solid rgba(100, 140, 255, 0.12);
+    }
+
+    .rocket-history li:first-child { padding-top: 0; }
+    .rocket-history li:last-child { padding-bottom: 0; border-bottom: 0; }
+
+    .rocket-history p { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.92rem; line-height: 1.55; }
+
     footer {
       margin-top: 2.5rem;
       text-align: center;
@@ -1342,7 +1408,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-22T01:48:04Z">Dec 22, 2026, 1:48 AM UTC</time> • 10 upcoming SpaceX launches
+    Updated <time id="updated-time" datetime="2026-12-22T02:06:06Z">Dec 22, 2026, 2:06 AM UTC</time> • 10 upcoming SpaceX launches
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
@@ -1350,6 +1416,13 @@
 
   <main>
     <h2 class="section-title">Upcoming SpaceX launches</h2>
+<!-- BUILD:ROCKETS -->
+    <nav class="rocket-links" aria-label="SpaceX rockets">
+      <span>SpaceX rockets:</span>
+      <a href="/rockets/falcon-9/">Falcon 9</a>
+      <a href="/rockets/starship/">Starship</a>
+    </nav>
+<!-- /BUILD:ROCKETS -->
     <div class="launches" id="launches">
 <!-- BUILD:LAUNCHES -->
       <article class="launch-card" id="falcon-9-block-5-starlink-group-15-21" data-exact="1">
