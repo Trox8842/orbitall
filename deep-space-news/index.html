@@ -1088,6 +1088,31 @@
       font-size: 1.05rem;
     }
 
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-top: 1.1rem;
+    }
+
+    .social-links a {
+      padding: 0.5rem 1.1rem;
+      border: 1px solid rgba(125, 211, 252, 0.45);
+      border-radius: 999px;
+      color: #bae6fd;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .social-links a:hover,
+    .social-links a:focus-visible {
+      background: rgba(125, 211, 252, 0.2);
+      color: #ffffff;
+    }
+
     footer {
       margin-top: 2.5rem;
       text-align: center;
@@ -1203,6 +1228,10 @@
       <button type="submit">Subscribe</button>
     </form>
     <p id="newsletter-msg" style="margin-top: 0.9rem; font-size: 0.9rem; display: none;"></p>
+    <div class="social-links">
+      <a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">Follow on X</a>
+      <a href="https://bsky.app/profile/orbit-all.bsky.social" target="_blank" rel="me noopener">Follow on Bluesky</a>
+    </div>
   </section>
 
   <div class="status-bar">
@@ -1319,6 +1348,7 @@
   </div>
 
   <footer>
+    Follow OrbitAll on <a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">X</a> and <a href="https://bsky.app/profile/orbit-all.bsky.social" target="_blank" rel="me noopener">Bluesky</a><br>
     Data from <a href="https://thespacedevs.com/" target="_blank" rel="noopener">The Space Devs – Launch Library 2</a><br>
     Built as a free personal project
   </footer>
