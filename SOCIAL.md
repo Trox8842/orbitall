@@ -38,7 +38,7 @@ nothing worth posting, don't post.
 ```
 <flag> Launching <this afternoon / tonight>: <Launch name> at <time> ET.
 <Why it matters, one line.>
-Watch live + your local time: https://trox8842.github.io/orbitall/#<slug>
+Watch live + your local time: https://orbitallspace.com/#<slug>
 #<RocketOrAgency> #SpaceLaunch
 ```
 
@@ -56,7 +56,7 @@ Watch live + your local time: https://trox8842.github.io/orbitall/#<slug>
 <flag> <time>: <short name>, <what it does>
 <flag> <time>: <short name>, <what it does>
 
-Countdowns in your local time: https://trox8842.github.io/orbitall/
+Countdowns in your local time: https://orbitallspace.com/
 #<Rocket> #SpaceLaunch
 ```
 
@@ -65,7 +65,7 @@ Countdowns in your local time: https://trox8842.github.io/orbitall/
 ```
 <✅ Success / ⚠️ Result>: <Launch name>. <One line on what happened, only if confirmed.>
 <Why it matters, one short line.>
-Mission briefing: https://trox8842.github.io/orbitall/#<slug>
+Mission briefing: https://orbitallspace.com/#<slug>
 #<RocketOrAgency> #SpaceLaunch
 ```
 
@@ -76,7 +76,7 @@ Only after the result is in the launch data or in a reliable source you opened. 
 ```
 <emoji> <What happened, one plain sentence.>
 <Why it matters, one line.> (Source: <NASA / ESA / outlet>)
-More: https://trox8842.github.io/orbitall/deep-space-news/
+More: https://orbitallspace.com/deep-space-news/
 #<MissionOrAgency> #Space
 ```
 
@@ -96,7 +96,7 @@ Top picks (ET):
 <flag> <short name>: <Day time>
 <flag> <short name>: <Day time>
 
-Full schedule, countdowns and where to watch: https://trox8842.github.io/orbitall/
+Full schedule, countdowns and where to watch: https://orbitallspace.com/
 #SpaceLaunch
 ```
 

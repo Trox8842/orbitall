@@ -22,7 +22,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 # ---- Settings ---------------------------------------------------------------
-SITE_URL = "https://trox8842.github.io/orbitall/"   # change if you add a custom domain
+SITE_URL = "https://orbitallspace.com/"   # change if you add a custom domain
 API_URL = "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=25&mode=detailed"   # detailed includes webcast links
 PREVIOUS_URL = "https://ll.thespacedevs.com/2.3.0/launches/previous/?limit=40&mode=detailed&net__gte={since}"
 RECENT_DAYS = 14         # launches stay on the site this many days after liftoff

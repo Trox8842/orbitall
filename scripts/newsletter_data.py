@@ -16,7 +16,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://trox8842.github.io/orbitall/"
+SITE = "https://orbitallspace.com/"
 ET = ZoneInfo("America/New_York")
 BIG = ["starship", "crew", "artemis", "dragon", "orion", "new glenn", "ariane", "isro",
        "gaganyaan", "moon", "lunar", "mars", "nasa", "esa", "jaxa", "h3", "vulcan", "sls"]

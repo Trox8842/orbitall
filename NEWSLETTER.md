@@ -62,7 +62,7 @@ was delayed. Use only results the data confirms; say "results still to be confir
 the rest.>
 
 Times are US Eastern. The full schedule, in your own time zone, with live countdowns and
-where to watch: https://trox8842.github.io/orbitall/
+where to watch: https://orbitallspace.com/
 
 Have a question or a launch you'd like covered? Just reply.
 
