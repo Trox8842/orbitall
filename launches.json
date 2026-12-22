@@ -1,107 +1,7 @@
 {
- "updated": "2026-12-22T20:59:18Z",
+ "updated": "2026-12-22T21:21:08Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "slug": "starship-starlink-group-31-3-starship-flight-16",
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-21T21:13:57Z",
-   "precision": "Second",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Starship V3",
-   "provider": "SpaceX",
-   "mission": "Starlink Group 31-3 (Starship Flight 16)",
-   "orbit": "Low Earth Orbit",
-   "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch…",
-   "pad": "Orbital Launch Pad 2",
-   "location": "SpaceX Starbase, TX, USA",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm",
-     "publisher": "X",
-     "source": "x.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-21T20:27:03Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs",
-     "publisher": "SPACE AFFAIRS",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-21T20:22:40Z",
-     "priority": 9
-    }
-   ],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "SpaceX is building Starship as a fully reusable rocket to make spaceflight much cheaper; it is also NASA's planned Moon lander. Flight 16 aims to deploy 24 Starlink satellites and catch both stages at the tower, a first full recovery of an orbital rocket.",
-   "briefing_articles": [
-    {
-     "title": "Live coverage: SpaceX aims to launch Starship Flight 16 following 'significant leak' in propellant loading system",
-     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-20T20:24:00Z",
-     "impact": false
-    },
-    {
-     "title": "Starship flight 16: SpaceX will try again for a historic double catch",
-     "url": "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353",
-     "site": "ABC News",
-     "published": "2026-12-19T11:30:00Z",
-     "impact": true
-    },
-    {
-     "title": "Starship Flight 16 aims to catch both booster and ship for the first time in history",
-     "url": "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
-     "site": "Teslarati",
-     "published": "2026-12-21T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "news": [
-    {
-     "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-20T14:24:25Z",
-     "roundup": false
-    },
-    {
-     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
-     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-20T04:17:49Z",
-     "roundup": false
-    },
-    {
-     "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-19T06:01:22Z",
-     "roundup": false
-    },
-    {
-     "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
-     "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-     "site": "Arstechnica",
-     "published": "2026-12-14T21:28:02Z",
-     "roundup": false
-    }
-   ]
-  },
   {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
    "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
@@ -146,7 +46,18 @@
    "pad": "Rocket Lab Launch Complex 1B",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "webcast_live": false,
-   "streams": [],
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=XXhtGLsOodw",
+     "publisher": "Rocket Lab",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-23T04:25:00Z",
+     "priority": 10
+    }
+   ],
    "flags": [
     {
      "code": "us",
@@ -361,8 +272,23 @@
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
+   "why": "Launch trackers expect more satellites for Geely's Geesatcom network, though the payload is not yet confirmed. The network gives connected cars, fishing boats and remote equipment a satellite data link, including for rescues and emergencies.",
+   "briefing_articles": [
+    {
+     "title": "Geely Launches 11 Satellites for 52-Satellite Constellation in Second Launch Within a Month",
+     "url": "https://www.geely.com/en/news/2025/geely-satellites-second-launch-month",
+     "site": "Geely",
+     "published": "2025-09-09T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "Geely constellation expands to 52 satellites with latest launch",
+     "url": "https://regional.chinadaily.com.cn/ezhejiang/etaizhou/2025-09/09/c_1123416.htm",
+     "site": "China Daily",
+     "published": "2025-09-09T00:00:00Z",
+     "impact": true
+    }
+   ],
    "news": []
   },
   {
@@ -610,8 +536,23 @@
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
+   "why": "The second test of China's Long March 12A, a rocket built so its first stage can return and fly again. Its December 2025 debut reached orbit, but the booster crashed when its landing failed; China's space agency said that flight still gave useful data for reusable rockets.",
+   "briefing_articles": [
+    {
+     "title": "China debuts Long March 12A reusable rocket in Jiuquan test flight",
+     "url": "https://www.spacedaily.com/reports/China_debuts_Long_March_12A_reusable_rocket_in_Jiuquan_test_flight_999.html",
+     "site": "Space Daily",
+     "published": "2025-12-26T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "Long March 12A Reaches Orbit in Reusable Rocket Debut, Booster Landing Falls Short",
+     "url": "https://aiaa.org/2025/12/23/long-march-12a-reaches-orbit-in-reusable-rocket-debut-booster-landing-falls-short/",
+     "site": "AIAA",
+     "published": "2025-12-23T00:00:00Z",
+     "impact": false
+    }
+   ],
    "news": []
   },
   {
@@ -1149,6 +1090,134 @@
    ]
   },
   {
+   "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
+   "slug": "sslv-aayulsat-1a-others",
+   "name": "SSLV | AayulSAT-1A & others",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "SSLV",
+   "provider": "Indian Space Research Organization",
+   "mission": "AayulSAT-1A & others",
+   "orbit": "Low Earth Orbit",
+   "description": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
+   "pad": "Satish Dhawan Space Centre First Launch Pad",
+   "location": "Satish Dhawan Space Centre, India",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "in",
+     "name": "India"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": []
+  },
+  {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "slug": "starship-starlink-group-31-3-starship-flight-16",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "net": "2026-12-21T21:13:57Z",
+   "precision": "Second",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Starship V3",
+   "provider": "SpaceX",
+   "mission": "Starlink Group 31-3 (Starship Flight 16)",
+   "orbit": "Low Earth Orbit",
+   "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch…",
+   "pad": "Orbital Launch Pad 2",
+   "location": "SpaceX Starbase, TX, USA",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm",
+     "publisher": "X",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-21T20:27:03Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs",
+     "publisher": "SPACE AFFAIRS",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-21T20:22:40Z",
+     "priority": 9
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "SpaceX is building Starship as a fully reusable rocket to make spaceflight much cheaper; it is also NASA's planned Moon lander. Flight 16 aims to deploy 24 Starlink satellites and catch both stages at the tower, a first full recovery of an orbital rocket.",
+   "briefing_articles": [
+    {
+     "title": "Live coverage: SpaceX aims to launch Starship Flight 16 following 'significant leak' in propellant loading system",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-20T20:24:00Z",
+     "impact": false
+    },
+    {
+     "title": "Starship flight 16: SpaceX will try again for a historic double catch",
+     "url": "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353",
+     "site": "ABC News",
+     "published": "2026-12-19T11:30:00Z",
+     "impact": true
+    },
+    {
+     "title": "Starship Flight 16 aims to catch both booster and ship for the first time in history",
+     "url": "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
+     "site": "Teslarati",
+     "published": "2026-12-21T00:00:00Z",
+     "impact": false
+    }
+   ],
+   "news": [
+    {
+     "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-20T14:24:25Z",
+     "roundup": false
+    },
+    {
+     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-20T04:17:49Z",
+     "roundup": false
+    },
+    {
+     "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-19T06:01:22Z",
+     "roundup": false
+    },
+    {
+     "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
+     "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+     "site": "Arstechnica",
+     "published": "2026-12-14T21:28:02Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
    "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
    "slug": "kuaizhou-1a-centispace-1-group-07-01-02",
    "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
@@ -1449,12 +1518,19 @@
     }
    ],
    "classified": true,
-   "why": "A classified U.S. Space Force mission. The Space Force has not said what it carried; news reports say it added satellites to the Space Data Network Backbone, a planned low-orbit network meant to move military data quickly around the world.",
+   "why": "A classified U.S. Space Force mission; officials have not said what it carried. Some reports link it to the Space Data Network Backbone, a planned low-orbit network for moving military data worldwide, but that is unconfirmed.",
    "briefing_articles": [
     {
      "title": "SpaceX Launches Classified US Space Force Mission From California",
      "url": "https://thedefensepost.com/2026/12/17/spacex-classified-us-space-mission/",
      "site": "The Defense Post",
+     "published": "2026-12-17T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "SpaceX launches second classified US Space Force mission in four days",
+     "url": "https://aerospaceglobalnews.com/news/spacex-ussf-491-launch-us-space-force-starshield/",
+     "site": "Aerospace Global News",
      "published": "2026-12-17T00:00:00Z",
      "impact": false
     },
@@ -1525,6 +1601,13 @@
      "url": "https://globenewswire.com/news-release/2026/12/18/3424590/0/en/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-s-space-force.html",
      "site": "Rocket Lab (GlobeNewswire)",
      "published": "2026-12-18T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "Rocket Lab Flies First Missile Defense Mission Under $266M US Space Force Deal",
+     "url": "https://thedefensepost.com/2026/12/19/rocket-lab-flies-first-missile-defense-mission-under-266m-us-space-force-deal/",
+     "site": "The Defense Post",
+     "published": "2026-12-19T00:00:00Z",
      "impact": false
     }
    ],
