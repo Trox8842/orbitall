@@ -22,3 +22,9 @@ Test locally with `python scripts/build.py` (no packages needed).
   stories and results with "See all" links.
 - The SpaceX page, `spacex/index.html`, from the finished home page, keeping only SpaceX launches,
   with its own title, description and a Starship summary. Edit the home page design and both pages follow.
+
+## Rocket pages
+- `scripts/build.py` also writes `rockets/<rocket>/` for every rocket in `rocket_guides.json` (Falcon 9, Starship,
+  Electron, Ariane 6, Long March). To add a rocket, add an entry there: `match` is the text to look for in the
+  rocket's name, and the rest is the guide, facts, questions and sources shown on its page.
+- `rocket_history.json` remembers each finished launch of those rockets, so their results never drop off. Don't edit it by hand.

@@ -45,6 +45,10 @@ SITEMAP = ROOT / "sitemap.xml"
 SPACEX_PAGE = ROOT / "spacex" / "index.html"   # made from index.html, SpaceX launches only
 NEWS_PAGE = ROOT / "deep-space-news" / "index.html"
 RECENT_PAGE = ROOT / "recent-launches" / "index.html"
+GUIDES_FILE = ROOT / "rocket_guides.json"       # text for the rocket pages, one entry per rocket
+HISTORY_FILE = ROOT / "rocket_history.json"     # past launches of those rockets; grows over time
+HISTORY_SHOWN = 60           # past launches listed on a rocket page
+BACKFILL_URL = "https://ll.thespacedevs.com/2.3.0/launches/previous/?limit=100&mode=detailed"
 HOME_TEASER = 3              # stories and results previewed on the home page
 NEWS_PAGE_DAYS = 90          # the Deep space news page keeps stories this long
 NEWS_PAGE_MAX = 60
@@ -607,8 +611,12 @@ def subpage(home, folder, title, desc, subtitle, blocks, drop=()):
         if not n:
             sys.exit(f"{folder} page: could not find {pat}")
     # The page lives one folder down, so local images and page links need ../
-    page = re.sub(r'(src|srcset|href)="images/', r'\1="../images/', page)
-    page = re.sub(r'href="(spacex|deep-space-news|recent-launches)/"', r'href="../\1/"', page)
+    # (rocket pages are two folders down and use addresses from the top of the site)
+    up = "/" if "/" in folder else "../"
+    page = re.sub(r'(src|srcset|href)="images/', rf'\1="{up}images/', page)
+    page = re.sub(r'href="(\.\./)?(spacex|deep-space-news|recent-launches)/"', rf'href="{up}\2/"', page)
+    if up == "/":
+        page = page.replace('<a href="../">', '<a href="/">')
     return page
 
 
@@ -656,6 +664,7 @@ def spacex_page(home, upcoming, recent, now, stamp, readable, stories=()):
         "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
                    f' • {len(up)} upcoming SpaceX launches',
         "JSONLD": json_ld(up, "Upcoming SpaceX launches", SITE_URL + "spacex/"),
+        "ROCKETS": rocket_links([g for g in load_guides() if g["maker"] == "SpaceX"], label="SpaceX rockets"),
     })
     return page.replace('<h2 class="section-title">Rocket launch schedule: upcoming launches</h2>',
                         '<h2 class="section-title">Upcoming SpaceX launches</h2>', 1)
@@ -702,6 +711,134 @@ def recent_page(home, recent, stamp, readable):
                    f' • {len(recent)} launches in the last {RECENT_DAYS} days',
         "JSONLD": "",
     }, NO_UPCOMING)
+
+
+# ---- Rocket pages: rockets/<slug>/ ------------------------------------------
+def load_guides():
+    return json.loads(GUIDES_FILE.read_text("utf-8")) if GUIDES_FILE.exists() else []
+
+
+def guide_for(l, guides):
+    rocket = (l.get("rocket") or "").lower()
+    return next((g for g in guides if any(m in rocket for m in g["match"])), None)
+
+
+HISTORY_FIELDS = ("id", "slug", "name", "net", "precision", "status", "status_abbrev", "rocket",
+                  "provider", "location", "description", "classified", "why")
+
+
+def update_history(finished, guides, own, shared, live=True):
+    """Remember every finished launch of a rocket that has a page. The first live run also
+    asks the launch service for its latest 100 past launches, so new pages don't start empty."""
+    try:
+        saved = json.loads(HISTORY_FILE.read_text("utf-8"))
+    except Exception:
+        saved = {"backfilled": False, "launches": {}}
+    known = saved["launches"]
+    if live and not saved["backfilled"]:
+        try:
+            old = [simplify(x) for x in fetch(BACKFILL_URL).get("results", [])]
+            for l in old:
+                apply_briefing(l, own, shared)
+            finished = old + list(finished)      # today's data wins
+            saved["backfilled"] = True
+        except Exception as err:
+            print(f"Past launches unavailable this time: {err}")
+    for l in finished:
+        if l.get("id") and l.get("net") and guide_for(l, guides):
+            known[l["id"]] = {k: l.get(k) for k in HISTORY_FIELDS}
+    HISTORY_FILE.write_text(json.dumps(saved, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    return sorted(known.values(), key=lambda l: l["net"], reverse=True)
+
+
+def rocket_links(guides, current="", label="Browse by rocket"):
+    links = "\n".join(f'      <a href="/rockets/{g["slug"]}/"'
+                      + (' aria-current="page"' if g["slug"] == current else "")
+                      + f'>{esc(g["name"])}</a>' for g in guides)
+    return (f'    <nav class="rocket-links" aria-label="{esc(label)}">\n'
+            f'      <span>{esc(label)}:</span>\n{links}\n    </nav>')
+
+
+def next_sentence(g, upcoming):
+    """The question people type into Google, answered in one sentence."""
+    name = esc(g["name"])
+    for l in upcoming:
+        dt = parse_time(l["net"])
+        if dt and l["precision"] in EXACT | NEAR_EXACT:
+            mission = esc(l["mission"] or l["name"].split("|")[-1].strip())
+            when = (f'<time datetime="{esc(l["net"])}" data-precision="{esc(l["precision"])}">'
+                    f'{esc(describe_when(dt, l["precision"]))}</time>')
+            place = f', from {esc(l["location"])}' if l["location"] else ""
+            sure = "" if l["status_abbrev"].lower() == "go" else " The date is not confirmed yet."
+            return f'The next {name} launch is <strong>{mission}</strong>: {when}{place}.{sure}'
+    return f'No {name} launch has a confirmed time yet. This page updates every hour.'
+
+
+def rocket_guide_html(g, upcoming):
+    name = esc(g["name"])
+    facts = "\n".join(f'        <div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>' for k, v in g["facts"])
+    faq = [(f"When is the next {g['name']} launch?", next_sentence(g, upcoming)),
+           (f"How can I watch a {g['name']} launch?" if g["name"][0] not in "AE" else f"How can I watch an {g['name']} launch?",
+            "Use the Watch buttons on each launch above. They appear as soon as a stream is announced, "
+            "often only a day or two before liftoff.")]
+    if any("watch" in q.lower() for q, _ in g["faq"]):
+        faq.pop()
+    faq += [(q, esc(a)) for q, a in g["faq"]]
+    qa = "\n".join(f'      <h3>{esc(q)}</h3>\n      <p>{a}</p>' for q, a in faq)
+    sources = ", ".join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a>' for t, u in g["sources"])
+    paras = "\n".join(f'      <p>{esc(p)}</p>' for p in g["intro"])
+    return (f'  <section class="rocket-guide" aria-label="About {name}">\n'
+            f'    <h2 class="section-title">About {name}</h2>\n'
+            f'    <div class="guide-box">\n{paras}\n      <dl class="rocket-facts">\n{facts}\n      </dl>\n    </div>\n'
+            f'    <h2 class="section-title">Common questions</h2>\n'
+            f'    <div class="guide-box rocket-faq">\n{qa}\n'
+            f'      <p class="related-credit">Facts from {sources}. Written by OrbitAll with AI help.</p>\n    </div>\n'
+            f'  </section>')
+
+
+def rocket_history_html(g, history):
+    rows = []
+    for l in history[:HISTORY_SHOWN]:
+        dt = parse_time(l["net"])
+        cls = STATUS_CLASS.get((l["status_abbrev"] or "").lower(), "status-other")
+        mission = l["name"].split("|", 1)[-1].strip()
+        version = f' <span class="related-meta">{esc(l["rocket"])}</span>' if g["slug"] in ("long-march", "ariane-6") else ""
+        note = f'\n        <p>{esc(l["why"])}</p>' if l.get("why") else ""
+        rows.append(f'      <li>\n        <div><strong class="notranslate" translate="no">{esc(mission)}</strong>{version}'
+                    f' <span class="status {cls}">{esc(l["status"])}</span></div>\n'
+                    f'        <div class="related-meta">{dt.strftime("%b")} {dt.day}, {dt.year} · {esc(l["location"])}</div>{note}\n'
+                    f'      </li>')
+    body = ('    <div class="guide-box"><ul class="rocket-history">\n' + "\n".join(rows) + "\n    </ul></div>\n" if rows else
+            '    <p class="section-intro">Results appear here after the next launch.</p>\n')
+    return (f'  <section class="recent" id="recent" aria-label="Past launches">\n'
+            f'    <h2 class="section-title">Past {esc(g["name"])} launches and results</h2>\n{body}  </section>')
+
+
+def rocket_page(home, g, guides, upcoming, history, now, stamp, readable):
+    name = esc(g["name"])
+    up = [l for l in upcoming if guide_for(l, [g])]
+    past = [l for l in history if guide_for(l, [g])]
+    plural = "rockets" if g["slug"] == "long-march" else "rocket"
+    desc = (f"When is the next {name} launch? Live countdown, every upcoming {name} launch, where to watch, "
+            f"past results and a plain-English guide.")
+    drop = [r'  <section class="newsletter newsletter-second".*?</section>\n']
+    if not any(l["precision"] in EXACT | NEAR_EXACT for l in up):
+        drop.append(NO_UPCOMING[0])
+    page = subpage(home, f"rockets/{g['slug']}", f"{name} Launch Schedule: Next Launch &amp; Results | OrbitAll", desc,
+                   f"<strong>{name} launch schedule:</strong> every upcoming launch of {esc(g['maker'])}'s {name} {plural}, "
+                   f"with live countdowns, where to watch and past results", {
+        "LAUNCHES": "\n".join(card(l) for l in up),
+        "RECENT": rocket_history_html(g, past),
+        "DEEPSPACE": rocket_guide_html(g, up),
+        "COUNTDOWN": "    " + countdown_html(up, now).replace("Next launch", f"Next {name} launch"),
+        "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
+                   f' • {len(up)} upcoming {name} launch{"" if len(up) == 1 else "es"}',
+        "JSONLD": "",
+        "ROCKETS": rocket_links(guides, g["slug"], "Rockets"),
+    }, drop)
+    return page.replace('<h2 class="section-title">Rocket launch schedule: upcoming launches</h2>',
+                        f'<h2 class="section-title">Upcoming {name} launches</h2>\n'
+                        f'    <p class="section-intro next-line">{next_sentence(g, up)}</p>', 1)
 
 
 def replace_block(page, name, content):
@@ -771,6 +908,8 @@ def main():
                          f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
                          f' • {len(upcoming)} upcoming launches')
     page = replace_block(page, "JSONLD", json_ld(upcoming))
+    guides = load_guides()
+    page = replace_block(page, "ROCKETS", rocket_links(guides))
     INDEX.write_text(page, "utf-8")
     for path, html_text in (
             (SPACEX_PAGE, spacex_page(page, upcoming, recent, now, stamp, readable,
@@ -780,6 +919,12 @@ def main():
         path.parent.mkdir(exist_ok=True)
         path.write_text(html_text, "utf-8")
 
+    history = update_history(recent, guides, own, shared, live=not args.from_file)
+    for g in guides:
+        path = ROOT / "rockets" / g["slug"] / "index.html"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(rocket_page(page, g, guides, upcoming, history, now, stamp, readable), "utf-8")
+
     DATA_FILE.write_text(json.dumps({"updated": stamp, "source": "The Space Devs Launch Library 2",
                                      "launches": launches}, ensure_ascii=False, indent=1) + "\n", "utf-8")
     SITEMAP.write_text(
@@ -787,7 +932,8 @@ def main():
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f'  <url><loc>{SITE_URL}</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
         + "".join(f'  <url><loc>{SITE_URL}{p}/</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
-                  for p in ("spacex", "deep-space-news", "recent-launches")) +
+                  for p in ["spacex", "deep-space-news", "recent-launches"]
+                  + [f"rockets/{g['slug']}" for g in guides]) +
         '</urlset>\n', "utf-8")
     print(f"Wrote {len(launches)} launches at {stamp}")
 

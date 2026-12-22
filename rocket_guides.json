@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "falcon-9",
+    "name": "Falcon 9",
+    "match": ["falcon 9"],
+    "maker": "SpaceX",
+    "intro": [
+      "Falcon 9 is SpaceX's workhorse and the rocket you are most likely to see on this schedule. It carries Starlink internet satellites, NASA astronauts, cargo, science missions and military satellites.",
+      "What sets it apart is the landing. After lifting the rocket through the thickest air, the first stage flies back and touches down on a drone ship at sea or a pad on land, then flies again. The version flying today is called Falcon 9 Block 5."
+    ],
+    "facts": [["Built by", "SpaceX, United States"], ["Height", "About 70 m (229 ft)"], ["Lifts to low Earth orbit", "Up to 22,800 kg, less when the booster lands"], ["First flight", "June 2010; Block 5 in May 2018"], ["Launches from", "Florida and California"], ["Reusable", "First stage and nose cone; the second stage is not"]],
+    "faq": [
+      ["Where does Falcon 9 launch from?", "Cape Canaveral and Kennedy Space Center in Florida, and Vandenberg Space Force Base in California. Each launch above lists its site."],
+      ["Does Falcon 9 carry astronauts?", "Yes. It has launched crews in SpaceX's Dragon spacecraft since May 2020, for NASA and for private missions."],
+      ["What does “Block 5” mean?", "It is the current version of the rocket, built so that the first stage can fly many times. Launch lists often write the full name, Falcon 9 Block 5."]
+    ],
+    "sources": [["Falcon 9 Block 5, Wikipedia", "https://en.wikipedia.org/wiki/Falcon_9_Block_5"]]
+  },
+  {
+    "slug": "starship",
+    "name": "Starship",
+    "match": ["starship"],
+    "maker": "SpaceX",
+    "intro": [
+      "Starship is the largest rocket ever flown. SpaceX is still testing it, and each flight tries something new, so launches draw big crowds and often change date.",
+      "It has two parts: the Super Heavy booster with 33 engines, and the Starship upper stage. SpaceX wants both to be reusable, and it has caught returning boosters with the arms of the launch tower. NASA has picked a version of Starship to land Artemis astronauts on the Moon."
+    ],
+    "facts": [["Built by", "SpaceX, United States"], ["Height", "About 124 m (408 ft), Version 3"], ["Lifts to low Earth orbit", "About 100,000 kg is the goal for Version 3"], ["First full flight", "April 20, 2023"], ["Launches from", "Starbase, Texas"], ["Reusable", "Designed to be, both stages; still in testing"]],
+    "faq": [
+      ["Where does Starship launch from?", "Starbase, SpaceX's site on the Texas coast. Launch pads in Florida are under construction."],
+      ["What is Starship for?", "Launching large batches of Starlink satellites, landing NASA's Artemis astronauts on the Moon and, in the long run, flights to Mars."],
+      ["Why do Starship dates change so often?", "It is a test program. Each flight needs hardware checks, good weather and approval from US regulators, so dates often move."]
+    ],
+    "sources": [["SpaceX Starship, Wikipedia", "https://en.wikipedia.org/wiki/SpaceX_Starship"]]
+  },
+  {
+    "slug": "electron",
+    "name": "Electron",
+    "match": ["electron"],
+    "maker": "Rocket Lab",
+    "intro": [
+      "Electron is Rocket Lab's small rocket. It gives small satellites their own ride to exactly the orbit they need, instead of sharing space on a bigger rocket.",
+      "It is about as tall as a five-story building, has a light carbon-fiber body, and uses engines that are largely 3D printed, with pumps driven by electric motors. Rocket Lab also gives its missions playful names, like “LOX'd & Loaded”."
+    ],
+    "facts": [["Built by", "Rocket Lab, United States and New Zealand"], ["Height", "18 m (59 ft)"], ["Lifts to low Earth orbit", "Up to about 300 kg"], ["First flight", "May 25, 2017"], ["Launches from", "Mahia, New Zealand, and Wallops Island, Virginia"], ["Reusable", "No; some boosters have been recovered from the sea"]],
+    "faq": [
+      ["Where does Electron launch from?", "Mostly from Launch Complex 1 on New Zealand's Mahia Peninsula. Some missions fly from Launch Complex 2 on Wallops Island, Virginia."],
+      ["What does Electron carry?", "Small satellites: Earth imaging, weather, communications, science and national security missions."],
+      ["What is HASTE?", "A version of Electron for short suborbital test flights, used to test high-speed technology. It flies from Virginia."]
+    ],
+    "sources": [["Electron, Wikipedia", "https://www.wikipedia.org/wiki/Electron_rocket"], ["Rocket Lab", "https://rocketlabcorp.com/about-us/"]]
+  },
+  {
+    "slug": "ariane-6",
+    "name": "Ariane 6",
+    "match": ["ariane 6"],
+    "maker": "ArianeGroup",
+    "intro": [
+      "Ariane 6 is Europe's main heavy rocket. It gives European countries their own way to launch weather, navigation, science and defense satellites without relying on other nations.",
+      "It comes in two versions. Ariane 62 has two boosters for lighter loads, and Ariane 64 has four and lifts about twice as much. The upper stage can restart its engine in space, so one launch can drop satellites in different orbits."
+    ],
+    "facts": [["Built by", "ArianeGroup for the European Space Agency; launches run by Arianespace"], ["Height", "Up to 62 m (203 ft)"], ["Lifts to low Earth orbit", "About 10,300 kg (Ariane 62) or 21,600 kg (Ariane 64)"], ["First flight", "July 9, 2024"], ["Launches from", "Kourou, French Guiana"], ["Reusable", "No"]],
+    "faq": [
+      ["Where does Ariane 6 launch from?", "Europe's Spaceport near Kourou in French Guiana, South America. It is close to the equator, which gives eastbound rockets an extra push from Earth's rotation."],
+      ["What is the difference between Ariane 62 and Ariane 64?", "The last digit is the number of boosters. Ariane 62 has two, Ariane 64 has four."],
+      ["Why does Europe need its own rocket?", "So that it can launch its own satellites when it needs to, including those for weather forecasting, navigation and security."]
+    ],
+    "sources": [["CNES: Ariane 6", "https://centrespatialguyanais.cnes.fr/en/ariane-6"], ["ESA: Ariane 6", "https://www.esa.int/Ariane_6"], ["DLR media kit (German)", "https://www.dlr.de/en/latest/news/2024/ariane-6-ready-for-inaugural-flight/ariane-6_media-kit_de_web.pdf/@@download/file"]]
+  },
+  {
+    "slug": "long-march",
+    "name": "Long March",
+    "match": ["long march"],
+    "maker": "CASC",
+    "intro": [
+      "Long March is China's main family of rockets, not a single model. Different versions carry astronauts, Moon and Mars probes, and most of China's satellites. In Chinese it is called Chang Zheng, so you will also see names like CZ-12.",
+      "The number tells you the version. China often announces a launch only shortly before it happens and says little about the payload, so many entries here say “Unknown Payload” until after liftoff."
+    ],
+    "facts": [["Built by", "China Aerospace Science and Technology Corporation (CASC)"], ["First flight", "April 24, 1970"], ["Total launches", "More than 600"], ["Largest version", "Long March 5B, about 25,000 kg to low Earth orbit"], ["Carries astronauts", "Long March 2F, with the Shenzhou spacecraft"], ["Launches from", "Jiuquan, Taiyuan, Xichang and Wenchang"]],
+    "faq": [
+      ["Where do Long March rockets launch from?", "Four main sites in China: Jiuquan in the Gobi Desert, Taiyuan, Xichang, and Wenchang on the island of Hainan."],
+      ["What is SatNet?", "China's state-run satellite internet network, also called Guowang. It is planned to grow to about 13,000 satellites, similar to Starlink, and many Long March flights carry satellites for it."],
+      ["Can I watch Long March launches live?", "Sometimes. State media stream the big missions, such as crewed flights. Most others have no official stream, and videos appear afterward."]
+    ],
+    "sources": [["Long March rocket family, Wikipedia", "https://en.wikipedia.org/wiki/Long_March_(rocket_family)"]]
+  }
+]
