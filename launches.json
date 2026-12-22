@@ -1,76 +1,7 @@
 {
- "updated": "2026-12-21T23:50:55Z",
+ "updated": "2026-12-22T00:56:57Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
-   "slug": "long-march-8a-satnet-leo-group-32",
-   "name": "Long March 8A | SatNet LEO Group 32",
-   "net": "2026-12-21T00:46:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Long March 8A",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "SatNet LEO Group 32",
-   "orbit": "Low Earth Orbit",
-   "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
-   "pad": "Commercial LC-1",
-   "location": "Wenchang Space Launch Site, People's Republic of China",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://www.youtube.com/watch?v=uTAbVj1D3vQ",
-     "publisher": "ThatSpaceDogeGuy",
-     "source": "youtube.com",
-     "official": false,
-     "language": "Chinese",
-     "lang_code": "zn",
-     "start": "2026-12-21T00:29:59Z",
-     "priority": 10
-    }
-   ],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": false,
-   "why": "This successful Dec 21 launch added the 32nd batch of satellites to Guowang, China's state-run satellite internet network, which is planned to grow to about 13,000 satellites offering broadband from low orbit, similar to Starlink.",
-   "briefing_articles": [
-    {
-     "title": "China launches new internet satellites",
-     "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
-     "site": "China Daily (Xinhua)",
-     "published": "2026-12-21T06:05:00Z",
-     "impact": false
-    },
-    {
-     "title": "Long March 8A orbits the 32nd group of internet satellites",
-     "url": "https://www.ventureatlas.org/news/2026-12-21-casc-satnet-leo-32",
-     "site": "Venture Atlas",
-     "published": "2026-12-21T00:46:00Z",
-     "impact": false
-    },
-    {
-     "title": "China launches 1st set of spacecraft for planned 13,000-satellite broadband constellation (photo)",
-     "url": "https://www.space.com/space-exploration/launches-spacecraft/china-launches-1st-set-of-spacecraft-for-planned-13-000-satellite-broadband-constellation-photo",
-     "site": "Space.com",
-     "published": "2024-12-17T00:00:00Z",
-     "impact": true
-    }
-   ],
-   "news": [
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
-     "roundup": true
-    }
-   ]
-  },
   {
    "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
    "slug": "kuaizhou-1a-centispace-1-group-07-01-02",
@@ -118,7 +49,7 @@
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "slug": "starship-starlink-group-31-3-starship-flight-16",
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-21T21:13:56Z",
+   "net": "2026-12-21T21:13:57Z",
    "precision": "Second",
    "status": "Payload Deployed",
    "status_abbrev": "Deployed",
@@ -1174,6 +1105,132 @@
    "why": "",
    "briefing_articles": [],
    "news": []
+  },
+  {
+   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+   "slug": "falcon-heavy-griffin-mission-one",
+   "name": "Falcon Heavy | Griffin Mission One",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Falcon Heavy",
+   "provider": "SpaceX",
+   "mission": "Griffin Mission One",
+   "orbit": "Lunar Orbit",
+   "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar…",
+   "pad": "Launch Complex 39A",
+   "location": "Kennedy Space Center, FL, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "NASA Provides Progress Update on Moon Base Rovers",
+     "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
+     "site": "NASA",
+     "published": "2026-10-20T15:00:10Z",
+     "roundup": false
+    },
+    {
+     "title": "NASA JPL Testing Readies Voyager Technologies Lander for Moon Mission",
+     "url": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
+     "site": "NASA",
+     "published": "2026-10-13T13:00:00Z",
+     "roundup": false
+    },
+    {
+     "title": "Astrobotic unveils Griffin-1 lunar lander",
+     "url": "https://spacenews.com/astrobotic-unveils-griffin-1-lunar-lander/",
+     "site": "SpaceNews",
+     "published": "2026-06-16T20:48:57Z",
+     "roundup": false
+    },
+    {
+     "title": "Astrobotic showcases Griffin-1 lander ahead of environmental testing in California",
+     "url": "https://spaceflightnow.com/2026/06/16/astrobotic-showcases-griffin-1-lander-ahead-of-environmental-testing-in-california/",
+     "site": "Spaceflight Now",
+     "published": "2026-06-16T01:08:24Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
+   "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+   "slug": "long-march-8a-satnet-leo-group-32",
+   "name": "Long March 8A | SatNet LEO Group 32",
+   "net": "2026-12-21T00:46:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Long March 8A",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "SatNet LEO Group 32",
+   "orbit": "Low Earth Orbit",
+   "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
+   "pad": "Commercial LC-1",
+   "location": "Wenchang Space Launch Site, People's Republic of China",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=uTAbVj1D3vQ",
+     "publisher": "ThatSpaceDogeGuy",
+     "source": "youtube.com",
+     "official": false,
+     "language": "Chinese",
+     "lang_code": "zn",
+     "start": "2026-12-21T00:29:59Z",
+     "priority": 10
+    }
+   ],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "This successful Dec 21 launch added the 32nd batch of satellites to Guowang, China's state-run satellite internet network, which is planned to grow to about 13,000 satellites offering broadband from low orbit, similar to Starlink.",
+   "briefing_articles": [
+    {
+     "title": "China launches new internet satellites",
+     "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
+     "site": "China Daily (Xinhua)",
+     "published": "2026-12-21T06:05:00Z",
+     "impact": false
+    },
+    {
+     "title": "Long March 8A orbits the 32nd group of internet satellites",
+     "url": "https://www.ventureatlas.org/news/2026-12-21-casc-satnet-leo-32",
+     "site": "Venture Atlas",
+     "published": "2026-12-21T00:46:00Z",
+     "impact": false
+    },
+    {
+     "title": "China launches 1st set of spacecraft for planned 13,000-satellite broadband constellation (photo)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/china-launches-1st-set-of-spacecraft-for-planned-13-000-satellite-broadband-constellation-photo",
+     "site": "Space.com",
+     "published": "2024-12-17T00:00:00Z",
+     "impact": true
+    }
+   ],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
