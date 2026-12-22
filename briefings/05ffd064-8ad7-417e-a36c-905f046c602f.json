@@ -1,13 +1,20 @@
 {
  "launch_id": "05ffd064-8ad7-417e-a36c-905f046c602f",
  "launch_name": "Falcon 9 Block 5 | USSF-491",
- "why_it_matters": "A classified U.S. Space Force mission. The Space Force has not said what it carried; news reports say it added satellites to the Space Data Network Backbone, a planned low-orbit network meant to move military data quickly around the world.",
+ "why_it_matters": "A classified U.S. Space Force mission; officials have not said what it carried. Some reports link it to the Space Data Network Backbone, a planned low-orbit network for moving military data worldwide, but that is unconfirmed.",
  "classified": true,
  "articles": [
   {
    "title": "SpaceX Launches Classified US Space Force Mission From California",
    "url": "https://thedefensepost.com/2026/12/17/spacex-classified-us-space-mission/",
    "site": "The Defense Post",
+   "published": "2026-12-17T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "SpaceX launches second classified US Space Force mission in four days",
+   "url": "https://aerospaceglobalnews.com/news/spacex-ussf-491-launch-us-space-force-starshield/",
+   "site": "Aerospace Global News",
    "published": "2026-12-17T00:00:00Z",
    "angle": "coverage"
   },
@@ -19,5 +26,5 @@
    "angle": "coverage"
   }
  ],
- "updated": "2026-12-18T21:22:00Z"
+ "updated": "2026-12-22T21:40:00Z"
 }

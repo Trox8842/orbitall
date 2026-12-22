@@ -1,0 +1,23 @@
+{
+ "launch_id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
+ "launch_name": "Long March 12A | Flight 2",
+ "why_it_matters": "The second test of China's Long March 12A, a rocket built so its first stage can return and fly again. Its December 2025 debut reached orbit, but the booster crashed when its landing failed; China's space agency said that flight still gave useful data for reusable rockets.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "China debuts Long March 12A reusable rocket in Jiuquan test flight",
+   "url": "https://www.spacedaily.com/reports/China_debuts_Long_March_12A_reusable_rocket_in_Jiuquan_test_flight_999.html",
+   "site": "Space Daily",
+   "published": "2025-12-26T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "Long March 12A Reaches Orbit in Reusable Rocket Debut, Booster Landing Falls Short",
+   "url": "https://aiaa.org/2025/12/23/long-march-12a-reaches-orbit-in-reusable-rocket-debut-booster-landing-falls-short/",
+   "site": "AIAA",
+   "published": "2025-12-23T00:00:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-22T21:40:00Z"
+}
