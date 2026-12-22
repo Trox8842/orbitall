@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:05:25Z",
+ "updated": "2026-12-22T16:03:56Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -146,99 +146,6 @@
    ]
   },
   {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "slug": "ariane-62-metop-sg-b1",
-   "name": "Ariane 62 | Metop-SG B1",
-   "net": "2026-12-23T00:36:00Z",
-   "precision": "Minute",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Ariane 62",
-   "provider": "Arianespace",
-   "mission": "Metop-SG B1",
-   "orbit": "Sun-Synchronous Orbit",
-   "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
-   "pad": "Ariane Launch Area 4",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
-     "publisher": "Arianespace",
-     "source": "youtube.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-23T00:07:00Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
-     "publisher": "European Space Agency, ESA",
-     "source": "youtube.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-23T00:07:00Z",
-     "priority": 11
-    }
-   ],
-   "flags": [
-    {
-     "code": "fr",
-     "name": "France"
-    }
-   ],
-   "classified": false,
-   "why": "Europe's newest polar weather satellite uses microwave instruments to measure rain, sea ice, soil moisture and ocean winds, even through clouds. Weather services feed this data into the 12-hour to 10-day forecasts behind storm warnings.",
-   "briefing_articles": [
-    {
-     "title": "Europe's new era of weather forecasting to continue with the launch of MetOp-SG B1",
-     "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1",
-     "site": "Airbus",
-     "published": "2026-12-15T00:00:00Z",
-     "impact": true
-    },
-    {
-     "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-     "site": "ESA",
-     "published": "2026-12-20T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "news": [
-    {
-     "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
-     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-20T23:40:59Z",
-     "roundup": false
-    },
-    {
-     "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
-     "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-17T22:42:01Z",
-     "roundup": false
-    },
-    {
-     "title": "Ariane 6 to launch MetOp-SGB1 weather satellite",
-     "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-17T22:29:45Z",
-     "roundup": false
-    },
-    {
-     "title": "Time to wake up MetOp-SG-B1 weather satellite",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite",
-     "site": "ESA",
-     "published": "2026-11-04T09:10:00Z",
-     "roundup": false
-    }
-   ]
-  },
-  {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "slug": "electron-loxd-loaded-loxsat-1",
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -308,7 +215,7 @@
    "streams": [
     {
      "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
-     "publisher": "X",
+     "publisher": "SpaceX",
      "source": "x.com",
      "official": true,
      "language": "English",
@@ -416,71 +323,6 @@
     }
    ],
    "news": []
-  },
-  {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "slug": "vega-c-iride-1",
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-26T09:44:25Z",
-   "precision": "Second",
-   "status": "To Be Confirmed",
-   "status_abbrev": "TBC",
-   "rocket": "Vega-C",
-   "provider": "Avio S.p.A",
-   "mission": "IRIDE 1",
-   "orbit": "Low Earth Orbit",
-   "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "it",
-     "name": "Italy"
-    }
-   ],
-   "classified": false,
-   "why": "Six Italian radar satellites will begin a 12-satellite fleet that regularly images Italy to spot changes on the ground. Public bodies such as Civil Protection plan to use IRIDE data to watch landslide risk, wildfires, coastlines and infrastructure.",
-   "briefing_articles": [
-    {
-     "title": "Avio to launch six Nimbus Sar satellites for the Iride program",
-     "url": "https://www.avionews.it/item/1271971-avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program.html",
-     "site": "AVIONEWS",
-     "published": "2026-12-15T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
-     "url": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride",
-     "site": "CNES",
-     "published": "",
-     "impact": false
-    },
-    {
-     "title": "Moving ahead with Italy's constellation of Earth observation satellites",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Moving_ahead_with_Italy_s_constellation_of_Earth_observation_satellites",
-     "site": "ESA",
-     "published": "2024-10-16T00:00:00Z",
-     "impact": true
-    }
-   ],
-   "news": [
-    {
-     "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
-     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
-     "site": "European Spaceflight",
-     "published": "2026-11-14T06:00:41Z",
-     "roundup": false
-    },
-    {
-     "title": "Arianespace wins Vega contract for Italian imaging satellite constellation",
-     "url": "https://spacenews.com/arianespace-wins-vega-contract-for-italian-imaging-satellite-constellation/",
-     "site": "SpaceNews",
-     "published": "2023-03-17T12:12:34Z",
-     "roundup": false
-    }
-   ]
   },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -693,6 +535,164 @@
    "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
    "briefing_articles": [],
    "news": []
+  },
+  {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "slug": "ariane-62-metop-sg-b1",
+   "name": "Ariane 62 | Metop-SG B1",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Ariane 62",
+   "provider": "Arianespace",
+   "mission": "Metop-SG B1",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "pad": "Ariane Launch Area 4",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
+     "publisher": "Arianespace",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-23T00:07:00Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KctsOOi_jis",
+     "publisher": "European Space Agency, ESA",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-23T00:07:00Z",
+     "priority": 11
+    }
+   ],
+   "flags": [
+    {
+     "code": "fr",
+     "name": "France"
+    }
+   ],
+   "classified": false,
+   "why": "Europe's newest polar weather satellite uses microwave instruments to measure rain, sea ice, soil moisture and ocean winds, even through clouds. Weather services feed this data into the 12-hour to 10-day forecasts behind storm warnings.",
+   "briefing_articles": [
+    {
+     "title": "Europe's new era of weather forecasting to continue with the launch of MetOp-SG B1",
+     "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1",
+     "site": "Airbus",
+     "published": "2026-12-15T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+     "site": "ESA",
+     "published": "2026-12-20T00:00:00Z",
+     "impact": false
+    }
+   ],
+   "news": [
+    {
+     "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-20T23:40:59Z",
+     "roundup": false
+    },
+    {
+     "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+     "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-17T22:42:01Z",
+     "roundup": false
+    },
+    {
+     "title": "Ariane 6 to launch MetOp-SGB1 weather satellite",
+     "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-17T22:29:45Z",
+     "roundup": false
+    },
+    {
+     "title": "Time to wake up MetOp-SG-B1 weather satellite",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite",
+     "site": "ESA",
+     "published": "2026-11-04T09:10:00Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "slug": "vega-c-iride-1",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Vega-C",
+   "provider": "Avio S.p.A",
+   "mission": "IRIDE 1",
+   "orbit": "Low Earth Orbit",
+   "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "it",
+     "name": "Italy"
+    }
+   ],
+   "classified": false,
+   "why": "Six Italian radar satellites will begin a 12-satellite fleet that regularly images Italy to spot changes on the ground. Public bodies such as Civil Protection plan to use IRIDE data to watch landslide risk, wildfires, coastlines and infrastructure.",
+   "briefing_articles": [
+    {
+     "title": "Avio to launch six Nimbus Sar satellites for the Iride program",
+     "url": "https://www.avionews.it/item/1271971-avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program.html",
+     "site": "AVIONEWS",
+     "published": "2026-12-15T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
+     "url": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride",
+     "site": "CNES",
+     "published": "",
+     "impact": false
+    },
+    {
+     "title": "Moving ahead with Italy's constellation of Earth observation satellites",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Moving_ahead_with_Italy_s_constellation_of_Earth_observation_satellites",
+     "site": "ESA",
+     "published": "2024-10-16T00:00:00Z",
+     "impact": true
+    }
+   ],
+   "news": [
+    {
+     "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
+     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
+     "site": "European Spaceflight",
+     "published": "2026-11-14T06:00:41Z",
+     "roundup": false
+    },
+    {
+     "title": "Arianespace wins Vega contract for Italian imaging satellite constellation",
+     "url": "https://spacenews.com/arianespace-wins-vega-contract-for-italian-imaging-satellite-constellation/",
+     "site": "SpaceNews",
+     "published": "2023-03-17T12:12:34Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
