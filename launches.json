@@ -1,50 +1,7 @@
 {
- "updated": "2026-12-22T17:57:46Z",
+ "updated": "2026-12-22T19:13:49Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-   "slug": "kuaizhou-1a-centispace-1-group-07-01-02",
-   "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
-   "net": "2026-12-21T18:37:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Kuaizhou 1A",
-   "provider": "ExPace",
-   "mission": "CentiSpace-1 Group 07-01 & 02",
-   "orbit": "Low Earth Orbit",
-   "description": "2 Chinese commercial small satellites by Beijing-based company Future Navigation for providing GNSS augmentation signals services from LEO. They are part of a planned 160 satellites constellation.",
-   "pad": "Launch Area 95A",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": false,
-   "why": "These two small satellites joined CentiSpace, a planned Chinese constellation that boosts satellite-navigation signals such as BeiDou from low orbit, aiming at faster, more precise positioning for uses like connected devices, power grids and disaster response.",
-   "briefing_articles": [
-    {
-     "title": "Navigation Satellite Pair Deployed via Jiuquan Mission [Kuaizhou-1A]",
-     "url": "https://www.china-in-space.com/p/navigation-satellite-pair-deployed",
-     "site": "China in Space",
-     "published": "2026-12-21T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "Performance Evaluation of CentiSpace Navigation Augmentation Experiment Satellites",
-     "url": "https://www.mdpi.com/1424-8220/23/12/5704",
-     "site": "Sensors (MDPI)",
-     "published": "2023-06-19T00:00:00Z",
-     "impact": true
-    }
-   ],
-   "news": []
-  },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "slug": "starship-starlink-group-31-3-starship-flight-16",
@@ -1132,6 +1089,106 @@
    "classified": true,
    "why": "",
    "briefing_articles": [],
+   "news": []
+  },
+  {
+   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+   "slug": "falcon-heavy-griffin-mission-one",
+   "name": "Falcon Heavy | Griffin Mission One",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Falcon Heavy",
+   "provider": "SpaceX",
+   "mission": "Griffin Mission One",
+   "orbit": "Lunar Orbit",
+   "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar…",
+   "pad": "Launch Complex 39A",
+   "location": "Kennedy Space Center, FL, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "NASA Provides Progress Update on Moon Base Rovers",
+     "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
+     "site": "NASA",
+     "published": "2026-10-20T15:00:10Z",
+     "roundup": false
+    },
+    {
+     "title": "NASA JPL Testing Readies Voyager Technologies Lander for Moon Mission",
+     "url": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
+     "site": "NASA",
+     "published": "2026-10-13T13:00:00Z",
+     "roundup": false
+    },
+    {
+     "title": "Astrobotic unveils Griffin-1 lunar lander",
+     "url": "https://spacenews.com/astrobotic-unveils-griffin-1-lunar-lander/",
+     "site": "SpaceNews",
+     "published": "2026-06-16T20:48:57Z",
+     "roundup": false
+    },
+    {
+     "title": "Astrobotic showcases Griffin-1 lander ahead of environmental testing in California",
+     "url": "https://spaceflightnow.com/2026/06/16/astrobotic-showcases-griffin-1-lander-ahead-of-environmental-testing-in-california/",
+     "site": "Spaceflight Now",
+     "published": "2026-06-16T01:08:24Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
+   "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+   "slug": "kuaizhou-1a-centispace-1-group-07-01-02",
+   "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+   "net": "2026-12-21T18:37:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Kuaizhou 1A",
+   "provider": "ExPace",
+   "mission": "CentiSpace-1 Group 07-01 & 02",
+   "orbit": "Low Earth Orbit",
+   "description": "2 Chinese commercial small satellites by Beijing-based company Future Navigation for providing GNSS augmentation signals services from LEO. They are part of a planned 160 satellites constellation.",
+   "pad": "Launch Area 95A",
+   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "These two small satellites joined CentiSpace, a planned Chinese constellation that boosts satellite-navigation signals such as BeiDou from low orbit, aiming at faster, more precise positioning for uses like connected devices, power grids and disaster response.",
+   "briefing_articles": [
+    {
+     "title": "Navigation Satellite Pair Deployed via Jiuquan Mission [Kuaizhou-1A]",
+     "url": "https://www.china-in-space.com/p/navigation-satellite-pair-deployed",
+     "site": "China in Space",
+     "published": "2026-12-21T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "Performance Evaluation of CentiSpace Navigation Augmentation Experiment Satellites",
+     "url": "https://www.mdpi.com/1424-8220/23/12/5704",
+     "site": "Sensors (MDPI)",
+     "published": "2023-06-19T00:00:00Z",
+     "impact": true
+    }
+   ],
    "news": []
   },
   {
