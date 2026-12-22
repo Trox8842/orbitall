@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:03:56Z",
+ "updated": "2026-12-22T17:06:41Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -144,6 +144,34 @@
      "roundup": false
     }
    ]
+  },
+  {
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-22T21:00:00Z",
+   "precision": "Day",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Soyuz 2.1b Fregat",
+   "provider": "Russian Space Forces",
+   "mission": "Kosmos (EKS 7/Tundra 7?)",
+   "orbit": "Elliptical Orbit",
+   "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "pad": "Unknown Pad",
+   "location": "Plesetsk Cosmodrome, Russian Federation",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "ru",
+     "name": "Russia"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "news": []
   },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -1105,63 +1133,6 @@
    "why": "",
    "briefing_articles": [],
    "news": []
-  },
-  {
-   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "slug": "falcon-heavy-griffin-mission-one",
-   "name": "Falcon Heavy | Griffin Mission One",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "Month",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Falcon Heavy",
-   "provider": "SpaceX",
-   "mission": "Griffin Mission One",
-   "orbit": "Lunar Orbit",
-   "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar…",
-   "pad": "Launch Complex 39A",
-   "location": "Kennedy Space Center, FL, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "",
-   "briefing_articles": [],
-   "news": [
-    {
-     "title": "NASA Provides Progress Update on Moon Base Rovers",
-     "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
-     "site": "NASA",
-     "published": "2026-10-20T15:00:10Z",
-     "roundup": false
-    },
-    {
-     "title": "NASA JPL Testing Readies Voyager Technologies Lander for Moon Mission",
-     "url": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
-     "site": "NASA",
-     "published": "2026-10-13T13:00:00Z",
-     "roundup": false
-    },
-    {
-     "title": "Astrobotic unveils Griffin-1 lunar lander",
-     "url": "https://spacenews.com/astrobotic-unveils-griffin-1-lunar-lander/",
-     "site": "SpaceNews",
-     "published": "2026-06-16T20:48:57Z",
-     "roundup": false
-    },
-    {
-     "title": "Astrobotic showcases Griffin-1 lander ahead of environmental testing in California",
-     "url": "https://spaceflightnow.com/2026/06/16/astrobotic-showcases-griffin-1-lander-ahead-of-environmental-testing-in-california/",
-     "site": "Spaceflight Now",
-     "published": "2026-06-16T01:08:24Z",
-     "roundup": false
-    }
-   ]
   },
   {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
