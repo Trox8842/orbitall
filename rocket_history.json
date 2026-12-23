@@ -1102,7 +1102,7 @@
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program. The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect…",
    "classified": false,
-   "why": "LOXSAT will spend nine months testing how to store and move super-cold liquid oxygen in orbit. That know-how is needed for refueling depots, 'gas stations in space' that could support long missions to the Moon and Mars.",
+   "why": "Electron put LOXSAT into a 450 km orbit on December 23. Over nine months it will test storing and moving super-cold liquid oxygen in space, a step toward refueling depots, 'gas stations in space' for long trips to the Moon and Mars.",
    "landing": []
   }
  }

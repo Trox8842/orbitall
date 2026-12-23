@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:58:04Z",
+ "updated": "2026-12-23T21:26:39Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -37,8 +37,15 @@
     }
    ],
    "classified": false,
-   "why": "LOXSAT will spend nine months testing how to store and move super-cold liquid oxygen in orbit. That know-how is needed for refueling depots, 'gas stations in space' that could support long missions to the Moon and Mars.",
+   "why": "Electron put LOXSAT into a 450 km orbit on December 23. Over nine months it will test storing and moving super-cold liquid oxygen in space, a step toward refueling depots, 'gas stations in space' for long trips to the Moon and Mars.",
    "briefing_articles": [
+    {
+     "title": "MISSION SUCCESS: Rocket Lab Delivers LOXSAT Launch and Spacecraft Mission for Eta Space & NASA",
+     "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/",
+     "site": "Rocket Lab",
+     "published": "2026-12-23T06:35:00Z",
+     "impact": false
+    },
     {
      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
      "url": "https://nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
@@ -514,8 +521,23 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "A classified launch for the US National Reconnaissance Office, expected to add the 17th batch to its large low-orbit spy satellite network. The NRO says the network takes pictures more often and gets them to users faster; details of these satellites are secret.",
+   "briefing_articles": [
+    {
+     "title": "NRO's proliferated architecture exceeding expectations, PDDNRO tells Space Symposium",
+     "url": "https://www.nro.gov/news-media-featured-stories/news-media-archive/News-Article/Article/4457615/nros-proliferated-architecture-exceeding-expectations-pddnro-tells-space-sympos/",
+     "site": "National Reconnaissance Office",
+     "published": "2026-04-14T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "NRO's Proliferated Satellite Constellation Outperforming Expectations",
+     "url": "https://www.airandspaceforces.com/nro-proliferated-satellite-constellation-outperforming",
+     "site": "Air & Space Forces Magazine",
+     "published": "2025-12-03T00:00:00Z",
+     "impact": false
+    }
+   ],
    "landing": [],
    "news": []
   },
