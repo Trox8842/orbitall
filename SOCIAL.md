@@ -143,7 +143,7 @@ python3 scripts/story_post.py --log <slug>    # after the post is written; commi
 - The question follows template 4's rules. Example of the style:
 
   ```
-  🚀 SpaceX just caught an entire Starship: the booster on Monday, the ship on Tuesday. No orbital rocket had ever been fully recovered before.
+  🚀 SpaceX just caught an entire Starship: the booster on Monday, the ship on Tuesday. That's a first for any orbital rocket.
 
   What's the next big step in space travel?
 
