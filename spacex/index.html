@@ -839,6 +839,10 @@
       min-width: 0;
     }
 
+    /* A link to one story (from X or Bluesky) lands on its card */
+    .news-card[id] { scroll-margin-top: 1.5rem; }
+    .news-card:target { outline: 2px solid var(--accent); outline-offset: 3px; }
+
     .news-tags {
       display: flex;
       flex-wrap: wrap;
@@ -1306,7 +1310,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 2:24 AM UTC</time> • 4 SpaceX stories
+    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 1:27 AM UTC</time> • 4 SpaceX stories
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
@@ -1317,21 +1321,21 @@
   <section class="deep-space spacex-news" id="spacex-news" aria-label="Latest SpaceX news">
     <h2 class="section-title">Latest SpaceX news</h2>
     <div class="news-grid lead-first">
-      <article class="news-card">
+      <article class="news-card" id="starship-double-catch">
         <div class="news-tags"><span class="news-tag">Starship Flight 16</span></div>
         <h3 class="news-title"><a href="https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890" target="_blank" rel="noopener">SpaceX completes historic &#x27;double catch&#x27;</a></h3>
         <p class="news-meta">ABC News · Dec 22, 2026</p>
         <p class="news-summary">SpaceX caught both parts of its giant Starship rocket on one mission, the booster on Dec. 21 and the ship on Dec. 22 after about 22 hours in orbit. No orbital rocket had ever been fully recovered before. Reusing it all could make launches much cheaper.</p>
         <p class="news-more">Also: <a href="https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/" target="_blank" rel="noopener">Reuters via The Spokesman-Review</a>, <a href="https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204" target="_blank" rel="noopener">Gizmodo</a></p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="starlink-retires-1000-satellites">
         <div class="news-tags"><span class="news-tag">Starlink</span></div>
         <h3 class="news-title"><a href="https://www.tomsguide.com/computing/internet/spacex-is-dropping-1-000-starlink-satellites-out-of-orbit-will-your-internet-speeds-take-a-hit" target="_blank" rel="noopener">SpaceX is dropping 1,000 Starlink satellites out of orbit — will your internet speeds take a hit?</a></h3>
         <p class="news-meta">Tom&#x27;s Guide · Dec 10, 2026</p>
         <p class="news-summary">SpaceX is bringing down about 1,000 of its roughly 11,000 Starlink satellites. It has tightened its safety rules to require constant contact with the ground, and these don&#x27;t meet them. They are designed to burn up completely on the way down.</p>
         <p class="news-why"><strong>Why it matters on Earth:</strong> Satellites that can&#x27;t always be reached are harder to steer clear of others. Some people also worry about what so many burning satellites leave in the air.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="spacex-starmind-approval">
         <div class="news-tags"><span class="news-tag">Starmind</span></div>
         <h3 class="news-title"><a href="https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers" target="_blank" rel="noopener">SpaceX Approval Boosts the Push for Orbital Data Centers</a></h3>
         <p class="news-meta">Data Center Knowledge · Dec 7, 2026</p>
@@ -1339,7 +1343,7 @@
         <p class="news-why"><strong>Why it matters on Earth:</strong> If it works, some of the land, power and water that AI needs could stay free on Earth. It would also add a huge number of satellites to the night sky.</p>
         <p class="news-more">Also: <a href="https://www.bisnow.com/news/national/data-center-development/orbital-data-centers-gain-momentum-but-doubts-persist" target="_blank" rel="noopener">Bisnow</a></p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="nvidia-spacex-kyber-galaxy">
         <div class="news-tags"><span class="news-tag">Kyber Galaxy</span></div>
         <h3 class="news-title"><a href="https://newspaceeconomy.ca/2026/12/01/nvidia-spacex-kyber-galaxy-orbital-data-centers/" target="_blank" rel="noopener">NVIDIA and SpaceX Announce Kyber Galaxy for Orbital Data Centers</a></h3>
         <p class="news-meta">New Space Economy · Dec 1, 2026</p>

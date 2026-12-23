@@ -48,14 +48,14 @@
   {
    "@type": "ListItem",
    "position": 3,
-   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "name": "NASA's Dragonfly Gears Up to Probe Titan, Element by Element"
+   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+   "name": "Perseverance Update: The Martian Graffiti Artist"
   },
   {
    "@type": "ListItem",
    "position": 4,
-   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-   "name": "Perseverance Update: The Martian Graffiti Artist"
+   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "name": "NASA's Dragonfly Gears Up to Probe Titan, Element by Element"
   },
   {
    "@type": "ListItem",
@@ -887,6 +887,10 @@
       min-width: 0;
     }
 
+    /* A link to one story (from X or Bluesky) lands on its card */
+    .news-card[id] { scroll-margin-top: 1.5rem; }
+    .news-card:target { outline: 2px solid var(--accent); outline-offset: 3px; }
+
     .news-tags {
       display: flex;
       flex-wrap: wrap;
@@ -1354,7 +1358,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 2:24 AM UTC</time> • 12 stories
+    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 1:27 AM UTC</time> • 12 stories
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
@@ -1366,79 +1370,79 @@
     <h2 class="section-title">Deep space news</h2>
     <p class="section-intro">The Moon, Mars, the planets and beyond: the latest from missions and telescopes exploring past Earth orbit.</p>
     <div class="news-grid">
-      <article class="news-card">
+      <article class="news-card" id="starship-double-catch">
         <div class="news-tags"><span class="news-tag">SpaceX</span><span class="news-tag">Starship Flight 16</span></div>
         <h3 class="news-title"><a href="https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890" target="_blank" rel="noopener">SpaceX completes historic &#x27;double catch&#x27;</a></h3>
         <p class="news-meta">ABC News · Dec 22, 2026</p>
         <p class="news-summary">SpaceX caught both parts of its giant Starship rocket on one mission, the booster on Dec. 21 and the ship on Dec. 22 after about 22 hours in orbit. No orbital rocket had ever been fully recovered before. Reusing it all could make launches much cheaper.</p>
         <p class="news-more">Also: <a href="https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/" target="_blank" rel="noopener">Reuters via The Spokesman-Review</a>, <a href="https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204" target="_blank" rel="noopener">Gizmodo</a></p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="webb-hebe-first-stars">
         <div class="news-tags"><span class="news-tag">Telescopes</span><span class="news-tag">James Webb Space Telescope</span></div>
         <h3 class="news-title"><a href="https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/" target="_blank" rel="noopener">Evidence Stacks Up: NASA&#x27;s Webb Details Some of First Stars to Form</a></h3>
         <p class="news-meta">NASA · Dec 18, 2026</p>
         <p class="news-summary">Webb may have given the first look at the universe&#x27;s earliest stars. Researchers say Hebe, a galaxy seen about 440 million years after the Big Bang, likely holds many of them, with an average mass that may top 100 Suns.</p>
         <p class="news-more">Also: <a href="https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/" target="_blank" rel="noopener">PetaPixel</a></p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="perseverance-hard-ancient-rocks">
+        <div class="news-tags"><span class="news-tag">Mars</span><span class="news-tag">Perseverance</span></div>
+        <h3 class="news-title"><a href="https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/" target="_blank" rel="noopener">Perseverance Update: The Martian Graffiti Artist</a></h3>
+        <p class="news-meta">NASA · Dec 18, 2026</p>
+        <p class="news-summary">Beyond Jezero crater, Perseverance is grinding into rocks so tough that its usually neat circles come out uneven, and its newest sample took two tries. Scientists think some may be deep crust thrown up by an ancient impact.</p>
+      </article>
+      <article class="news-card" id="dragonfly-titan-instrument">
         <div class="news-tags"><span class="news-tag">Planets</span><span class="news-tag">Dragonfly</span></div>
         <h3 class="news-title"><a href="https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/" target="_blank" rel="noopener">NASA&#x27;s Dragonfly Gears Up to Probe Titan, Element by Element</a></h3>
         <p class="news-meta">NASA · Dec 18, 2026</p>
         <p class="news-summary">NASA&#x27;s Dragonfly, a rotorcraft bound for Saturn&#x27;s moon Titan, now has its gamma-ray and neutron spectrometer on board, a tool for working out which elements are in the ground. Launch is planned for July 2028, with arrival in late 2034.</p>
         <p class="news-more">Also: <a href="https://www.jhuapl.edu/news/news-releases/261218-dragonfly-dragns-delivered" target="_blank" rel="noopener">Johns Hopkins APL</a></p>
       </article>
-      <article class="news-card">
-        <div class="news-tags"><span class="news-tag">Mars</span><span class="news-tag">Perseverance</span></div>
-        <h3 class="news-title"><a href="https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/" target="_blank" rel="noopener">Perseverance Update: The Martian Graffiti Artist</a></h3>
-        <p class="news-meta">NASA · Dec 18, 2026</p>
-        <p class="news-summary">Beyond Jezero crater, Perseverance is grinding into rocks so tough that its usually neat circles come out uneven, and its newest sample took two tries. Scientists think some may be deep crust thrown up by an ancient impact.</p>
-      </article>
-      <article class="news-card">
+      <article class="news-card" id="webb-orion-possible-exomoons">
         <div class="news-tags"><span class="news-tag">Exoplanets</span><span class="news-tag">James Webb Space Telescope</span></div>
         <h3 class="news-title"><a href="https://earthsky.org/space/young-worlds-substellar-objects-exoplanets-exomoons-webb-survey-orion-nebula/" target="_blank" rel="noopener">Young worlds and possible moons revealed in Webb&#x27;s Orion Nebula survey</a></h3>
         <p class="news-meta">EarthSky · Dec 17, 2026</p>
         <p class="news-summary">A Webb survey of the Orion Nebula found three possible moons around STORM 58, a young Jupiter-like world. If confirmed, they would be the first known moons outside our solar system, but passing dust could also explain the signal.</p>
         <p class="news-more">Also: <a href="https://earthsky.org/space/newborn-exomoons-storm-58-orion-nebula-webb-space-telescope/" target="_blank" rel="noopener">EarthSky</a></p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="hera-close-survey-didymos">
         <div class="news-tags"><span class="news-tag">Asteroids &amp; comets</span><span class="news-tag">Hera</span></div>
         <h3 class="news-title"><a href="https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion" target="_blank" rel="noopener">Hera closes in on worldlet in motion</a></h3>
         <p class="news-meta">ESA · Dec 17, 2026</p>
         <p class="news-summary">ESA&#x27;s Hera has begun its detailed survey of the asteroids Didymos and Dimorphos, flying 13 to 25 km away. Its images show the crater left on Dimorphos by NASA&#x27;s DART impact in 2022, and two small CubeSats are due to go closer in January.</p>
         <p class="news-more">Also: <a href="https://earthsky.org/space/hera-mission-dart-asteroid-impact/" target="_blank" rel="noopener">EarthSky</a></p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="europa-clipper-infrared-earth">
         <div class="news-tags"><span class="news-tag">Planets</span><span class="news-tag">Europa Clipper</span></div>
         <h3 class="news-title"><a href="https://www.foxweather.com/earth-space/earth-nasa-europa-clipper-striking-infrared-image" target="_blank" rel="noopener">Earth as you&#x27;ve never seen it before — NASA&#x27;s Europa Clipper captures striking infrared image</a></h3>
         <p class="news-meta">FOX Weather · Dec 14, 2026</p>
         <p class="news-summary">Swinging past Earth on Dec. 3 on its way to Jupiter, NASA&#x27;s Europa Clipper took a heat-sensing image of our planet. The same camera will later search Europa for warmer ice that could point to water near the surface.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="artemis-orion-kick-stage">
         <div class="news-tags"><span class="news-tag">Moon</span><span class="news-tag">Artemis</span></div>
         <h3 class="news-title"><a href="https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/" target="_blank" rel="noopener">NASA, Northrop Grumman Work Toward Extra Kick for Artemis</a></h3>
         <p class="news-meta">NASA · Dec 12, 2026</p>
         <p class="news-summary">NASA and Northrop Grumman are working on an extra rocket stage for Orion that would help it reach low lunar orbit, which NASA says would make meeting the Moon lander simpler and lower risk. It is still a proposal, aimed at a crewed landing in 2028.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="bepicolombo-orbiters-separate-at-mercury">
         <div class="news-tags"><span class="news-tag">Planets</span><span class="news-tag">BepiColombo</span></div>
         <h3 class="news-title"><a href="https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury" target="_blank" rel="noopener">Latest updates: BepiColombo&#x27;s arrival at Mercury</a></h3>
         <p class="news-meta">ESA · Dec 10, 2026</p>
         <p class="news-summary">After an eight-year trip, Europe and Japan&#x27;s BepiColombo split into two orbiters at Mercury. One will map the surface and hunt for ice in polar craters; the other will study Mercury&#x27;s magnetic field. Science starts in April 2027.</p>
         <p class="news-more">Also: <a href="https://www.sciencedaily.com/releases/2026/12/261210215136.htm" target="_blank" rel="noopener">ScienceDaily</a></p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="curiosity-longevity-record">
         <div class="news-tags"><span class="news-tag">Mars</span><span class="news-tag">Curiosity</span></div>
         <h3 class="news-title"><a href="https://www.jpl.nasa.gov/news/nasas-mars-rovers-close-out-year-of-records-new-science/" target="_blank" rel="noopener">NASA’s Mars Rovers Close Out Year of Records, New Science</a></h3>
         <p class="news-meta">NASA JPL · Dec 8, 2026</p>
         <p class="news-summary">NASA&#x27;s Curiosity rover is due to set a record on Dec. 23, 2026: 5,112 Martian days of work, one more than its predecessor Opportunity. NASA says that will make it the longest-operating spacecraft on another planet.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="mars-odyssey-ends-mission">
         <div class="news-tags"><span class="news-tag">Mars</span><span class="news-tag">2001 Mars Odyssey</span></div>
         <h3 class="news-title"><a href="https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/" target="_blank" rel="noopener">NASA&#x27;s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science</a></h3>
         <p class="news-meta">NASA Science · Dec 8, 2026</p>
         <p class="news-summary">NASA ended its 2001 Mars Odyssey orbiter after about 25 years, once a failed reaction wheel and nearly empty fuel tanks left it unable to point itself. Separately, the Perseverance rover went back to science on Dec. 1 using its backup radio.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="tianwen-2-samples-asteroid-kamooalewa">
         <div class="news-tags"><span class="news-tag">Asteroids &amp; comets</span><span class="news-tag">Tianwen-2</span></div>
         <h3 class="news-title"><a href="https://en.people.cn/n3/2026/1206/c90000-20526415.html" target="_blank" rel="noopener">China&#x27;s Tianwen-2 probe conducts first asteroid sampling</a></h3>
         <p class="news-meta">People&#x27;s Daily · Dec 6, 2026</p>

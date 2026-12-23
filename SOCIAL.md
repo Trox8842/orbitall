@@ -7,6 +7,10 @@ Accounts: X [@OrbitAll88](https://x.com/OrbitAll88), Bluesky
 himself. So every post must be true for someone reading it at noon Eastern, and covers
 launches from **that noon to the next noon**.
 
+**Story posts are extra**: on Mondays, Wednesdays and Thursdays at 9 AM Eastern he also posts one
+random story from the website (template 6, owner's request, Dec 22, 2026). Once the pages have more
+stories, he plans to go to five days a week.
+
 ## Get the facts
 
 ```
@@ -109,6 +113,42 @@ Full schedule, countdowns and where to watch: https://orbitallspace.com/
 ```
 
 Count only launches that are still to come at noon Monday.
+
+### 6. Story from the website (Monday, Wednesday and Thursday at 9 AM)
+
+```
+python3 scripts/story_post.py                 # picks a random story that hasn't been used
+python3 scripts/story_post.py --check post.txt
+python3 scripts/story_post.py --log <slug>    # after the post is written; commit social_log.json
+```
+
+```
+<emoji> <What happened, one plain sentence.> <A second short one if it fits.>
+
+<One question anyone can answer.>
+
+See more great space articles on our website: <LINK from the script>
+#<MissionOrTopic> #Space
+```
+
+- Use the picked story, whatever it is: random is the point. Pick again only if a newer story on the
+  site contradicts it, or it was in a noon post this week.
+- The story may be weeks old. Don't write "just", "today" or "breaking" unless it happened in the last
+  2 days, and make sure any "planned for" date hasn't passed.
+- The website line is wanted whenever it fits. If the post is too long, first shorten the story, then
+  use "See more on our website:", and only then "More:".
+- The question follows template 4's rules. Example of the style:
+
+  ```
+  🚀 SpaceX just caught an entire Starship: the booster on Monday, the ship on Tuesday. No orbital rocket had ever been fully recovered before.
+
+  What's the next big step in space travel?
+
+  https://orbitallspace.com/spacex/
+  #Starship #SpaceX
+  ```
+- A noon big-news post should not repeat a story from `social_log.json` used in the last 7 days, and
+  should be logged with `--log` too when the run is allowed to push.
 
 ## Rules
 

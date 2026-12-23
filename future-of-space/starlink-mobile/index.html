@@ -807,6 +807,10 @@
       min-width: 0;
     }
 
+    /* A link to one story (from X or Bluesky) lands on its card */
+    .news-card[id] { scroll-margin-top: 1.5rem; }
+    .news-card:target { outline: 2px solid var(--accent); outline-offset: 3px; }
+
     .news-tags {
       display: flex;
       flex-wrap: wrap;
@@ -1274,7 +1278,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 2:24 AM UTC</time>
+    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 1:27 AM UTC</time>
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
@@ -1320,14 +1324,14 @@
   <section class="deep-space futures" aria-label="Latest news">
     <h2 class="section-title">Latest news</h2>
     <div class="news-grid">
-      <article class="news-card">
+      <article class="news-card" id="ast-spacemobile-carriers-phone-service">
         <div class="news-tags"><span class="news-tag">AST SpaceMobile</span></div>
         <h3 class="news-title"><a href="https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner" target="_blank" rel="noopener">AT&amp;T, T-Mobile, Verizon JV picks AST SpaceMobile as first D2D partner</a></h3>
         <p class="news-meta">Light Reading · Dec 21, 2026</p>
         <p class="news-summary">AT&amp;T, T-Mobile and Verizon have picked AST SpaceMobile as the first satellite partner for their joint phone service. It should connect ordinary smartphones where cell towers don&#x27;t reach. AST hopes to start in 2027; final contracts aren&#x27;t signed yet.</p>
         <p class="news-why"><strong>Why it matters on Earth:</strong> Dead zones could shrink for customers of all three big US carriers, without buying a special phone.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="amazon-globalstar-approval">
         <div class="news-tags"><span class="news-tag">Amazon Leo</span></div>
         <h3 class="news-title"><a href="https://www.satellitetoday.com/connectivity/2026/10/27/amazon-secures-fcc-approval-for-globalstar-acquisition/" target="_blank" rel="noopener">Amazon Secures FCC Approval for Globalstar Acquisition</a></h3>
         <p class="news-meta">Via Satellite · Oct 27, 2026</p>

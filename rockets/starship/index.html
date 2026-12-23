@@ -807,6 +807,10 @@
       min-width: 0;
     }
 
+    /* A link to one story (from X or Bluesky) lands on its card */
+    .news-card[id] { scroll-margin-top: 1.5rem; }
+    .news-card:target { outline: 2px solid var(--accent); outline-offset: 3px; }
+
     .news-tags {
       display: flex;
       flex-wrap: wrap;
@@ -1274,7 +1278,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 2:24 AM UTC</time> • 0 upcoming Starship launches
+    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 1:27 AM UTC</time> • 0 upcoming Starship launches
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>

@@ -365,7 +365,7 @@ def load_news(now, days=NEWS_DAYS, limit=NEWS_MAX, folder=NEWS_DIR):
         summary = (s.get("summary") or "").strip()
         if not dt or dt < since or dt > now + timedelta(days=1) or not arts or not summary:
             continue
-        stories.append({"date": dt, "topic": s.get("topic") or s.get("category") or "", "summary": summary,
+        stories.append({"slug": f.stem[11:], "date": dt, "topic": s.get("topic") or s.get("category") or "", "summary": summary,
                         "mission": s.get("mission") or s.get("project") or "", "articles": arts,
                         "why": (s.get("why") or "").strip()})
     stories.sort(key=lambda s: s["date"], reverse=True)
@@ -383,7 +383,7 @@ def story_card(s, tags=None):
         links = ", ".join(f'<a href="{esc(a["url"])}" target="_blank" rel="noopener">'
                           f'{esc(a.get("site") or "More")}</a>' for a in others)
         more_html = f'\n        <p class="news-more">Also: {links}</p>'
-    return (f'      <article class="news-card">\n'
+    return (f'      <article class="news-card" id="{esc(s["slug"])}">\n'
             f'        <div class="news-tags">{tags}</div>\n'
             f'        <h3 class="news-title"><a href="{esc(lead["url"])}" target="_blank" rel="noopener">'
             f'{esc(" ".join(lead["title"].split()))}</a></h3>\n'

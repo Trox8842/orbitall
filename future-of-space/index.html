@@ -887,6 +887,10 @@
       min-width: 0;
     }
 
+    /* A link to one story (from X or Bluesky) lands on its card */
+    .news-card[id] { scroll-margin-top: 1.5rem; }
+    .news-card:target { outline: 2px solid var(--accent); outline-offset: 3px; }
+
     .news-tags {
       display: flex;
       flex-wrap: wrap;
@@ -1354,7 +1358,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 2:24 AM UTC</time> • 12 stories
+    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 1:27 AM UTC</time> • 12 stories
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
@@ -1375,7 +1379,7 @@
     <p class="section-intro">Companies want to put the computers behind AI on satellites, powered by sunlight. Could it work, and would it help?</p>
     <p class="explainer-link"><a href="/future-of-space/space-data-centers/">Space data centers, explained →</a></p>
     <div class="news-grid">
-      <article class="news-card">
+      <article class="news-card" id="spacex-starmind-approval">
         <div class="news-tags"><span class="news-tag">Starmind</span></div>
         <h3 class="news-title"><a href="https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers" target="_blank" rel="noopener">SpaceX Approval Boosts the Push for Orbital Data Centers</a></h3>
         <p class="news-meta">Data Center Knowledge · Dec 7, 2026</p>
@@ -1383,14 +1387,14 @@
         <p class="news-why"><strong>Why it matters on Earth:</strong> If it works, some of the land, power and water that AI needs could stay free on Earth. It would also add a huge number of satellites to the night sky.</p>
         <p class="news-more">Also: <a href="https://www.bisnow.com/news/national/data-center-development/orbital-data-centers-gain-momentum-but-doubts-persist" target="_blank" rel="noopener">Bisnow</a></p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="cisco-thales-europe-orbital-computing">
         <div class="news-tags"><span class="news-tag">Europe</span></div>
         <h3 class="news-title"><a href="https://www.thalesgroup.com/en/news-centre/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design" target="_blank" rel="noopener">Cisco and Thales Alenia Space announce strategic cooperation to design Europe&#x27;s first orbital computing infrastructure</a></h3>
         <p class="news-meta">Thales · Dec 2, 2026</p>
         <p class="news-summary">Cisco and Thales Alenia Space are teaming up to design Europe&#x27;s first computing network in orbit. They want it fully working in the early 2030s, and list steady power, cooling and radiation among the problems to solve.</p>
         <p class="news-why"><strong>Why it matters on Earth:</strong> The companies say it would make digital services in Europe more secure and harder to knock out.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="nvidia-spacex-kyber-galaxy">
         <div class="news-tags"><span class="news-tag">Kyber Galaxy</span></div>
         <h3 class="news-title"><a href="https://newspaceeconomy.ca/2026/12/01/nvidia-spacex-kyber-galaxy-orbital-data-centers/" target="_blank" rel="noopener">NVIDIA and SpaceX Announce Kyber Galaxy for Orbital Data Centers</a></h3>
         <p class="news-meta">New Space Economy · Dec 1, 2026</p>
@@ -1404,14 +1408,14 @@
     <p class="section-intro">Phones, internet, navigation and emergency links that come straight from satellites, even where there are no towers.</p>
     <p class="explainer-link"><a href="/future-of-space/starlink-mobile/">Starlink Mobile, explained →</a></p>
     <div class="news-grid">
-      <article class="news-card">
+      <article class="news-card" id="ast-spacemobile-carriers-phone-service">
         <div class="news-tags"><span class="news-tag">AST SpaceMobile</span></div>
         <h3 class="news-title"><a href="https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner" target="_blank" rel="noopener">AT&amp;T, T-Mobile, Verizon JV picks AST SpaceMobile as first D2D partner</a></h3>
         <p class="news-meta">Light Reading · Dec 21, 2026</p>
         <p class="news-summary">AT&amp;T, T-Mobile and Verizon have picked AST SpaceMobile as the first satellite partner for their joint phone service. It should connect ordinary smartphones where cell towers don&#x27;t reach. AST hopes to start in 2027; final contracts aren&#x27;t signed yet.</p>
         <p class="news-why"><strong>Why it matters on Earth:</strong> Dead zones could shrink for customers of all three big US carriers, without buying a special phone.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="amazon-globalstar-approval">
         <div class="news-tags"><span class="news-tag">Amazon Leo</span></div>
         <h3 class="news-title"><a href="https://www.satellitetoday.com/connectivity/2026/10/27/amazon-secures-fcc-approval-for-globalstar-acquisition/" target="_blank" rel="noopener">Amazon Secures FCC Approval for Globalstar Acquisition</a></h3>
         <p class="news-meta">Via Satellite · Oct 27, 2026</p>
@@ -1424,7 +1428,7 @@
     <h2 class="section-title">Space defense</h2>
     <p class="section-intro">Missile defense plans such as Golden Dome, military satellites, and the rules for weapons in orbit. News and policy, with both sides.</p>
     <div class="news-grid">
-      <article class="news-card">
+      <article class="news-card" id="us-orbital-interceptor-test-2027">
         <div class="news-tags"><span class="news-tag">Golden Dome</span></div>
         <h3 class="news-title"><a href="https://interestingengineering.com/military/us-golden-dome-space-interceptor-tests-2027" target="_blank" rel="noopener">US takes &#x27;Star Wars&#x27; missile defense closer to reality with 2027 orbital tests</a></h3>
         <p class="news-meta">Interesting Engineering · Dec 10, 2026</p>
@@ -1432,7 +1436,7 @@
         <p class="news-why"><strong>Why it matters on Earth:</strong> The money would come from the US budget, and what countries place in orbit can affect the satellites behind GPS, weather forecasts and banking.</p>
         <p class="news-more">Also: <a href="https://www.aerotime.aero/articles/golden-dome-space-based-interceptor-test-2027/amp" target="_blank" rel="noopener">AeroTime</a></p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="china-orbital-weapon-test">
         <div class="news-tags"><span class="news-tag">China</span></div>
         <h3 class="news-title"><a href="https://www.military.com/china-tests-space-based-weapon-as-us-faces-growing-satellite-threats" target="_blank" rel="noopener">China Tests Space-Based Weapon as US Faces Growing Satellite Threats</a></h3>
         <p class="news-meta">Military.com · Dec 4, 2026</p>
@@ -1445,14 +1449,14 @@
     <h2 class="section-title">Moon Base and the lunar economy</h2>
     <p class="section-intro">Plans, contracts and technology for living and working on the Moon. Landings and discoveries are in Deep space news.</p>
     <div class="news-grid">
-      <article class="news-card">
+      <article class="news-card" id="italy-nasa-lunar-habitat">
         <div class="news-tags"><span class="news-tag">Italy</span></div>
         <h3 class="news-title"><a href="https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/" target="_blank" rel="noopener">Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat</a></h3>
         <p class="news-meta">European Spaceflight · Dec 14, 2026</p>
         <p class="news-summary">Italy will design and build a living module for NASA&#x27;s Moon Base, and NASA will launch and deliver it. In return, two Italian astronauts get flights to the lunar surface. The module is expected no earlier than 2033.</p>
         <p class="news-why"><strong>Why it matters on Earth:</strong> It is NASA&#x27;s first big international deal for the base, so the cost and the jobs are shared between countries.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="nasa-moon-base-awards">
         <div class="news-tags"><span class="news-tag">NASA</span></div>
         <h3 class="news-title"><a href="https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/" target="_blank" rel="noopener">NASA Awards Moon Base Transportation, Technology, Science Projects</a></h3>
         <p class="news-meta">NASA · Nov 7, 2026</p>
@@ -1466,21 +1470,21 @@
     <h2 class="section-title">Space junk and crowded orbits</h2>
     <p class="section-intro">Debris, falling satellites and crowded orbits, and the missions and rules meant to clean them up.</p>
     <div class="news-grid">
-      <article class="news-card">
+      <article class="news-card" id="uk-reentries-november">
         <div class="news-tags"><span class="news-tag">Reentries</span></div>
         <h3 class="news-title"><a href="https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026" target="_blank" rel="noopener">How we protected the UK and space in November 2026</a></h3>
         <p class="news-meta">UK Government · Dec 17, 2026</p>
         <p class="news-summary">Britain&#x27;s space monitoring center tracked 66 objects falling back into the atmosphere in November, 18% more than in October. All but five were satellites. It also logged 1,179 possible collisions to check for UK-licensed satellites.</p>
         <p class="news-why"><strong>Why it matters on Earth:</strong> Satellites that steer around each other keep GPS, forecasts and phone links working. Every new network makes that job harder.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="adras-j-debris-inspector-reenters">
         <div class="news-tags"><span class="news-tag">ADRAS-J</span></div>
         <h3 class="news-title"><a href="https://www.astroscale.com/en/news/astroscales-adras-j-reenters-earths-atmosphere-completing-historic-debris-inspection-mission" target="_blank" rel="noopener">Astroscale&#x27;s ADRAS-J Reenters Earth&#x27;s Atmosphere, Completing Historic Debris Inspection Mission</a></h3>
         <p class="news-meta">Astroscale · Dec 11, 2026</p>
         <p class="news-summary">A Japanese spacecraft that flew within 15 meters of a dead rocket stage has burned up as planned, ending its mission. Its maker, Astroscale, aims to launch a follow-up in its 2027 fiscal year to grab the same 3-ton stage and remove it.</p>
         <p class="news-why"><strong>Why it matters on Earth:</strong> Clearing away the biggest pieces is one way to stop crashes that would scatter more junk around working satellites.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="starlink-retires-1000-satellites">
         <div class="news-tags"><span class="news-tag">Starlink</span></div>
         <h3 class="news-title"><a href="https://www.tomsguide.com/computing/internet/spacex-is-dropping-1-000-starlink-satellites-out-of-orbit-will-your-internet-speeds-take-a-hit" target="_blank" rel="noopener">SpaceX is dropping 1,000 Starlink satellites out of orbit — will your internet speeds take a hit?</a></h3>
         <p class="news-meta">Tom&#x27;s Guide · Dec 10, 2026</p>

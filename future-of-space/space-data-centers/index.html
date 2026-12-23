@@ -807,6 +807,10 @@
       min-width: 0;
     }
 
+    /* A link to one story (from X or Bluesky) lands on its card */
+    .news-card[id] { scroll-margin-top: 1.5rem; }
+    .news-card:target { outline: 2px solid var(--accent); outline-offset: 3px; }
+
     .news-tags {
       display: flex;
       flex-wrap: wrap;
@@ -1274,7 +1278,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 2:24 AM UTC</time>
+    Updated <time id="updated-time" datetime="2026-12-23T02:24:03Z">Dec 23, 2026, 1:27 AM UTC</time>
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
@@ -1318,7 +1322,7 @@
   <section class="deep-space futures" aria-label="Latest news">
     <h2 class="section-title">Latest news</h2>
     <div class="news-grid">
-      <article class="news-card">
+      <article class="news-card" id="spacex-starmind-approval">
         <div class="news-tags"><span class="news-tag">Starmind</span></div>
         <h3 class="news-title"><a href="https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers" target="_blank" rel="noopener">SpaceX Approval Boosts the Push for Orbital Data Centers</a></h3>
         <p class="news-meta">Data Center Knowledge · Dec 7, 2026</p>
@@ -1326,14 +1330,14 @@
         <p class="news-why"><strong>Why it matters on Earth:</strong> If it works, some of the land, power and water that AI needs could stay free on Earth. It would also add a huge number of satellites to the night sky.</p>
         <p class="news-more">Also: <a href="https://www.bisnow.com/news/national/data-center-development/orbital-data-centers-gain-momentum-but-doubts-persist" target="_blank" rel="noopener">Bisnow</a></p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="cisco-thales-europe-orbital-computing">
         <div class="news-tags"><span class="news-tag">Europe</span></div>
         <h3 class="news-title"><a href="https://www.thalesgroup.com/en/news-centre/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design" target="_blank" rel="noopener">Cisco and Thales Alenia Space announce strategic cooperation to design Europe&#x27;s first orbital computing infrastructure</a></h3>
         <p class="news-meta">Thales · Dec 2, 2026</p>
         <p class="news-summary">Cisco and Thales Alenia Space are teaming up to design Europe&#x27;s first computing network in orbit. They want it fully working in the early 2030s, and list steady power, cooling and radiation among the problems to solve.</p>
         <p class="news-why"><strong>Why it matters on Earth:</strong> The companies say it would make digital services in Europe more secure and harder to knock out.</p>
       </article>
-      <article class="news-card">
+      <article class="news-card" id="nvidia-spacex-kyber-galaxy">
         <div class="news-tags"><span class="news-tag">Kyber Galaxy</span></div>
         <h3 class="news-title"><a href="https://newspaceeconomy.ca/2026/12/01/nvidia-spacex-kyber-galaxy-orbital-data-centers/" target="_blank" rel="noopener">NVIDIA and SpaceX Announce Kyber Galaxy for Orbital Data Centers</a></h3>
         <p class="news-meta">New Space Economy · Dec 1, 2026</p>
