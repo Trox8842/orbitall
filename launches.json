@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:55:41Z",
+ "updated": "2026-12-23T23:52:05Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -78,8 +78,8 @@
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net": "2026-12-23T23:08:47Z",
    "precision": "Second",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
+   "status": "On Hold",
+   "status_abbrev": "Hold",
    "rocket": "Falcon 9 Block 5",
    "provider": "SpaceX",
    "mission": "Starlink Group 15-21",
@@ -87,7 +87,7 @@
    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": true,
+   "webcast_live": false,
    "streams": [
     {
      "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
@@ -96,7 +96,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-23T22:58:00Z",
+     "start": "2026-12-23T22:57:55Z",
      "priority": 10
     },
     {
@@ -106,7 +106,7 @@
      "official": false,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-23T22:58:00Z",
+     "start": "2026-12-23T23:03:13Z",
      "priority": 8
     }
    ],
@@ -2137,58 +2137,6 @@
      "url": "https://www.bastillepost.com/global/article/6447364-china-launches-new-gaofen-satellite",
      "site": "Bastille Post",
      "published": "2026-12-11T06:07:00Z",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": [
-    {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-08T19:55:38Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-   "slug": "long-march-4b-yaogan-56-22-to-27",
-   "name": "Long March 4B | Yaogan 56-22 to 27",
-   "net": "2026-12-09T23:27:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Long March 4B",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Yaogan 56-22 to 27",
-   "orbit": "Low Earth Orbit",
-   "description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
-   "pad": "Launch Area 94 (SLS-2 / 603)",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": true,
-   "why": "Six more Chinese Yaogan remote sensing satellites reached orbit on Dec. 10. Chinese state media say they will support science experiments, land and resource surveys, crop yield estimates and disaster prevention; few other details are public.",
-   "briefing_articles": [
-    {
-     "title": "China launches satellites 22–27 of Yaogan-56 group",
-     "url": "https://news.cgtn.com/news/2026-12-10/China-launches-satellites-22-27-of-Yaogan-56-group-1SL26dUa5IQ/share_amp.html",
-     "site": "CGTN",
-     "published": "2026-12-10T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "China launches Yaogan-56 satellites 22–27",
-     "url": "https://www.ecns.cn/cns-wire/2026-12-10/detail-ihfnvnhe3782491.shtml",
-     "site": "ECNS (China News Service)",
-     "published": "2026-12-10T00:00:00Z",
      "impact": false
     }
    ],
