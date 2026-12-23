@@ -93,7 +93,8 @@ the section stays about deep space as a whole. A deep-space mission's
 
 ## On the site
 
-`SpaceX` stories also appear in the SpaceX news section of the SpaceX page (`spacex/`).
+`SpaceX` stories also lead the SpaceX page (`spacex/`), together with any Future of Space story whose
+summary names SpaceX. That page is about SpaceX news and innovation, with only its next launch at the end.
 The home page previews the 3 newest stories, and the Deep space news page
 (`deep-space-news/`) shows up to 60 from the last 90 days. Older files can stay in `news/`;
 they simply stop showing.

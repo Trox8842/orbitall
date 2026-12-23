@@ -578,9 +578,20 @@ def json_ld(launches, name="Upcoming rocket launches", page_url=SITE_URL):
     return f'<script type="application/ld+json">\n{text}\n</script>'
 
 
-SPACEX_TITLE = "SpaceX Launch Schedule: Next Falcon 9 &amp; Starship | OrbitAll"
-SPACEX_DESC = ("When is the next SpaceX launch? Live countdowns for every Falcon 9 and Starship flight, "
-               "where to watch the webcast, and how recent missions went.")
+SPACEX_TITLE = "SpaceX News: Starship, Starlink &amp; Next Launch | OrbitAll"
+SPACEX_DESC = ("The latest SpaceX news in plain English: Starship, Starlink, AI satellites and the Moon lander, "
+               "plus a live countdown to the next SpaceX launch.")
+# "What SpaceX is building" on the SpaceX page: name, text, link text, link
+SPACEX_PROJECTS = [
+    ("Starship", "The largest rocket ever flown, built so that every part comes back and flies again. In December 2026, "
+     "SpaceX caught both halves on one mission for the first time.", "Starship launches and guide", "/rockets/starship/"),
+    ("Starlink Mobile", "Phone service straight from satellites to the phone you already have. A much bigger version is "
+     "planned, and it depends on Starship to launch it.", "Starlink Mobile, explained", "/future-of-space/starlink-mobile/"),
+    ("Starmind", "A plan for up to 1 million satellites that would run AI computers in orbit on sunlight. "
+     "SpaceX aims to launch the first ones in 2027.", "Space data centers, explained", "/future-of-space/space-data-centers/"),
+    ("The Moon lander", "NASA picked a version of Starship to land astronauts on the Moon. First, SpaceX has to show "
+     "it can refuel one ship from another in orbit.", "Moon Base news", "/future-of-space/#moon-base"),
+]
 PAGES = [("../", "All launches"), ("../spacex/", "SpaceX"),
          ("../deep-space-news/", "Deep space news"),
          ("../future-of-space/", "Future of Space"), ("../recent-launches/", "Recent launches")]
@@ -632,50 +643,53 @@ def is_spacex(l):
     return "spacex" in (l.get("provider") or "").lower()
 
 
-def starship_html(upcoming, recent):
-    """Starship at a glance: the next and the latest flight, linking to their cards below."""
-    def row(label, l):
-        if not l:
-            return ""
-        dt = parse_time(l["net"])
-        when = f"{dt.strftime('%b')} {dt.day}, {dt.year}" if dt else "Date to be confirmed"
-        return (f'      <li><span class="starship-label">{label}</span> '
-                f'<a href="#{esc(l["slug"])}">{esc(l["name"])}</a> '
-                f'<span class="related-meta">{esc(when)} · {esc(l["status"])}</span></li>')
-    nxt = next((l for l in upcoming if "starship" in l["rocket"].lower()), None)
-    last = next((l for l in recent if "starship" in l["rocket"].lower()), None)
-    rows = "\n".join(r for r in (row("Next flight", nxt), row("Latest flight", last)) if r)
-    return (f'  <section class="deep-space starship" id="starship" aria-label="Starship">\n'
-            f'    <h2 class="section-title">Starship</h2>\n'
-            f'    <p class="section-intro">Starship is SpaceX\'s fully reusable heavy rocket. NASA picked it as the '
-            f'lander for Artemis astronaut missions to the Moon, and SpaceX is building it with Mars in mind.</p>\n'
-            + (f'    <ul class="related-list starship-list">\n{rows}\n    </ul>\n' if rows else
-               '    <p class="section-intro">No Starship flight is on the schedule right now.</p>\n')
-            + '  </section>')
-
-
-def spacex_page(home, upcoming, recent, now, stamp, readable, stories=()):
-    """The SpaceX page: SpaceX launches only, a Starship summary and its own title."""
+def spacex_page(home, upcoming, recent, now, stamp, readable, stories=(), futures=()):
+    """The SpaceX page: news and innovation first, then only the next SpaceX launch."""
     up = [l for l in upcoming if is_spacex(l)]
-    rec = [l for l in recent if is_spacex(l)]
+    dated = [l for l in up if l["precision"] in EXACT | NEAR_EXACT and (parse_time(l["net"]) or now) > now]
+    nxt = (dated or up)[:1]
+    news = [s for s in stories if s["topic"] == "SpaceX"] + [s for s in futures if "SpaceX" in s["summary"]]
+    news = sorted(news, key=lambda s: s["date"], reverse=True)[:12]
+    cards = "\n".join(story_card(s, (s["mission"],)) for s in news)
+    projects = "\n".join(
+        f'      <article class="news-card">\n        <h3 class="news-title">{esc(name)}</h3>\n'
+        f'        <p class="news-summary">{esc(text)}</p>\n'
+        f'        <p class="news-more"><a href="{link}">{esc(label)} →</a></p>\n      </article>'
+        for name, text, label, link in SPACEX_PROJECTS)
+    body = ((f'  <section class="deep-space spacex-news" id="spacex-news" aria-label="Latest SpaceX news">\n'
+             f'    <h2 class="section-title">Latest SpaceX news</h2>\n'
+             f'    <div class="news-grid lead-first">\n{cards}\n    </div>\n{CREDIT}  </section>\n' if news else "")
+            + f'  <section class="deep-space spacex-news" id="projects" aria-label="What SpaceX is building">\n'
+              f'    <h2 class="section-title">What SpaceX is building</h2>\n'
+              f'    <div class="news-grid pairs">\n{projects}\n    </div>\n  </section>')
     page = subpage(home, "spacex", SPACEX_TITLE, SPACEX_DESC,
-                   '<strong>The SpaceX launch schedule:</strong> every upcoming Falcon 9, '
-                   'Falcon Heavy and Starship launch, with live countdowns and where to watch', {
-        "LAUNCHES": "\n".join(card(l) for l in up)
+                   "<strong>SpaceX news and innovation:</strong> what SpaceX is building, why it matters, "
+                   "and its next launch", {
+        "LAUNCHES": "\n".join(card(l) for l in nxt)
                     or '      <p class="section-intro">No SpaceX launch is scheduled right now.</p>',
-        "RECENT": recent_html(rec, "Recent SpaceX launches"),
-        "DEEPSPACE": starship_html(up, rec) + "\n" + deep_space_html(
-            [s for s in stories if s["topic"] == "SpaceX"][:9], more="../deep-space-news/",
-            sid="spacex-news", title="SpaceX news",
-            intro="Starship test flights, SpaceX's Moon lander for NASA, Mars plans and other big SpaceX milestones."),
-        "COUNTDOWN": "    " + countdown_html(up, now).replace("Next launch", "Next SpaceX launch"),
+        "RECENT": "", "DEEPSPACE": body,
+        "COUNTDOWN": "    " + countdown_html(nxt, now).replace("Next launch", "Next SpaceX launch"),
         "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
-                   f' • {len(up)} upcoming SpaceX launches',
-        "JSONLD": json_ld(up, "Upcoming SpaceX launches", SITE_URL + "spacex/"),
-        "ROCKETS": rocket_links([g for g in load_guides() if g["maker"] == "SpaceX"], label="SpaceX rockets"),
-    })
-    return page.replace('<h2 class="section-title">Rocket launch schedule: upcoming launches</h2>',
-                        '<h2 class="section-title">Upcoming SpaceX launches</h2>', 1)
+                   f' • {len(news)} SpaceX stories',
+        "JSONLD": news_jsonld(news, "SpaceX news"),
+        "ROCKETS": "",
+    }, (SECOND_SIGNUP,))
+    # The next launch goes below the news: move the countdown and the launch card down
+    moved = []
+    for pat in NO_UPCOMING:
+        part = re.search(pat, page, re.S)
+        moved.append(part.group(0))
+        page = page.replace(part.group(0), "", 1)
+    count, main = moved
+    main = main.replace('<h2 class="section-title">Rocket launch schedule: upcoming launches</h2>', "", 1)
+    links = ('  <nav class="rocket-links" aria-label="More launches">\n      <span>More launches:</span>\n'
+             '      <a href="/">All upcoming</a>\n      <a href="/rockets/falcon-9/">Falcon 9</a>\n'
+             '      <a href="/rockets/starship/">Starship</a>\n    </nav>\n')
+    if not dated:
+        count = ""
+    end = "<!-- /BUILD:DEEPSPACE -->\n"
+    return page.replace(end, end + '\n  <h2 class="section-title next-spacex" id="next-launch">Next SpaceX launch</h2>\n'
+                        + count + main + links, 1)
 
 
 NEWS_TITLE = "Deep Space News: Moon, Mars &amp; Beyond | OrbitAll"
@@ -997,7 +1011,7 @@ def main():
     INDEX.write_text(page, "utf-8")
     for path, html_text in (
             (SPACEX_PAGE, spacex_page(page, upcoming, recent, now, stamp, readable,
-                                      load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX))),
+                                      load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX), futures)),
             (NEWS_PAGE, news_page(page, load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX), stamp, readable)),
             (RECENT_PAGE, recent_page(page, recent, stamp, readable))):
         path.parent.mkdir(exist_ok=True)

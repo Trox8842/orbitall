@@ -66,36 +66,42 @@
   {
    "@type": "ListItem",
    "position": 6,
+   "url": "https://www.tomsguide.com/computing/internet/spacex-is-dropping-1-000-starlink-satellites-out-of-orbit-will-your-internet-speeds-take-a-hit",
+   "name": "SpaceX is dropping 1,000 Starlink satellites out of orbit — will your internet speeds take a hit?"
+  },
+  {
+   "@type": "ListItem",
+   "position": 7,
    "url": "https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers",
    "name": "SpaceX Approval Boosts the Push for Orbital Data Centers"
   },
   {
    "@type": "ListItem",
-   "position": 7,
+   "position": 8,
    "url": "https://www.military.com/china-tests-space-based-weapon-as-us-faces-growing-satellite-threats",
    "name": "China Tests Space-Based Weapon as US Faces Growing Satellite Threats"
   },
   {
    "@type": "ListItem",
-   "position": 8,
+   "position": 9,
    "url": "https://www.thalesgroup.com/en/news-centre/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design",
    "name": "Cisco and Thales Alenia Space announce strategic cooperation to design Europe's first orbital computing infrastructure"
   },
   {
    "@type": "ListItem",
-   "position": 9,
+   "position": 10,
    "url": "https://newspaceeconomy.ca/2026/12/01/nvidia-spacex-kyber-galaxy-orbital-data-centers/",
    "name": "NVIDIA and SpaceX Announce Kyber Galaxy for Orbital Data Centers"
   },
   {
    "@type": "ListItem",
-   "position": 10,
+   "position": 11,
    "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
    "name": "NASA Awards Moon Base Transportation, Technology, Science Projects"
   },
   {
    "@type": "ListItem",
-   "position": 11,
+   "position": 12,
    "url": "https://www.satellitetoday.com/connectivity/2026/10/27/amazon-secures-fcc-approval-for-globalstar-acquisition/",
    "name": "Amazon Secures FCC Approval for Globalstar Acquisition"
   }
@@ -788,6 +794,16 @@
     .futures ~ .about { margin-top: 2rem; }
     .guide-box p:not(.related-credit) a { color: var(--accent); }
 
+    /* SpaceX page */
+    .spacex-news .news-card { border-left-color: #e2e8f0; }
+    .spacex-news .news-tag { background: rgba(226, 232, 240, 0.14); color: #e2e8f0; }
+    .spacex-news .news-grid { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+    .spacex-news .news-grid.pairs { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); }
+    .next-spacex { margin-top: 2.5rem; }
+    .next-spacex ~ .rocket-links { margin-top: 1.4rem; }
+    .spacex-news .news-grid.lead-first .news-card:first-child { grid-column: 1 / -1; }
+    .spacex-news .news-grid.lead-first .news-card:first-child .news-title { font-size: 1.35rem; }
+
     .news-why {
       margin-top: 0.2rem;
       padding-top: 0.6rem;
@@ -833,20 +849,6 @@
       background: rgba(226, 232, 240, 0.14);
       color: #f8fafc;
       box-shadow: 0 0 16px rgba(226, 232, 240, 0.2);
-    }
-
-    #starship {
-      scroll-margin-top: 1.5rem;
-    }
-
-    .starship-label {
-      display: inline-block;
-      min-width: 7.5em;
-      color: #c4b5fd;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1352,7 +1354,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-23T02:01:29Z">Dec 23, 2026, 2:01 AM UTC</time> • 11 stories
+    Updated <time id="updated-time" datetime="2026-12-23T02:01:29Z">Dec 23, 2026, 1:27 AM UTC</time> • 12 stories
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
@@ -1477,6 +1479,13 @@
         <p class="news-meta">Astroscale · Dec 11, 2026</p>
         <p class="news-summary">A Japanese spacecraft that flew within 15 meters of a dead rocket stage has burned up as planned, ending its mission. Its maker, Astroscale, aims to launch a follow-up in its 2027 fiscal year to grab the same 3-ton stage and remove it.</p>
         <p class="news-why"><strong>Why it matters on Earth:</strong> Clearing away the biggest pieces is one way to stop crashes that would scatter more junk around working satellites.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-tags"><span class="news-tag">Starlink</span></div>
+        <h3 class="news-title"><a href="https://www.tomsguide.com/computing/internet/spacex-is-dropping-1-000-starlink-satellites-out-of-orbit-will-your-internet-speeds-take-a-hit" target="_blank" rel="noopener">SpaceX is dropping 1,000 Starlink satellites out of orbit — will your internet speeds take a hit?</a></h3>
+        <p class="news-meta">Tom&#x27;s Guide · Dec 10, 2026</p>
+        <p class="news-summary">SpaceX is bringing down about 1,000 of its roughly 11,000 Starlink satellites. It has tightened its safety rules to require constant contact with the ground, and these don&#x27;t meet them. They are designed to burn up completely on the way down.</p>
+        <p class="news-why"><strong>Why it matters on Earth:</strong> Satellites that can&#x27;t always be reached are harder to steer clear of others. Some people also worry about what so many burning satellites leave in the air.</p>
       </article>
     </div>
   </section>

@@ -1052,6 +1052,16 @@
     .futures ~ .about { margin-top: 2rem; }
     .guide-box p:not(.related-credit) a { color: var(--accent); }
 
+    /* SpaceX page */
+    .spacex-news .news-card { border-left-color: #e2e8f0; }
+    .spacex-news .news-tag { background: rgba(226, 232, 240, 0.14); color: #e2e8f0; }
+    .spacex-news .news-grid { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+    .spacex-news .news-grid.pairs { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); }
+    .next-spacex { margin-top: 2.5rem; }
+    .next-spacex ~ .rocket-links { margin-top: 1.4rem; }
+    .spacex-news .news-grid.lead-first .news-card:first-child { grid-column: 1 / -1; }
+    .spacex-news .news-grid.lead-first .news-card:first-child .news-title { font-size: 1.35rem; }
+
     .news-why {
       margin-top: 0.2rem;
       padding-top: 0.6rem;
@@ -1097,20 +1107,6 @@
       background: rgba(226, 232, 240, 0.14);
       color: #f8fafc;
       box-shadow: 0 0 16px rgba(226, 232, 240, 0.2);
-    }
-
-    #starship {
-      scroll-margin-top: 1.5rem;
-    }
-
-    .starship-label {
-      display: inline-block;
-      min-width: 7.5em;
-      color: #c4b5fd;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -2616,18 +2612,18 @@
     <p class="section-intro">The Moon, Mars, the planets and beyond: the latest from missions and telescopes exploring past Earth orbit.</p>
     <div class="news-grid">
       <article class="news-card">
+        <div class="news-tags"><span class="news-tag">SpaceX</span><span class="news-tag">Starship Flight 16</span></div>
+        <h3 class="news-title"><a href="https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890" target="_blank" rel="noopener">SpaceX completes historic &#x27;double catch&#x27;</a></h3>
+        <p class="news-meta">ABC News · Dec 22, 2026</p>
+        <p class="news-summary">SpaceX caught both parts of its giant Starship rocket on one mission, the booster on Dec. 21 and the ship on Dec. 22 after about 22 hours in orbit. No orbital rocket had ever been fully recovered before. Reusing it all could make launches much cheaper.</p>
+        <p class="news-more">Also: <a href="https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/" target="_blank" rel="noopener">Reuters via The Spokesman-Review</a>, <a href="https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204" target="_blank" rel="noopener">Gizmodo</a></p>
+      </article>
+      <article class="news-card">
         <div class="news-tags"><span class="news-tag">Telescopes</span><span class="news-tag">James Webb Space Telescope</span></div>
         <h3 class="news-title"><a href="https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/" target="_blank" rel="noopener">Evidence Stacks Up: NASA&#x27;s Webb Details Some of First Stars to Form</a></h3>
         <p class="news-meta">NASA · Dec 18, 2026</p>
         <p class="news-summary">Webb may have given the first look at the universe&#x27;s earliest stars. Researchers say Hebe, a galaxy seen about 440 million years after the Big Bang, likely holds many of them, with an average mass that may top 100 Suns.</p>
         <p class="news-more">Also: <a href="https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/" target="_blank" rel="noopener">PetaPixel</a></p>
-      </article>
-      <article class="news-card">
-        <div class="news-tags"><span class="news-tag">Planets</span><span class="news-tag">Dragonfly</span></div>
-        <h3 class="news-title"><a href="https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/" target="_blank" rel="noopener">NASA&#x27;s Dragonfly Gears Up to Probe Titan, Element by Element</a></h3>
-        <p class="news-meta">NASA · Dec 18, 2026</p>
-        <p class="news-summary">NASA&#x27;s Dragonfly, a rotorcraft bound for Saturn&#x27;s moon Titan, now has its gamma-ray and neutron spectrometer on board, a tool for working out which elements are in the ground. Launch is planned for July 2028, with arrival in late 2034.</p>
-        <p class="news-more">Also: <a href="https://www.jhuapl.edu/news/news-releases/261218-dragonfly-dragns-delivered" target="_blank" rel="noopener">Johns Hopkins APL</a></p>
       </article>
       <article class="news-card">
         <div class="news-tags"><span class="news-tag">Mars</span><span class="news-tag">Perseverance</span></div>

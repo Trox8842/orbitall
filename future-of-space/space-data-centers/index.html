@@ -714,6 +714,16 @@
     .futures ~ .about { margin-top: 2rem; }
     .guide-box p:not(.related-credit) a { color: var(--accent); }
 
+    /* SpaceX page */
+    .spacex-news .news-card { border-left-color: #e2e8f0; }
+    .spacex-news .news-tag { background: rgba(226, 232, 240, 0.14); color: #e2e8f0; }
+    .spacex-news .news-grid { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+    .spacex-news .news-grid.pairs { grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); }
+    .next-spacex { margin-top: 2.5rem; }
+    .next-spacex ~ .rocket-links { margin-top: 1.4rem; }
+    .spacex-news .news-grid.lead-first .news-card:first-child { grid-column: 1 / -1; }
+    .spacex-news .news-grid.lead-first .news-card:first-child .news-title { font-size: 1.35rem; }
+
     .news-why {
       margin-top: 0.2rem;
       padding-top: 0.6rem;
@@ -759,20 +769,6 @@
       background: rgba(226, 232, 240, 0.14);
       color: #f8fafc;
       box-shadow: 0 0 16px rgba(226, 232, 240, 0.2);
-    }
-
-    #starship {
-      scroll-margin-top: 1.5rem;
-    }
-
-    .starship-label {
-      display: inline-block;
-      min-width: 7.5em;
-      color: #c4b5fd;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -1278,7 +1274,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-23T02:01:29Z">Dec 23, 2026, 2:01 AM UTC</time>
+    Updated <time id="updated-time" datetime="2026-12-23T02:01:29Z">Dec 23, 2026, 1:27 AM UTC</time>
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>

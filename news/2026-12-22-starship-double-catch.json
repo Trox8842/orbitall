@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-22T20:03:00Z",
+  "topic": "SpaceX",
+  "mission": "Starship Flight 16",
+  "summary": "SpaceX caught both parts of its giant Starship rocket on one mission, the booster on Dec. 21 and the ship on Dec. 22 after about 22 hours in orbit. No orbital rocket had ever been fully recovered before. Reusing it all could make launches much cheaper.",
+  "articles": [
+    {
+      "title": "SpaceX completes historic 'double catch'",
+      "url": "https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890",
+      "site": "ABC News",
+      "published": "2026-12-22T20:03:00Z"
+    },
+    {
+      "title": "SpaceX's Starship lands in Texas, completing first full recovery of orbital rocket",
+      "url": "https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/",
+      "site": "Reuters via The Spokesman-Review",
+      "published": "2026-12-22T21:08:00Z"
+    },
+    {
+      "title": "SpaceX Pulls Off the Double Starship Catch",
+      "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204",
+      "site": "Gizmodo",
+      "published": "2026-12-22T18:12:00Z"
+    }
+  ],
+  "added": "2026-12-23T02:30:00Z"
+}

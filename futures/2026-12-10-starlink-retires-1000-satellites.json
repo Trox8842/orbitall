@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-10T12:00:00Z",
+  "category": "Space junk and crowded orbits",
+  "project": "Starlink",
+  "summary": "SpaceX is bringing down about 1,000 of its roughly 11,000 Starlink satellites. It has tightened its safety rules to require constant contact with the ground, and these don't meet them. They are designed to burn up completely on the way down.",
+  "why": "Satellites that can't always be reached are harder to steer clear of others. Some people also worry about what so many burning satellites leave in the air.",
+  "articles": [
+    {
+      "title": "SpaceX is dropping 1,000 Starlink satellites out of orbit — will your internet speeds take a hit?",
+      "url": "https://www.tomsguide.com/computing/internet/spacex-is-dropping-1-000-starlink-satellites-out-of-orbit-will-your-internet-speeds-take-a-hit",
+      "site": "Tom's Guide",
+      "published": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-23T02:30:00Z"
+}

@@ -20,8 +20,9 @@ Test locally with `python scripts/build.py` (no packages needed).
 - `scripts/build.py` also writes `spacex/`, `deep-space-news/` and `recent-launches/` (each an `index.html`)
   from the finished home page, each with its own title and description. The home page previews the 3 newest
   stories and results with "See all" links.
-- The SpaceX page, `spacex/index.html`, from the finished home page, keeping only SpaceX launches,
-  with its own title, description and a Starship summary. Edit the home page design and both pages follow.
+- The SpaceX page, `spacex/index.html`, is about news and innovation: SpaceX stories from `news/` and
+  `futures/`, what SpaceX is building (`SPACEX_PROJECTS` in `scripts/build.py`), then only its next launch.
+- `future-of-space/` and its explainer pages come from `futures/*.json` and `futures_guides.json` (see `FUTURES.md`).
 
 ## Rocket pages
 - `scripts/build.py` also writes `rockets/<rocket>/` for every rocket in `rocket_guides.json` (Falcon 9, Starship,
