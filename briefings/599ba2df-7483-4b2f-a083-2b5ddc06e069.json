@@ -1,9 +1,16 @@
 {
  "launch_id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
  "launch_name": "Electron | LOX'd & Loaded (LOXSAT 1)",
- "why_it_matters": "LOXSAT will spend nine months testing how to store and move super-cold liquid oxygen in orbit. That know-how is needed for refueling depots, 'gas stations in space' that could support long missions to the Moon and Mars.",
+ "why_it_matters": "Electron put LOXSAT into a 450 km orbit on December 23. Over nine months it will test storing and moving super-cold liquid oxygen in space, a step toward refueling depots, 'gas stations in space' for long trips to the Moon and Mars.",
  "classified": false,
  "articles": [
+  {
+   "title": "MISSION SUCCESS: Rocket Lab Delivers LOXSAT Launch and Spacecraft Mission for Eta Space & NASA",
+   "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/",
+   "site": "Rocket Lab",
+   "published": "2026-12-23T06:35:00Z",
+   "angle": "coverage"
+  },
   {
    "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
    "url": "https://nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
@@ -19,5 +26,5 @@
    "angle": "coverage"
   }
  ],
- "updated": "2026-12-21T21:27:05Z"
+ "updated": "2026-12-23T21:25:47Z"
 }
