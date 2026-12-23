@@ -83,7 +83,7 @@ Only after the result is in the launch data or in a reliable source you opened. 
 
 <One question anyone can answer.>
 
-More: https://orbitallspace.com/deep-space-news/
+👉 Read more space articles and get launch times on our website: https://orbitallspace.com/deep-space-news/
 #<MissionOrAgency> #Space
 ```
 
@@ -91,9 +91,12 @@ More: https://orbitallspace.com/deep-space-news/
   beginner can answer in a few words, with no right answer: a choice ("Moon or Mars first?") or a
   personal one ("Would you ride one?"). Not a quiz, and nothing that invites a political argument.
 - Leave the question out when the news is serious: a failure with injuries or a loss, or a weapon.
-- Shorten the other lines to fit it; never drop the source or a "may".
+- **Every news post has the 👉 call to action** (owner's request, Dec 23, 2026). "Space articles" can name
+  the topic instead ("Moon articles"). Never drop it.
+- Too long? First shorten the news lines, then the call to action to "👉 Read more space articles on our
+  website:". Never drop the source or a "may".
 - Link to the page the story is on: `deep-space-news/`, `spacex/` or `future-of-space/`. If it isn't on OrbitAll,
-  link to the original article instead.
+  link to the original article with "More:" instead of the call to action.
 - Emoji by topic: 🌙 Moon, 🔴 Mars, 🪐 planets and exoplanets, ☄️ asteroids and comets, ☀️ Sun,
   🔭 telescopes, 🛰️ deep space, 🚀 SpaceX.
 - Keep "may", "researchers say" and "if confirmed" when the source has them.
@@ -140,6 +143,9 @@ python3 scripts/story_post.py --log <slug>    # after the post is written; commi
   topic instead ("Read more Moon articles and get launch times on our website:").
 - If the post is too long, first shorten the story, then the call to action to "👉 Read more space
   articles on our website:". Don't go shorter than that.
+- **Picture:** the script names one of the five OrbitAll pictures in `images/social/` for the story's topic
+  (Rocket launch, Satellites and Earth, Moon, Mars, Deep space). Tell the owner which one to attach. On
+  Bluesky he removes the link preview card first, because a post shows a picture or the card, not both.
 - The question follows template 4's rules. Example of the style:
 
   ```

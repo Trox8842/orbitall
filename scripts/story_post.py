@@ -32,6 +32,13 @@ EMOJI = {"Moon": "🌙", "Mars": "🔴", "Planets": "🪐", "Exoplanets": "🪐"
          "Communications from space": "📡", "Moon Base and the lunar economy": "🌙",
          "Space junk and crowded orbits": "🛰️"}
 
+# Post pictures in images/social/ (SOCIAL.md, template 6). Any other topic gets "Deep space".
+PICTURES = {"SpaceX": ("Rocket launch", "rocket-launch"), "Mars": ("Mars", "mars"), "Moon": ("Moon", "moon"),
+            "Moon Base and the lunar economy": ("Moon", "moon"),
+            "Data centers in space": ("Satellites and Earth", "satellites-earth"),
+            "Communications from space": ("Satellites and Earth", "satellites-earth"),
+            "Space junk and crowded orbits": ("Satellites and Earth", "satellites-earth")}
+
 
 def load_log():
     return json.loads(LOG.read_text("utf-8")) if LOG.exists() else []
@@ -70,6 +77,8 @@ def show(s):
     for a in s["articles"]:
         print(f"SOURCE: {a['title']} ({a['site']}) {a['url']}")
     print(f"LINK: {s['link']}")
+    name, file = PICTURES.get(s["topic"], ("Deep space", "deep-space"))
+    print(f"PICTURE: {name} (images/social/{file}.jpg)")
 
 
 def bluesky_length(text):
