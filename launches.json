@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:58:13Z",
+ "updated": "2026-12-23T19:13:59Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -99,7 +99,7 @@
      "official": false,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-23T19:49:00Z",
+     "start": "2026-12-23T22:36:00Z",
      "priority": 8
     }
    ],
