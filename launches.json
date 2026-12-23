@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:05:30Z",
+ "updated": "2026-12-23T04:10:00Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -34,7 +34,7 @@
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "slug": "electron-loxd-loaded-loxsat-1",
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-23T04:45:00Z",
+   "net": "2026-12-23T05:16:00Z",
    "precision": "Minute",
    "status": "Go for Launch",
    "status_abbrev": "Go",
