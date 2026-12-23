@@ -14,7 +14,8 @@ python3 scripts/newsletter_data.py
 ```
 
 This prints next week's launches (Monday to Sunday, Eastern time), ranked best first,
-and last week's results, straight from the website's data. Use only these facts and the
+last week's results, and the deep space stories added to the site since last week's
+draft, straight from the website's data. Use only these facts and the
 Why-it-matters notes it shows. Never add launches, dates, times or results it does not
 list. Check the "Launch data last updated" line: if it is more than a day old, say so in
 your summary to the owner.
@@ -29,6 +30,17 @@ if it is notable; label it "Classified mission" and only say what is public.
 
 If a Top 3 launch has no Why-it-matters note, write one plain sentence from its mission
 description. Do not guess at benefits the data doesn't support.
+
+## Pick the deep space stories
+
+The site's second signup panel promises "the week's biggest deep space stories, in one
+short email every Monday", so every issue has this section. Pick 2 or 3 from the script's
+DEEP SPACE list: discoveries and firsts before routine updates, and different topics where
+you can. Skip a story that ran in last week's issue if you can see that issue. Check each
+summary's dates still read correctly on Monday (a "due on Dec. 23" story is in the past by
+Dec. 28): say what was planned and when, and never state that it happened unless the
+summary says so. If the list is empty, write "A quiet week in deep space." and link to the
+Deep space news page.
 
 ## Template (Markdown, pasted into Buttondown)
 
@@ -55,6 +67,13 @@ Hi there,
 - <flag> <Launch name>: <Day, time ET>
 - … (every other launch with a set date; at most 8 lines, then "and <N> more on OrbitAll")
 
+## 🔭 Deep space this week
+
+- **<Mission or topic>:** <one or two plain sentences from the summary.> [Read more](<article link>)
+- … (2 or 3 stories)
+
+[All deep space news](https://orbitallspace.com/deep-space-news/)
+
 ## ✅ Last week
 
 <Two or three sentences: how many launches, the notable results, anything that failed or
@@ -73,10 +92,10 @@ OrbitAll
 
 ## Rules
 
-- About 350–500 words (a five-minute read). Plain, friendly, never condescending. No hype
+- About 400–550 words (a five-minute read). Plain, friendly, never condescending. No hype
   words ("insane", "epic"), no exclamation marks in more than one place.
-- Facts only from `newsletter_data.py`. Links only from its output (watch links and
-  OrbitAll links) and the OrbitAll home page.
+- Facts only from `newsletter_data.py`. Links only from its output (watch links,
+  article links and OrbitAll links) and the OrbitAll home page.
 - Keep the section names and order exactly as above, every week.
 - Times as Eastern time, as the data shows them. Dates not yet firm: "date to be confirmed".
 - Emoji only in the section headings and the flags.

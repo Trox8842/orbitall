@@ -2,8 +2,9 @@
 """Facts for the weekly newsletter (see NEWSLETTER.md).
 
 Prints next week's launches (Monday to Sunday, Eastern time), ranked so the most
-interesting come first, and last week's results. Everything comes from launches.json
-and briefings/, so the newsletter always matches the website.
+interesting come first, last week's results, and the deep space stories added to the site
+in the week before the issue. Everything comes from launches.json, briefings/ and news/,
+so the newsletter always matches the website.
 
 Usage: python3 scripts/newsletter_data.py [--week-of YYYY-MM-DD]
 """
@@ -95,6 +96,18 @@ def describe(l, rank=None):
     return "\n".join(lines)
 
 
+def deep_space_stories(start, end):
+    """Stories added to the site from start up to end, newest news first."""
+    def when(value):
+        return datetime.fromisoformat(value.replace("Z", "+00:00"))
+    found = []
+    for f in sorted((ROOT / "news").glob("*.json")):
+        story = json.loads(f.read_text("utf-8"))
+        if start <= when(story.get("added") or story["date"]) < end:
+            found.append(story)
+    return sorted(found, key=lambda s: when(s["date"]), reverse=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--week-of", help="Monday of the newsletter week (default: next Monday)")
@@ -138,6 +151,18 @@ def main():
               f"{' | classified' if l.get('classified') else ''}")
     ok = sum(1 for l in last if (l.get("status_abbrev") or "").lower() in FINISHED_OK)
     print(f"\nLast week: {ok} confirmed successful of {len(last)}.")
+
+    # From the Sunday before, so a story added after last week's draft isn't missed.
+    stories = deep_space_stories(last_start - timedelta(days=1), start)
+    print(f"\n=== DEEP SPACE: {len(stories)} stories added since last week's draft, newest first ===\n")
+    for s in stories:
+        day = datetime.fromisoformat(s["date"].replace("Z", "+00:00")).astimezone(ET)
+        print(f"{s['topic']} | {s.get('mission') or 'no single mission'} | news from {day.strftime('%a %b ')}{day.day}")
+        print(f"  Summary: {s['summary']}")
+        for a in s["articles"]:
+            print(f"  Read: {a['title']} ({a['site']}) {a['url']}")
+        print()
+    print(f"All deep space news: {SITE}deep-space-news/")
 
 
 if __name__ == "__main__":
