@@ -127,7 +127,7 @@ python3 scripts/story_post.py --log <slug>    # after the post is written; commi
 
 <One question anyone can answer.>
 
-See more great space articles on our website: <LINK from the script>
+👉 Read more space articles and get launch times on our website: <LINK from the script>
 #<MissionOrTopic> #Space
 ```
 
@@ -135,8 +135,11 @@ See more great space articles on our website: <LINK from the script>
   site contradicts it, or it was in a noon post this week.
 - The story may be weeks old. Don't write "just", "today" or "breaking" unless it happened in the last
   2 days, and make sure any "planned for" date hasn't passed.
-- The website line is wanted whenever it fits. If the post is too long, first shorten the story, then
-  use "See more on our website:", and only then "More:".
+- **Every story post has a call to action** (owner's request, Dec 23, 2026): the 👉 line tells people to
+  read more articles and get information on the website. Never drop it. "Space articles" can name the
+  topic instead ("Read more Moon articles and get launch times on our website:").
+- If the post is too long, first shorten the story, then the call to action to "👉 Read more space
+  articles on our website:". Don't go shorter than that.
 - The question follows template 4's rules. Example of the style:
 
   ```
@@ -144,7 +147,7 @@ See more great space articles on our website: <LINK from the script>
 
   What's the next big step in space travel?
 
-  https://orbitallspace.com/spacex/
+  👉 Read more SpaceX articles and get launch times on our website: https://orbitallspace.com/spacex/
   #Starship #SpaceX
   ```
 - A noon big-news post should not repeat a story from `social_log.json` used in the last 7 days, and
