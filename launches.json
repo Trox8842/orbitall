@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:02:28Z",
+ "updated": "2026-12-23T07:30:44Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -36,8 +36,8 @@
    "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
    "net": "2026-12-23T05:16:00Z",
    "precision": "Minute",
-   "status": "Launch in Flight",
-   "status_abbrev": "In Flight",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
    "rocket": "Electron",
    "provider": "Rocket Lab",
    "mission": "LOX'd & Loaded (LOXSAT 1)",
