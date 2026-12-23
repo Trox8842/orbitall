@@ -772,8 +772,8 @@ def futures_page(home, categories, explainers, stories, stamp, readable):
                      f'    <h2 class="section-title">{esc(c["name"])}</h2>\n'
                      f'    <p class="section-intro">{esc(c["about"])}</p>\n{guide}{body}  </section>')
     return subpage(home, "future-of-space", FUTURES_TITLE, FUTURES_DESC,
-                   "<strong>Future of Space:</strong> space projects that will change life on Earth, "
-                   "explained in plain English with links to every source", {
+                   "<strong>Future of Space:</strong> what tomorrow's rocket launches will make possible, "
+                   "from space data centers to a Moon base, and how it could change your life on Earth", {
         "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "",
         "DEEPSPACE": "\n".join(parts) + "\n" + CREDIT.rstrip("\n"),
         "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
