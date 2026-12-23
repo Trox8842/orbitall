@@ -690,6 +690,45 @@
       box-shadow: 0 0 22px rgba(167, 139, 250, 0.4);
     }
 
+    .jump-nav a[href$="future-of-space/"] {
+      border-color: rgba(45, 212, 191, 0.75);
+      background: rgba(45, 212, 191, 0.16);
+      color: #99f6e4;
+      box-shadow: 0 0 16px rgba(45, 212, 191, 0.22);
+    }
+
+    .jump-nav a[href$="future-of-space/"]:hover,
+    .jump-nav a[href$="future-of-space/"]:focus-visible {
+      background: rgba(45, 212, 191, 0.3);
+      border-color: #2dd4bf;
+      color: #ffffff;
+      box-shadow: 0 0 22px rgba(45, 212, 191, 0.4);
+    }
+
+    /* Future of Space (written by scripts/build.py from futures/*.json) */
+    .futures { scroll-margin-top: 1.5rem; }
+    .futures .news-card { border-left-color: #2dd4bf; }
+    .futures .news-tag { background: rgba(45, 212, 191, 0.14); color: #5eead4; }
+    .futures .news-grid { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+    .futures .news-grid.teaser { grid-template-columns: 1fr; }
+    .futures ~ .about { margin-top: 2rem; }
+    .guide-box p:not(.related-credit) a { color: var(--accent); }
+
+    .news-why {
+      margin-top: 0.2rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid rgba(100, 140, 255, 0.14);
+      font-size: 0.9rem;
+      line-height: 1.55;
+    }
+
+    .news-why strong { color: #5eead4; }
+
+    .explainer-link { margin: 0 0 1rem; font-weight: 600; }
+    .explainer-link a { color: #5eead4; text-decoration: none; }
+    .explainer-link a:hover,
+    .explainer-link a:focus-visible { text-decoration: underline; }
+
     .jump-nav a[aria-current="page"] {
       outline: 2px solid currentColor;
       outline-offset: 2px;
@@ -1213,6 +1252,7 @@
     <a href="/">All launches</a>
     <a href="/spacex/">SpaceX</a>
     <a href="/deep-space-news/">Deep space news</a>
+    <a href="/future-of-space/">Future of Space</a>
     <a href="/recent-launches/">Recent launches</a>
   </nav>
 
@@ -1496,6 +1536,10 @@
     </div>
   </section>
 <!-- /BUILD:DEEPSPACE -->
+
+<!-- BUILD:FUTURES -->
+
+<!-- /BUILD:FUTURES -->
 
 
 <!-- BUILD:RECENT -->

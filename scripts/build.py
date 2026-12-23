@@ -52,6 +52,9 @@ BACKFILL_URL = "https://ll.thespacedevs.com/2.3.0/launches/previous/?limit=100&m
 HOME_TEASER = 3              # stories and results previewed on the home page
 NEWS_PAGE_DAYS = 90          # the Deep space news page keeps stories this long
 NEWS_PAGE_MAX = 60
+FUTURES_DIR = ROOT / "futures"      # Future of Space stories (see FUTURES.md)
+FUTURES_FILE = ROOT / "futures_guides.json"     # the five categories and the explainer pages
+FUTURES_PAGE = ROOT / "future-of-space" / "index.html"
 
 # Precision names from Launch Library 2 that mean "the time is known"
 EXACT = {"Second", "Minute"}
@@ -343,14 +346,14 @@ def news_html(l):
             f'        </details>')
 
 
-def load_news(now, days=NEWS_DAYS, limit=NEWS_MAX):
-    """Deep space stories saved by the news task: news/*.json, newest first.
-    Only stories from the last NEWS_DAYS days with at least one secure link are shown."""
+def load_news(now, days=NEWS_DAYS, limit=NEWS_MAX, folder=NEWS_DIR):
+    """Stories saved by the news tasks: news/*.json (or futures/*.json), newest first.
+    Only stories from the last `days` days with at least one secure link are shown."""
     stories = []
-    if not NEWS_DIR.exists():
+    if not folder.exists():
         return stories
     since = now - timedelta(days=days)
-    for f in NEWS_DIR.glob("*.json"):
+    for f in folder.glob("*.json"):
         try:
             s = json.loads(f.read_text("utf-8"))
         except Exception as err:
@@ -362,10 +365,35 @@ def load_news(now, days=NEWS_DAYS, limit=NEWS_MAX):
         summary = (s.get("summary") or "").strip()
         if not dt or dt < since or dt > now + timedelta(days=1) or not arts or not summary:
             continue
-        stories.append({"date": dt, "topic": s.get("topic") or "", "summary": summary,
-                        "mission": s.get("mission") or "", "articles": arts})
+        stories.append({"date": dt, "topic": s.get("topic") or s.get("category") or "", "summary": summary,
+                        "mission": s.get("mission") or s.get("project") or "", "articles": arts,
+                        "why": (s.get("why") or "").strip()})
     stories.sort(key=lambda s: s["date"], reverse=True)
     return stories[:limit]
+
+
+def story_card(s, tags=None):
+    lead, others = s["articles"][0], s["articles"][1:]
+    date = f"{s['date'].strftime('%b')} {s['date'].day}, {s['date'].year}"
+    meta = " · ".join(x for x in (lead.get("site"), date) if x)
+    tags = "".join(f'<span class="news-tag">{esc(t)}</span>' for t in (tags or (s["topic"], s["mission"])) if t)
+    why = f'\n        <p class="news-why"><strong>Why it matters on Earth:</strong> {esc(s["why"])}</p>' if s.get("why") else ""
+    more_html = ""
+    if others:
+        links = ", ".join(f'<a href="{esc(a["url"])}" target="_blank" rel="noopener">'
+                          f'{esc(a.get("site") or "More")}</a>' for a in others)
+        more_html = f'\n        <p class="news-more">Also: {links}</p>'
+    return (f'      <article class="news-card">\n'
+            f'        <div class="news-tags">{tags}</div>\n'
+            f'        <h3 class="news-title"><a href="{esc(lead["url"])}" target="_blank" rel="noopener">'
+            f'{esc(" ".join(lead["title"].split()))}</a></h3>\n'
+            f'        <p class="news-meta">{esc(meta)}</p>\n'
+            f'        <p class="news-summary">{esc(s["summary"])}</p>{why}{more_html}\n'
+            f'      </article>')
+
+
+CREDIT = ('    <p class="related-credit">Stories picked and summarized by OrbitAll with AI help; '
+          'each links to its original source.</p>\n')
 
 
 def deep_space_html(stories, more="", sid="deep-space", title="Deep space news",
@@ -373,33 +401,12 @@ def deep_space_html(stories, more="", sid="deep-space", title="Deep space news",
                           "and telescopes exploring past Earth orbit."):
     if not stories:
         return ""
-    cards = []
-    for s in stories:
-        lead, others = s["articles"][0], s["articles"][1:]
-        date = f"{s['date'].strftime('%b')} {s['date'].day}, {s['date'].year}"
-        meta = " · ".join(x for x in (lead.get("site"), date) if x)
-        tags = "".join(f'<span class="news-tag">{esc(t)}</span>' for t in (s["topic"], s["mission"]) if t)
-        more_html = ""
-        if others:
-            links = ", ".join(f'<a href="{esc(a["url"])}" target="_blank" rel="noopener">'
-                              f'{esc(a.get("site") or "More")}</a>' for a in others)
-            more_html = f'\n        <p class="news-more">Also: {links}</p>'
-        cards.append(
-            f'      <article class="news-card">\n'
-            f'        <div class="news-tags">{tags}</div>\n'
-            f'        <h3 class="news-title"><a href="{esc(lead["url"])}" target="_blank" rel="noopener">'
-            f'{esc(" ".join(lead["title"].split()))}</a></h3>\n'
-            f'        <p class="news-meta">{esc(meta)}</p>\n'
-            f'        <p class="news-summary">{esc(s["summary"])}</p>{more_html}\n'
-            f'      </article>')
     return (f'  <section class="deep-space" id="{sid}" aria-label="{esc(title)}">\n'
             f'    <h2 class="section-title">{esc(title)}</h2>\n'
             f'    <p class="section-intro">{esc(intro)}</p>\n'
-            f'    <div class="news-grid">\n' + "\n".join(cards) + "\n    </div>\n"
+            f'    <div class="news-grid">\n' + "\n".join(story_card(s) for s in stories) + "\n    </div>\n"
             + (f'    <p class="see-all"><a href="{more}">See all deep space news →</a></p>\n' if more else "")
-            + f'    <p class="related-credit">Stories picked and summarized by OrbitAll with AI help; '
-            f'each links to its original source.</p>\n'
-            f'  </section>')
+            + CREDIT + '  </section>')
 
 
 def flags_for(launch):
@@ -575,7 +582,8 @@ SPACEX_TITLE = "SpaceX Launch Schedule: Next Falcon 9 &amp; Starship | OrbitAll"
 SPACEX_DESC = ("When is the next SpaceX launch? Live countdowns for every Falcon 9 and Starship flight, "
                "where to watch the webcast, and how recent missions went.")
 PAGES = [("../", "All launches"), ("../spacex/", "SpaceX"),
-         ("../deep-space-news/", "Deep space news"), ("../recent-launches/", "Recent launches")]
+         ("../deep-space-news/", "Deep space news"),
+         ("../future-of-space/", "Future of Space"), ("../recent-launches/", "Recent launches")]
 
 
 def nav_html(current):
@@ -590,7 +598,7 @@ def subpage(home, folder, title, desc, subtitle, blocks, drop=()):
     blocks: BUILD block name -> new content. drop: regexes of home-page parts to leave out."""
     url = SITE_URL + folder + "/"
     page = home
-    for name, content in blocks.items():
+    for name, content in {"FUTURES": "", **blocks}.items():
         page = replace_block(page, name, content)
     for pat in drop:
         page, n = re.subn(pat, "", page, count=1, flags=re.S)
@@ -614,7 +622,7 @@ def subpage(home, folder, title, desc, subtitle, blocks, drop=()):
     # (rocket pages are two folders down and use addresses from the top of the site)
     up = "/" if "/" in folder else "../"
     page = re.sub(r'(src|srcset|href)="images/', rf'\1="{up}images/', page)
-    page = re.sub(r'href="(\.\./)?(spacex|deep-space-news|recent-launches)/"', rf'href="{up}\2/"', page)
+    page = re.sub(r'href="(\.\./)?(spacex|deep-space-news|future-of-space|recent-launches)/"', rf'href="{up}\2/"', page)
     if up == "/":
         page = page.replace('<a href="../">', '<a href="/">')
     return page
@@ -680,10 +688,10 @@ RECENT_DESC = ("Rocket launches from the last two weeks and how they went: succe
 NO_UPCOMING = (r'  <section class="countdown-box".*?</section>\n', r'  <main>.*?</main>\n')
 
 
-def news_jsonld(stories):
+def news_jsonld(stories, name="Deep space news"):
     items = [{"@type": "ListItem", "position": i, "url": s["articles"][0]["url"],
               "name": " ".join(s["articles"][0]["title"].split())} for i, s in enumerate(stories, 1)]
-    data = {"@context": "https://schema.org", "@type": "ItemList", "name": "Deep space news",
+    data = {"@context": "https://schema.org", "@type": "ItemList", "name": name,
             "itemListElement": items}
     text = json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
     return f'<script type="application/ld+json">\n{text}\n</script>'
@@ -711,6 +719,80 @@ def recent_page(home, recent, stamp, readable):
                    f' • {len(recent)} launches in the last {RECENT_DAYS} days',
         "JSONLD": "",
     }, NO_UPCOMING)
+
+
+# ---- Future of Space: future-of-space/ and its explainer pages ------------------
+FUTURES_TITLE = "Future of Space: Projects Changing Life on Earth | OrbitAll"
+FUTURES_DESC = ("Space projects that will change life on Earth, explained simply: data centers in space, "
+                "satellite phone service, space defense, the Moon Base and space junk.")
+SECOND_SIGNUP = r'  <section class="newsletter newsletter-second".*?</section>\n'
+
+
+def load_futures(now):
+    data = json.loads(FUTURES_FILE.read_text("utf-8"))
+    return data["categories"], data["explainers"], load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX, FUTURES_DIR)
+
+
+def futures_teaser(stories):
+    """One card on the home page: the newest Future of Space story."""
+    if not stories:
+        return ""
+    return (f'  <section class="deep-space futures" id="future-of-space" aria-label="Future of Space">\n'
+            f'    <h2 class="section-title">Future of Space</h2>\n'
+            f'    <p class="section-intro">Space projects that will change life on Earth, from data centers in orbit to a base on the Moon.</p>\n'
+            f'    <div class="news-grid teaser">\n{story_card(stories[0])}\n    </div>\n'
+            f'    <p class="see-all"><a href="future-of-space/">See all Future of Space stories →</a></p>\n'
+            f'  </section>')
+
+
+def futures_page(home, categories, explainers, stories, stamp, readable):
+    chips = "\n".join(f'      <a href="#{c["id"]}">{esc(c["short"])}</a>' for c in categories)
+    parts = [f'    <nav class="rocket-links" aria-label="Topics">\n      <span>Jump to:</span>\n{chips}\n    </nav>']
+    for c in categories:
+        mine = [s for s in stories if s["topic"] == c["name"]]
+        guide = "".join(f'    <p class="explainer-link"><a href="/future-of-space/{e["slug"]}/">{esc(e["button"])} →</a></p>\n'
+                        for e in explainers if e["category"] == c["name"])
+        cards = "\n".join(story_card(s, (s["mission"],)) for s in mine)
+        body = f'    <div class="news-grid">\n{cards}\n    </div>\n' if mine else '    <p class="section-intro">New stories are on the way.</p>\n'
+        parts.append(f'  <section class="deep-space futures" id="{c["id"]}" aria-label="{esc(c["name"])}">\n'
+                     f'    <h2 class="section-title">{esc(c["name"])}</h2>\n'
+                     f'    <p class="section-intro">{esc(c["about"])}</p>\n{guide}{body}  </section>')
+    return subpage(home, "future-of-space", FUTURES_TITLE, FUTURES_DESC,
+                   "<strong>Future of Space:</strong> space projects that will change life on Earth, "
+                   "explained in plain English with links to every source", {
+        "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "",
+        "DEEPSPACE": "\n".join(parts) + "\n" + CREDIT.rstrip("\n"),
+        "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
+                   f' • {len(stories)} stories',
+        "JSONLD": news_jsonld(stories, "Future of Space"),
+    }, NO_UPCOMING + (SECOND_SIGNUP,))
+
+
+def explainer_page(home, e, categories, stories, stamp, readable):
+    cat = next(c for c in categories if c["name"] == e["category"])
+    facts = "\n".join(f'        <div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>' for k, v in e["facts"])
+    paras = "\n".join(f'      <p>{esc(p)}</p>' for p in e["intro"])
+    qa = "\n".join(f'      <h3>{esc(q)}</h3>\n      <p>{esc(a)}</p>' for q, a in e["faq"])
+    see = " · ".join(f'<a href="{esc(u)}">{esc(t)}</a>' for t, u in e["see"])
+    sources = ", ".join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a>' for t, u in e["sources"])
+    related = [s for s in stories if s["topic"] == e["category"]][:6]
+    news = (f'  <section class="deep-space futures" aria-label="Latest news">\n    <h2 class="section-title">Latest news</h2>\n'
+            f'    <div class="news-grid">\n' + "\n".join(story_card(s, (s["mission"],)) for s in related) + "\n    </div>\n"
+            f'    <p class="see-all"><a href="/future-of-space/#{cat["id"]}">See all of {esc(cat["name"])} →</a></p>\n  </section>') if related else ""
+    body = (f'  <section class="rocket-guide" aria-label="{esc(e["name"])}">\n'
+            f'    <p class="explainer-link"><a href="/future-of-space/">← Future of Space</a></p>\n'
+            f'    <h2 class="section-title">{esc(e["heading"])}</h2>\n'
+            f'    <div class="guide-box">\n{paras}\n      <dl class="rocket-facts">\n{facts}\n      </dl>\n    </div>\n'
+            f'    <h2 class="section-title">Common questions</h2>\n'
+            f'    <div class="guide-box rocket-faq">\n{qa}\n      <p>See also: {see}</p>\n'
+            f'      <p class="related-credit">Facts from {sources}. Written by OrbitAll with AI help.</p>\n    </div>\n'
+            f'  </section>\n{news}')
+    return subpage(home, f"future-of-space/{e['slug']}", e["title"].replace("&", "&amp;"), esc(e["desc"]),
+                   f'<strong>{esc(e["name"])}, explained:</strong> {esc(e["subtitle"])}', {
+        "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "", "DEEPSPACE": body,
+        "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>',
+        "JSONLD": "",
+    }, NO_UPCOMING + (SECOND_SIGNUP,))
 
 
 # ---- Rocket pages: rockets/<slug>/ ------------------------------------------
@@ -903,6 +985,8 @@ def main():
     page = replace_block(page, "LAUNCHES", "\n".join(card(l) for l in upcoming))
     page = replace_block(page, "RECENT", recent_html(recent[:HOME_TEASER], more="recent-launches/"))
     page = replace_block(page, "DEEPSPACE", deep_space_html(load_news(now)[:HOME_TEASER], more="deep-space-news/"))
+    categories, explainers, futures = load_futures(now)
+    page = replace_block(page, "FUTURES", futures_teaser(futures))
     page = replace_block(page, "COUNTDOWN", "    " + countdown_html(upcoming, now))
     page = replace_block(page, "UPDATED",
                          f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
@@ -919,6 +1003,13 @@ def main():
         path.parent.mkdir(exist_ok=True)
         path.write_text(html_text, "utf-8")
 
+    FUTURES_PAGE.parent.mkdir(exist_ok=True)
+    FUTURES_PAGE.write_text(futures_page(page, categories, explainers, futures, stamp, readable), "utf-8")
+    for e in explainers:
+        path = FUTURES_PAGE.parent / e["slug"] / "index.html"
+        path.parent.mkdir(exist_ok=True)
+        path.write_text(explainer_page(page, e, categories, futures, stamp, readable), "utf-8")
+
     history = update_history(recent, guides, own, shared, live=not args.from_file)
     for g in guides:
         path = ROOT / "rockets" / g["slug"] / "index.html"
@@ -932,7 +1023,8 @@ def main():
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f'  <url><loc>{SITE_URL}</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
         + "".join(f'  <url><loc>{SITE_URL}{p}/</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
-                  for p in ["spacex", "deep-space-news", "recent-launches"]
+                  for p in ["spacex", "deep-space-news", "future-of-space", "recent-launches"]
+                  + [f"future-of-space/{e['slug']}" for e in explainers]
                   + [f"rockets/{g['slug']}" for g in guides]) +
         '</urlset>\n', "utf-8")
     print(f"Wrote {len(launches)} launches at {stamp}")

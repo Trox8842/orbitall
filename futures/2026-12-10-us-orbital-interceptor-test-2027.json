@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-10T12:30:00Z",
+  "category": "Space defense",
+  "project": "Golden Dome",
+  "summary": "The US aims to test a missile interceptor in orbit in 2027, if Congress pays for it. It is part of Golden Dome, a plan to defend the country from missile attack. At a September hearing, Democrats questioned its timing and its high cost.",
+  "why": "The money would come from the US budget, and what countries place in orbit can affect the satellites behind GPS, weather forecasts and banking.",
+  "articles": [
+    {
+      "title": "US takes 'Star Wars' missile defense closer to reality with 2027 orbital tests",
+      "url": "https://interestingengineering.com/military/us-golden-dome-space-interceptor-tests-2027",
+      "site": "Interesting Engineering",
+      "published": "2026-12-10T12:30:00Z"
+    },
+    {
+      "title": "US targets 2027 for Golden Dome interceptor test in orbit",
+      "url": "https://www.aerotime.aero/articles/golden-dome-space-based-interceptor-test-2027/amp",
+      "site": "AeroTime",
+      "published": ""
+    }
+  ],
+  "added": "2026-12-23T02:10:00Z"
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02T12:00:00Z",
+  "category": "Data centers in space",
+  "project": "Europe",
+  "summary": "Cisco and Thales Alenia Space are teaming up to design Europe's first computing network in orbit. They want it fully working in the early 2030s, and list steady power, cooling and radiation among the problems to solve.",
+  "why": "The companies say it would make digital services in Europe more secure and harder to knock out.",
+  "articles": [
+    {
+      "title": "Cisco and Thales Alenia Space announce strategic cooperation to design Europe's first orbital computing infrastructure",
+      "url": "https://www.thalesgroup.com/en/news-centre/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design",
+      "site": "Thales",
+      "published": "2026-12-02T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-23T02:10:00Z"
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-17T12:00:00Z",
+  "category": "Space junk and crowded orbits",
+  "project": "Reentries",
+  "summary": "Britain's space monitoring center tracked 66 objects falling back into the atmosphere in November, 18% more than in October. All but five were satellites. It also logged 1,179 possible collisions to check for UK-licensed satellites.",
+  "why": "Satellites that steer around each other keep GPS, forecasts and phone links working. Every new network makes that job harder.",
+  "articles": [
+    {
+      "title": "How we protected the UK and space in November 2026",
+      "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026",
+      "site": "UK Government",
+      "published": "2026-12-17T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-23T02:10:00Z"
+}

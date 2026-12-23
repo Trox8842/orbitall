@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-01T12:00:00Z",
+  "category": "Data centers in space",
+  "project": "Kyber Galaxy",
+  "summary": "Nvidia and SpaceX are designing Kyber Galaxy, an AI computer made for satellites. It links 72 graphics chips and would run on solar power, with fold-out radiators to shed its heat. Nvidia expects a first launch in 2027.",
+  "why": "Satellites could study their own pictures and send down just the answer. Spotting wildfires sooner is one of the early uses companies have in mind.",
+  "articles": [
+    {
+      "title": "NVIDIA and SpaceX Announce Kyber Galaxy for Orbital Data Centers",
+      "url": "https://newspaceeconomy.ca/2026/12/01/nvidia-spacex-kyber-galaxy-orbital-data-centers/",
+      "site": "New Space Economy",
+      "published": "2026-12-01T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-23T02:10:00Z"
+}

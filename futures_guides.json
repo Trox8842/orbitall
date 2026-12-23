@@ -1,0 +1,240 @@
+{
+  "categories": [
+    {
+      "name": "Data centers in space",
+      "id": "data-centers",
+      "short": "Data centers",
+      "about": "Companies want to put the computers behind AI on satellites, powered by sunlight. Could it work, and would it help?"
+    },
+    {
+      "name": "Communications from space",
+      "id": "communications",
+      "short": "Communications",
+      "about": "Phones, internet, navigation and emergency links that come straight from satellites, even where there are no towers."
+    },
+    {
+      "name": "Space defense",
+      "id": "defense",
+      "short": "Space defense",
+      "about": "Missile defense plans such as Golden Dome, military satellites, and the rules for weapons in orbit. News and policy, with both sides."
+    },
+    {
+      "name": "Moon Base and the lunar economy",
+      "id": "moon-base",
+      "short": "Moon Base",
+      "about": "Plans, contracts and technology for living and working on the Moon. Landings and discoveries are in Deep space news."
+    },
+    {
+      "name": "Space junk and crowded orbits",
+      "id": "space-junk",
+      "short": "Space junk",
+      "about": "Debris, falling satellites and crowded orbits, and the missions and rules meant to clean them up."
+    }
+  ],
+  "explainers": [
+    {
+      "slug": "space-data-centers",
+      "category": "Data centers in space",
+      "button": "Space data centers, explained",
+      "title": "Space Data Centers: Will AI Move to Orbit? | OrbitAll",
+      "desc": "What is a space data center, who is building one, and does it make sense? A plain-English guide to the plans, the problems and the timeline.",
+      "subtitle": "what they are, who is building them and whether they make sense",
+      "name": "Space data centers",
+      "heading": "What is a space data center?",
+      "intro": [
+        "A space data center is a satellite, or a group of them, that carries powerful computers. Instead of filling a building on the ground, the machines run in orbit on sunlight and send their results back to Earth.",
+        "The idea took off in 2026. On Nov. 25, US regulators approved SpaceX's plan for up to 1 million data center satellites, called Starmind. Days later, Nvidia showed a computer it is designing with SpaceX for use in orbit. The big systems are still plans, and experts disagree on whether they will pay off."
+      ],
+      "facts": [
+        [
+          "Biggest plan",
+          "SpaceX Starmind, up to 1 million satellites"
+        ],
+        [
+          "First launches planned",
+          "2027 (SpaceX)"
+        ],
+        [
+          "Power",
+          "Sunlight"
+        ],
+        [
+          "Hardest problem",
+          "Getting rid of heat"
+        ],
+        [
+          "Cost today",
+          "Higher than building on Earth"
+        ],
+        [
+          "Could work at scale",
+          "In 5 to 10 years, one consulting firm estimates"
+        ]
+      ],
+      "faq": [
+        [
+          "Why put data centers in space?",
+          "AI needs a lot of electricity, land and cooling water. In orbit, solar power can be plentiful and there are no neighbors to worry about. The strongest case today is smaller: letting satellites process their own data, so they send down answers instead of huge files."
+        ],
+        [
+          "Isn't space cold? Why is cooling a problem?",
+          "Space has no air or water to carry heat away. The only way out is to radiate it, which takes large panels. Boston Consulting Group called cooling the most stubborn obstacle in an August 2026 report."
+        ],
+        [
+          "Who is working on it?",
+          "SpaceX plans Starmind. Nvidia is designing the Kyber Galaxy computer with SpaceX. Google plans to fly two test satellites in early 2027 for its Project Suncatcher. Blue Origin has proposed more than 51,000 satellites, and startup Cowboy Space 20,000. In Europe, Cisco and Thales Alenia Space are designing a system for the early 2030s."
+        ],
+        [
+          "What do the doubters say?",
+          "Amazon Web Services chief Matt Garman said in November that meaningful use is likely decades away. A Gartner analyst said building on Earth is far cheaper. Broken parts are hard or impossible to fix in orbit, and radiation wears hardware out faster."
+        ],
+        [
+          "What could it mean for me?",
+          "If it works, some AI computing could grow without using as much local power and water. The cost is more crowded orbits, and astronomers and environmental groups warn that so many satellites would change the night sky."
+        ],
+        [
+          "When will we know?",
+          "SpaceX has until November 2033 to have its first Starmind satellite working, and until 2038 to launch half the network. The first test launches planned for 2027 will be the ones to watch."
+        ]
+      ],
+      "see": [
+        [
+          "Starship launch schedule",
+          "/rockets/starship/"
+        ],
+        [
+          "Space junk and crowded orbits",
+          "/future-of-space/#space-junk"
+        ]
+      ],
+      "sources": [
+        [
+          "Data Center Knowledge",
+          "https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers"
+        ],
+        [
+          "Bisnow",
+          "https://www.bisnow.com/news/national/data-center-development/orbital-data-centers-gain-momentum-but-doubts-persist"
+        ],
+        [
+          "ITIF",
+          "https://itif.org/publications/2026/09/28/policy-considerations-for-orbital-data-centers/"
+        ],
+        [
+          "New Space Economy",
+          "https://newspaceeconomy.ca/2026/12/01/nvidia-spacex-kyber-galaxy-orbital-data-centers/"
+        ],
+        [
+          "Thales",
+          "https://www.thalesgroup.com/en/news-centre/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design"
+        ]
+      ]
+    },
+    {
+      "slug": "starlink-mobile",
+      "category": "Communications from space",
+      "button": "Starlink Mobile, explained",
+      "title": "Starlink Mobile: Will It Work With My Phone? | OrbitAll",
+      "desc": "What is Starlink Mobile, will it work with your phone, and when does the faster version arrive? A plain-English guide to phone service from space.",
+      "subtitle": "how phones connect to satellites, what works today and what is coming",
+      "name": "Starlink Mobile",
+      "heading": "What is Starlink Mobile?",
+      "intro": [
+        "Starlink Mobile is SpaceX's service that connects ordinary phones straight to satellites, with no dish and no special handset. It was called Starlink Direct to Cell until March 2026. In the US, T-Mobile sells it as T-Satellite.",
+        "Think of each satellite as a cell tower passing overhead. When your phone can't find a tower on the ground, it can link to one in the sky. Today that is mostly good for messages and a few apps. A much bigger version is planned."
+      ],
+      "facts": [
+        [
+          "Works today for",
+          "Texts, location sharing and some apps"
+        ],
+        [
+          "Phones",
+          "Most smartphones from the last four years"
+        ],
+        [
+          "Needs",
+          "A view of the open sky"
+        ],
+        [
+          "US price",
+          "$10 a month from T-Mobile (Dec 2026)"
+        ],
+        [
+          "Next version",
+          "Up to 15,000 satellites, approved Oct 6, 2026"
+        ],
+        [
+          "Next version starts",
+          "First half of 2028, SpaceX said in September"
+        ]
+      ],
+      "faq": [
+        [
+          "Will it work with my phone?",
+          "Probably, if it is less than about four years old. T-Mobile lists the exact models. Many current phones should also work with part of the next version, but using all of it will need newer phones."
+        ],
+        [
+          "Do I have to be a T-Mobile customer?",
+          "No. T-Mobile also sells T-Satellite to people who use another carrier."
+        ],
+        [
+          "Can I use it to call for help?",
+          "T-Mobile lets anyone with an eligible phone text 911 by satellite for free, even on another carrier. It is text only, and may go to a national center instead of your local one. iPhone 14 and later use Apple's own satellite emergency service instead."
+        ],
+        [
+          "What doesn't work yet?",
+          "It is slow, works mainly outdoors, and can drop out. Only some apps are ready for it. It fills gaps in coverage; it isn't a replacement for your normal service."
+        ],
+        [
+          "What will the next version change?",
+          "SpaceX says the new satellites will each handle about 20 times more data, enough for full 5G-quality service. T-Mobile's finance chief disagrees that satellites can stand in for a ground network, saying the physics don't allow it."
+        ],
+        [
+          "Which launches build it?",
+          "Today's phone satellites went up on Falcon 9. The next ones are designed for Starship and are expected to start launching in 2027, so Starship's progress sets the pace."
+        ],
+        [
+          "Who else is doing this?",
+          "AT&T, T-Mobile and Verizon have chosen AST SpaceMobile as the first partner for their own joint service, which AST hopes to start in 2027. Amazon is buying Globalstar to get into the same business."
+        ]
+      ],
+      "see": [
+        [
+          "Starship launch schedule",
+          "/rockets/starship/"
+        ],
+        [
+          "Falcon 9 launch schedule",
+          "/rockets/falcon-9/"
+        ]
+      ],
+      "sources": [
+        [
+          "T-Mobile",
+          "https://www.t-mobile.com/coverage/satellite-phone-service"
+        ],
+        [
+          "Mobile Internet Resource Center",
+          "https://www.rvmobileinternet.com/spacex-wins-fcc-approval-for-starlink-mobiles-massive-next-generation-direct-to-cell-constellation/"
+        ],
+        [
+          "Light Reading (SpaceX plans)",
+          "https://www.lightreading.com/satellite/spacex-shoots-for-mobile-service-in-2028-wavers-on-wireless-network"
+        ],
+        [
+          "Light Reading (AST SpaceMobile)",
+          "https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner"
+        ],
+        [
+          "TechJuice",
+          "https://www.techjuice.pk/starlink-mobile-explained-spacex-satellite-phone-service/"
+        ],
+        [
+          "Via Satellite",
+          "https://www.satellitetoday.com/connectivity/2026/10/27/amazon-secures-fcc-approval-for-globalstar-acquisition/"
+        ]
+      ]
+    }
+  ]
+}
