@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:13:59Z",
+ "updated": "2026-12-23T19:59:20Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -153,13 +153,42 @@
    "news": []
   },
   {
+   "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+   "slug": "long-march-4b-unknown-payload",
+   "name": "Long March 4B | Unknown Payload",
+   "net": "2026-12-26T11:40:00Z",
+   "precision": "Hour",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Long March 4B",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "Unknown Payload",
+   "orbit": "Unknown",
+   "description": "Details TBD.",
+   "pad": "Launch Area 94 (SLS-2 / 603)",
+   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": []
+  },
+  {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
    "slug": "electron-blacksky-gen-3-7",
    "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-26T05:15:00Z",
+   "net": "2026-12-26T12:45:00Z",
    "precision": "Hour",
-   "status": "To Be Confirmed",
-   "status_abbrev": "TBC",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
    "rocket": "Electron",
    "provider": "Rocket Lab",
    "mission": "BlackSky Gen-3 7",
@@ -193,35 +222,6 @@
      "impact": false
     }
    ],
-   "landing": [],
-   "news": []
-  },
-  {
-   "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-   "slug": "long-march-4b-unknown-payload",
-   "name": "Long March 4B | Unknown Payload",
-   "net": "2026-12-26T11:40:00Z",
-   "precision": "Hour",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Long March 4B",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Unknown Payload",
-   "orbit": "Unknown",
-   "description": "Details TBD.",
-   "pad": "Launch Area 94 (SLS-2 / 603)",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": false,
-   "why": "",
-   "briefing_articles": [],
    "landing": [],
    "news": []
   },
