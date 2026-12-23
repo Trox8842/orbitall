@@ -29,3 +29,8 @@ Test locally with `python scripts/build.py` (no packages needed).
   Electron, Ariane 6, Long March). To add a rocket, add an entry there: `match` is the text to look for in the
   rocket's name, and the rest is the guide, facts, questions and sources shown on its page.
 - `rocket_history.json` remembers each finished launch of those rockets, so their results never drop off. Don't edit it by hand.
+- Each rocket page opens with the next launch, above the newsletter box. An optional `spotlight` in
+  `rocket_guides.json` adds the latest result and "What's next" (see "Landing times" in `BRIEFINGS.md`).
+
+## James Webb news
+- `deep-space-news/james-webb/` lists every story in `news/` from the last year that mentions Webb. Nothing extra to fill in.

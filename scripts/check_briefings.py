@@ -62,6 +62,14 @@ def main():
                 problems.append(f"{name}: article {i} angle must be impact or coverage")
             if not valid_time(a.get("published", "")):
                 problems.append(f"{name}: article {i} published date is not ISO format")
+        for i, x in enumerate(b.get("landing") or [], 1):
+            mins = x.get("minutes_after_liftoff")
+            if not x.get("part"):
+                problems.append(f"{name}: landing {i} needs a part (Booster, Ship)")
+            if not x.get("result") and not isinstance(mins, (int, float)):
+                problems.append(f"{name}: landing {i} needs minutes_after_liftoff (planned) or result (finished)")
+            if not valid_time(x.get("time", "")):
+                problems.append(f"{name}: landing {i} time is not ISO format")
         if not valid_time(b.get("updated", "x")):
             problems.append(f"{name}: updated must be an ISO time")
     if problems:

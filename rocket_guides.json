@@ -18,16 +18,37 @@
   },
   {
     "slug": "starship",
+    "spotlight": {
+      "launch_id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "title": "Next Starship Launch Date & Flight 16 Catch Result | OrbitAll",
+      "desc": "Starship Flight 16 landed Dec 22, with both stages caught. See when Flight 17 could launch, what's next and how to watch.",
+      "result_heading": "Starship Flight 16 has landed",
+      "result": "SpaceX caught both parts of the rocket at Starbase, Texas, the first full recovery of an orbital rocket.",
+      "next_heading": "What's next for Starship?",
+      "as_of": "December 23, 2026",
+      "next": [
+        ["Flight 17: the first launch from Florida", "The next Starship is planned from Launch Complex 39A at NASA's Kennedy Space Center. No exact date is set. SpaceX is aiming for around the end of January 2027, and test flights often slip."],
+        ["Refueling in orbit", "SpaceX still has to show that one Starship can pass fuel to another in space. Trips to the Moon and Mars depend on it."],
+        ["Artemis III in 2027", "NASA plans to have astronauts in its Orion capsule dock with a test version of the Starship lander. They won't go inside it."],
+        ["A Moon landing in 2028", "NASA is targeting 2028 for its first Artemis landing. SpaceX's Starship and Blue Origin's Blue Moon are the two landers in development."]
+      ],
+      "sources": [
+        ["Space.com", "https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast"],
+        ["CBC News", "https://cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157"],
+        ["NASA", "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/how-nasas-artemis-iii-lander-test-will-pave-way-for-moon-landings/"]
+      ]
+    },
     "name": "Starship",
     "match": ["starship"],
     "maker": "SpaceX",
     "intro": [
       "Starship is the largest rocket ever flown. SpaceX is still testing it, and each flight tries something new, so launches draw big crowds and often change date.",
-      "It has two parts: the Super Heavy booster with 33 engines, and the Starship upper stage. SpaceX wants both to be reusable, and it has caught returning boosters with the arms of the launch tower. NASA has picked a version of Starship to land Artemis astronauts on the Moon."
+      "It has two parts: the Super Heavy booster with 33 engines, and the Starship upper stage. SpaceX wants both to be reusable. In December 2026, on Flight 16, the launch tower caught both parts for the first time on one mission. NASA has picked a version of Starship to land Artemis astronauts on the Moon."
     ],
-    "facts": [["Built by", "SpaceX, United States"], ["Height", "About 124 m (408 ft), Version 3"], ["Lifts to low Earth orbit", "About 100,000 kg is the goal for Version 3"], ["First full flight", "April 20, 2023"], ["Launches from", "Starbase, Texas"], ["Reusable", "Designed to be, both stages; still in testing"]],
+    "facts": [["Built by", "SpaceX, United States"], ["Height", "About 124 m (408 ft), Version 3"], ["Lifts to low Earth orbit", "About 100,000 kg is the goal for Version 3"], ["First full flight", "April 20, 2023"], ["Launches from", "Starbase, Texas; a first Florida launch is planned"], ["Reusable", "Designed to be; both parts were recovered for the first time on Flight 16"]],
     "faq": [
-      ["Where does Starship launch from?", "Starbase, SpaceX's site on the Texas coast. Launch pads in Florida are under construction."],
+      ["How does Starship land?", "It doesn't touch down on legs. The booster and the ship each fly back to the launch site, where two large arms on the launch tower catch them. On Flight 16 the booster was back in about 6.5 minutes and the ship in about 22.5 hours."],
+      ["Where does Starship launch from?", "Every flight through Flight 16 launched from Starbase, SpaceX's site on the Texas coast. SpaceX is preparing its first Florida launch, from Launch Complex 39A at NASA's Kennedy Space Center."],
       ["What is Starship for?", "Launching large batches of Starlink satellites, landing NASA's Artemis astronauts on the Moon and, in the long run, flights to Mars."],
       ["Why do Starship dates change so often?", "It is a test program. Each flight needs hardware checks, good weather and approval from US regulators, so dates often move."]
     ],

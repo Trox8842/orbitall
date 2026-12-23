@@ -1,30 +1,42 @@
 {
  "launch_id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
  "launch_name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
- "why_it_matters": "SpaceX is building Starship as a fully reusable rocket to make spaceflight much cheaper; it is also NASA's planned Moon lander. Flight 16 aims to deploy 24 Starlink satellites and catch both stages at the tower, a first full recovery of an orbital rocket.",
+ "why_it_matters": "Flight 16 sent 24 Starlink satellites to orbit, then the launch tower caught both the booster and the ship. No orbital rocket had been fully recovered before. Reusing it all could make spaceflight much cheaper; NASA also plans to use Starship as a Moon lander.",
  "classified": false,
  "articles": [
+  {
+   "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
+   "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+   "site": "Engadget",
+   "published": "2026-12-22T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "SpaceX completes historic 'double catch'",
+   "url": "https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890",
+   "site": "ABC News",
+   "published": "2026-12-22T20:03:00Z",
+   "angle": "impact"
+  },
   {
    "title": "Live coverage: SpaceX aims to launch Starship Flight 16 following 'significant leak' in propellant loading system",
    "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
    "site": "Spaceflight Now",
    "published": "2026-12-20T20:24:00Z",
    "angle": "coverage"
-  },
-  {
-   "title": "Starship flight 16: SpaceX will try again for a historic double catch",
-   "url": "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353",
-   "site": "ABC News",
-   "published": "2026-12-19T11:30:00Z",
-   "angle": "impact"
-  },
-  {
-   "title": "Starship Flight 16 aims to catch both booster and ship for the first time in history",
-   "url": "https://www.teslarati.com/spacex-starship-flight-16-launch-retry/",
-   "site": "Teslarati",
-   "published": "2026-12-21T00:00:00Z",
-   "angle": "coverage"
   }
  ],
- "updated": "2026-12-21T21:27:05Z"
+ "updated": "2026-12-23T17:45:00Z",
+ "landing": [
+  {
+   "part": "Booster",
+   "result": "caught at the launch tower, about 6.5 minutes after liftoff",
+   "time": "2026-12-21T21:20:00Z"
+  },
+  {
+   "part": "Ship",
+   "result": "caught at the launch tower, after about 22.5 hours in flight",
+   "time": "2026-12-22T19:46:00Z"
+  }
+ ]
 }

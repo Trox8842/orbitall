@@ -300,6 +300,33 @@ def apply_briefing(l, own, shared):
                            "site": a.get("site") or "", "published": a.get("published") or "",
                            "impact": a.get("angle") == "impact"})
     l["briefing_articles"] = picked
+    l["landing"] = [x for x in b.get("landing") or [] if isinstance(x, dict) and x.get("part")]
+
+
+def landing_sentences(l):
+    """Planned or finished landings of a launch, from "landing" in its briefing (see BRIEFINGS.md).
+    Plans are stored as minutes after liftoff, so they move when the launch does, and are only
+    shown once the liftoff time itself is known."""
+    out = []
+    net = parse_time(l.get("net"))
+    for x in l.get("landing") or []:
+        part, result = esc(x["part"]), (x.get("result") or "").strip()
+        dt = parse_time(x.get("time"))
+        if result:
+            when = (f': <time datetime="{esc(x["time"])}" data-precision="Minute">{esc(describe_when(dt, "Minute"))}</time>'
+                    if dt else "")
+            out.append(f'<strong>{part}</strong> {esc(result)}{when}')
+        elif net and x.get("minutes_after_liftoff") is not None and l.get("precision") in EXACT:
+            dt = net + timedelta(minutes=x["minutes_after_liftoff"])
+            iso = dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+            out.append(f'<strong>{part}</strong> {esc(x.get("plan") or "planned landing")}: '
+                       f'<time datetime="{iso}" data-precision="Minute">{esc(describe_when(dt, "Minute"))}</time> (planned)')
+    return out
+
+
+def landing_html(l, indent="        "):
+    rows = "".join(f"<li>{x}</li>" for x in landing_sentences(l))
+    return f'\n{indent}<ul class="landing" aria-label="Landing">{rows}</ul>' if rows else ""
 
 
 def news_html(l):
@@ -509,7 +536,7 @@ def card(l, finished=False):
             <div class="label">Launch site</div>
             <div class="value">{esc(pad)}</div>
           </div>{orbit}
-        </div>{desc}{watch_html(l, finished)}{news_html(l)}
+        </div>{desc}{landing_html(l)}{watch_html(l, finished)}{news_html(l)}
       </article>"""
 
 
@@ -716,11 +743,47 @@ def news_page(home, stories, stamp, readable):
                    "<strong>Deep space news:</strong> the latest from the Moon, Mars, the planets and beyond, "
                    "in plain English with links to every source", {
         "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "",
-        "DEEPSPACE": deep_space_html(stories),
+        "DEEPSPACE": f'    <p class="explainer-link"><a href="/{WEBB_FOLDER}/">James Webb Telescope news →</a></p>\n'
+                     + deep_space_html(stories),
         "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
                    f' • {len(stories)} stories',
         "JSONLD": news_jsonld(stories),
     }, NO_UPCOMING)
+
+
+# ---- James Webb news: deep-space-news/james-webb/ (from the same news/*.json files) ----
+WEBB_FOLDER = "deep-space-news/james-webb"
+WEBB_TITLE = "James Webb Telescope News: Latest Discoveries | OrbitAll"
+WEBB_DESC = ("The latest James Webb Space Telescope news in plain English: first stars, distant galaxies, "
+             "exoplanets and possible moons, with links to every source.")
+WEBB_DAYS = 365              # Webb stories stay on their own page this long
+WEBB_ABOUT = ("The James Webb Space Telescope is the largest telescope ever sent to space. It launched on "
+              "December 25, 2021, and circles the Sun about 1.5 million km (1 million miles) from Earth. It sees "
+              "infrared light, which lets it look through dust and back to some of the first galaxies.")
+WEBB_SOURCE = "https://science.nasa.gov/mission/webb/"
+
+
+def is_webb(s):
+    return "webb" in f'{s["mission"]} {s["summary"]}'.lower()
+
+
+def webb_page(home, stories, stamp, readable):
+    body = ('    <p class="explainer-link"><a href="/deep-space-news/">← All deep space news</a></p>\n'
+            + deep_space_html(stories, sid="webb-news", title="Latest James Webb Telescope news",
+                              intro="What Webb has found lately, newest first.")
+            + '\n  <section class="rocket-guide" aria-label="About the James Webb Space Telescope">\n'
+              '    <h2 class="section-title">What is the James Webb Space Telescope?</h2>\n'
+              f'    <div class="guide-box">\n      <p>{esc(WEBB_ABOUT)}</p>\n'
+              f'      <p class="related-credit">Facts from <a href="{WEBB_SOURCE}" target="_blank" rel="noopener">NASA</a>. '
+              'Written by OrbitAll with AI help.</p>\n    </div>\n  </section>')
+    return subpage(home, WEBB_FOLDER, WEBB_TITLE, WEBB_DESC,
+                   "<strong>James Webb Telescope news:</strong> the latest discoveries, in plain English "
+                   "with links to every source", {
+        "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "", "DEEPSPACE": body,
+        "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
+                   f' • {len(stories)} Webb stor{"y" if len(stories) == 1 else "ies"}',
+        "JSONLD": news_jsonld(stories, "James Webb Space Telescope news"),
+    }, NO_UPCOMING + (SECOND_SIGNUP,))
 
 
 def recent_page(home, recent, stamp, readable):
@@ -820,7 +883,7 @@ def guide_for(l, guides):
 
 
 HISTORY_FIELDS = ("id", "slug", "name", "net", "precision", "status", "status_abbrev", "rocket",
-                  "provider", "location", "description", "classified", "why")
+                  "provider", "location", "description", "classified", "why", "landing")
 
 
 def update_history(finished, guides, own, shared, live=True):
@@ -867,7 +930,50 @@ def next_sentence(g, upcoming):
             place = f', from {esc(l["location"])}' if l["location"] else ""
             sure = "" if l["status_abbrev"].lower() == "go" else " The date is not confirmed yet."
             return f'The next {name} launch is <strong>{mission}</strong>: {when}{place}.{sure}'
+    for l in upcoming:
+        dt = parse_time(l["net"])
+        if dt:      # only a day, month or season is known
+            mission = esc(l["mission"] or l["name"].split("|")[-1].strip())
+            place = f', from {esc(l["location"])}' if l["location"] else ""
+            return (f'The next {name} launch is <strong>{mission}</strong>, expected '
+                    f'{"in " if l["precision"] == "Month" else ""}{esc(describe_when(dt, l["precision"]))}{place}. No exact time is set yet.')
     return f'No {name} launch has a confirmed time yet. This page updates every hour.'
+
+
+def spotlight_for(g, past):
+    """The guide's "spotlight" (page title, latest result, what's next) is about one flight.
+    It drops off by itself once a newer launch of that rocket has a result."""
+    s = g.get("spotlight")
+    return s if s and past and past[0]["id"] == s["launch_id"] else None
+
+
+def answer_html(g, up, past, spot):
+    """The answer people came for, at the very top of a rocket page."""
+    name = esc(g["name"])
+    rows = [f'    <p>{next_sentence(g, up)}</p>']
+    first = next((l for l in up if landing_sentences(l)), None)
+    if first:
+        rows.append("    " + landing_html(first, "").strip())
+    if spot:
+        rows.insert(0, f'    <h2>{esc(spot["result_heading"])}</h2>\n    <p>{esc(spot["result"])}</p>'
+                       f'{landing_html(past[0], "    ")}\n    <h2>Next {name} launch</h2>')
+        rows.append(f'    <p class="answer-more"><a href="#whats-next">{esc(spot["next_heading"])} ↓</a></p>')
+    else:
+        rows.insert(0, f'    <h2>Next {name} launch</h2>')
+        if past and landing_sentences(past[0]):     # just flown, and no spotlight written yet
+            mission = past[0]["name"].split("|", 1)[-1].strip()
+            rows.insert(0, f'    <h2>{esc(mission)}: landing</h2>{landing_html(past[0], "    ")}')
+    return f'  <section class="answer-box" aria-label="Next {name} launch">\n' + "\n".join(rows) + "\n  </section>\n\n"
+
+
+def whats_next_html(spot):
+    items = "\n".join(f'      <h3>{esc(h)}</h3>\n      <p>{esc(t)}</p>' for h, t in spot["next"])
+    sources = ", ".join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)}</a>' for t, u in spot["sources"])
+    return (f'  <section class="rocket-guide" id="whats-next" aria-label="{esc(spot["next_heading"])}">\n'
+            f'    <h2 class="section-title">{esc(spot["next_heading"])}</h2>\n'
+            f'    <div class="guide-box rocket-faq">\n{items}\n'
+            f'      <p class="related-credit">As of {esc(spot["as_of"])}. Facts from {sources}. '
+            f'Written by OrbitAll with AI help.</p>\n    </div>\n  </section>\n')
 
 
 def rocket_guide_html(g, upcoming):
@@ -899,7 +1005,7 @@ def rocket_history_html(g, history):
         cls = STATUS_CLASS.get((l["status_abbrev"] or "").lower(), "status-other")
         mission = l["name"].split("|", 1)[-1].strip()
         version = f' <span class="related-meta">{esc(l["rocket"])}</span>' if g["slug"] in ("long-march", "ariane-6") else ""
-        note = f'\n        <p>{esc(l["why"])}</p>' if l.get("why") else ""
+        note = (f'\n        <p>{esc(l["why"])}</p>' if l.get("why") else "") + landing_html(l)
         rows.append(f'      <li>\n        <div><strong class="notranslate" translate="no">{esc(mission)}</strong>{version}'
                     f' <span class="status {cls}">{esc(l["status"])}</span></div>\n'
                     f'        <div class="related-meta">{dt.strftime("%b")} {dt.day}, {dt.year} · {esc(l["location"])}</div>{note}\n'
@@ -917,24 +1023,32 @@ def rocket_page(home, g, guides, upcoming, history, now, stamp, readable):
     plural = "rockets" if g["slug"] == "long-march" else "rocket"
     desc = (f"When is the next {name} launch? Live countdown, every upcoming {name} launch, where to watch, "
             f"past results and a plain-English guide.")
+    title = f"{name} Launch Schedule: Next Launch &amp; Results | OrbitAll"
+    spot = spotlight_for(g, past)
+    if spot:
+        title, desc = esc(spot["title"]), esc(spot["desc"])
     drop = [r'  <section class="newsletter newsletter-second".*?</section>\n']
     if not any(l["precision"] in EXACT | NEAR_EXACT for l in up):
         drop.append(NO_UPCOMING[0])
-    page = subpage(home, f"rockets/{g['slug']}", f"{name} Launch Schedule: Next Launch &amp; Results | OrbitAll", desc,
+    page = subpage(home, f"rockets/{g['slug']}", title, desc,
                    f"<strong>{name} launch schedule:</strong> every upcoming launch of {esc(g['maker'])}'s {name} {plural}, "
                    f"with live countdowns, where to watch and past results", {
         "LAUNCHES": "\n".join(card(l) for l in up),
         "RECENT": rocket_history_html(g, past),
-        "DEEPSPACE": rocket_guide_html(g, up),
+        "DEEPSPACE": (whats_next_html(spot) if spot else "") + rocket_guide_html(g, up),
         "COUNTDOWN": "    " + countdown_html(up, now).replace("Next launch", f"Next {name} launch"),
         "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
                    f' • {len(up)} upcoming {name} launch{"" if len(up) == 1 else "es"}',
         "JSONLD": "",
         "ROCKETS": rocket_links(guides, g["slug"], "Rockets"),
     }, drop)
+    # The answer goes right under the logo, above the page buttons and the newsletter box
+    nav = '  <nav class="jump-nav" aria-label="Pages">'
+    if nav not in page:
+        sys.exit(f"{g['slug']} page: could not find the page buttons")
+    page = page.replace(nav, answer_html(g, up, past, spot) + nav, 1)
     return page.replace('<h2 class="section-title">Rocket launch schedule: upcoming launches</h2>',
-                        f'<h2 class="section-title">Upcoming {name} launches</h2>\n'
-                        f'    <p class="section-intro next-line">{next_sentence(g, up)}</p>', 1)
+                        f'<h2 class="section-title">Upcoming {name} launches</h2>', 1)
 
 
 def replace_block(page, name, content):
@@ -1013,6 +1127,8 @@ def main():
             (SPACEX_PAGE, spacex_page(page, upcoming, recent, now, stamp, readable,
                                       load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX), futures)),
             (NEWS_PAGE, news_page(page, load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX), stamp, readable)),
+            (ROOT / WEBB_FOLDER / "index.html",
+             webb_page(page, [s for s in load_news(now, WEBB_DAYS, 1000) if is_webb(s)][:NEWS_PAGE_MAX], stamp, readable)),
             (RECENT_PAGE, recent_page(page, recent, stamp, readable))):
         path.parent.mkdir(exist_ok=True)
         path.write_text(html_text, "utf-8")
@@ -1037,7 +1153,7 @@ def main():
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f'  <url><loc>{SITE_URL}</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
         + "".join(f'  <url><loc>{SITE_URL}{p}/</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
-                  for p in ["spacex", "deep-space-news", "future-of-space", "recent-launches"]
+                  for p in ["spacex", "deep-space-news", WEBB_FOLDER, "future-of-space", "recent-launches"]
                   + [f"future-of-space/{e['slug']}" for e in explainers]
                   + [f"rockets/{g['slug']}" for g in guides]) +
         '</urlset>\n', "utf-8")

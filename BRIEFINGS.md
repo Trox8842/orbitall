@@ -81,6 +81,33 @@ that needs a person (or Claude) to search the web.
 
 5. End with a short summary: which launches got briefings, and any that were skipped.
 
+## Landing times (Starship and other notable landings)
+
+People search for "when does Starship land", so every Starship briefing needs a `landing` list.
+**Before launch**, use the planned times SpaceX publishes in its mission timeline, as minutes after
+liftoff. The page works out the clock time, moves it if the launch slips, and shows nothing until the
+liftoff time is exact:
+
+```json
+"landing": [
+  {"part": "Booster", "plan": "tower catch", "minutes_after_liftoff": 6.5},
+  {"part": "Ship", "plan": "tower catch", "minutes_after_liftoff": 1352}
+]
+```
+
+**After each landing**, the same day, replace the plan with what happened (`time` is optional, in UTC):
+
+```json
+{"part": "Ship", "result": "caught at the launch tower", "time": "2026-12-22T19:46:00Z"}
+```
+
+Never guess a time or a result. If none is published, leave `landing` out. Also rewrite
+`why_it_matters` in the past tense once the flight is over.
+
+The Starship page's title, latest result and "What's next" come from `spotlight` in
+`rocket_guides.json`. It belongs to one launch (`launch_id`) and disappears when a newer Starship flight
+has a result, so write a new one after each flight, with sources.
+
 ## Shared notes
 
 `briefings/shared/*.json` hold one note reused by many launches:
