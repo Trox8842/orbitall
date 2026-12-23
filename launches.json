@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:10:00Z",
+ "updated": "2026-12-23T05:09:25Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -45,7 +45,7 @@
    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program. The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect…",
    "pad": "Rocket Lab Launch Complex 1B",
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "webcast_live": false,
+   "webcast_live": true,
    "streams": [
     {
      "url": "https://www.youtube.com/watch?v=XXhtGLsOodw",
@@ -54,7 +54,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-23T04:25:00Z",
+     "start": "2026-12-23T04:51:10Z",
      "priority": 10
     }
    ],
