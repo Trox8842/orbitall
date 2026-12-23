@@ -961,6 +961,42 @@
       margin-top: 1.05rem;
     }
 
+    /* Rocket pages: the next launch and latest result, right under the logo */
+    .answer-box {
+      background: var(--card);
+      border: 1px solid rgba(125, 211, 252, 0.4);
+      border-radius: 16px;
+      padding: 1.1rem 1.3rem;
+      margin: 0 auto 1.5rem;
+      max-width: 720px;
+      line-height: 1.5;
+    }
+
+    .answer-box h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .answer-box * + h2 { margin-top: 0.9rem; }
+    .answer-more { margin-top: 0.5rem; font-size: 0.92rem; }
+    .answer-more a { color: var(--accent); }
+
+    .landing {
+      margin: 0.5rem 0 0;
+      padding-left: 1.2rem;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    .landing li,
+    .rocket-history .landing li {
+      border: 0;
+      padding: 0;
+    }
+
     .newsletter {
       background: var(--card);
       border: 1px solid var(--card-border);
@@ -1248,6 +1284,11 @@
     </h1>
   </header>
 
+  <section class="answer-box" aria-label="Next Ariane 6 launch">
+    <h2>Next Ariane 6 launch</h2>
+    <p>The next Ariane 6 launch is <strong>Metop-SG B1</strong>, expected in January 2027, from Guiana Space Centre, French Guiana. No exact time is set yet.</p>
+  </section>
+
   <nav class="jump-nav" aria-label="Pages">
     <a href="/">All launches</a>
     <a href="/spacex/">SpaceX</a>
@@ -1278,7 +1319,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-23T17:05:44Z">Dec 23, 2026, 5:05 PM UTC</time> • 1 upcoming Ariane 6 launch
+    Updated <time id="updated-time" datetime="2026-12-23T17:35:02Z">Dec 23, 2026, 5:35 PM UTC</time> • 1 upcoming Ariane 6 launch
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
@@ -1286,7 +1327,6 @@
 
   <main>
     <h2 class="section-title">Upcoming Ariane 6 launches</h2>
-    <p class="section-intro next-line">No Ariane 6 launch has a confirmed time yet. This page updates every hour.</p>
 <!-- BUILD:ROCKETS -->
     <nav class="rocket-links" aria-label="Rockets">
       <span>Rockets:</span>
@@ -1369,7 +1409,7 @@
     <h2 class="section-title">Common questions</h2>
     <div class="guide-box rocket-faq">
       <h3>When is the next Ariane 6 launch?</h3>
-      <p>No Ariane 6 launch has a confirmed time yet. This page updates every hour.</p>
+      <p>The next Ariane 6 launch is <strong>Metop-SG B1</strong>, expected in January 2027, from Guiana Space Centre, French Guiana. No exact time is set yet.</p>
       <h3>How can I watch an Ariane 6 launch?</h3>
       <p>Use the Watch buttons on each launch above. They appear as soon as a stream is announced, often only a day or two before liftoff.</p>
       <h3>Where does Ariane 6 launch from?</h3>

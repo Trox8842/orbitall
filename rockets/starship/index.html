@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Starship Launch Schedule: Next Launch &amp; Results | OrbitAll</title>
-  <meta name="description" content="When is the next Starship launch? Live countdown, every upcoming Starship launch, where to watch, past results and a plain-English guide.">
+  <title>Next Starship Launch Date &amp; Flight 16 Catch Result | OrbitAll</title>
+  <meta name="description" content="Starship Flight 16 landed Dec 22, with both stages caught. See when Flight 17 could launch, what&#x27;s next and how to watch.">
   <link rel="canonical" href="https://orbitallspace.com/rockets/starship/">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#05070f">
@@ -12,8 +12,8 @@
   <!-- Social previews (Reddit, X, Facebook, Discord, iMessage) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OrbitAll">
-  <meta property="og:title" content="Starship Launch Schedule: Next Launch &amp; Results | OrbitAll">
-  <meta property="og:description" content="When is the next Starship launch? Live countdown, every upcoming Starship launch, where to watch, past results and a plain-English guide.">
+  <meta property="og:title" content="Next Starship Launch Date &amp; Flight 16 Catch Result | OrbitAll">
+  <meta property="og:description" content="Starship Flight 16 landed Dec 22, with both stages caught. See when Flight 17 could launch, what&#x27;s next and how to watch.">
   <meta property="og:url" content="https://orbitallspace.com/rockets/starship/">
   <meta property="og:image" content="https://orbitallspace.com/images/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -961,6 +961,42 @@
       margin-top: 1.05rem;
     }
 
+    /* Rocket pages: the next launch and latest result, right under the logo */
+    .answer-box {
+      background: var(--card);
+      border: 1px solid rgba(125, 211, 252, 0.4);
+      border-radius: 16px;
+      padding: 1.1rem 1.3rem;
+      margin: 0 auto 1.5rem;
+      max-width: 720px;
+      line-height: 1.5;
+    }
+
+    .answer-box h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .answer-box * + h2 { margin-top: 0.9rem; }
+    .answer-more { margin-top: 0.5rem; font-size: 0.92rem; }
+    .answer-more a { color: var(--accent); }
+
+    .landing {
+      margin: 0.5rem 0 0;
+      padding-left: 1.2rem;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    .landing li,
+    .rocket-history .landing li {
+      border: 0;
+      padding: 0;
+    }
+
     .newsletter {
       background: var(--card);
       border: 1px solid var(--card-border);
@@ -1248,6 +1284,15 @@
     </h1>
   </header>
 
+  <section class="answer-box" aria-label="Next Starship launch">
+    <h2>Starship Flight 16 has landed</h2>
+    <p>SpaceX caught both parts of the rocket at Starbase, Texas, the first full recovery of an orbital rocket.</p>
+    <ul class="landing" aria-label="Landing"><li><strong>Booster</strong> caught at the launch tower, about 6.5 minutes after liftoff: <time datetime="2026-12-21T21:20:00Z" data-precision="Minute">Dec 21, 2026, 9:20 PM UTC</time></li><li><strong>Ship</strong> caught at the launch tower, after about 22.5 hours in flight: <time datetime="2026-12-22T19:46:00Z" data-precision="Minute">Dec 22, 2026, 7:46 PM UTC</time></li></ul>
+    <h2>Next Starship launch</h2>
+    <p>The next Starship launch is <strong>Starlink Group 30-1 (Starship Flight 17)</strong>, expected in January 2027, from Kennedy Space Center, FL, USA. No exact time is set yet.</p>
+    <p class="answer-more"><a href="#whats-next">What&#x27;s next for Starship? ↓</a></p>
+  </section>
+
   <nav class="jump-nav" aria-label="Pages">
     <a href="/">All launches</a>
     <a href="/spacex/">SpaceX</a>
@@ -1278,7 +1323,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-23T17:05:44Z">Dec 23, 2026, 5:05 PM UTC</time> • 1 upcoming Starship launch
+    Updated <time id="updated-time" datetime="2026-12-23T17:35:02Z">Dec 23, 2026, 5:35 PM UTC</time> • 1 upcoming Starship launch
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
@@ -1286,7 +1331,6 @@
 
   <main>
     <h2 class="section-title">Upcoming Starship launches</h2>
-    <p class="section-intro next-line">No Starship launch has a confirmed time yet. This page updates every hour.</p>
 <!-- BUILD:ROCKETS -->
     <nav class="rocket-links" aria-label="Rockets">
       <span>Rockets:</span>
@@ -1344,28 +1388,44 @@
   </main>
 
 <!-- BUILD:DEEPSPACE -->
+  <section class="rocket-guide" id="whats-next" aria-label="What&#x27;s next for Starship?">
+    <h2 class="section-title">What&#x27;s next for Starship?</h2>
+    <div class="guide-box rocket-faq">
+      <h3>Flight 17: the first launch from Florida</h3>
+      <p>The next Starship is planned from Launch Complex 39A at NASA&#x27;s Kennedy Space Center. No exact date is set. SpaceX is aiming for around the end of January 2027, and test flights often slip.</p>
+      <h3>Refueling in orbit</h3>
+      <p>SpaceX still has to show that one Starship can pass fuel to another in space. Trips to the Moon and Mars depend on it.</p>
+      <h3>Artemis III in 2027</h3>
+      <p>NASA plans to have astronauts in its Orion capsule dock with a test version of the Starship lander. They won&#x27;t go inside it.</p>
+      <h3>A Moon landing in 2028</h3>
+      <p>NASA is targeting 2028 for its first Artemis landing. SpaceX&#x27;s Starship and Blue Origin&#x27;s Blue Moon are the two landers in development.</p>
+      <p class="related-credit">As of December 23, 2026. Facts from <a href="https://www.space.com/space-exploration/launches-spacecraft/whats-next-for-starship-spacex-rocket-is-headed-to-the-historic-space-coast" target="_blank" rel="noopener">Space.com</a>, <a href="https://cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157" target="_blank" rel="noopener">CBC News</a>, <a href="https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/how-nasas-artemis-iii-lander-test-will-pave-way-for-moon-landings/" target="_blank" rel="noopener">NASA</a>. Written by OrbitAll with AI help.</p>
+    </div>
+  </section>
   <section class="rocket-guide" aria-label="About Starship">
     <h2 class="section-title">About Starship</h2>
     <div class="guide-box">
       <p>Starship is the largest rocket ever flown. SpaceX is still testing it, and each flight tries something new, so launches draw big crowds and often change date.</p>
-      <p>It has two parts: the Super Heavy booster with 33 engines, and the Starship upper stage. SpaceX wants both to be reusable, and it has caught returning boosters with the arms of the launch tower. NASA has picked a version of Starship to land Artemis astronauts on the Moon.</p>
+      <p>It has two parts: the Super Heavy booster with 33 engines, and the Starship upper stage. SpaceX wants both to be reusable. In December 2026, on Flight 16, the launch tower caught both parts for the first time on one mission. NASA has picked a version of Starship to land Artemis astronauts on the Moon.</p>
       <dl class="rocket-facts">
         <div><dt>Built by</dt><dd>SpaceX, United States</dd></div>
         <div><dt>Height</dt><dd>About 124 m (408 ft), Version 3</dd></div>
         <div><dt>Lifts to low Earth orbit</dt><dd>About 100,000 kg is the goal for Version 3</dd></div>
         <div><dt>First full flight</dt><dd>April 20, 2023</dd></div>
-        <div><dt>Launches from</dt><dd>Starbase, Texas</dd></div>
-        <div><dt>Reusable</dt><dd>Designed to be, both stages; still in testing</dd></div>
+        <div><dt>Launches from</dt><dd>Starbase, Texas; a first Florida launch is planned</dd></div>
+        <div><dt>Reusable</dt><dd>Designed to be; both parts were recovered for the first time on Flight 16</dd></div>
       </dl>
     </div>
     <h2 class="section-title">Common questions</h2>
     <div class="guide-box rocket-faq">
       <h3>When is the next Starship launch?</h3>
-      <p>No Starship launch has a confirmed time yet. This page updates every hour.</p>
+      <p>The next Starship launch is <strong>Starlink Group 30-1 (Starship Flight 17)</strong>, expected in January 2027, from Kennedy Space Center, FL, USA. No exact time is set yet.</p>
       <h3>How can I watch a Starship launch?</h3>
       <p>Use the Watch buttons on each launch above. They appear as soon as a stream is announced, often only a day or two before liftoff.</p>
+      <h3>How does Starship land?</h3>
+      <p>It doesn&#x27;t touch down on legs. The booster and the ship each fly back to the launch site, where two large arms on the launch tower catch them. On Flight 16 the booster was back in about 6.5 minutes and the ship in about 22.5 hours.</p>
       <h3>Where does Starship launch from?</h3>
-      <p>Starbase, SpaceX&#x27;s site on the Texas coast. Launch pads in Florida are under construction.</p>
+      <p>Every flight through Flight 16 launched from Starbase, SpaceX&#x27;s site on the Texas coast. SpaceX is preparing its first Florida launch, from Launch Complex 39A at NASA&#x27;s Kennedy Space Center.</p>
       <h3>What is Starship for?</h3>
       <p>Launching large batches of Starlink satellites, landing NASA&#x27;s Artemis astronauts on the Moon and, in the long run, flights to Mars.</p>
       <h3>Why do Starship dates change so often?</h3>
@@ -1387,7 +1447,8 @@
       <li>
         <div><strong class="notranslate" translate="no">Starlink Group 31-3 (Starship Flight 16)</strong> <span class="status status-go">Launch Successful</span></div>
         <div class="related-meta">Dec 21, 2026 · SpaceX Starbase, TX, USA</div>
-        <p>SpaceX is building Starship as a fully reusable rocket to make spaceflight much cheaper; it is also NASA&#x27;s planned Moon lander. Flight 16 aims to deploy 24 Starlink satellites and catch both stages at the tower, a first full recovery of an orbital rocket.</p>
+        <p>Flight 16 sent 24 Starlink satellites to orbit, then the launch tower caught both the booster and the ship. No orbital rocket had been fully recovered before. Reusing it all could make spaceflight much cheaper; NASA also plans to use Starship as a Moon lander.</p>
+        <ul class="landing" aria-label="Landing"><li><strong>Booster</strong> caught at the launch tower, about 6.5 minutes after liftoff: <time datetime="2026-12-21T21:20:00Z" data-precision="Minute">Dec 21, 2026, 9:20 PM UTC</time></li><li><strong>Ship</strong> caught at the launch tower, after about 22.5 hours in flight: <time datetime="2026-12-22T19:46:00Z" data-precision="Minute">Dec 22, 2026, 7:46 PM UTC</time></li></ul>
       </li>
       <li>
         <div><strong class="notranslate" translate="no">Starlink Group 31-2 (Starship Flight 15)</strong> <span class="status status-go">Launch Successful</span></div>

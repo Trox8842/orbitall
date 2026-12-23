@@ -14,7 +14,19 @@
    "location": "SpaceX Starbase, TX, USA",
    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch…",
    "classified": false,
-   "why": "SpaceX is building Starship as a fully reusable rocket to make spaceflight much cheaper; it is also NASA's planned Moon lander. Flight 16 aims to deploy 24 Starlink satellites and catch both stages at the tower, a first full recovery of an orbital rocket."
+   "why": "Flight 16 sent 24 Starlink satellites to orbit, then the launch tower caught both the booster and the ship. No orbital rocket had been fully recovered before. Reusing it all could make spaceflight much cheaper; NASA also plans to use Starship as a Moon lander.",
+   "landing": [
+    {
+     "part": "Booster",
+     "result": "caught at the launch tower, about 6.5 minutes after liftoff",
+     "time": "2026-12-21T21:20:00Z"
+    },
+    {
+     "part": "Ship",
+     "result": "caught at the launch tower, after about 22.5 hours in flight",
+     "time": "2026-12-22T19:46:00Z"
+    }
+   ]
   },
   "b6d8c3ba-e676-4366-b3fe-5769486a91ce": {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -29,7 +41,8 @@
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
    "classified": false,
-   "why": "This successful Dec 21 launch added the 32nd batch of satellites to Guowang, China's state-run satellite internet network, which is planned to grow to about 13,000 satellites offering broadband from low orbit, similar to Starlink."
+   "why": "This successful Dec 21 launch added the 32nd batch of satellites to Guowang, China's state-run satellite internet network, which is planned to grow to about 13,000 satellites offering broadband from low orbit, similar to Starlink.",
+   "landing": []
   },
   "9b9db235-8ffb-4569-b09b-0e852ad231a0": {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -44,7 +57,8 @@
    "location": "Cape Canaveral SFS, FL, USA",
    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276…",
    "classified": false,
-   "why": "This launch added 24 satellites to Amazon Leo, Amazon's new satellite internet network meant to bring fast broadband to homes and communities beyond cables and cell towers. Amazon says it now has more than 450 satellites in orbit."
+   "why": "This launch added 24 satellites to Amazon Leo, Amazon's new satellite internet network meant to bring fast broadband to homes and communities beyond cables and cell towers. Amazon says it now has more than 450 satellites in orbit.",
+   "landing": []
   },
   "71b49ac5-941f-4804-9943-e9346877914a": {
    "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -59,7 +73,8 @@
    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
    "description": "The Yaogan 50-05 is a Chinese military “remote sensing” satellite of unknown purposes.",
    "classified": true,
-   "why": "China launched the Yaogan-50 05 satellite on December 19 (Beijing time). Official statements say it will be used for land surveys, crop yield estimates and disaster prevention and relief; other details have not been released."
+   "why": "China launched the Yaogan-50 05 satellite on December 19 (Beijing time). Official statements say it will be used for land surveys, crop yield estimates and disaster prevention and relief; other details have not been released.",
+   "landing": []
   },
   "05ffd064-8ad7-417e-a36c-905f046c602f": {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -74,7 +89,8 @@
    "location": "Vandenberg SFB, CA, USA",
    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated…",
    "classified": true,
-   "why": "A classified U.S. Space Force mission; officials have not said what it carried. Some reports link it to the Space Data Network Backbone, a planned low-orbit network for moving military data worldwide, but that is unconfirmed."
+   "why": "A classified U.S. Space Force mission; officials have not said what it carried. Some reports link it to the Space Data Network Backbone, a planned low-orbit network for moving military data worldwide, but that is unconfirmed.",
+   "landing": []
   },
   "04522dea-1450-48f5-bc9d-2d7f1e637f9b": {
    "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
@@ -89,7 +105,8 @@
    "location": "Wallops Flight Facility, Virginia, USA",
    "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
    "classified": true,
-   "why": "A short suborbital test flight from Virginia for the U.S. Space Force, the first under a new contract for test launches that help check missile-defense hardware in real flight. Rocket Lab says it met all objectives; payload details were not released."
+   "why": "A short suborbital test flight from Virginia for the U.S. Space Force, the first under a new contract for test launches that help check missile-defense hardware in real flight. Rocket Lab says it met all objectives; payload details were not released.",
+   "landing": []
   },
   "548df42c-ae26-4cc9-921a-f0042941911a": {
    "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -104,7 +121,8 @@
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "description": "Note: Payload and customer identities were not publicly announced. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
    "classified": false,
-   "why": "Rocket Lab put one Earth-imaging satellite into a 470 km orbit for a customer it kept confidential, adding to that customer's constellation. Launch trackers list it as a BlackSky Gen-3 satellite, but neither company has confirmed this."
+   "why": "Rocket Lab put one Earth-imaging satellite into a 470 km orbit for a customer it kept confidential, adding to that customer's constellation. Launch trackers list it as a BlackSky Gen-3 satellite, but neither company has confirmed this.",
+   "landing": []
   },
   "5ce59e3a-c343-430f-ae4e-e608ba536754": {
    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -119,7 +137,8 @@
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
    "classified": false,
-   "why": "China's state-run low-orbit internet network grew again as a Long March 12 placed its 31st group of satellites into the planned orbit. The constellation is being built to provide internet service from space."
+   "why": "China's state-run low-orbit internet network grew again as a Long March 12 placed its 31st group of satellites into the planned orbit. The constellation is being built to provide internet service from space.",
+   "landing": []
   },
   "204d06d4-dc38-4551-9f8b-129db30504c5": {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -134,7 +153,8 @@
    "location": "Vandenberg SFB, CA, USA",
    "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program. The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force…",
    "classified": true,
-   "why": "A classified U.S. Space Force launch. Reports link it to a program building satellites that can track aircraft and missiles from orbit, reducing reliance on surveillance planes; the Space Force has not said what was on board."
+   "why": "A classified U.S. Space Force launch. Reports link it to a program building satellites that can track aircraft and missiles from orbit, reducing reliance on surveillance planes; the Space Force has not said what was on board.",
+   "landing": []
   },
   "8fca9e92-5fe8-405e-8713-a4c9ccff9c95": {
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -149,7 +169,8 @@
    "location": "Vandenberg SFB, CA, USA",
    "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
    "classified": true,
-   "why": "NROL-53 carried a classified payload for the US National Reconnaissance Office, which builds and runs America's spy satellites. It launched successfully on December 11 as the NRO's eighth and final launch of 2026."
+   "why": "NROL-53 carried a classified payload for the US National Reconnaissance Office, which builds and runs America's spy satellites. It launched successfully on December 11 as the NRO's eighth and final launch of 2026.",
+   "landing": []
   },
   "4fa7ff46-0475-41a1-ab4b-3eeea7386f54": {
    "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
@@ -164,7 +185,8 @@
    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
    "description": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
    "classified": false,
-   "why": "A second stereo mapping satellite for China, launched successfully on Dec. 11. Its 3D imagery is meant to help with detailed maps, land and resource surveys, city planning, transport, environmental protection and emergency response."
+   "why": "A second stereo mapping satellite for China, launched successfully on Dec. 11. Its 3D imagery is meant to help with detailed maps, land and resource surveys, city planning, transport, environmental protection and emergency response.",
+   "landing": []
   },
   "269aaac7-1875-4fd8-88df-dadfdea16c50": {
    "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -179,7 +201,8 @@
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
    "classified": true,
-   "why": "Six more Chinese Yaogan remote sensing satellites reached orbit on Dec. 10. Chinese state media say they will support science experiments, land and resource surveys, crop yield estimates and disaster prevention; few other details are public."
+   "why": "Six more Chinese Yaogan remote sensing satellites reached orbit on Dec. 10. Chinese state media say they will support science experiments, land and resource surveys, crop yield estimates and disaster prevention; few other details are public.",
+   "landing": []
   },
   "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c": {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -1079,7 +1102,8 @@
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "description": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program. The system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect…",
    "classified": false,
-   "why": "LOXSAT will spend nine months testing how to store and move super-cold liquid oxygen in orbit. That know-how is needed for refueling depots, 'gas stations in space' that could support long missions to the Moon and Mars."
+   "why": "LOXSAT will spend nine months testing how to store and move super-cold liquid oxygen in orbit. That know-how is needed for refueling depots, 'gas stations in space' that could support long missions to the Moon and Mars.",
+   "landing": []
   }
  }
 }

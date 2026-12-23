@@ -961,6 +961,42 @@
       margin-top: 1.05rem;
     }
 
+    /* Rocket pages: the next launch and latest result, right under the logo */
+    .answer-box {
+      background: var(--card);
+      border: 1px solid rgba(125, 211, 252, 0.4);
+      border-radius: 16px;
+      padding: 1.1rem 1.3rem;
+      margin: 0 auto 1.5rem;
+      max-width: 720px;
+      line-height: 1.5;
+    }
+
+    .answer-box h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .answer-box * + h2 { margin-top: 0.9rem; }
+    .answer-more { margin-top: 0.5rem; font-size: 0.92rem; }
+    .answer-more a { color: var(--accent); }
+
+    .landing {
+      margin: 0.5rem 0 0;
+      padding-left: 1.2rem;
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    .landing li,
+    .rocket-history .landing li {
+      border: 0;
+      padding: 0;
+    }
+
     .newsletter {
       background: var(--card);
       border: 1px solid var(--card-border);
@@ -1278,7 +1314,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-23T17:05:44Z">Dec 23, 2026, 5:05 PM UTC</time>
+    Updated <time id="updated-time" datetime="2026-12-23T17:35:02Z">Dec 23, 2026, 5:35 PM UTC</time>
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
