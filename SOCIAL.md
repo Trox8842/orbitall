@@ -76,11 +76,19 @@ Only after the result is in the launch data or in a reliable source you opened. 
 ```
 <emoji> <What happened, one plain sentence.>
 <Why it matters, one line.> (Source: <NASA / ESA / outlet>)
+
+<One question anyone can answer.>
+
 More: https://orbitallspace.com/deep-space-news/
 #<MissionOrAgency> #Space
 ```
 
-- Link to the page the story is on: `deep-space-news/` or `spacex/`. If it isn't on OrbitAll,
+- **End with a question** (owner's request, Dec 22, 2026), so people reply. One short question a
+  beginner can answer in a few words, with no right answer: a choice ("Moon or Mars first?") or a
+  personal one ("Would you ride one?"). Not a quiz, and nothing that invites a political argument.
+- Leave the question out when the news is serious: a failure with injuries or a loss, or a weapon.
+- Shorten the other lines to fit it; never drop the source or a "may".
+- Link to the page the story is on: `deep-space-news/`, `spacex/` or `future-of-space/`. If it isn't on OrbitAll,
   link to the original article instead.
 - Emoji by topic: 🌙 Moon, 🔴 Mars, 🪐 planets and exoplanets, ☄️ asteroids and comets, ☀️ Sun,
   🔭 telescopes, 🛰️ deep space, 🚀 SpaceX.
