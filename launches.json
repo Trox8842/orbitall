@@ -1,35 +1,7 @@
 {
- "updated": "2026-12-23T13:22:20Z",
+ "updated": "2026-12-23T15:08:25Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-22T21:00:00Z",
-   "precision": "Day",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Soyuz 2.1b Fregat",
-   "provider": "Russian Space Forces",
-   "mission": "Kosmos (EKS 7/Tundra 7?)",
-   "orbit": "Elliptical Orbit",
-   "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-   "pad": "Unknown Pad",
-   "location": "Plesetsk Cosmodrome, Russian Federation",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "ru",
-     "name": "Russia"
-    }
-   ],
-   "classified": true,
-   "why": "",
-   "briefing_articles": [],
-   "news": []
-  },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
    "slug": "electron-loxd-loaded-loxsat-1",
@@ -356,49 +328,6 @@
    "news": []
   },
   {
-   "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
-   "slug": "long-march-12-satnet-leo-group-tbd",
-   "name": "Long March 12 | SatNet LEO Group TBD?",
-   "net": "2026-12-28T20:00:00Z",
-   "precision": "Hour",
-   "status": "To Be Confirmed",
-   "status_abbrev": "TBC",
-   "rocket": "Long March 12",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "SatNet LEO Group TBD?",
-   "orbit": "Low Earth Orbit",
-   "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
-   "pad": "Commercial LC-2",
-   "location": "Wenchang Space Launch Site, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": false,
-   "why": "This launch is expected to carry another batch of satellites for Guowang, China's state-run satellite internet network, planned to grow to about 13,000 satellites offering broadband from low orbit, similar to Starlink.",
-   "briefing_articles": [
-    {
-     "title": "China launches 1st set of spacecraft for planned 13,000-satellite broadband constellation (photo)",
-     "url": "https://www.space.com/space-exploration/launches-spacecraft/china-launches-1st-set-of-spacecraft-for-planned-13-000-satellite-broadband-constellation-photo",
-     "site": "Space.com",
-     "published": "2024-12-17T00:00:00Z",
-     "impact": true
-    },
-    {
-     "title": "China launches new internet satellites",
-     "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
-     "site": "China Daily (Xinhua)",
-     "published": "2026-12-21T06:05:00Z",
-     "impact": false
-    }
-   ],
-   "news": []
-  },
-  {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "slug": "falcon-9-block-5-starlink-group-15-19",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
@@ -444,6 +373,34 @@
    ],
    "classified": false,
    "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
+   "briefing_articles": [],
+   "news": []
+  },
+  {
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Soyuz 2.1b Fregat",
+   "provider": "Russian Space Forces",
+   "mission": "Kosmos (EKS 7/Tundra 7?)",
+   "orbit": "Elliptical Orbit",
+   "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "pad": "Unknown Pad",
+   "location": "Plesetsk Cosmodrome, Russian Federation",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "ru",
+     "name": "Russia"
+    }
+   ],
+   "classified": true,
+   "why": "",
    "briefing_articles": [],
    "news": []
   },
@@ -513,49 +470,6 @@
    ]
   },
   {
-   "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-   "slug": "long-march-12a-flight-2",
-   "name": "Long March 12A | Flight 2",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Year",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Long March 12A",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Flight 2",
-   "orbit": "Low Earth Orbit",
-   "description": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
-   "pad": "Long March 12 series Pad",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": false,
-   "why": "The second test of China's Long March 12A, a rocket built so its first stage can return and fly again. Its December 2025 debut reached orbit, but the booster crashed when its landing failed; China's space agency said that flight still gave useful data for reusable rockets.",
-   "briefing_articles": [
-    {
-     "title": "China debuts Long March 12A reusable rocket in Jiuquan test flight",
-     "url": "https://www.spacedaily.com/reports/China_debuts_Long_March_12A_reusable_rocket_in_Jiuquan_test_flight_999.html",
-     "site": "Space Daily",
-     "published": "2025-12-26T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "Long March 12A Reaches Orbit in Reusable Rocket Debut, Booster Landing Falls Short",
-     "url": "https://aiaa.org/2025/12/23/long-march-12a-reaches-orbit-in-reusable-rocket-debut-booster-landing-falls-short/",
-     "site": "AIAA",
-     "published": "2025-12-23T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "news": []
-  },
-  {
    "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
    "slug": "falcon-9-block-5-nrol-195",
    "name": "Falcon 9 Block 5 | NROL-195",
@@ -609,6 +523,49 @@
    "classified": true,
    "why": "",
    "briefing_articles": [],
+   "news": []
+  },
+  {
+   "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+   "slug": "long-march-12-satnet-leo-group-tbd",
+   "name": "Long March 12 | SatNet LEO Group TBD?",
+   "net": "2027-01-16T14:00:00Z",
+   "precision": "Hour",
+   "status": "To Be Confirmed",
+   "status_abbrev": "TBC",
+   "rocket": "Long March 12",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "SatNet LEO Group TBD?",
+   "orbit": "Low Earth Orbit",
+   "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
+   "pad": "Commercial LC-2",
+   "location": "Wenchang Space Launch Site, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "This launch is expected to carry another batch of satellites for Guowang, China's state-run satellite internet network, planned to grow to about 13,000 satellites offering broadband from low orbit, similar to Starlink.",
+   "briefing_articles": [
+    {
+     "title": "China launches 1st set of spacecraft for planned 13,000-satellite broadband constellation (photo)",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/china-launches-1st-set-of-spacecraft-for-planned-13-000-satellite-broadband-constellation-photo",
+     "site": "Space.com",
+     "published": "2024-12-17T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "China launches new internet satellites",
+     "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
+     "site": "China Daily (Xinhua)",
+     "published": "2026-12-21T06:05:00Z",
+     "impact": false
+    }
+   ],
    "news": []
   },
   {
@@ -1116,6 +1073,63 @@
    "why": "",
    "briefing_articles": [],
    "news": []
+  },
+  {
+   "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+   "slug": "starship-starlink-group-30-1-starship-flight-17",
+   "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Starship V3",
+   "provider": "SpaceX",
+   "mission": "Starlink Group 30-1 (Starship Flight 17)",
+   "orbit": "Low Earth Orbit",
+   "description": "17th test flight of the two-stage Starship launch vehicle and 6th flight of Starship V3. 4th Starship flight to deploy Starlink satellites (Starlink Group 30-1) into Low Earth Orbit. Currently planned to be the first ever Starship launch from Cape Canaveral,…",
+   "pad": "Launch Complex 39A Starship Pad",
+   "location": "Kennedy Space Center, FL, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "news": [
+    {
+     "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+     "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+     "site": "Arstechnica",
+     "published": "2026-12-18T12:00:01Z",
+     "roundup": true
+    },
+    {
+     "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+     "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-18T02:17:01Z",
+     "roundup": false
+    },
+    {
+     "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+     "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-14T03:15:41Z",
+     "roundup": false
+    },
+    {
+     "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+     "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-13T12:59:40Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
