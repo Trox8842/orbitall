@@ -1104,6 +1104,22 @@
    "classified": false,
    "why": "Electron put LOXSAT into a 450 km orbit on December 23. Over nine months it will test storing and moving super-cold liquid oxygen in space, a step toward refueling depots, 'gas stations in space' for long trips to the Moon and Mars.",
    "landing": []
+  },
+  "113d7d42-1e9d-4431-87a7-ccdf61580f4e": {
+   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+   "slug": "long-march-2c-yaogan-51-01-to-03",
+   "name": "Long March 2C | Yaogan 51-01 to 03",
+   "net": "2026-12-24T14:27:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Long March 2C",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "location": "Xichang Satellite Launch Center, People's Republic of China",
+   "description": "3 Chinese military “remote sensing” satellite of unknown purposes.",
+   "classified": true,
+   "why": "",
+   "landing": []
   }
  }
 }

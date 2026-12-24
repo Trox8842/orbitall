@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-24T15:04:47Z",
+ "updated": "2026-12-24T16:03:28Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-   "slug": "long-march-2c-unknown-payload",
-   "name": "Long March 2C | Unknown Payload",
+   "slug": "long-march-2c-yaogan-51-01-to-03",
+   "name": "Long March 2C | Yaogan 51-01 to 03",
    "net": "2026-12-24T14:27:00Z",
    "precision": "Minute",
-   "status": "Launch in Flight",
-   "status_abbrev": "In Flight",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
    "rocket": "Long March 2C",
    "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Unknown Payload",
-   "orbit": "Unknown",
-   "description": "Details TBD.",
+   "mission": "Yaogan 51-01 to 03",
+   "orbit": "Low Earth Orbit",
+   "description": "3 Chinese military “remote sensing” satellite of unknown purposes.",
    "pad": "Launch Complex 3 (LC-3/LA-1)",
    "location": "Xichang Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
@@ -25,7 +25,7 @@
      "name": "China"
     }
    ],
-   "classified": false,
+   "classified": true,
    "why": "",
    "briefing_articles": [],
    "landing": [],
