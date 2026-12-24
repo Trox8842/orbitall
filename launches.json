@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:07:50Z",
+ "updated": "2026-12-24T19:56:36Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -57,50 +57,6 @@
    "classified": false,
    "why": "",
    "briefing_articles": [],
-   "landing": [],
-   "news": []
-  },
-  {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "slug": "electron-blacksky-gen-3-7",
-   "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-26T12:45:00Z",
-   "precision": "Hour",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Electron",
-   "provider": "Rocket Lab",
-   "mission": "BlackSky Gen-3 7",
-   "orbit": "Low Earth Orbit",
-   "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "pad": "Unknown Pad",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "BlackSky's Gen-3 satellites take sharp Earth photos, showing details about 35 cm across, and deliver them within hours. The company sells the images and AI analysis mainly to defense and intelligence agencies to track changes on the ground.",
-   "briefing_articles": [
-    {
-     "title": "BlackSky's Fifth Gen-3 Attains First Light in Hours, Expanding Constellation Capacity and Decision-Making Speed for Customers",
-     "url": "https://www.businesswire.com/news/home/20260913076796/en/",
-     "site": "BlackSky (Business Wire)",
-     "published": "2026-09-13T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "BlackSky Beams Gen-3 Images Home at Record Speed",
-     "url": "https://payloadspace.com/blacksky-beams-gen-3-images-home-at-record-speed/",
-     "site": "Payload",
-     "published": "2025-11-25T00:00:00Z",
-     "impact": false
-    }
-   ],
    "landing": [],
    "news": []
   },
@@ -180,6 +136,50 @@
      "site": "China Daily",
      "published": "2025-09-09T00:00:00Z",
      "impact": true
+    }
+   ],
+   "landing": [],
+   "news": []
+  },
+  {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "slug": "electron-blacksky-gen-3-7",
+   "name": "Electron | BlackSky Gen-3 7",
+   "net": "2026-12-27T12:15:00Z",
+   "precision": "Hour",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Electron",
+   "provider": "Rocket Lab",
+   "mission": "BlackSky Gen-3 7",
+   "orbit": "Low Earth Orbit",
+   "description": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "pad": "Unknown Pad",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "BlackSky's Gen-3 satellites take sharp Earth photos, showing details about 35 cm across, and deliver them within hours. The company sells the images and AI analysis mainly to defense and intelligence agencies to track changes on the ground.",
+   "briefing_articles": [
+    {
+     "title": "BlackSky's Fifth Gen-3 Attains First Light in Hours, Expanding Constellation Capacity and Decision-Making Speed for Customers",
+     "url": "https://www.businesswire.com/news/home/20260913076796/en/",
+     "site": "BlackSky (Business Wire)",
+     "published": "2026-09-13T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "BlackSky Beams Gen-3 Images Home at Record Speed",
+     "url": "https://payloadspace.com/blacksky-beams-gen-3-images-home-at-record-speed/",
+     "site": "Payload",
+     "published": "2025-11-25T00:00:00Z",
+     "impact": false
     }
    ],
    "landing": [],
