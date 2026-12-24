@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-24T13:22:10Z",
+ "updated": "2026-12-24T15:04:47Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
    "slug": "long-march-2c-unknown-payload",
    "name": "Long March 2C | Unknown Payload",
-   "net": "2026-12-24T14:25:00Z",
-   "precision": "Hour",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
+   "net": "2026-12-24T14:27:00Z",
+   "precision": "Minute",
+   "status": "Launch in Flight",
+   "status_abbrev": "In Flight",
    "rocket": "Long March 2C",
    "provider": "China Aerospace Science and Technology Corporation",
    "mission": "Unknown Payload",
@@ -203,24 +203,24 @@
    "webcast_live": false,
    "streams": [
     {
+     "url": "https://www.youtube.com/watch?v=uIQvVStUl_k",
+     "publisher": "The Space Devs",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-28T01:36:00Z",
+     "priority": 1
+    },
+    {
      "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
-     "publisher": "X",
+     "publisher": "SpaceX",
      "source": "x.com",
      "official": true,
      "language": "English",
      "lang_code": "en",
      "start": "2026-12-28T01:36:00Z",
      "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=V8VS5QP2HAQ",
-     "publisher": "SPACE AFFAIRS",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-28T01:35:00Z",
-     "priority": 8
     }
    ],
    "flags": [
