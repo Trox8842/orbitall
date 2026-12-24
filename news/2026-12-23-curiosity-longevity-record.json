@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-23T12:00:00Z",
+  "topic": "Mars",
+  "mission": "Curiosity",
+  "summary": "NASA's Curiosity rover became the longest-working spacecraft on another planet on Dec. 23, 2026. It reached its 5,112th Martian day, one more than the Opportunity rover managed, and is still doing science on Mount Sharp.",
+  "articles": [
+    {
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "site": "NASA JPL",
+      "published": "2026-12-23T12:00:00Z"
+    },
+    {
+      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "url": "https://www.jpl.nasa.gov/news/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "site": "NASA JPL",
+      "published": "2026-12-08T18:00:00Z"
+    }
+  ],
+  "added": "2026-12-24T16:36:09Z"
+}
