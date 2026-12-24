@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:36:29Z",
+ "updated": "2026-12-24T17:03:31Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -186,71 +186,6 @@
    "news": []
   },
   {
-   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "slug": "falcon-9-block-5-ussf-494",
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "net": "2026-12-28T01:48:00Z",
-   "precision": "Minute",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "USSF-494",
-   "orbit": "Low Earth Orbit",
-   "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated…",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://www.youtube.com/watch?v=uIQvVStUl_k",
-     "publisher": "The Space Devs",
-     "source": "youtube.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-28T01:36:00Z",
-     "priority": 1
-    },
-    {
-     "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
-     "publisher": "SpaceX",
-     "source": "x.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-28T01:36:00Z",
-     "priority": 10
-    }
-   ],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "USSF-494 is a classified US Space Force mission reported to carry satellites for the Space Data Network Backbone, a planned network of low-orbit satellites linked by lasers to move military data quickly around the world.",
-   "briefing_articles": [
-    {
-     "title": "USSF Gives SpaceX $2.29 Billion for 'Backbone' of New Data Network",
-     "url": "https://www.airandspaceforces.com/ussf-spacex-2-29-billion-space-data-network-backbone/",
-     "site": "Air & Space Forces Magazine",
-     "published": "2026-05-26T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "U.S. Space Force Advances Space Data Network Backbone for Global Warfighter Connectivity",
-     "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4501527/us-space-force-advances-space-data-network-backbone-for-global-warfighter-conne",
-     "site": "Space Systems Command",
-     "published": "",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": []
-  },
-  {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "slug": "vega-c-iride-1",
    "name": "Vega-C | IRIDE 1",
@@ -326,6 +261,71 @@
      "roundup": false
     }
    ]
+  },
+  {
+   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+   "slug": "falcon-9-block-5-ussf-494",
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "net": "2026-12-30T01:20:00Z",
+   "precision": "Minute",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "USSF-494",
+   "orbit": "Low Earth Orbit",
+   "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated…",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=uIQvVStUl_k",
+     "publisher": "The Space Devs",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-28T01:36:00Z",
+     "priority": 1
+    },
+    {
+     "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
+     "publisher": "SpaceX",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-28T01:36:00Z",
+     "priority": 10
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "USSF-494 is a classified US Space Force mission reported to carry satellites for the Space Data Network Backbone, a planned network of low-orbit satellites linked by lasers to move military data quickly around the world.",
+   "briefing_articles": [
+    {
+     "title": "USSF Gives SpaceX $2.29 Billion for 'Backbone' of New Data Network",
+     "url": "https://www.airandspaceforces.com/ussf-spacex-2-29-billion-space-data-network-backbone/",
+     "site": "Air & Space Forces Magazine",
+     "published": "2026-05-26T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "U.S. Space Force Advances Space Data Network Backbone for Global Warfighter Connectivity",
+     "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4501527/us-space-force-advances-space-data-network-backbone-for-global-warfighter-conne",
+     "site": "Space Systems Command",
+     "published": "",
+     "impact": false
+    }
+   ],
+   "landing": [],
+   "news": []
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
