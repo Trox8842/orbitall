@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:56:26Z",
+ "updated": "2026-12-24T19:07:50Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -328,10 +328,39 @@
    "news": []
   },
   {
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Soyuz 2.1b Fregat",
+   "provider": "Russian Space Forces",
+   "mission": "Kosmos (EKS 7/Tundra 7?)",
+   "orbit": "Elliptical Orbit",
+   "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "pad": "Unknown Pad",
+   "location": "Plesetsk Cosmodrome, Russian Federation",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "ru",
+     "name": "Russia"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": []
+  },
+  {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "slug": "falcon-9-block-5-starlink-group-15-19",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "net": "2026-12-30T18:21:00Z",
+   "net": "2027-01-02T17:38:00Z",
    "precision": "Minute",
    "status": "Go for Launch",
    "status_abbrev": "Go",
@@ -374,79 +403,6 @@
    "classified": false,
    "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
    "briefing_articles": [],
-   "landing": [],
-   "news": []
-  },
-  {
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Month",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Soyuz 2.1b Fregat",
-   "provider": "Russian Space Forces",
-   "mission": "Kosmos (EKS 7/Tundra 7?)",
-   "orbit": "Elliptical Orbit",
-   "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-   "pad": "Unknown Pad",
-   "location": "Plesetsk Cosmodrome, Russian Federation",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "ru",
-     "name": "Russia"
-    }
-   ],
-   "classified": true,
-   "why": "",
-   "briefing_articles": [],
-   "landing": [],
-   "news": []
-  },
-  {
-   "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-   "slug": "falcon-9-block-5-nrol-195",
-   "name": "Falcon 9 Block 5 | NROL-195",
-   "net": "2027-01-03T08:50:00Z",
-   "precision": "Minute",
-   "status": "To Be Confirmed",
-   "status_abbrev": "TBC",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "NROL-195",
-   "orbit": "Low Earth Orbit",
-   "description": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "A classified launch for the US National Reconnaissance Office, expected to add the 17th batch to its large low-orbit spy satellite network. The NRO says the network takes pictures more often and gets them to users faster; details of these satellites are secret.",
-   "briefing_articles": [
-    {
-     "title": "NRO's proliferated architecture exceeding expectations, PDDNRO tells Space Symposium",
-     "url": "https://www.nro.gov/news-media-featured-stories/news-media-archive/News-Article/Article/4457615/nros-proliferated-architecture-exceeding-expectations-pddnro-tells-space-sympos/",
-     "site": "National Reconnaissance Office",
-     "published": "2026-04-14T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "NRO's Proliferated Satellite Constellation Outperforming Expectations",
-     "url": "https://www.airandspaceforces.com/nro-proliferated-satellite-constellation-outperforming",
-     "site": "Air & Space Forces Magazine",
-     "published": "2025-12-03T00:00:00Z",
-     "impact": false
-    }
-   ],
    "landing": [],
    "news": []
   },
@@ -872,6 +828,50 @@
      "roundup": false
     }
    ]
+  },
+  {
+   "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+   "slug": "falcon-9-block-5-nrol-195",
+   "name": "Falcon 9 Block 5 | NROL-195",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "NROL-195",
+   "orbit": "Low Earth Orbit",
+   "description": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": true,
+   "why": "A classified launch for the US National Reconnaissance Office, expected to add the 17th batch to its large low-orbit spy satellite network. The NRO says the network takes pictures more often and gets them to users faster; details of these satellites are secret.",
+   "briefing_articles": [
+    {
+     "title": "NRO's proliferated architecture exceeding expectations, PDDNRO tells Space Symposium",
+     "url": "https://www.nro.gov/news-media-featured-stories/news-media-archive/News-Article/Article/4457615/nros-proliferated-architecture-exceeding-expectations-pddnro-tells-space-sympos/",
+     "site": "National Reconnaissance Office",
+     "published": "2026-04-14T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "NRO's Proliferated Satellite Constellation Outperforming Expectations",
+     "url": "https://www.airandspaceforces.com/nro-proliferated-satellite-constellation-outperforming",
+     "site": "Air & Space Forces Magazine",
+     "published": "2025-12-03T00:00:00Z",
+     "impact": false
+    }
+   ],
+   "landing": [],
+   "news": []
   },
   {
    "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
