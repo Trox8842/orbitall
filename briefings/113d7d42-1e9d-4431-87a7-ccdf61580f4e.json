@@ -1,0 +1,23 @@
+{
+ "launch_id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+ "launch_name": "Long March 2C | Yaogan 51-01 to 03",
+ "why_it_matters": "China launched three Yaogan-51 satellites from Xichang on December 24. Officials say the series will be used for scientific experiments and electromagnetic environment detection; no other details have been released.",
+ "classified": true,
+ "articles": [
+  {
+   "title": "Second Yaogan-51 Trio Enters Space From Xichang [Long March 2C]",
+   "url": "https://www.china-in-space.com/p/second-yaogan-51-trio-enters-space",
+   "site": "China in Space",
+   "published": "2026-12-24T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "China launches new remote sensing satellites for scientific experiments, electromagnetic environment detection",
+   "url": "https://www.ecns.cn/cns-wire/2026-11-06/detail-ihfmuiku4867630.shtml",
+   "site": "China News Service (ECNS)",
+   "published": "2026-11-06T00:00:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-24T21:20:44Z"
+}
