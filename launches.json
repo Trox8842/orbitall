@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:57:19Z",
+ "updated": "2026-12-24T21:21:24Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -26,8 +26,23 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "China launched three Yaogan-51 satellites from Xichang on December 24. Officials say the series will be used for scientific experiments and electromagnetic environment detection; no other details have been released.",
+   "briefing_articles": [
+    {
+     "title": "Second Yaogan-51 Trio Enters Space From Xichang [Long March 2C]",
+     "url": "https://www.china-in-space.com/p/second-yaogan-51-trio-enters-space",
+     "site": "China in Space",
+     "published": "2026-12-24T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "China launches new remote sensing satellites for scientific experiments, electromagnetic environment detection",
+     "url": "https://www.ecns.cn/cns-wire/2026-11-06/detail-ihfmuiku4867630.shtml",
+     "site": "China News Service (ECNS)",
+     "published": "2026-11-06T00:00:00Z",
+     "impact": false
+    }
+   ],
    "landing": [],
    "news": []
   },
@@ -1572,6 +1587,13 @@
    "classified": true,
    "why": "China launched the Yaogan-50 05 satellite on December 19 (Beijing time). Official statements say it will be used for land surveys, crop yield estimates and disaster prevention and relief; other details have not been released.",
    "briefing_articles": [
+    {
+     "title": "China Launches Fifth Yaogan-50 Satellite From Taiyuan",
+     "url": "https://thedefensepost.com/2026/12/19/china-launches-fifth-yaogan-50-satellite-from-taiyuan/",
+     "site": "The Defense Post",
+     "published": "2026-12-19T00:00:00Z",
+     "impact": false
+    },
     {
      "title": "China launches new remote sensing satellite into orbit",
      "url": "https://saudigazette.com.sa/article/667082/world/china-launches-new-remote-sensing-satellite-into-orbit",
