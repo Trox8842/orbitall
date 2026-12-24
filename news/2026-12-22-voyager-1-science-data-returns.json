@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-22T12:00:00Z",
+  "topic": "Deep space",
+  "mission": "Voyager 1",
+  "summary": "NASA's Voyager 1 is sending science data again after a glitch silenced it in mid-November. Engineers reset its data computer, guided by notes from a similar fix 45 years ago, and the first new readings from interstellar space reached Earth on Dec. 19.",
+  "articles": [
+    {
+      "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+      "site": "NASA Science",
+      "published": "2026-12-22T12:00:00Z"
+    },
+    {
+      "title": "Voyager 1 is online again after tense 3-week blackout",
+      "url": "https://www.popsci.com/science/voyager-1-back-online-2026",
+      "site": "Popular Science",
+      "published": "2026-12-11T20:04:00Z"
+    }
+  ],
+  "added": "2026-12-24T19:57:00Z"
+}

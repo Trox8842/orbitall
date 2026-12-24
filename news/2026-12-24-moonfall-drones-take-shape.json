@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-24T12:00:00Z",
+  "topic": "Moon",
+  "mission": "MoonFall",
+  "summary": "NASA's JPL has finished designing MoonFall, three rocket-powered drones that will hop across the Moon's south pole to scout landing sites for astronauts. The team is now building hardware and aims to launch on a Blue Origin New Glenn by the end of 2028.",
+  "articles": [
+    {
+      "title": "'These are small spacecraft in their own right': NASA previews the lunar drones it will use to explore the Moon's South Pole",
+      "url": "https://www.techradar.com/science/space-exploration/these-are-small-spacecraft-in-their-own-right-nasa-previews-the-lunar-drones-it-will-use-to-explore-the-moons-south-pole",
+      "site": "TechRadar",
+      "published": "2026-12-24T12:00:00Z"
+    },
+    {
+      "title": "NASA's MoonFall Lunar Drones Taking Shape at JPL",
+      "url": "https://asdnews.com/news/aerospace/2026/12/23/nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+      "site": "ASDNews (NASA release)",
+      "published": "2026-12-23T12:00:00Z"
+    },
+    {
+      "title": "NASA Tests Its Rocket Moon Drones' Software on a Commercial Drone",
+      "url": "https://dronexl.co/2026/12/24/nasa-moonfall-lunar-drones-jpl-design-complete-field-tests-commercial-drone/",
+      "site": "DroneXL",
+      "published": "2026-12-24T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-24T19:57:00Z"
+}

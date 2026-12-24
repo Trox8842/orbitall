@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-21T12:00:00Z",
+  "topic": "Mars",
+  "mission": "2001 Mars Odyssey",
+  "summary": "NASA has released the last pictures from its 2001 Mars Odyssey orbiter, which ended its 25-year mission on Dec. 7 as its fuel ran low. They show cratered ground, sand dunes and Mount Sharp near the Curiosity rover.",
+  "articles": [
+    {
+      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "url": "https://nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape",
+      "site": "NASA",
+      "published": "2026-12-21T12:00:00Z"
+    },
+    {
+      "title": "Odyssey beams back final Mars images after 25-year mission ends",
+      "url": "https://cbsnews.com/news/odyssey-mars-final-images-mission-gale-crater-mount-sharp",
+      "site": "CBS News",
+      "published": "2026-12-22T15:56:00Z"
+    }
+  ],
+  "added": "2026-12-24T19:57:00Z"
+}
