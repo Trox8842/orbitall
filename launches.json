@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:10:24Z",
+ "updated": "2026-12-25T07:30:39Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -91,7 +91,28 @@
    "pad": "Space Launch Complex 4E",
    "location": "Vandenberg SFB, CA, USA",
    "webcast_live": false,
-   "streams": [],
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=usLQWdGPMII",
+     "publisher": "The Space Devs",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-26T19:08:00Z",
+     "priority": 1
+    },
+    {
+     "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX",
+     "publisher": "SpaceX",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-26T19:08:00Z",
+     "priority": 10
+    }
+   ],
    "flags": [
     {
      "code": "us",
@@ -311,7 +332,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-28T01:36:00Z",
+     "start": "2026-12-30T01:08:00Z",
      "priority": 10
     }
    ],
@@ -405,7 +426,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-30T18:11:00Z",
+     "start": "2027-01-02T17:28:00Z",
      "priority": 10
     }
    ],
