@@ -24,9 +24,10 @@ news gets it.
 
 1. `git pull`, then `python3 scripts/check_futures.py --recent`. Never repeat a story.
 2. Go through the whole article inbox and search every category for what it missed, as `ARTICLES.md` says.
-   Write a story for every real development, with no limit per run or category. Other relevant, factual
+   Write a story for every real development, with no limit per run or category, but cover each subject once
+   ("One subject, one entry" in `ARTICLES.md`). Other relevant, factual
    articles become links under "More articles". A quiet week can have few.
-3. Open 1 to 8 `https://` articles per story with WebFetch, best first. Prefer agencies, regulators,
+3. Open 1 to 3 `https://` articles per story with WebFetch, best first. Prefer agencies, regulators,
    companies' own announcements and established outlets. Skip a story if sources are thin or disagree.
    Never use opinion pieces or a campaign group's own press release.
 4. Write two short texts in your own words:

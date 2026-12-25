@@ -30,7 +30,7 @@ USER_AGENT = "OrbitAll/1.0 (+https://github.com/Trox8842/orbitall)"
 MAX_DESCRIPTION = 260
 MAX_STREAMS = 2          # watch links shown per launch
 NEWS_URL = "https://api.spaceflightnewsapi.net/v4/articles/"
-MAX_ARTICLES = 10        # related articles shown per launch
+MAX_ARTICLES = 4        # related articles shown per launch
 ROUNDUP_SIZE = 4         # an article linked to this many launches or more is a roundup
 
 ROOT = Path(__file__).resolve().parent.parent

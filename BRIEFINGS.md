@@ -34,7 +34,7 @@ that needs a person (or Claude) to search the web.
      the satellite's purpose, who uses its data or service, and what it improves
      (weather forecasts, internet access, navigation, climate monitoring, science,
      disaster response…). After liftoff, also search for how the launch went.
-   - Pick **every good article about this launch, up to 8**, best first (2 or more where they exist). Good sources: space agencies (NASA, ESA, JAXA,
+   - Pick **2–4 articles** that each add something different, best first. Good sources: space agencies (NASA, ESA, JAXA,
      ISRO, CNSA), the satellite operator, universities, national weather services,
      major news outlets, established space news sites. Prefer articles published within
      14 days of liftoff; an older article is fine if it is the best explanation of the

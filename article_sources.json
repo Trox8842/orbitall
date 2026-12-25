@@ -19,8 +19,37 @@
     "category": ["^opinion", "^op-ed", "^commentary$", "^editorials?$", "^sponsored"]
   },
   "set_aside": {
-    "picture of the day": ["^APOD:", "photo of the day"],
-    "product, event or shopping page": ["podcast", "\\bgift\\b", "\\bbest telescopes?\\b", "\\bdeals?:"]
+    "picture of the day": [
+        "^APOD:",
+        "photo of the day"
+    ],
+    "photo page, not an article": [
+        "url:/image-article/",
+        "url:/photojournal/"
+    ],
+    "launch preview or live page": [
+        "^live coverage:",
+        "^watch live:",
+        "^launch preview:"
+    ],
+    "routine rover log": [
+        "^curiosity blog",
+        "^sols? \\d"
+    ],
+    "event, contest or shopping page": [
+        "podcast",
+        "\\bgift\\b",
+        "\\bbest telescopes?\\b",
+        "\\bdeals?:",
+        "\\bnasa invites media\\b",
+        "satellite puzzler",
+        "^protected:"
+    ],
+    "podcast, sponsored or e-book": [
+        "about:\\[sponsored\\]",
+        "about:in this episode",
+        "about:this ebook"
+    ]
   },
   "topics": [
     ["Data centers in space", ["data cent(er|re)s? (in|to) (space|orbit)", "orbital (data|comput)", "space(-based)? data cent", "starmind", "suncatcher"]],

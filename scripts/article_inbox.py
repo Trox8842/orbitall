@@ -2,13 +2,15 @@
 """Work through article_inbox.json so no article is missed (see ARTICLES.md).
 
     python3 scripts/article_inbox.py                  # every article still waiting, newest first
+    python3 scripts/article_inbox.py --set-aside      # articles the filters left out by themselves
     python3 scripts/article_inbox.py --decide FILE    # record decisions from a JSON list
     python3 scripts/article_inbox.py --check          # check the log; lists anything left over
     python3 scripts/article_inbox.py --report [DAYS]  # coverage summary (default 7 days)
 
 FILE holds a list like:
     [{"url": "https://...", "decision": "link", "topic": "Mars"},
-     {"url": "https://...", "decision": "skip", "reason": "opinion"}]
+     {"url": "https://...", "decision": "skip", "reason": "opinion"},
+     {"url": "https://...", "decision": "skip", "reason": "repeat", "same_as": "https://... (the one kept)"}]
 An article from a web search that isn't in the inbox also needs "title", "site" and "published".
 Articles used in a news/, futures/ or briefings/ file count as done without a decision.
 """
@@ -21,11 +23,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from check_news import TOPICS                      # noqa: E402
-from collect_articles import key, parse_date       # noqa: E402
+from collect_articles import key, parse_date, set_aside       # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 INBOX, LOG = ROOT / "article_inbox.json", ROOT / "article_log.json"
-REASONS = {"opinion", "duplicate", "no category", "routine", "paywalled", "not news", "wrong or thin"}
+REASONS = {"opinion", "repeat", "no category", "routine", "paywalled", "not news", "wrong or thin"}
 
 
 def load(path, empty):
@@ -54,6 +56,8 @@ def problems_in(e, topics):
         if not e.get("title") or not e.get("site") or not parse_date(e.get("published")):
             out.append("needs title, site and published date")
     elif e.get("decision") == "skip":
+        if e.get("reason") == "repeat" and not (e.get("same_as") or "").startswith("https://"):
+            out.append("a repeat needs same_as: the link of the article that was kept")
         if e.get("reason") not in REASONS:
             out.append(f"reason must be one of: {', '.join(sorted(REASONS))}")
     else:
@@ -82,7 +86,14 @@ def main():
         LOG.write_text("[\n" + ",\n".join(json.dumps(e, ensure_ascii=False) for e in decided.values()) + "\n]\n", "utf-8")
         print(f"Saved {len(entries)} decisions.")
 
-    waiting = [a for k, a in known.items() if k not in used and k not in decided]
+    cfg = json.loads((ROOT / "article_sources.json").read_text("utf-8"))
+    left_out = {k: set_aside(a, cfg) for k, a in known.items()}
+    waiting = [a for k, a in known.items() if k not in used and k not in decided and not left_out[k]]
+    if "--set-aside" in args:
+        for k, a in known.items():
+            if left_out[k] and k not in used and k not in decided:
+                print(f"{a['published'][:10]} | {left_out[k]} | {a['site']} | {a['title']}\n    {a['url']}")
+        return
 
     if "--check" in args:
         bad = [f"{e.get('url')}: {p}" for e in log for p in problems_in(e, topics)]
@@ -99,7 +110,8 @@ def main():
         recent = {k: a for k, a in known.items() if parse_date(a["published"]) >= since}
         tally = Counter("in a story or briefing" if k in used else
                         "linked" if decided.get(k, {}).get("decision") == "link" else
-                        f"left out: {decided[k]['reason']}" if k in decided else "WAITING" for k in recent)
+                        f"left out: {decided[k]['reason']}" if k in decided else
+                        f"filtered: {left_out[k]}" if left_out[k] else "WAITING" for k in recent)
         print(f"{len(recent)} articles published since {since:%b %d}")
         for what, n in tally.most_common():
             print(f"  {n:4}  {what}")

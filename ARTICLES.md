@@ -1,6 +1,7 @@
 # Articles: how OrbitAll catches everything
 
-The goal is to give readers **every relevant article** in OrbitAll's categories. This page is the shared
+The goal is to give readers **every pertinent subject** in OrbitAll's categories, **without repeats** (owner's
+decision, Dec 25, 2026). This page is the shared
 rulebook for the deep space, SpaceX, Future of Space and mission briefing runs. Where another
 document sets a smaller limit, this one wins.
 
@@ -16,19 +17,37 @@ OrbitAll links **reporting and facts**, and readers form their own opinions. Nev
 A news report that quotes people who disagree is fine: the test is whether **the article itself** argues a
 side. A headline can hide this, so open the article. If you can't tell, leave it out.
 
+## One subject, one entry
+
+A subject is one event, discovery, decision or mission step, not a whole mission. "Starship's first double catch"
+is one subject however many outlets report it; "Starship refuels in orbit" would be another.
+
+- Cover each subject once. Pick the clearest factual report, usually the agency, the mission team or the
+  outlet with the most detail. A story can carry up to 3 articles, but only if each adds facts the others lack.
+- Everything else on that subject is skipped as `repeat`, with `same_as` set to the article that was kept.
+- **Exception: a breakthrough or real change.** A subject already on the site gets a new story when something
+  changed that readers should know: a technological first, a new result or measurement, a failure or its
+  cause, a decision, or an outcome that settles an open question. Say in the summary what is new. New photos, new
+  quotes, a preview, an anniversary or another outlet's version is not a change.
+- When a second article only updates a story from the last 7 days (a second spacewalk finishes the repair),
+  update that story's file instead of adding one.
+- Two studies on the same object are separate subjects only if their findings differ.
+
 ## How an article gets from the web to the site
 
 1. **Collected every hour.** `scripts/collect_articles.py` reads the Spaceflight News API (NASA,
    SpaceNews, Spaceflight Now, NASASpaceflight, Ars Technica, ESA, European Spaceflight and others) and
    the feeds in `article_sources.json`, and puts every new article in `article_inbox.json`. The topic and
-   opinion flags are only hints.
+   opinion flags are only hints. Photo pages, live pages, launch previews, rover logs, podcasts and sponsored
+   posts are filtered out by the `set_aside` rules in `article_sources.json`. Once a month, look over
+   `python3 scripts/article_inbox.py --set-aside` for anything filtered by mistake.
 2. **Decided by a news run.** Every article ends up in one of three places:
    - **Story:** its own summary in `news/` or `futures/`, for any real development: a discovery,
      milestone, result, decision, problem or fix. There is no limit per run or per topic. Reports of the
-     same development go in one story, up to 8 articles, clearest first.
+     same development go in one story, up to 3 articles, clearest first.
    - **Link:** relevant and factual, but not a new development of its own (background, a mission blog, a
      smaller study). It appears under "More articles" on its topic's page for 30 days.
-   - **Skip**, with a reason: `opinion`, `duplicate` (same facts as an article already linked), `no category`,
+   - **Skip**, with a reason: `opinion`, `repeat` (same subject as an article already kept), `no category`,
      `routine`, `paywalled`, `not news`, `wrong or thin`.
 3. **Published** when the run pushes to `main`.
 
@@ -39,7 +58,7 @@ the owner's request) and Future of Space. `NEWS.md` and `FUTURES.md` say what ea
 
 1. `git pull`, then `python3 scripts/article_inbox.py` lists every article still waiting.
 2. Open each article you will use as a story or a link with WebFetch: it must load, match its headline, be
-   free to read and pass the no-opinion rule. Articles that are plainly `routine`, `not news`, `duplicate` or
+   free to read and pass the no-opinion rule. Articles that are plainly `routine`, `not news`, `repeat` or
    `no category` from the headline can be skipped unopened.
 3. **Search for what the feeds miss**, one WebSearch or more for each topic in `NEWS.md` and each category in
    `FUTURES.md`. Always include China, India, Japan and Europe, and big news outlets (Reuters, AP, BBC),
@@ -62,8 +81,8 @@ the owner's request) and Future of Space. `NEWS.md` and `FUTURES.md` say what ea
 
 ## Mission briefings
 
-The site links up to 10 launch-tagged news articles by itself, and a briefing can add up to 8 more. Link every good article
-that is about that launch. If an automatic article on a launch turns out to be opinion, record it as
+The site links up to 4 launch-tagged news articles by itself, and a briefing can add up to 4 more. Choose articles that
+each add something different. If an automatic article on a launch turns out to be opinion, record it as
 `skip` / `opinion` with `--decide` (include its title, site and date): that removes it from the whole site.
 
 ## Adding a source

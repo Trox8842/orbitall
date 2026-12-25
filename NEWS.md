@@ -46,7 +46,8 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
    landing after the launch) is a new story.
 
 2. Go through the whole article inbox and search for what it missed, as `ARTICLES.md` says. Write a story for
-   **every real development**, newest and most important first. There is no limit per run or per topic:
+   **every real development**, newest and most important first. There is no limit per run or per topic,
+   but each subject is covered **once** (see "One subject, one entry" in `ARTICLES.md`):
    - Search the web (WebSearch) across the topics: e.g. "NASA Moon news this week",
      "Mars rover new findings", "JWST discovery", "ESA deep space mission", "China lunar
      mission", plus anything big in the news. Search every topic in the table.
@@ -54,7 +55,7 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
    - A real development is a first, discovery, milestone, arrival, landing, decision, problem or fix.
      Other relevant, factual articles become links under "More articles".
 
-3. For each story, pick **1–8 articles**, best first. Good sources: space agencies (NASA,
+3. For each story, pick **1–3 articles** that each add something different, best first. Good sources: space agencies (NASA,
    ESA, JAXA, ISRO, CNSA via Xinhua/CGTN), observatories and universities, the mission team,
    and established outlets (Space.com, SpaceNews, Spaceflight Now, NASASpaceflight,
    The Planetary Society, Universe Today, Ars Technica, Reuters, AP, BBC, major newspapers).

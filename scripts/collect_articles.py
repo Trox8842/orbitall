@@ -108,6 +108,17 @@ def matches(patterns, text):
     return any(re.search(p, text, re.I) for p in patterns)
 
 
+def set_aside(a, cfg):
+    """Why an article is never pertinent (photo pages, live pages...), or "". A pattern reads the headline
+    unless it starts with url: or about:"""
+    for why, pats in cfg["set_aside"].items():
+        for p in pats:
+            where, _, rest = p.partition(":") if p.startswith(("url:", "about:")) else ("title", "", p)
+            if re.search(rest, a.get(where) or "", re.I):
+                return why
+    return ""
+
+
 def label(a, cfg):
     """Suggest a topic, and flag what looks like opinion. Hints only: a news run decides."""
     op = cfg["opinion"]
@@ -116,7 +127,7 @@ def label(a, cfg):
             or any(matches(op["category"], c) for c in a["categories"])):
         flag = "looks like opinion"
     else:
-        flag = next((why for why, pats in cfg["set_aside"].items() if matches(pats, a["title"])), "")
+        flag = set_aside(a, cfg)
     topic = next((t for t, pats in cfg["topics"] if matches(pats, a["title"])), "")
     topic = topic or next((t for t, pats in cfg["topics"] if matches(pats, a["about"])), "")
     return topic, flag
