@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-23T12:00:00Z",
+  "category": "Data centers in space",
+  "project": "Starmind",
+  "summary": "Three environmental groups asked US regulators on Dec. 23 to reverse the approval of Starmind, SpaceX's planned network of up to 1 million computing satellites. They say its effects on nature and the night sky weren't studied. The approval said no further review was required.",
+  "why": "The answer could shape how much environmental checking huge satellite networks get before launch, and how the night sky looks from the ground.",
+  "articles": [
+    {
+      "title": "Environmental Groups Ask FCC to Reverse Conditional Approval of SpaceX's Million-Satellite Data Center Network",
+      "url": "https://circleid.com/posts/environmental-groups-ask-fcc-to-reverse-conditional-approval-of-spacexs-million-satellite-data-center-network",
+      "site": "CircleID",
+      "published": "2026-12-25T16:40:00Z"
+    },
+    {
+      "title": "Groups Call on FCC to Reconsider Approval for SpaceX to Launch One Million Data Centers into Space",
+      "url": "https://peer.org/groups-call-on-fcc-reconsider-approval-for-spacex-one-million-data-centers/",
+      "site": "PEER",
+      "published": "2026-12-23T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-25T20:27:07Z"
+}

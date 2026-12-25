@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-23T11:00:00Z",
+  "category": "Space junk and crowded orbits",
+  "project": "Telesat Lightspeed",
+  "summary": "SpaceX dropped its request to delay US approval of Lightspeed, Canadian company Telesat's planned internet network. It had objected to how old satellites would fall back to Earth. In a Dec. 21 letter, the two said they had settled that and would coordinate operations.",
+  "why": "As more companies fill low orbit, deals on how to retire old satellites could lower the risk of crashes that threaten services people use every day.",
+  "articles": [
+    {
+      "title": "SpaceX withdraws request to delay U.S. approval of Canada's Telesat Lightspeed",
+      "url": "https://driveteslacanada.ca/news/spacex-withdraws-fcc-objection-telesat-lightspeed/",
+      "site": "Drive Tesla",
+      "published": "2026-12-23T18:32:00Z"
+    },
+    {
+      "title": "SpaceX Drops FCC Fight With Canada's Would-Be Starlink Rival",
+      "url": "https://teslanorth.com/2026/12/23/spacex-withdraws-fcc-deferral-request-telesat-lightspeed/",
+      "site": "Tesla North",
+      "published": "2026-12-23T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-25T20:27:07Z"
+}
