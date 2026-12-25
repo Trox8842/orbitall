@@ -42,8 +42,8 @@ Both runs clear the **whole** inbox, for both sections. `NEWS.md` and `FUTURES.m
    `no category` from the headline can be skipped unopened.
 3. **Search for what the feeds miss**, one WebSearch or more for each topic in `NEWS.md` and each category in
    `FUTURES.md`. Always include China, India, Japan and Europe, and big news outlets (Reuters, AP, BBC),
-   which the feeds cover thinly. SpaceNews and Sky & Telescope don't allow their own feeds to be read
-   automatically, so search for their recent stories too.
+   which the feeds cover thinly. SpaceNews, Sky & Telescope and NASA JPL don't allow their own
+   feeds to be read automatically, so search for their recent stories too.
 4. Write the story files, then record the rest in a JSON file outside the repo and save it:
 
    ```
