@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:54:48Z",
+ "updated": "2026-12-25T21:04:03Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -526,6 +526,48 @@
      "site": "Arstechnica",
      "published": "2026-09-28T22:24:33Z",
      "roundup": false
+    },
+    {
+     "title": "NASA, Boeing outline Starliner’s return path to ISS crew rotations",
+     "url": "https://www.nasaspaceflight.com/2026/09/nasa-boeing-starliners-return-iss-crew/",
+     "site": "NASASpaceflight",
+     "published": "2026-09-28T22:13:09Z",
+     "roundup": false
+    },
+    {
+     "title": "Boeing’s Starliner set for potential 2026 cargo run to ISS",
+     "url": "https://www.nasaspaceflight.com/2026/08/boeing-starliner-2026-iss/",
+     "site": "NASASpaceflight",
+     "published": "2026-08-01T22:26:30Z",
+     "roundup": false
+    },
+    {
+     "title": "NASA still assessing Starliner-1 flight opportunities",
+     "url": "https://spacenews.com/nasa-still-assessing-starliner-1-flight-opportunities/",
+     "site": "SpaceNews",
+     "published": "2026-07-31T12:13:25Z",
+     "roundup": false
+    },
+    {
+     "title": "Still No Date for Starliner’s Next Flight",
+     "url": "https://spacepolicyonline.com/news/still-no-date-for-starliners-next-flight/",
+     "site": "SpacePolicyOnline.com",
+     "published": "2026-07-31T00:58:41Z",
+     "roundup": false
+    },
+    {
+     "title": "Actually, Starliner might fly into space this year",
+     "url": "https://arstechnica.com/space/2026/07/actually-starliner-might-fly-into-space-this-year/",
+     "site": "Arstechnica",
+     "published": "2026-07-29T17:24:41Z",
+     "roundup": false
+    },
+    {
+     "title": "Boeing still working with NASA to schedule next Starliner flight",
+     "url": "https://spacenews.com/boeing-still-working-with-nasa-to-schedule-next-starliner-flight/",
+     "site": "SpaceNews",
+     "published": "2026-07-29T01:24:07Z",
+     "roundup": false
     }
    ]
   },
@@ -681,10 +723,38 @@
      "roundup": false
     },
     {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    },
+    {
      "title": "Time to wake up MetOp-SG-B1 weather satellite",
      "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite",
      "site": "ESA",
      "published": "2026-11-04T09:10:00Z",
+     "roundup": false
+    },
+    {
+     "title": "ESA Acknowledges Ariane 6 Delays Following Reports of Turbopump Issue",
+     "url": "https://europeanspaceflight.com/esa-acknowledges-ariane-6-delays-following-reports-of-turbopump-issue/",
+     "site": "European Spaceflight",
+     "published": "2026-09-21T08:05:18Z",
+     "roundup": false
+    },
+    {
+     "title": "First MetOp Second Generation-B satellite spreads its wing",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/First_MetOp_Second_Generation-B_satellite_spreads_its_wing",
+     "site": "ESA",
+     "published": "2026-02-25T09:20:00Z",
+     "roundup": false
+    },
+    {
+     "title": "First all-new MetOp complete and sibling in testing",
+     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/First_all-new_MetOp_complete_and_sibling_in_testing",
+     "site": "ESA",
+     "published": "2024-10-10T08:40:00Z",
      "roundup": false
     }
    ]
@@ -817,6 +887,13 @@
      "url": "https://www.nasa.gov/news-release/nasa-selects-axiom-space-for-fifth-private-mission-to-space-station/",
      "site": "NASA",
      "published": "2026-01-30T23:33:57Z",
+     "roundup": false
+    },
+    {
+     "title": "Hungarian Astronaut to Visit ISS Aboard Axiom 5 Mission",
+     "url": "https://europeanspaceflight.com/hungarian-astronaut-to-visit-iss-aboard-axiom-5-mission/",
+     "site": "European Spaceflight",
+     "published": "2023-09-19T20:52:29Z",
      "roundup": false
     }
    ]
@@ -1000,6 +1077,48 @@
      "site": "Spaceflight Now",
      "published": "2026-06-16T01:08:24Z",
      "roundup": false
+    },
+    {
+     "title": "Astrobotic Unveils Griffin “Moon Base II” Lander",
+     "url": "https://spacepolicyonline.com/news/astrobotic-unveils-griffin-moon-base-ii-lander/",
+     "site": "SpacePolicyOnline.com",
+     "published": "2026-06-16T01:05:56Z",
+     "roundup": false
+    },
+    {
+     "title": "Four NASA payloads to fly on Astrolab’s first lunar rover",
+     "url": "https://spacenews.com/four-nasa-payloads-to-fly-on-astrolabs-first-lunar-rover/",
+     "site": "SpaceNews",
+     "published": "2026-05-18T18:00:00Z",
+     "roundup": false
+    },
+    {
+     "title": "Astrobotic delays Griffin-1 Moon mission to NET July 2026",
+     "url": "https://spaceflightnow.com/2025/10/28/astrobotic-delays-griffin-1-moon-mission-to-net-july-2026/",
+     "site": "Spaceflight Now",
+     "published": "2025-10-28T14:13:46Z",
+     "roundup": false
+    },
+    {
+     "title": "Astrobotic delays Griffin-1 lander mission to mid-2026",
+     "url": "https://spacenews.com/astrobotic-delays-griffin-1-lander-mission-to-mid-2026/",
+     "site": "SpaceNews",
+     "published": "2025-10-26T14:22:34Z",
+     "roundup": false
+    },
+    {
+     "title": "Send Your Name to the Moon! Falcon Heavy to Launch LunEx-1 aboard Griffin Lunar Lander",
+     "url": "https://tlpnetwork.com/news/america/send-your-name-to-the-moon-falcon-heavy-to-launch-lunex-1-aboard-griffin-lunar-lander",
+     "site": "The Launch Pad",
+     "published": "2025-02-18T15:43:00Z",
+     "roundup": false
+    },
+    {
+     "title": "LunEx-1 to Fly to the Moon Aboard Astrobotic’s Griffin Lunar Lander",
+     "url": "https://tlpnetwork.com/news/america/lunex-1-to-fly-to-the-moon-aboard-astrobotics-griffin-lunar-lander",
+     "site": "The Launch Pad",
+     "published": "2025-02-08T16:34:00Z",
+     "roundup": false
     }
    ]
   },
@@ -1126,6 +1245,13 @@
      "roundup": false
     },
     {
+     "title": "Rocket Report: European rocket reuse test delayed; NASA tweaks SLS for Artemis II",
+     "url": "https://arstechnica.com/space/2025/09/rocket-report-european-rocket-reuse-test-delayed-nasa-tweaks-sls-for-artemis-ii/",
+     "site": "Arstechnica",
+     "published": "2025-09-19T11:00:51Z",
+     "roundup": true
+    },
+    {
      "title": "Astra plans mid-2026 first launch of Rocket 4",
      "url": "https://spacenews.com/astra-plans-mid-2026-first-launch-of-rocket-4/",
      "site": "SpaceNews",
@@ -1144,6 +1270,34 @@
      "url": "https://spacenews.com/astra-wins-diu-contract-to-support-rocket-4-development/",
      "site": "SpaceNews",
      "published": "2024-10-25T08:51:42Z",
+     "roundup": false
+    },
+    {
+     "title": "Ursa Major Engine To Be Used On Astra Rocket 4",
+     "url": "https://tlpnetwork.com/news/2023/04/ursa-major-astra-rocket-4",
+     "site": "The Launch Pad",
+     "published": "2023-04-25T18:23:00Z",
+     "roundup": false
+    },
+    {
+     "title": "Astra Loses $36M Last Quarter, Sets Target For First Rocket 4 Launch",
+     "url": "https://tlpnetwork.com/news/2023/03/astra-loses-36-million-last-quarter-sets-target-for-first-rocket-4-launch",
+     "site": "The Launch Pad",
+     "published": "2023-03-31T22:49:00Z",
+     "roundup": false
+    },
+    {
+     "title": "Astra says Rocket 4 development on schedule for late 2023 first flight",
+     "url": "https://spacenews.com/astra-says-rocket-4-development-on-schedule-for-late-2023-first-flight/",
+     "site": "SpaceNews",
+     "published": "2023-03-31T12:09:06Z",
+     "roundup": false
+    },
+    {
+     "title": "Astra CEO Chris Kemp previews Rocket 4.0, daily launches, and a smarter planet",
+     "url": "https://www.nasaspaceflight.com/2021/06/astra-ceo-chris-kemp-previews-rocket-4-0-daily-launches-and-a-smarter-planet/",
+     "site": "NASASpaceflight",
+     "published": "2021-06-12T21:44:42Z",
      "roundup": false
     }
    ]
@@ -1395,10 +1549,38 @@
      "roundup": false
     },
     {
+     "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+     "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+     "site": "Arstechnica",
+     "published": "2026-12-18T12:00:01Z",
+     "roundup": true
+    },
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
+    },
+    {
      "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
      "site": "Arstechnica",
      "published": "2026-12-14T21:28:02Z",
+     "roundup": false
+    },
+    {
+     "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+     "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-13T13:23:52Z",
+     "roundup": false
+    },
+    {
+     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+     "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-04T21:08:03Z",
      "roundup": false
     }
    ]
