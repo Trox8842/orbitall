@@ -1,51 +1,7 @@
 {
- "updated": "2026-12-25T14:07:21Z",
+ "updated": "2026-12-25T14:58:36Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-   "slug": "long-march-2c-yaogan-51-01-to-03",
-   "name": "Long March 2C | Yaogan 51-01 to 03",
-   "net": "2026-12-24T14:27:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Long March 2C",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Yaogan 51-01 to 03",
-   "orbit": "Low Earth Orbit",
-   "description": "3 Chinese military “remote sensing” satellite of unknown purposes.",
-   "pad": "Launch Complex 3 (LC-3/LA-1)",
-   "location": "Xichang Satellite Launch Center, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": true,
-   "why": "China launched three Yaogan-51 satellites from Xichang on December 24. Officials say the series will be used for scientific experiments and electromagnetic environment detection; no other details have been released.",
-   "briefing_articles": [
-    {
-     "title": "Second Yaogan-51 Trio Enters Space From Xichang [Long March 2C]",
-     "url": "https://www.china-in-space.com/p/second-yaogan-51-trio-enters-space",
-     "site": "China in Space",
-     "published": "2026-12-24T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "China launches new remote sensing satellites for scientific experiments, electromagnetic environment detection",
-     "url": "https://www.ecns.cn/cns-wire/2026-11-06/detail-ihfmuiku4867630.shtml",
-     "site": "China News Service (ECNS)",
-     "published": "2026-11-06T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": []
-  },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
    "slug": "long-march-4b-unknown-payload",
@@ -1191,6 +1147,79 @@
      "roundup": false
     }
    ]
+  },
+  {
+   "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
+   "slug": "epsilon-s-demo-flight",
+   "name": "Epsilon S | Demo Flight",
+   "net": "2027-02-01T03:30:00Z",
+   "precision": "Minute",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "Epsilon S",
+   "provider": "Japan Aerospace Exploration Agency",
+   "mission": "Demo Flight",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
+   "pad": "Mu Center",
+   "location": "Uchinoura Space Center, Japan",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "jp",
+     "name": "Japan"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": []
+  },
+  {
+   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+   "slug": "long-march-2c-yaogan-51-01-to-03",
+   "name": "Long March 2C | Yaogan 51-01 to 03",
+   "net": "2026-12-24T14:27:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Long March 2C",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "Yaogan 51-01 to 03",
+   "orbit": "Low Earth Orbit",
+   "description": "3 Chinese military “remote sensing” satellite of unknown purposes.",
+   "pad": "Launch Complex 3 (LC-3/LA-1)",
+   "location": "Xichang Satellite Launch Center, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": true,
+   "why": "China launched three Yaogan-51 satellites from Xichang on December 24. Officials say the series will be used for scientific experiments and electromagnetic environment detection; no other details have been released.",
+   "briefing_articles": [
+    {
+     "title": "Second Yaogan-51 Trio Enters Space From Xichang [Long March 2C]",
+     "url": "https://www.china-in-space.com/p/second-yaogan-51-trio-enters-space",
+     "site": "China in Space",
+     "published": "2026-12-24T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "China launches new remote sensing satellites for scientific experiments, electromagnetic environment detection",
+     "url": "https://www.ecns.cn/cns-wire/2026-11-06/detail-ihfmuiku4867630.shtml",
+     "site": "China News Service (ECNS)",
+     "published": "2026-11-06T00:00:00Z",
+     "impact": false
+    }
+   ],
+   "landing": [],
+   "news": []
   },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
