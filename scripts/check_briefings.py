@@ -50,8 +50,8 @@ def main():
         if not isinstance(b.get("classified", False), bool):
             problems.append(f"{name}: classified must be true or false")
         arts = b.get("articles") or []
-        if len(arts) > 4:
-            problems.append(f"{name}: more than 4 articles")
+        if len(arts) > 3:
+            problems.append(f"{name}: more than 3 articles")
         urls = set()
         for i, a in enumerate(arts, 1):
             url = a.get("url", "")

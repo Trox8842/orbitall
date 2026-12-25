@@ -27,7 +27,7 @@ news gets it.
    Write a story for every real development, with no limit per run or category, but cover each subject once
    ("One subject, one entry" in `ARTICLES.md`). Other relevant, factual
    articles become links under "More articles". A quiet week can have few.
-3. Open 1 to 3 `https://` articles per story with WebFetch, best first. Prefer agencies, regulators,
+3. Choose the best 1 to 3 ("Choosing the best 1 to 3" in `ARTICLES.md`) and open the `https://` articles per story with WebFetch, best first. Prefer agencies, regulators,
    companies' own announcements and established outlets. Skip a story if sources are thin or disagree.
    Never use opinion pieces or a campaign group's own press release.
 4. Write two short texts in your own words:

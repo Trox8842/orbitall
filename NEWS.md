@@ -55,7 +55,7 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
    - A real development is a first, discovery, milestone, arrival, landing, decision, problem or fix.
      Other relevant, factual articles become links under "More articles".
 
-3. For each story, pick **1–3 articles** that each add something different, best first. Good sources: space agencies (NASA,
+3. For each story, pick **1–3 articles** as "Choosing the best 1 to 3" in `ARTICLES.md` explains, best first. Good sources: space agencies (NASA,
    ESA, JAXA, ISRO, CNSA via Xinhua/CGTN), observatories and universities, the mission team,
    and established outlets (Space.com, SpaceNews, Spaceflight Now, NASASpaceflight,
    The Planetary Society, Universe Today, Ars Technica, Reuters, AP, BBC, major newspapers).

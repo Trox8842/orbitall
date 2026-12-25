@@ -34,6 +34,27 @@ is one subject however many outlets report it; "Starship refuels in orbit" would
   update that story's file instead of adding one.
 - Two studies on the same object are separate subjects only if their findings differ.
 
+## Choosing the best 1 to 3
+
+A big discovery can have dozens of articles. The reader should get the 1 to 3 that explain it fully, so
+that nobody needs to open the rest. Compare at least 5 candidates when that many exist (inbox plus a search),
+then fill these three jobs, each with the single best article:
+
+1. **The discovery (always).** What was found, by whom, how, and how sure they are. Prefer the source: the space
+   agency, mission team, university or journal, if it is readable for a beginner. Otherwise the most complete report.
+2. **The long-term impact.** What it could change: future missions, science, or life on Earth. The impact must be
+   stated by the scientists, the agency or a named expert in a factual report. A writer's own prediction is opinion.
+3. **The independent check.** Outside experts, limits, doubts, or how it fits earlier findings.
+
+- **Stop as soon as the jobs are done.** If one article does all three, link only that one.
+- **Remove-one test:** if dropping an article would lose the reader nothing, drop it.
+- Prefer the original over rewrites of it, the article with numbers and named sources over a short one, and the latest
+  version when facts have changed. Never fill a job with a weak article; leave it empty.
+- The summary says what was found and, when a source states it, the possible long-term impact ("could", "NASA says").
+- Example, "Frozen water found on the Moon": (1) the agency or journal release on the find; (2) a report where mission
+  planners explain what it means for drinking water, air and fuel at a Moon base; (3) a report where outside scientists
+  say how much there may be and what is still unknown. Every other version is a `repeat`.
+
 ## How an article gets from the web to the site
 
 1. **Collected every hour.** `scripts/collect_articles.py` reads the Spaceflight News API (NASA,
@@ -84,8 +105,7 @@ the owner's request) and Future of Space. `NEWS.md` and `FUTURES.md` say what ea
 
 ## Mission briefings
 
-The site links up to 4 launch-tagged news articles by itself, and a briefing can add up to 4 more. Choose articles that
-each add something different. If an automatic article on a launch turns out to be opinion, record it as
+A launch shows 3 articles at most: the briefing's own first, then launch-tagged news if there is room. If an automatic article on a launch turns out to be opinion, record it as
 `skip` / `opinion` with `--decide` (include its title, site and date): that removes it from the whole site.
 
 ## Adding a source
