@@ -43,7 +43,7 @@ def main():
             (s.get("category") in categories, f"category must be one of: {', '.join(sorted(categories))}"),
             (0 < len(summary) <= MAX_SUMMARY, f"summary is {len(summary)} characters (1 to {MAX_SUMMARY})"),
             (0 < len(why) <= MAX_WHY, f"why is {len(why)} characters (1 to {MAX_WHY})"),
-            (1 <= len(arts) <= 3, "needs 1 to 3 articles"),
+            (1 <= len(arts) <= 8, "needs 1 to 8 articles"),
             (parse(s.get("added", "")), "added must be an ISO time"),
         ]
         problems += [f"{f.name}: {msg}" for ok, msg in checks if not ok]

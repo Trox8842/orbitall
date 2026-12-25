@@ -4,6 +4,9 @@ Future of Space (`future-of-space/`) covers space projects that are still ahead 
 life on Earth. Each story lives in `futures/<date>-<short-slug>.json`. The categories and the
 explainer pages live in `futures_guides.json`.
 
+**Read `ARTICLES.md` first.** It has the no-opinion rule and the article inbox, which makes sure nothing is
+missed.
+
 ## The five categories (use the names exactly)
 
 | Category | Covers | Leaves out |
@@ -20,9 +23,12 @@ news gets it.
 ## Each run
 
 1. `git pull`, then `python3 scripts/check_futures.py --recent`. Never repeat a story.
-2. Find 2 to 4 stories from the last 7 days, at most 1 per category. A quiet week can have fewer.
-3. Open 1 to 3 `https://` articles per story with WebFetch, best first. Prefer agencies, regulators,
+2. Go through the whole article inbox and search every category for what it missed, as `ARTICLES.md` says.
+   Write a story for every real development, with no limit per run or category. Other relevant, factual
+   articles become links under "More articles". A quiet week can have few.
+3. Open 1 to 8 `https://` articles per story with WebFetch, best first. Prefer agencies, regulators,
    companies' own announcements and established outlets. Skip a story if sources are thin or disagree.
+   Never use opinion pieces or a campaign group's own press release.
 4. Write two short texts in your own words:
    - `summary` (at most 280 characters): what happened, with the date or number that matters. Say
      "plans", "aims" or "expects" for anything that hasn't happened.
@@ -45,7 +51,8 @@ news gets it.
    }
    ```
 
-7. Commit only the `futures/` files (message like `Futures: AST SpaceMobile, Moon Base`) and push to
+7. Run `python3 scripts/article_inbox.py --check`, then commit only the `futures/` files, any `news/` files and
+   `article_log.json` (message like `Futures: AST SpaceMobile, Moon Base`) and push to
    `main`. The "Update launches" GitHub Action rebuilds the site.
 
 ## On the site

@@ -77,8 +77,8 @@ def check():
         elif len(summary) > MAX_SUMMARY:
             problems.append(f"{name}: summary is {len(summary)} characters (max {MAX_SUMMARY})")
         arts = s.get("articles") or []
-        if not 1 <= len(arts) <= 3:
-            problems.append(f"{name}: needs 1 to 3 articles")
+        if not 1 <= len(arts) <= 8:
+            problems.append(f"{name}: needs 1 to 8 articles")
         for i, a in enumerate(arts, 1):
             url = a.get("url", "")
             if not url.startswith("https://"):

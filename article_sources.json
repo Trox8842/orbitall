@@ -1,0 +1,43 @@
+{
+  "_about": "Where scripts/collect_articles.py looks for articles every hour (see ARTICLES.md). Add a feed by adding a line: name, url, and optionally only (a pattern the headline or description must match).",
+  "lookback_days": 21,
+  "keep_days": 45,
+  "feeds": [
+    {"name": "Universe Today", "url": "https://www.universetoday.com/feed"},
+    {"name": "Phys.org", "url": "https://phys.org/rss-feed/space-news/"},
+    {"name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/space_time.xml"},
+    {"name": "EarthSky", "url": "https://earthsky.org/space/feed/"},
+    {"name": "NASA JPL", "url": "https://www.jpl.nasa.gov/feeds/news/"},
+    {"name": "ESA Space Science", "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Science"},
+    {"name": "ESA Space Safety", "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Safety"},
+    {"name": "Via Satellite", "url": "https://www.satellitetoday.com/feed/"},
+    {"name": "ESO", "url": "https://www.eso.org/public/news/feed/"},
+    {"name": "Breaking Defense", "url": "https://breakingdefense.com/category/space/feed/"},
+    {"name": "Data Center Dynamics", "url": "https://www.datacenterdynamics.com/en/rss/", "only": "orbit|satellite|in space|spacex|starmind"}
+  ],
+  "opinion": {
+    "title": ["^opinion\\b", "\\bop-ed\\b", "^commentary\\b", "^editorial\\b", "^guest (column|essay|post)\\b", "^letters? to the editor", "\\| opinion$"],
+    "url": ["/opinions?/", "/commentary/", "/op-ed", "/editorials?/", "thespacereview\\.com"],
+    "category": ["^opinion", "^op-ed", "^commentary$", "^editorials?$", "^sponsored"]
+  },
+  "set_aside": {
+    "picture of the day": ["^APOD:", "photo of the day"],
+    "product, event or shopping page": ["podcast", "\\bgift\\b", "\\bbest telescopes?\\b", "\\bdeals?:"]
+  },
+  "topics": [
+    ["Data centers in space", ["data cent(er|re)s? (in|to) (space|orbit)", "orbital (data|comput)", "space(-based)? data cent", "starmind", "suncatcher"]],
+    ["Space junk and crowded orbits", ["debris", "space junk", "reentr", "re-entr", "collision (risk|avoid)", "space traffic", "deorbit"]],
+    ["Space defense", ["golden dome", "space force", "missile", "military", "defen[cs]e", "pentagon", "anti-satellite"]],
+    ["Communications from space", ["direct-to-(device|cell)", "\\bd2d\\b", "iris²|iris2", "amazon leo", "ast spacemobile", "satellite (phone|internet)", "laser communic", "starlink"]],
+    ["Moon Base and the lunar economy", ["moon base", "lunar (base|economy|habitat|power)", "gateway"]],
+    ["SpaceX", ["spacex", "starship", "super heavy", "falcon heavy"]],
+    ["Exoplanets", ["exoplanet", "exomoon", "habitable", "super-earth", "host star"]],
+    ["Mars", ["\\bmars\\b", "martian", "perseverance", "curiosity (rover|blog)"]],
+    ["Moon", ["\\bmoon\\b", "\\blunar\\b", "artemis", "chang.?e"]],
+    ["Asteroids & comets", ["asteroid", "comet", "meteor", "bennu", "ryugu", "3i/atlas"]],
+    ["Sun", ["\\bsun\\b", "solar (wind|storm|flare|orbiter|probe)", "space weather", "corona"]],
+    ["Planets", ["jupiter", "saturn", "venus", "mercury", "uranus", "neptune", "titan", "europa", "enceladus", "pluto", "dwarf planet"]],
+    ["Telescopes", ["webb", "hubble", "roman (space )?telescope", "roman.s", "euclid", "chandra", "rubin", "gaia", "galax", "black hole", "telescope", "dark matter", "supernova", "star\\b", "stars\\b"]],
+    ["Deep space", ["voyager", "new horizons", "interstellar", "deep space"]]
+  ]
+}
