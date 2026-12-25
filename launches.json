@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:20:01Z",
+ "updated": "2026-12-25T21:26:19Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -343,8 +343,23 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "The payload is unconfirmed, but it may be a seventh Tundra (EKS) satellite for Russia's military. Tundra satellites form a space-based network that spots ballistic missile launches and gives early warning, working alongside ground radars.",
+   "briefing_articles": [
+    {
+     "title": "Russia launches Tundra missile warning satellite from Plesetsk",
+     "url": "https://www.nasaspaceflight.com/2022/11/kosmos-2563/",
+     "site": "NASASpaceflight",
+     "published": "2022-11-02T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "EKS system",
+     "url": "https://russianspaceweb.com/eks.html",
+     "site": "RussianSpaceWeb",
+     "published": "",
+     "impact": false
+    }
+   ],
    "landing": [],
    "news": []
   },
@@ -1437,6 +1452,13 @@
      "impact": false
     },
     {
+     "title": "China's Kuaizhou-1A rocket launches new satellites",
+     "url": "https://news.cgtn.com/news/2026-12-22/China-s-Kuaizhou-1A-rocket-launches-new-satellites--1T4LsKu6Obu/p.html",
+     "site": "CGTN",
+     "published": "2026-12-22T03:04:00Z",
+     "impact": false
+    },
+    {
      "title": "Performance Evaluation of CentiSpace Navigation Augmentation Experiment Satellites",
      "url": "https://www.mdpi.com/1424-8220/23/12/5704",
      "site": "Sensors (MDPI)",
@@ -1489,6 +1511,13 @@
      "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
      "site": "China Daily (Xinhua)",
      "published": "2026-12-21T06:05:00Z",
+     "impact": false
+    },
+    {
+     "title": "China successfully launches 32nd group of SatNet communications satellites",
+     "url": "https://tass.com/science/2238585/amp",
+     "site": "TASS",
+     "published": "2026-12-21T00:00:00Z",
      "impact": false
     },
     {
