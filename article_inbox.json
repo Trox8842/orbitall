@@ -1,64 +1,54 @@
 {
- "checked": "2026-12-25T21:03:56Z",
+ "checked": "2026-12-25T21:10:33Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-25T21:03:56Z",
+   "last_ok": "2026-12-25T21:10:33Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-25T21:03:56Z",
+   "last_ok": "2026-12-25T21:10:33Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-25T21:03:56Z",
+   "last_ok": "2026-12-25T21:10:33Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-25T21:03:56Z",
+   "last_ok": "2026-12-25T21:10:33Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-25T21:03:56Z",
+   "last_ok": "2026-12-25T21:10:33Z",
    "error": ""
-  },
-  "NASA JPL": {
-   "ok": false,
-   "last_ok": "",
-   "error": "HTTP Error 403: Forbidden"
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-25T21:03:56Z",
+   "last_ok": "2026-12-25T21:10:33Z",
    "error": ""
-  },
-  "ESA Space Safety": {
-   "ok": false,
-   "last_ok": "",
-   "error": "HTTP Error 404: Not Found"
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-25T21:03:56Z",
+   "last_ok": "2026-12-25T21:10:33Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-25T21:03:56Z",
+   "last_ok": "2026-12-25T21:10:33Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-25T21:03:56Z",
+   "last_ok": "2026-12-25T21:10:33Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-25T21:03:56Z",
+   "last_ok": "2026-12-25T21:10:33Z",
    "error": ""
   }
  },
