@@ -14,6 +14,8 @@ on:
       - "news/**"
       - "futures/**"
       - "futures_guides.json"
+      - "article_log.json"
+      - "article_sources.json"
       - "rocket_guides.json"
       - ".github/workflows/update-launches.yml"
 
@@ -34,6 +36,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Collect new articles for the news runs
+        continue-on-error: true       # a feed problem never stops the launch list
+        run: python scripts/collect_articles.py
+
       - name: Build page with the latest launches
         run: python scripts/build.py
 
@@ -41,7 +47,7 @@ jobs:
         run: |
           git config user.name "orbitall-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html launches.json sitemap.xml spacex deep-space-news future-of-space recent-launches rockets rocket_history.json
+          git add article_inbox.json index.html launches.json sitemap.xml spacex human-spaceflight deep-space-news future-of-space recent-launches rockets rocket_history.json
           if git diff --cached --quiet; then
             echo "No changes."
           else

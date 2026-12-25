@@ -8,6 +8,7 @@ that needs a person (or Claude) to search the web.
 
 ## Rules set by the owner
 
+- **No opinion.** Every link must be factual reporting. The full rule is in `ARTICLES.md`.
 - **Window:** research launches from **14 days before liftoff to 14 days after**.
   After liftoff, look for coverage of how it went and what happened next.
 - **Classified missions stay listed.** The site labels them "Classified mission"
@@ -33,13 +34,15 @@ that needs a person (or Claude) to search the web.
      the satellite's purpose, who uses its data or service, and what it improves
      (weather forecasts, internet access, navigation, climate monitoring, science,
      disaster response…). After liftoff, also search for how the launch went.
-   - Pick **2–4 articles**, best first. Good sources: space agencies (NASA, ESA, JAXA,
+   - Pick **2–4 articles** that each add something different, best first. Good sources: space agencies (NASA, ESA, JAXA,
      ISRO, CNSA), the satellite operator, universities, national weather services,
      major news outlets, established space news sites. Prefer articles published within
      14 days of liftoff; an older article is fine if it is the best explanation of the
      mission's purpose.
    - Only use `https://` links. Open each link (WebFetch) to confirm it loads, is about
-     this mission, and is not behind a paywall.
+     this mission, is not behind a paywall and is not opinion. Also look over the automatic articles
+     this launch already has (`news` in `launches.json`) and remove any opinion piece as
+     `ARTICLES.md` explains.
    - Mark an article `"angle": "impact"` if it is mainly about benefits to people or
      the planet, otherwise `"angle": "coverage"`.
    - Write **Why it matters**: 1–2 sentences, at most 300 characters, plain English for a
@@ -72,7 +75,7 @@ that needs a person (or Claude) to search the web.
    python3 scripts/check_briefings.py
    ```
 
-   Fix anything the checker reports. Then commit **only the `briefings/` files**, with a
+   Fix anything the checker reports. Then commit **only the `briefings/` files** (and `article_log.json` if you changed it), with a
    message like `Briefings: Metop-SG B1, IRIDE 1`, and push to `main`. Do not run
    `scripts/build.py` (it needs network access the task may not have) and do not commit
    `index.html` or `launches.json`: pushing briefings starts the "Update launches"

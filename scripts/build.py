@@ -30,7 +30,7 @@ USER_AGENT = "OrbitAll/1.0 (+https://github.com/Trox8842/orbitall)"
 MAX_DESCRIPTION = 260
 MAX_STREAMS = 2          # watch links shown per launch
 NEWS_URL = "https://api.spaceflightnewsapi.net/v4/articles/"
-MAX_ARTICLES = 4         # related articles shown per launch
+MAX_ARTICLES = 4        # related articles shown per launch
 ROUNDUP_SIZE = 4         # an article linked to this many launches or more is a roundup
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -51,7 +51,10 @@ HISTORY_SHOWN = 60           # past launches listed on a rocket page
 BACKFILL_URL = "https://ll.thespacedevs.com/2.3.0/launches/previous/?limit=100&mode=detailed"
 HOME_TEASER = 3              # stories and results previewed on the home page
 NEWS_PAGE_DAYS = 90          # the Deep space news page keeps stories this long
-NEWS_PAGE_MAX = 60
+NEWS_PAGE_MAX = 200
+MORE_DAYS = 30               # "More articles" links stay on the site this long
+MORE_MAX = 10                # "More articles" links shown per topic, newest first
+ARTICLE_LOG = ROOT / "article_log.json"   # decisions on every collected article (see ARTICLES.md)
 FUTURES_DIR = ROOT / "futures"      # Future of Space stories (see FUTURES.md)
 FUTURES_FILE = ROOT / "futures_guides.json"     # the five categories and the explainer pages
 FUTURES_PAGE = ROOT / "future-of-space" / "index.html"
@@ -202,6 +205,65 @@ def watch_html(l, finished):
             + "\n".join(links) + note + "\n        </div>")
 
 
+def article_key(url):
+    from collect_articles import key
+    return key(url)
+
+
+def load_log():
+    """Decisions made by the news runs. A broken log never stops the launch list."""
+    try:
+        return json.loads(ARTICLE_LOG.read_text("utf-8")) if ARTICLE_LOG.exists() else []
+    except Exception as err:
+        print(f"Skipping unreadable article log: {err}")
+        return []
+
+
+def opinion_filter(log):
+    """True for articles that must never be linked: marked or labelled as opinion."""
+    blocked = {article_key(e.get("url")) for e in log if e.get("reason") == "opinion"}
+    rules = json.loads((ROOT / "article_sources.json").read_text("utf-8"))["opinion"]
+
+    def is_opinion(title, url):
+        return (article_key(url) in blocked or any(re.search(x, title, re.I) for x in rules["title"])
+                or any(re.search(x, url, re.I) for x in rules["url"]))
+    return is_opinion
+
+
+def more_articles(log, now, used):
+    """topic -> articles with the decision "link", newest first, leaving out any already in a story."""
+    out = {}
+    for e in log:
+        dt = parse_time(e.get("published") or "")
+        if (e.get("decision") != "link" or not dt or dt < now - timedelta(days=MORE_DAYS)
+                or not (e.get("url") or "").startswith("https://") or article_key(e["url"]) in used):
+            continue
+        out.setdefault(e.get("topic"), []).append({**e, "dt": dt})
+    for items in out.values():
+        items.sort(key=lambda e: e["dt"], reverse=True)
+        del items[MORE_MAX:]
+    return out
+
+
+def more_html(more, topics, label=True):
+    """Fold-out lists of further articles: headline, publisher and date only."""
+    parts = []
+    for t in topics:
+        items = more.get(t) or []
+        if not items:
+            continue
+        rows = "\n".join(
+            f'        <li><a href="{esc(e["url"])}" target="_blank" rel="noopener">{esc(e["title"])}</a> '
+            f'<span class="related-meta">{esc(e["site"])} · {e["dt"].strftime("%b")} {e["dt"].day}, {e["dt"].year}</span></li>'
+            for e in items)
+        name = f"More {t} articles" if label else "More articles"
+        count = f'{len(items)} article{"" if len(items) == 1 else "s"}'
+        parts.append(f'    <details class="related">\n      <summary><span class="briefing-label">{esc(name)}</span> '
+                     f'<span class="related-count">{count}</span></summary>\n'
+                     f'      <ul class="related-list">\n{rows}\n      </ul>\n    </details>\n')
+    return "".join(parts)
+
+
 def fetch_news(launch_ids):
     """One request (plus a few pages if needed) for articles about all launches."""
     from urllib.parse import urlencode
@@ -217,7 +279,7 @@ def fetch_news(launch_ids):
     return articles
 
 
-def group_news(articles, launch_ids):
+def group_news(articles, launch_ids, is_opinion=lambda title, url: False):
     """Map launch ID -> up to MAX_ARTICLES articles, newest first.
 
     Articles about this launch alone come first; roundups (weekly previews and
@@ -228,6 +290,8 @@ def group_news(articles, launch_ids):
         url = (a.get("url") or "").strip()
         if not url.startswith("https://") or not a.get("title"):
             continue                          # only safe, secure links
+        if is_opinion(a["title"], url):
+            continue                          # OrbitAll links reporting, not opinion
         linked = [x.get("launch_id") for x in a.get("launches") or []]
         item = {
             "title": " ".join(a["title"].split()),
@@ -425,13 +489,13 @@ CREDIT = ('    <p class="related-credit">Stories picked and summarized by OrbitA
 
 def deep_space_html(stories, more="", sid="deep-space", title="Deep space news",
                     intro="The Moon, Mars, the planets and beyond: the latest from missions "
-                          "and telescopes exploring past Earth orbit."):
+                          "and telescopes exploring past Earth orbit.", extra=""):
     if not stories:
         return ""
     return (f'  <section class="deep-space" id="{sid}" aria-label="{esc(title)}">\n'
             f'    <h2 class="section-title">{esc(title)}</h2>\n'
             f'    <p class="section-intro">{esc(intro)}</p>\n'
-            f'    <div class="news-grid">\n' + "\n".join(story_card(s) for s in stories) + "\n    </div>\n"
+            f'    <div class="news-grid">\n' + "\n".join(story_card(s) for s in stories) + "\n    </div>\n" + extra
             + (f'    <p class="see-all"><a href="{more}">See all deep space news →</a></p>\n' if more else "")
             + CREDIT + '  </section>')
 
@@ -620,6 +684,7 @@ SPACEX_PROJECTS = [
      "it can refuel one ship from another in orbit.", "Moon Base news", "/future-of-space/#moon-base"),
 ]
 PAGES = [("../", "All launches"), ("../spacex/", "SpaceX"),
+         ("../human-spaceflight/", "Human spaceflight"),
          ("../deep-space-news/", "Deep space news"),
          ("../future-of-space/", "Future of Space"), ("../recent-launches/", "Recent launches")]
 
@@ -660,7 +725,7 @@ def subpage(home, folder, title, desc, subtitle, blocks, drop=()):
     # (rocket pages are two folders down and use addresses from the top of the site)
     up = "/" if "/" in folder else "../"
     page = re.sub(r'(src|srcset|href)="images/', rf'\1="{up}images/', page)
-    page = re.sub(r'href="(\.\./)?(spacex|deep-space-news|future-of-space|recent-launches)/"', rf'href="{up}\2/"', page)
+    page = re.sub(r'href="(\.\./)?(spacex|human-spaceflight|deep-space-news|future-of-space|recent-launches)/"', rf'href="{up}\2/"', page)
     if up == "/":
         page = page.replace('<a href="../">', '<a href="/">')
     return page
@@ -670,7 +735,7 @@ def is_spacex(l):
     return "spacex" in (l.get("provider") or "").lower()
 
 
-def spacex_page(home, upcoming, recent, now, stamp, readable, stories=(), futures=()):
+def spacex_page(home, upcoming, recent, now, stamp, readable, stories=(), futures=(), more=None):
     """The SpaceX page: news and innovation first, then only the next SpaceX launch."""
     up = [l for l in upcoming if is_spacex(l)]
     dated = [l for l in up if l["precision"] in EXACT | NEAR_EXACT and (parse_time(l["net"]) or now) > now]
@@ -685,7 +750,7 @@ def spacex_page(home, upcoming, recent, now, stamp, readable, stories=(), future
         for name, text, label, link in SPACEX_PROJECTS)
     body = ((f'  <section class="deep-space spacex-news" id="spacex-news" aria-label="Latest SpaceX news">\n'
              f'    <h2 class="section-title">Latest SpaceX news</h2>\n'
-             f'    <div class="news-grid lead-first">\n{cards}\n    </div>\n{CREDIT}  </section>\n' if news else "")
+             f'    <div class="news-grid lead-first">\n{cards}\n    </div>\n{more_html(more or {}, ["SpaceX"])}{CREDIT}  </section>\n' if news else "")
             + f'  <section class="deep-space spacex-news" id="projects" aria-label="What SpaceX is building">\n'
               f'    <h2 class="section-title">What SpaceX is building</h2>\n'
               f'    <div class="news-grid pairs">\n{projects}\n    </div>\n  </section>')
@@ -719,6 +784,8 @@ def spacex_page(home, upcoming, recent, now, stamp, readable, stories=(), future
                         + count + main + links, 1)
 
 
+NEWS_TOPICS = ["Moon", "Mars", "Planets", "Asteroids & comets", "Sun", "Telescopes", "Exoplanets",
+               "Deep space", "SpaceX"]
 NEWS_TITLE = "Deep Space News: Moon, Mars &amp; Beyond | OrbitAll"
 NEWS_DESC = ("The latest deep space news in plain English: Moon missions, Mars rovers, planetary probes, "
              "asteroids and telescope discoveries, with links to every source.")
@@ -738,17 +805,54 @@ def news_jsonld(stories, name="Deep space news"):
     return f'<script type="application/ld+json">\n{text}\n</script>'
 
 
-def news_page(home, stories, stamp, readable):
+def news_page(home, stories, stamp, readable, more=None):
     return subpage(home, "deep-space-news", NEWS_TITLE, NEWS_DESC,
                    "<strong>Deep space news:</strong> the latest from the Moon, Mars, the planets and beyond, "
                    "in plain English with links to every source", {
         "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "",
         "DEEPSPACE": f'    <p class="explainer-link"><a href="/{WEBB_FOLDER}/">James Webb Telescope news →</a></p>\n'
-                     + deep_space_html(stories),
+                     + deep_space_html(stories, extra=more_html(more or {}, NEWS_TOPICS)),
         "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
                    f' • {len(stories)} stories',
         "JSONLD": news_jsonld(stories),
     }, NO_UPCOMING)
+
+
+# ---- Human spaceflight: human-spaceflight/ (from the same news/*.json files) --------
+HUMAN = "Human spaceflight"
+HUMAN_FOLDER = "human-spaceflight"
+HUMAN_TITLE = "Human Spaceflight News: Astronauts &amp; Stations | OrbitAll"
+HUMAN_DESC = ("The latest human spaceflight news in plain English: astronauts, spacewalks, the International "
+              "Space Station, new space stations and crew ships, with links to every source.")
+HUMAN_INTRO = ("Astronauts, spacewalks, space stations and the ships that carry people: "
+               "what is happening with the people living and working in space.")
+
+
+def human_teaser(stories):
+    """One card on the home page: the newest Human spaceflight story."""
+    if not stories:
+        return ""
+    return (f'  <section class="deep-space" id="human-spaceflight" aria-label="{HUMAN}">\n'
+            f'    <h2 class="section-title">{HUMAN}</h2>\n'
+            f'    <p class="section-intro">{esc(HUMAN_INTRO)}</p>\n'
+            f'    <div class="news-grid teaser">\n{story_card(stories[0])}\n    </div>\n'
+            f'    <p class="see-all"><a href="{HUMAN_FOLDER}/">See all human spaceflight stories →</a></p>\n'
+            f'  </section>\n')
+
+
+def human_page(home, stories, stamp, readable, more=None):
+    lists = more_html(more or {}, [HUMAN])
+    body = (deep_space_html(stories, sid="human-news", title="Latest human spaceflight news",
+                            intro=HUMAN_INTRO, extra=lists)
+            or f'  <section class="deep-space" id="human-news">\n    <p class="section-intro">New stories are on the way.</p>\n{lists}  </section>')
+    return subpage(home, HUMAN_FOLDER, HUMAN_TITLE, HUMAN_DESC,
+                   "<strong>Human spaceflight:</strong> astronauts, spacewalks and space stations, in plain "
+                   "English with links to every source", {
+        "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "", "DEEPSPACE": body,
+        "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
+                   f' • {len(stories)} stor{"y" if len(stories) == 1 else "ies"}',
+        "JSONLD": news_jsonld(stories, "Human spaceflight news"),
+    }, NO_UPCOMING + (SECOND_SIGNUP,))
 
 
 # ---- James Webb news: deep-space-news/james-webb/ (from the same news/*.json files) ----
@@ -822,7 +926,7 @@ def futures_teaser(stories):
             f'  </section>')
 
 
-def futures_page(home, categories, explainers, stories, stamp, readable):
+def futures_page(home, categories, explainers, stories, stamp, readable, more=None):
     chips = "\n".join(f'      <a href="#{c["id"]}">{esc(c["short"])}</a>' for c in categories)
     parts = [f'    <nav class="rocket-links" aria-label="Topics">\n      <span>Jump to:</span>\n{chips}\n    </nav>']
     for c in categories:
@@ -833,7 +937,7 @@ def futures_page(home, categories, explainers, stories, stamp, readable):
         body = f'    <div class="news-grid">\n{cards}\n    </div>\n' if mine else '    <p class="section-intro">New stories are on the way.</p>\n'
         parts.append(f'  <section class="deep-space futures" id="{c["id"]}" aria-label="{esc(c["name"])}">\n'
                      f'    <h2 class="section-title">{esc(c["name"])}</h2>\n'
-                     f'    <p class="section-intro">{esc(c["about"])}</p>\n{guide}{body}  </section>')
+                     f'    <p class="section-intro">{esc(c["about"])}</p>\n{guide}{body}{more_html(more or {}, [c["name"]], label=False)}  </section>')
     return subpage(home, "future-of-space", FUTURES_TITLE, FUTURES_DESC,
                    "<strong>Future of Space:</strong> what tomorrow's rocket launches will make possible, "
                    "from space data centers to a Moon base, and how it could change your life on Earth", {
@@ -1087,6 +1191,7 @@ def main():
     if not launches:
         sys.exit("The API returned no launches, leaving the site unchanged.")
     own, shared = load_briefings()
+    log = load_log()
     for l in launches:
         apply_briefing(l, own, shared)
 
@@ -1095,7 +1200,7 @@ def main():
     try:
         articles = (json.loads(Path(args.news_file).read_text("utf-8")).get("results", [])
                     if args.news_file else fetch_news(ids))
-        news = group_news(articles, ids)
+        news = group_news(articles, ids, opinion_filter(log))
     except Exception as err:
         print(f"News unavailable, keeping the previous articles: {err}")
         news = previous_news()
@@ -1112,9 +1217,19 @@ def main():
     page = INDEX.read_text("utf-8")
     page = replace_block(page, "LAUNCHES", "\n".join(card(l) for l in upcoming))
     page = replace_block(page, "RECENT", recent_html(recent[:HOME_TEASER], more="recent-launches/"))
-    page = replace_block(page, "DEEPSPACE", deep_space_html(load_news(now)[:HOME_TEASER], more="deep-space-news/"))
+    # The home page's own buttons are part of the template, so add this one if it is missing
+    if f'href="{HUMAN_FOLDER}/">' not in page.split("</nav>", 1)[0]:
+        page = page.replace('    <a href="deep-space-news/">', f'    <a href="{HUMAN_FOLDER}/">{HUMAN}</a>\n    <a href="deep-space-news/">', 1)
+    all_news = load_news(now, NEWS_PAGE_DAYS, 5000)
+    human = [s for s in all_news if s["topic"] == HUMAN][:NEWS_PAGE_MAX]
+    deep = [s for s in all_news if s["topic"] != HUMAN][:NEWS_PAGE_MAX]
+    recent_deep = [s for s in deep if s["date"] >= now - timedelta(days=NEWS_DAYS)]
+    page = replace_block(page, "DEEPSPACE", deep_space_html(recent_deep[:HOME_TEASER], more="deep-space-news/"))
     categories, explainers, futures = load_futures(now)
-    page = replace_block(page, "FUTURES", futures_teaser(futures))
+    in_stories = {article_key(a["url"]) for s in load_news(now, 365, 5000) + load_news(now, 365, 5000, FUTURES_DIR)
+                  for a in s["articles"]}
+    more = more_articles(log, now, in_stories)
+    page = replace_block(page, "FUTURES", human_teaser(human) + futures_teaser(futures))
     page = replace_block(page, "COUNTDOWN", "    " + countdown_html(upcoming, now))
     page = replace_block(page, "UPDATED",
                          f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
@@ -1125,8 +1240,9 @@ def main():
     INDEX.write_text(page, "utf-8")
     for path, html_text in (
             (SPACEX_PAGE, spacex_page(page, upcoming, recent, now, stamp, readable,
-                                      load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX), futures)),
-            (NEWS_PAGE, news_page(page, load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX), stamp, readable)),
+                                      load_news(now, NEWS_PAGE_DAYS, NEWS_PAGE_MAX), futures, more)),
+            (NEWS_PAGE, news_page(page, deep, stamp, readable, more)),
+            (ROOT / HUMAN_FOLDER / "index.html", human_page(page, human, stamp, readable, more)),
             (ROOT / WEBB_FOLDER / "index.html",
              webb_page(page, [s for s in load_news(now, WEBB_DAYS, 1000) if is_webb(s)][:NEWS_PAGE_MAX], stamp, readable)),
             (RECENT_PAGE, recent_page(page, recent, stamp, readable))):
@@ -1134,7 +1250,7 @@ def main():
         path.write_text(html_text, "utf-8")
 
     FUTURES_PAGE.parent.mkdir(exist_ok=True)
-    FUTURES_PAGE.write_text(futures_page(page, categories, explainers, futures, stamp, readable), "utf-8")
+    FUTURES_PAGE.write_text(futures_page(page, categories, explainers, futures, stamp, readable, more), "utf-8")
     for e in explainers:
         path = FUTURES_PAGE.parent / e["slug"] / "index.html"
         path.parent.mkdir(exist_ok=True)
@@ -1153,7 +1269,7 @@ def main():
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f'  <url><loc>{SITE_URL}</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
         + "".join(f'  <url><loc>{SITE_URL}{p}/</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
-                  for p in ["spacex", "deep-space-news", WEBB_FOLDER, "future-of-space", "recent-launches"]
+                  for p in ["spacex", HUMAN_FOLDER, "deep-space-news", WEBB_FOLDER, "future-of-space", "recent-launches"]
                   + [f"future-of-space/{e['slug']}" for e in explainers]
                   + [f"rockets/{g['slug']}" for g in guides]) +
         '</urlset>\n', "utf-8")

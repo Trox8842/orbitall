@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-24T13:35:32Z",
+  "topic": "Human spaceflight",
+  "mission": "International Space Station",
+  "summary": "Two astronauts spent Christmas Eve outside the space station starting to replace a cooling pump that failed on Dec. 21. A stuck coolant connector stopped them from removing it, so a second spacewalk is planned for Saturday, Dec. 26. The station is using its other cooling loop.",
+  "articles": [
+    {
+      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
+      "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+      "site": "Spaceflight Now",
+      "published": "2026-12-24T13:35:32Z"
+    },
+    {
+      "title": "Spacewalkers Exit Station to Replace Faulty Pump with Spare",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/",
+      "site": "NASA",
+      "published": "2026-12-24T12:25:00Z"
+    }
+  ],
+  "added": "2026-12-25T21:10:18Z"
+}

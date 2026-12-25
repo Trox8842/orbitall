@@ -28,12 +28,13 @@ SITE = "https://orbitallspace.com/"
 DAYS = 88                 # the site shows stories for 90 days; stop a little earlier
 SKIP = {"Space defense"}
 EMOJI = {"Moon": "🌙", "Mars": "🔴", "Planets": "🪐", "Exoplanets": "🪐", "Asteroids & comets": "☄️", "Sun": "☀️",
-         "Telescopes": "🔭", "Deep space": "🛰️", "SpaceX": "🚀", "Data centers in space": "🛰️",
+         "Telescopes": "🔭", "Deep space": "🛰️", "SpaceX": "🚀", "Human spaceflight": "🧑‍🚀", "Data centers in space": "🛰️",
          "Communications from space": "📡", "Moon Base and the lunar economy": "🌙",
          "Space junk and crowded orbits": "🛰️"}
 
 # Post pictures in images/social/ (SOCIAL.md, template 6). Any other topic gets "Deep space".
-PICTURES = {"SpaceX": ("Rocket launch", "rocket-launch"), "Mars": ("Mars", "mars"), "Moon": ("Moon", "moon"),
+PICTURES = {"Human spaceflight": ("Satellites and Earth", "satellites-earth"),
+            "SpaceX": ("Rocket launch", "rocket-launch"), "Mars": ("Mars", "mars"), "Moon": ("Moon", "moon"),
             "Moon Base and the lunar economy": ("Moon", "moon"),
             "Data centers in space": ("Satellites and Earth", "satellites-earth"),
             "Communications from space": ("Satellites and Earth", "satellites-earth"),
@@ -53,7 +54,7 @@ def stories():
             topic = s.get("topic") or s.get("category") or ""
             if topic in SKIP or not now - timedelta(days=DAYS) <= date <= now + timedelta(days=1):
                 continue
-            page = "future-of-space/" if folder == "futures" else "spacex/" if topic == "SpaceX" else "deep-space-news/"
+            page = "future-of-space/" if folder == "futures" else "spacex/" if topic == "SpaceX" else "human-spaceflight/" if topic == "Human spaceflight" else "deep-space-news/"
             found.append({**s, "slug": f.stem[11:], "topic": topic, "when": date,
                           "link": f"{SITE}{page}#{f.stem[11:]}"})
     return found

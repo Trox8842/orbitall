@@ -103,6 +103,8 @@ def deep_space_stories(start, end):
     found = []
     for f in sorted((ROOT / "news").glob("*.json")):
         story = json.loads(f.read_text("utf-8"))
+        if story.get("topic") == "Human spaceflight":
+            continue                     # this list fills the "Deep space this week" section
         if start <= when(story.get("added") or story["date"]) < end:
             found.append(story)
     return sorted(found, key=lambda s: when(s["date"]), reverse=True)

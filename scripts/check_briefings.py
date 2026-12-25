@@ -4,7 +4,7 @@ Exits with an error listing every problem found."""
 
 import json
 import sys
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -37,7 +37,11 @@ def main():
         if f.stem != lid:
             problems.append(f"{name}: file name must be the launch_id")
         if lid not in known:
-            problems.append(f"{name}: launch_id is not in launches.json (old launch or typo)")
+            updated = b.get("updated") or ""
+            if valid_time(updated) and updated and (datetime.now(timezone.utc) - datetime.fromisoformat(
+                    updated.replace("Z", "+00:00"))).total_seconds() > 7200:
+                continue                 # not from this run: a launch that has since left the site
+            problems.append(f"{name}: launch_id is not in launches.json (typo?)")
         why = (b.get("why_it_matters") or "").strip()
         if not why:
             problems.append(f"{name}: why_it_matters is empty")

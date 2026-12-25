@@ -4,6 +4,9 @@ This is the procedure the "OrbitAll deep space news" skill follows. It adds a fe
 sourced stories about exploration **beyond Earth orbit** to the **Deep space news** section
 of the home page, so OrbitAll covers more than the launch schedule.
 
+**Read `ARTICLES.md` first.** It has the no-opinion rule and the article inbox, which makes sure nothing is
+missed.
+
 ## What counts as deep space news
 
 | Topic (use exactly) | Examples |
@@ -17,12 +20,18 @@ of the home page, so OrbitAll covers more than the launch schedule.
 | `Exoplanets` | Planets around other stars, atmospheres, habitability findings |
 | `Deep space` | Voyager, New Horizons, interstellar space, deep-space networks, anything else beyond the Moon |
 | `SpaceX` | Starship test flights and milestones, SpaceX's Moon lander for NASA's Artemis, Falcon Heavy deep-space launches, Mars plans, major firsts (e.g. booster reuse records) |
+| `Human spaceflight` | Astronauts and crews, spacewalks, the International Space Station, China's Tiangong, commercial stations (Axiom, Starlab, Haven), crew ships (Dragon, Starliner, Soyuz, Shenzhou, Gaganyaan, Europe's plans), space health |
+
+**`Human spaceflight`** has its own page (`human-spaceflight/`) and a card on the home page; it stays off the Deep
+space news page. It is the other exception to the Earth-orbit rule. Moon crews (Artemis) stay under `Moon`, and
+Starship under `SpaceX`. Use it for crew launches and landings once they have flown, spacewalks, station problems and fixes,
+new stations, astronaut milestones and government decisions. Routine station items (photo posts, media
+invitations, TV coverage notices, daily experiment logs) are still skipped as `routine`.
 
 **Leave out:** launch schedules (the launch list covers them), routine Starlink batches and other
 Earth-orbit satellites, routine ISS news, company finance, opinion pieces, and Elon Musk's
 personal or political news. `SpaceX` stories are the exception to the Earth-orbit rule: Starship
-test flights count even when they don't leave Earth orbit. At most 2 `SpaceX` stories per run, so
-the section stays about deep space as a whole. A deep-space mission's
+test flights count even when they don't leave Earth orbit. A deep-space mission's
 *launch* is fine as a story once it has flown (e.g. "Mars probe on its way").
 
 ## Each run
@@ -36,20 +45,22 @@ the section stays about deep space as a whole. A deep-space mission's
    Don't repeat a story already listed. A new development on the same mission (e.g. a
    landing after the launch) is a new story.
 
-2. Find **3–6 stories** from the **last 7 days** (newest and most important first):
+2. Go through the whole article inbox and search for what it missed, as `ARTICLES.md` says. Write a story for
+   **every real development**, newest and most important first. There is no limit per run or per topic,
+   but each subject is covered **once** (see "One subject, one entry" in `ARTICLES.md`):
    - Search the web (WebSearch) across the topics: e.g. "NASA Moon news this week",
      "Mars rover new findings", "JWST discovery", "ESA deep space mission", "China lunar
-     mission", plus anything big in the news. 4–8 searches per run is typical.
-   - Aim for a mix of topics and countries; no more than 2 stories on one topic per run.
-   - Pick what a curious beginner would care about: firsts, discoveries, milestones,
-     mission arrivals, landings, problems and fixes.
+     mission", plus anything big in the news. Search every topic in the table.
+   - Look beyond the US: Europe, China, India, Japan and others.
+   - A real development is a first, discovery, milestone, arrival, landing, decision, problem or fix.
+     Other relevant, factual articles become links under "More articles".
 
-3. For each story, pick **1–3 articles**, best first. Good sources: space agencies (NASA,
+3. For each story, pick **1–3 articles** that each add something different, best first. Good sources: space agencies (NASA,
    ESA, JAXA, ISRO, CNSA via Xinhua/CGTN), observatories and universities, the mission team,
    and established outlets (Space.com, SpaceNews, Spaceflight Now, NASASpaceflight,
    The Planetary Society, Universe Today, Ars Technica, Reuters, AP, BBC, major newspapers).
    - Only `https://` links. Open each with WebFetch to confirm it loads, is about this story,
-     and is not paywalled.
+     is not paywalled and is not opinion (see `ARTICLES.md`).
    - The first article is the headline link, so make it the clearest one.
 
 4. Write the **summary**: 1–2 sentences, at most 280 characters, plain English, factual and
@@ -83,18 +94,19 @@ the section stays about deep space as a whole. A deep-space mission's
    python3 scripts/check_news.py
    ```
 
-   Fix everything it reports. Commit **only the `news/` files** with a message like
+   Fix everything it reports, then run `python3 scripts/article_inbox.py --check`. Commit **only the `news/`
+   files, any `futures/` files and `article_log.json`** with a message like
    `News: Artemis II, Europa Clipper` and push to `main` (`git pull --rebase` and retry if
    rejected). Don't run `scripts/build.py` or commit `index.html`: the push starts the
    "Update launches" GitHub Action, which rebuilds the page.
 
 7. End with a short summary: the stories added (topic and first words of each summary) and
-   anything skipped.
+   anything skipped, with the coverage report from `ARTICLES.md`.
 
 ## On the site
 
 `SpaceX` stories also lead the SpaceX page (`spacex/`), together with any Future of Space story whose
 summary names SpaceX. That page is about SpaceX news and innovation, with only its next launch at the end.
 The home page previews the 3 newest stories, and the Deep space news page
-(`deep-space-news/`) shows up to 60 from the last 90 days. Older files can stay in `news/`;
+(`deep-space-news/`) shows up to 200 from the last 90 days, then the "More articles" links by topic. Older files can stay in `news/`;
 they simply stop showing.
