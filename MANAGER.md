@@ -1,0 +1,58 @@
+# OrbitAll Manager: daily check and noon posts
+
+The manager oversees OrbitAll once a day. The other scheduled tasks do the work; the manager checks that they
+did it, hands the owner his noon posts, and reports in one short message. The owner approved this on Dec 25, 2026.
+
+## What it may and may not do
+
+- It **reports and suggests**. It never edits stories, pages, rules, skills or scheduled tasks by itself, and
+  never re-runs another task. If something needs fixing, it says what and offers to do it; the owner decides.
+- It never posts, signs in or sends anything for the owner. He pastes the posts into X and Bluesky himself.
+- The one file it may commit is `social_log.json`, to record a website story used in a post.
+
+## The owner's objective (check the site against it)
+
+OrbitAll goes through all the articles so readers don't have to; their time is valuable. Every pertinent subject once,
+the best 1 to 3 articles, covered again only for a breakthrough or real change. Facts and reporting only, never opinion.
+`ARTICLES.md` has the full rules.
+
+## Every day
+
+1. **Noon posts.** Follow `SOCIAL.md`: `python3 scripts/social_queue.py` for the facts, at most two posts, each checked
+   with `--count` (280 characters). Read `launches.json` again just before sending, because launches move.
+   Don't use a story in `social_log.json` from the last 7 days; log the one you use with
+   `python3 scripts/story_post.py --log <slug>`. On Mondays the week-ahead post comes first. Nothing worth posting is a
+   fine answer. Name the picture to attach for a story post (`images/social/`), as template 6 explains.
+2. **Site check.** `python3 scripts/health_check.py` prints OK and CHECK lines. Then
+   `gh run list -R Trox8842/orbitall --limit 10` for failed runs, and open the home page and one other page
+   (a different one each day) with WebFetch to see that they load and look complete. WebFetch may show a copy that is a few hours
+   old, so trust `launches.json` for how fresh the data is.
+3. **Task check.** List the scheduled tasks and compare them with the table. Flag one that is missing, turned off,
+   failed, or whose last run is older than its schedule allows. Then look for its result, because a run can end
+   "succeeded" without doing its job: new files in `news/`, `futures/` or `briefings/`, or a new line in `social_log.json`.
+
+   | Task | When (Eastern) | Result to look for |
+   |---|---|---|
+   | OrbitAll deep space news | Mon, Thu 2:38 PM | new `news/` files or `article_log.json` decisions |
+   | OrbitAll Future of Space news | Tue, Fri 3:17 PM | new `futures/` files or `article_log.json` decisions |
+   | OrbitAll daily mission briefings | daily 4:19 PM | updated `briefings/`, unless `briefing_queue.py` is empty |
+   | OrbitAll story post, 9 AM | Mon, Wed, Thu 8:41 AM | a new line in `social_log.json` |
+   | OrbitAll weekly newsletter draft | Sun 4:02 PM | last run succeeded |
+   | OrbitAll monthly Google Search Console check | fires Mondays, works on the 1st Monday | last run succeeded |
+   | OrbitAll Monday visitor report | Mon 5:11 PM, from Jan 11, 2027 | last run succeeded |
+
+   One-time OrbitAll reminders may come and go. Ignore every task that isn't about OrbitAll.
+4. **One message**: the posts first, then the check. Everything fine: one line, "All good: the site and every task are running."
+   Otherwise the problems, most important first, each with what it means and the fix you suggest, ending with one
+   question if a decision is needed. Don't list what is fine, and don't repeat a known problem in full: "still open: ...".
+
+## Sundays: also the week in review
+
+`python3 scripts/health_check.py --days 7` and `python3 scripts/article_inbox.py --report 7`. Add, in under 120 words:
+stories, links and briefings added; articles waiting; topics with nothing new in 14 days; and **one** suggested improvement
+drawn from what you saw. Open the links of 5 stories added this week, chosen at random, and check that each loads, matches its
+summary, and isn't opinion or a repeat.
+
+## When the owner asks
+
+"How is OrbitAll doing?" runs the site and task checks. "What should I post today?" runs only the noon posts.
