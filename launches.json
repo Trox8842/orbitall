@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:06:44Z",
+ "updated": "2026-12-25T04:12:05Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -2157,58 +2157,6 @@
    ],
    "landing": [],
    "news": []
-  },
-  {
-   "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-   "slug": "long-march-4b-gaofen-7-02",
-   "name": "Long March 4B | Gaofen 7-02",
-   "net": "2026-12-11T03:11:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Long March 4B",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Gaofen 7-02",
-   "orbit": "Sun-Synchronous Orbit",
-   "description": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
-   "pad": "Launch Complex 9",
-   "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": false,
-   "why": "A second stereo mapping satellite for China, launched successfully on Dec. 11. Its 3D imagery is meant to help with detailed maps, land and resource surveys, city planning, transport, environmental protection and emergency response.",
-   "briefing_articles": [
-    {
-     "title": "China launches high resolution Earth observation satellite",
-     "url": "https://www.chinadailyhk.com/article/644142",
-     "site": "China Daily HK",
-     "published": "2026-12-11T08:55:00Z",
-     "impact": true
-    },
-    {
-     "title": "China launches new Gaofen satellite",
-     "url": "https://www.bastillepost.com/global/article/6447364-china-launches-new-gaofen-satellite",
-     "site": "Bastille Post",
-     "published": "2026-12-11T06:07:00Z",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": [
-    {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-08T19:55:38Z",
-     "roundup": true
-    }
-   ]
   }
  ]
 }
