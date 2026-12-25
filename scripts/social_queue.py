@@ -84,7 +84,7 @@ def main():
         s = json.loads(f.read_text("utf-8"))
         if s.get("added") and before <= parse(s["added"]) < noon:
             found = True
-            page = "spacex/" if s["topic"] == "SpaceX" else "deep-space-news/"
+            page = "spacex/" if s["topic"] == "SpaceX" else "human-spaceflight/" if s["topic"] == "Human spaceflight" else "deep-space-news/"
             print(f"- [{s['topic']}] {s.get('mission', '')}: {s['summary']}")
             print(f"  Source: {s['articles'][0]['site']} {s['articles'][0]['url']} | Page: {SITE}{page}")
     if not found:

@@ -12,7 +12,8 @@ Edit the page design in `index.html` as usual, but leave the `<!-- BUILD:... -->
 Test locally with `python scripts/build.py` (no packages needed).
 
 ## Deep space news
-- Stories about the Moon, Mars, the planets and beyond live in `news/*.json`, one file per story.
+- Stories about the Moon, Mars, the planets and beyond live in `news/*.json`, one file per story. Stories with the
+  topic `Human spaceflight` get their own page, `human-spaceflight/`.
   `scripts/build.py` shows the newest 12 from the last 30 days in the **Deep space news** section.
 - The research procedure is in `NEWS.md`; check files with `python3 scripts/check_news.py`.
 

@@ -20,6 +20,13 @@ missed.
 | `Exoplanets` | Planets around other stars, atmospheres, habitability findings |
 | `Deep space` | Voyager, New Horizons, interstellar space, deep-space networks, anything else beyond the Moon |
 | `SpaceX` | Starship test flights and milestones, SpaceX's Moon lander for NASA's Artemis, Falcon Heavy deep-space launches, Mars plans, major firsts (e.g. booster reuse records) |
+| `Human spaceflight` | Astronauts and crews, spacewalks, the International Space Station, China's Tiangong, commercial stations (Axiom, Starlab, Haven), crew ships (Dragon, Starliner, Soyuz, Shenzhou, Gaganyaan, Europe's plans), space health |
+
+**`Human spaceflight`** has its own page (`human-spaceflight/`) and a card on the home page; it stays off the Deep
+space news page. It is the other exception to the Earth-orbit rule. Moon crews (Artemis) stay under `Moon`, and
+Starship under `SpaceX`. Use it for crew launches and landings once they have flown, spacewalks, station problems and fixes,
+new stations, astronaut milestones and government decisions. Routine station items (photo posts, media
+invitations, TV coverage notices, daily experiment logs) are still skipped as `routine`.
 
 **Leave out:** launch schedules (the launch list covers them), routine Starlink batches and other
 Earth-orbit satellites, routine ISS news, company finance, opinion pieces, and Elon Musk's

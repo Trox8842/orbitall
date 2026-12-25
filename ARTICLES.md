@@ -34,7 +34,8 @@ side. A headline can hide this, so open the article. If you can't tell, leave it
 
 ## Each deep space or Future of Space run
 
-Both runs clear the **whole** inbox, for both sections. `NEWS.md` and `FUTURES.md` say what each topic covers.
+Both runs clear the **whole** inbox, for all sections: Deep space news, Human spaceflight (added Dec 25, 2026 at
+the owner's request) and Future of Space. `NEWS.md` and `FUTURES.md` say what each topic covers.
 
 1. `git pull`, then `python3 scripts/article_inbox.py` lists every article still waiting.
 2. Open each article you will use as a story or a link with WebFetch: it must load, match its headline, be

@@ -95,10 +95,10 @@ Only after the result is in the launch data or in a reliable source you opened. 
   the topic instead ("Moon articles"). Never drop it.
 - Too long? First shorten the news lines, then the call to action to "👉 Read more space articles on our
   website:". Never drop the source or a "may".
-- Link to the page the story is on: `deep-space-news/`, `spacex/` or `future-of-space/`. If it isn't on OrbitAll,
+- Link to the page the story is on: `human-spaceflight/`, `deep-space-news/`, `spacex/` or `future-of-space/`. If it isn't on OrbitAll,
   link to the original article with "More:" instead of the call to action.
 - Emoji by topic: 🌙 Moon, 🔴 Mars, 🪐 planets and exoplanets, ☄️ asteroids and comets, ☀️ Sun,
-  🔭 telescopes, 🛰️ deep space, 🚀 SpaceX.
+  🔭 telescopes, 🛰️ deep space, 🚀 SpaceX, 🧑‍🚀 human spaceflight.
 - Keep "may", "researchers say" and "if confirmed" when the source has them.
 
 ### 5. Week ahead (Monday at noon)

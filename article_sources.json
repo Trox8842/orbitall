@@ -32,6 +32,7 @@
     ["Exoplanets", ["exoplanet", "exomoon", "habitable", "super-earth", "host star"]],
     ["Mars", ["\\bmars\\b", "martian", "perseverance", "curiosity (rover|blog)"]],
     ["Moon", ["\\bmoon\\b", "\\blunar\\b", "artemis", "chang.?e"]],
+    ["Human spaceflight", ["astronaut", "cosmonaut", "taikonaut", "space ?walk", "\\biss\\b", "space station", "\\bcrew", "starliner", "human spaceflight", "axiom", "starlab", "haven-", "gaganyaan", "shenzhou", "tiangong", "\\bevas?\\b"]],
     ["Asteroids & comets", ["asteroid", "comet", "meteor", "bennu", "ryugu", "3i/atlas"]],
     ["Sun", ["\\bsun\\b", "solar (wind|storm|flare|orbiter|probe)", "space weather", "corona"]],
     ["Planets", ["jupiter", "saturn", "venus", "mercury", "uranus", "neptune", "titan", "europa", "enceladus", "pluto", "dwarf planet"]],

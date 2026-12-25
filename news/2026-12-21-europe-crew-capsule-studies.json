@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-21T06:00:03Z",
+  "topic": "Human spaceflight",
+  "mission": "European crew capsule",
+  "summary": "Europe is taking first steps toward launching its own astronauts. ESA plans to ask companies for crew capsule designs as early as February 2027, backed by €100 million for early studies. It aims to fly in 2036, but member states must still decide in 2028 whether to pay for it.",
+  "articles": [
+    {
+      "title": "ESA to Launch European Crew Capsule Call as Early as February 2027",
+      "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
+      "site": "European Spaceflight",
+      "published": "2026-12-21T06:00:03Z"
+    },
+    {
+      "title": "ESA Member States make historic decision for Europe's future in space exploration",
+      "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+      "site": "ESA",
+      "published": "2026-12-15T12:00:00Z"
+    },
+    {
+      "title": "ESA Makes “Historic Decision” For Future Spaceflight",
+      "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
+      "site": "SpacePolicyOnline.com",
+      "published": "2026-12-15T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-25T21:10:18Z"
+}
