@@ -34,3 +34,7 @@ Test locally with `python scripts/build.py` (no packages needed).
 
 ## James Webb news
 - `deep-space-news/james-webb/` lists every story in `news/` from the last year that mentions Webb. Nothing extra to fill in.
+
+## Visitor counter
+- Cloudflare Web Analytics: one script line just before `</body>` in `index.html`. `scripts/build.py` copies it to every
+  other page. Keep the privacy sentence in the About note in step with it.
