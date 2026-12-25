@@ -1,0 +1,23 @@
+{
+ "launch_id": "82949491-5117-4e7c-8d48-10304d2868ca",
+ "launch_name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+ "why_it_matters": "The payload is unconfirmed, but it may be a seventh Tundra (EKS) satellite for Russia's military. Tundra satellites form a space-based network that spots ballistic missile launches and gives early warning, working alongside ground radars.",
+ "classified": true,
+ "articles": [
+  {
+   "title": "Russia launches Tundra missile warning satellite from Plesetsk",
+   "url": "https://www.nasaspaceflight.com/2022/11/kosmos-2563/",
+   "site": "NASASpaceflight",
+   "published": "2022-11-02T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "EKS system",
+   "url": "https://russianspaceweb.com/eks.html",
+   "site": "RussianSpaceWeb",
+   "published": "",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-25T21:25:39Z"
+}
