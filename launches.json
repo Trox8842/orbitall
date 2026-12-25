@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:26:19Z",
+ "updated": "2026-12-25T21:27:48Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -534,13 +534,6 @@
      "site": "Spaceflight Now",
      "published": "2026-09-29T01:14:36Z",
      "roundup": false
-    },
-    {
-     "title": "Boeing \"incredibly excited\" to serve as nation's only astronaut transportation",
-     "url": "https://arstechnica.com/space/2026/09/boeing-incredibly-excited-to-serve-as-nations-only-astronaut-transportation/",
-     "site": "Arstechnica",
-     "published": "2026-09-28T22:24:33Z",
-     "roundup": false
     }
    ]
   },
@@ -694,13 +687,6 @@
      "site": "NASASpaceflight",
      "published": "2026-12-17T22:29:45Z",
      "roundup": false
-    },
-    {
-     "title": "Time to wake up MetOp-SG-B1 weather satellite",
-     "url": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/Time_to_wake_up_MetOp-SG-B1_weather_satellite",
-     "site": "ESA",
-     "published": "2026-11-04T09:10:00Z",
-     "roundup": false
     }
    ]
   },
@@ -825,13 +811,6 @@
      "url": "https://spacenews.com/axiom-wins-fifth-private-astronaut-mission-to-space-station/",
      "site": "SpaceNews",
      "published": "2026-01-31T02:20:29Z",
-     "roundup": false
-    },
-    {
-     "title": "NASA Selects Axiom Space for Fifth Private Mission to Space Station",
-     "url": "https://www.nasa.gov/news-release/nasa-selects-axiom-space-for-fifth-private-mission-to-space-station/",
-     "site": "NASA",
-     "published": "2026-01-30T23:33:57Z",
      "roundup": false
     }
    ]
@@ -1008,13 +987,6 @@
      "site": "SpaceNews",
      "published": "2026-06-16T20:48:57Z",
      "roundup": false
-    },
-    {
-     "title": "Astrobotic showcases Griffin-1 lander ahead of environmental testing in California",
-     "url": "https://spaceflightnow.com/2026/06/16/astrobotic-showcases-griffin-1-lander-ahead-of-environmental-testing-in-california/",
-     "site": "Spaceflight Now",
-     "published": "2026-06-16T01:08:24Z",
-     "roundup": false
     }
    ]
   },
@@ -1075,13 +1047,6 @@
    "briefing_articles": [],
    "landing": [],
    "news": [
-    {
-     "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-     "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-     "site": "Arstechnica",
-     "published": "2026-12-18T12:00:01Z",
-     "roundup": true
-    },
     {
      "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
      "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
@@ -1152,13 +1117,6 @@
      "url": "https://spacenews.com/astra-targets-cargo-delivery-with-rocket-4-in-pentagon-backed-plan/",
      "site": "SpaceNews",
      "published": "2025-04-23T01:00:00Z",
-     "roundup": false
-    },
-    {
-     "title": "Astra wins DIU contract to support Rocket 4 development",
-     "url": "https://spacenews.com/astra-wins-diu-contract-to-support-rocket-4-development/",
-     "site": "SpaceNews",
-     "published": "2024-10-25T08:51:42Z",
      "roundup": false
     }
    ]
@@ -1408,13 +1366,6 @@
      "site": "NASASpaceflight",
      "published": "2026-12-19T06:01:22Z",
      "roundup": false
-    },
-    {
-     "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
-     "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-     "site": "Arstechnica",
-     "published": "2026-12-14T21:28:02Z",
-     "roundup": false
     }
    ]
   },
@@ -1511,20 +1462,6 @@
      "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
      "site": "China Daily (Xinhua)",
      "published": "2026-12-21T06:05:00Z",
-     "impact": false
-    },
-    {
-     "title": "China successfully launches 32nd group of SatNet communications satellites",
-     "url": "https://tass.com/science/2238585/amp",
-     "site": "TASS",
-     "published": "2026-12-21T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "Long March 8A orbits the 32nd group of internet satellites",
-     "url": "https://www.ventureatlas.org/news/2026-12-21-casc-satnet-leo-32",
-     "site": "Venture Atlas",
-     "published": "2026-12-21T00:46:00Z",
      "impact": false
     },
     {
