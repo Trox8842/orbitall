@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-26T05:00:40Z",
+ "checked": "2026-12-26T05:56:25Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-26T05:00:40Z",
+   "last_ok": "2026-12-26T05:56:25Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-26T05:00:40Z",
+   "last_ok": "2026-12-26T05:56:25Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-26T05:00:40Z",
+   "last_ok": "2026-12-26T05:56:25Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-26T05:00:40Z",
+   "last_ok": "2026-12-26T05:56:25Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-26T05:00:40Z",
+   "last_ok": "2026-12-26T05:56:25Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-26T05:00:40Z",
+   "last_ok": "2026-12-26T05:56:25Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-26T05:00:40Z",
+   "last_ok": "2026-12-26T05:56:25Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-26T05:00:40Z",
+   "last_ok": "2026-12-26T05:56:25Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-26T05:00:40Z",
+   "last_ok": "2026-12-26T05:56:25Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-26T05:00:40Z",
+   "last_ok": "2026-12-26T05:56:25Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "site": "NASA",
+   "published": "2026-12-26T05:05:00Z",
+   "about": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
+   "topic_hint": "",
+   "flag": "picture of the day",
+   "found": "2026-12-26T05:56:25Z"
+  },
   {
    "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
    "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
