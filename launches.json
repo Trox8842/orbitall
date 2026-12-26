@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:53:25Z",
+ "updated": "2026-12-26T17:47:52Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -765,57 +765,6 @@
    ]
   },
   {
-   "id": "de3d5d91-f115-4a86-b923-203a91a08735",
-   "slug": "falcon-9-block-5-axiom-space-mission-5",
-   "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "Month",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "Axiom Space Mission 5",
-   "orbit": "Low Earth Orbit",
-   "description": "This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month.",
-   "pad": "Space Launch Complex 40",
-   "location": "Cape Canaveral SFS, FL, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "",
-   "briefing_articles": [],
-   "landing": [],
-   "news": [
-    {
-     "title": "Vast and Axiom awarded new private missions to ISS, continue work on commercial space stations",
-     "url": "https://www.nasaspaceflight.com/2026/02/vast-axiom-2026-pam/",
-     "site": "NASASpaceflight",
-     "published": "2026-02-26T19:17:45Z",
-     "roundup": false
-    },
-    {
-     "title": "NASA books fifth Axiom private astronaut flight to space station",
-     "url": "https://www.spacedaily.com/reports/NASA_books_fifth_Axiom_private_astronaut_flight_to_space_station_999.html",
-     "site": "SpaceDaily",
-     "published": "2026-02-03T04:52:30Z",
-     "roundup": false
-    },
-    {
-     "title": "Axiom wins fifth private astronaut mission to space station",
-     "url": "https://spacenews.com/axiom-wins-fifth-private-astronaut-mission-to-space-station/",
-     "site": "SpaceNews",
-     "published": "2026-01-31T02:20:29Z",
-     "roundup": false
-    }
-   ]
-  },
-  {
    "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
    "slug": "falcon-9-block-5-nrol-195",
    "name": "Falcon 9 Block 5 | NROL-195",
@@ -856,86 +805,6 @@
      "impact": false
     }
    ],
-   "landing": [],
-   "news": []
-  },
-  {
-   "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
-   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-c",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "Month",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "SDA Tranche 2 Transport Layer C",
-   "orbit": "Polar Orbit",
-   "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-   "pad": "Unknown Pad",
-   "location": "Cape Canaveral SFS, FL, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "",
-   "briefing_articles": [],
-   "landing": [],
-   "news": [
-    {
-     "title": "After Vulcan slips, Space Force ends up awarding more missions to SpaceX",
-     "url": "https://arstechnica.com/space/2023/11/after-vulcan-slips-space-force-ends-up-awarding-more-missions-to-spacex/",
-     "site": "Arstechnica",
-     "published": "2023-11-02T14:14:26Z",
-     "roundup": true
-    },
-    {
-     "title": "Space Force awards $2.5 billion in rocket contracts to SpaceX and ULA for 21 launches",
-     "url": "https://www.cnbc.com/2023/11/01/space-force-awards-spacex-ula-with-2point5-billion-for-21-launches.html",
-     "site": "CNBC",
-     "published": "2023-11-01T18:42:00Z",
-     "roundup": true
-    },
-    {
-     "title": "Space Force assigns 21 national security missions to ULA and SpaceX",
-     "url": "https://spacenews.com/space-force-assigns-21-national-security-missions-to-ula-and-spacex/",
-     "site": "SpaceNews",
-     "published": "2023-10-31T18:37:52Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "5276b922-e440-466b-9b19-5851a2d67e75",
-   "slug": "falcon-9-block-5-sda-tranche-2-transport-layer-f",
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "Month",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "SDA Tranche 2 Transport Layer F",
-   "orbit": "Polar Orbit",
-   "description": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "",
-   "briefing_articles": [],
    "landing": [],
    "news": []
   },
@@ -1142,6 +1011,93 @@
      "roundup": false
     }
    ]
+  },
+  {
+   "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+   "slug": "h3-22-jsdf-sda-satellite",
+   "name": "H3-22 | JSDF SDA satellite",
+   "net": "2027-02-27T06:50:00Z",
+   "precision": "Minute",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
+   "rocket": "H3-22",
+   "provider": "Mitsubishi Heavy Industries",
+   "mission": "JSDF SDA satellite",
+   "orbit": "Geostationary Transfer Orbit",
+   "description": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
+   "pad": "Yoshinobu Launch Complex LP-2",
+   "location": "Tanegashima Space Center, Japan",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "jp",
+     "name": "Japan"
+    }
+   ],
+   "classified": true,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": []
+  },
+  {
+   "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
+   "slug": "ariane-62-galileo-l15-foc-fm28-fm31",
+   "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
+   "net": "2027-02-28T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Ariane 62",
+   "provider": "Arianespace",
+   "mission": "Galileo L15 (FOC FM28 & FM31)",
+   "orbit": "Medium Earth Orbit",
+   "description": "Payload consists of two satellites for Europe's Galileo navigation system.",
+   "pad": "Ariane Launch Area 4",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "fr",
+     "name": "France"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": []
+  },
+  {
+   "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
+   "slug": "falcon-9-block-5-sicral-3a",
+   "name": "Falcon 9 Block 5 | SICRAL 3A",
+   "net": "2027-02-28T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "SICRAL 3A",
+   "orbit": "Geostationary Transfer Orbit",
+   "description": "SICRAL 3A and 3B are next generation communication satellites for the Italian Ministry of Defence, providing UHF and SHF communications services in replacement of SICRAL 2 and adding Ka-band capacities. One of the satellites will provide UHF and SHF band…",
+   "pad": "Unknown Pad",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": []
   },
   {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
