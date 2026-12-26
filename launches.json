@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-26T10:50:42Z",
+ "updated": "2026-12-26T11:49:17Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
+  {
+   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
+   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+   "net": "2026-12-26T05:30:00Z",
+   "precision": "Hour",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Soyuz 2.1b Fregat",
+   "provider": "Russian Space Forces",
+   "mission": "Kosmos (EKS 7/Tundra 7?)",
+   "orbit": "Elliptical Orbit",
+   "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "pad": "43/4 (43R)",
+   "location": "Plesetsk Cosmodrome, Russian Federation",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "ru",
+     "name": "Russia"
+    }
+   ],
+   "classified": true,
+   "why": "The payload is unconfirmed, but it may be a seventh Tundra (EKS) satellite for Russia's military. Tundra satellites form a space-based network that spots ballistic missile launches and gives early warning, working alongside ground radars.",
+   "briefing_articles": [
+    {
+     "title": "Russia launches Tundra missile warning satellite from Plesetsk",
+     "url": "https://www.nasaspaceflight.com/2022/11/kosmos-2563/",
+     "site": "NASASpaceflight",
+     "published": "2022-11-02T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "EKS system",
+     "url": "https://russianspaceweb.com/eks.html",
+     "site": "RussianSpaceWeb",
+     "published": "",
+     "impact": false
+    }
+   ],
+   "landing": [],
+   "news": []
+  },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
    "slug": "long-march-4b-unknown-payload",
@@ -312,50 +356,6 @@
      "title": "U.S. Space Force Advances Space Data Network Backbone for Global Warfighter Connectivity",
      "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4501527/us-space-force-advances-space-data-network-backbone-for-global-warfighter-conne",
      "site": "Space Systems Command",
-     "published": "",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": []
-  },
-  {
-   "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "Month",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Soyuz 2.1b Fregat",
-   "provider": "Russian Space Forces",
-   "mission": "Kosmos (EKS 7/Tundra 7?)",
-   "orbit": "Elliptical Orbit",
-   "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-   "pad": "Unknown Pad",
-   "location": "Plesetsk Cosmodrome, Russian Federation",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "ru",
-     "name": "Russia"
-    }
-   ],
-   "classified": true,
-   "why": "The payload is unconfirmed, but it may be a seventh Tundra (EKS) satellite for Russia's military. Tundra satellites form a space-based network that spots ballistic missile launches and gives early warning, working alongside ground radars.",
-   "briefing_articles": [
-    {
-     "title": "Russia launches Tundra missile warning satellite from Plesetsk",
-     "url": "https://www.nasaspaceflight.com/2022/11/kosmos-2563/",
-     "site": "NASASpaceflight",
-     "published": "2022-11-02T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "EKS system",
-     "url": "https://russianspaceweb.com/eks.html",
-     "site": "RussianSpaceWeb",
      "published": "",
      "impact": false
     }
@@ -940,57 +940,6 @@
    "news": []
   },
   {
-   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "slug": "falcon-heavy-griffin-mission-one",
-   "name": "Falcon Heavy | Griffin Mission One",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "Month",
-   "status": "To Be Determined",
-   "status_abbrev": "TBD",
-   "rocket": "Falcon Heavy",
-   "provider": "SpaceX",
-   "mission": "Griffin Mission One",
-   "orbit": "Lunar Orbit",
-   "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar…",
-   "pad": "Launch Complex 39A",
-   "location": "Kennedy Space Center, FL, USA",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "",
-   "briefing_articles": [],
-   "landing": [],
-   "news": [
-    {
-     "title": "NASA Provides Progress Update on Moon Base Rovers",
-     "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
-     "site": "NASA",
-     "published": "2026-10-20T15:00:10Z",
-     "roundup": false
-    },
-    {
-     "title": "NASA JPL Testing Readies Voyager Technologies Lander for Moon Mission",
-     "url": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
-     "site": "NASA",
-     "published": "2026-10-13T13:00:00Z",
-     "roundup": false
-    },
-    {
-     "title": "Astrobotic unveils Griffin-1 lunar lander",
-     "url": "https://spacenews.com/astrobotic-unveils-griffin-1-lunar-lander/",
-     "site": "SpaceNews",
-     "published": "2026-06-16T20:48:57Z",
-     "roundup": false
-    }
-   ]
-  },
-  {
    "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
    "slug": "sslv-aayulsat-1a-others",
    "name": "SSLV | AayulSAT-1A & others",
@@ -1149,6 +1098,50 @@
    "briefing_articles": [],
    "landing": [],
    "news": []
+  },
+  {
+   "id": "d1a3807e-f304-467c-a095-e08b86924347",
+   "slug": "firefly-alpha-block-2-quicksounder",
+   "name": "Firefly Alpha Block 2 | QuickSounder",
+   "net": "2027-02-15T00:00:00Z",
+   "precision": "Day",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Firefly Alpha Block 2",
+   "provider": "Firefly Aerospace",
+   "mission": "QuickSounder",
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "QuickSounder is the first satellite mission of the Near Earth Orbit Network (NEON) program of the National Oceanic and Atmospheric Administration (NOAA), which aims to replace the current Joint Polar Satellite System (JPSS) series of polar orbit weather…",
+   "pad": "Space Launch Complex 2W",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": [
+    {
+     "title": "Firefly Aerospace wins contract to launch NOAA QuickSounder",
+     "url": "https://spacenews.com/firefly-aerospace-wins-contract-to-launch-noaa-quicksounder/",
+     "site": "SpaceNews",
+     "published": "2024-09-24T00:19:37Z",
+     "roundup": false
+    },
+    {
+     "title": "NASA Selects Launch Provider for New NOAA Environmental Satellite",
+     "url": "https://www.nasa.gov/news-release/nasa-selects-launch-provider-for-new-noaa-environmental-satellite/",
+     "site": "NASA",
+     "published": "2024-09-23T20:18:08Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
