@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-26T17:47:48Z",
+ "checked": "2026-12-26T19:00:24Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-26T17:47:48Z",
+   "last_ok": "2026-12-26T19:00:24Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-26T17:47:48Z",
+   "last_ok": "2026-12-26T19:00:24Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-26T17:47:48Z",
+   "last_ok": "2026-12-26T19:00:24Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-26T17:47:48Z",
+   "last_ok": "2026-12-26T19:00:24Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-26T17:47:48Z",
+   "last_ok": "2026-12-26T19:00:24Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-26T17:47:48Z",
+   "last_ok": "2026-12-26T19:00:24Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-26T17:47:48Z",
+   "last_ok": "2026-12-26T19:00:24Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-26T17:47:48Z",
+   "last_ok": "2026-12-26T19:00:24Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-26T17:47:48Z",
+   "last_ok": "2026-12-26T19:00:24Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-26T17:47:48Z",
+   "last_ok": "2026-12-26T19:00:24Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "The Rise of Sociology: Lessons for Lunar Living and Hibernation Research",
+   "url": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
+   "site": "Universe Today",
+   "published": "2026-12-26T18:09:37Z",
+   "about": "Astrosociology is an emerging field that examines the human side of space exploration, extending beyond technical and biomedical considerations to encompass the psychological, social, and overall well-being of astronauts.",
+   "topic_hint": "Moon",
+   "flag": "",
+   "found": "2026-12-26T19:00:24Z"
+  },
   {
    "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
    "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
@@ -62,6 +72,16 @@
    "topic_hint": "Communications from space",
    "flag": "launch preview or live page",
    "found": "2026-12-26T16:53:19Z"
+  },
+  {
+   "title": "James Webb spots a monster black hole from the dawn of time",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+   "site": "ScienceDaily",
+   "published": "2026-12-26T10:08:27Z",
+   "about": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than ",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-26T19:00:24Z"
   },
   {
    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
