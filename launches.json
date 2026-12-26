@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:21:50Z",
+ "updated": "2026-12-26T21:50:27Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -94,7 +94,7 @@
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T22:13:09Z",
+   "net": "2026-12-26T22:28:02Z",
    "precision": "Second",
    "status": "Go for Launch",
    "status_abbrev": "Go",
@@ -114,7 +114,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-26T22:06:00Z",
+     "start": "2026-12-26T22:21:00Z",
      "priority": 1
     },
     {
@@ -124,7 +124,7 @@
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2026-12-26T22:06:00Z",
+     "start": "2026-12-26T22:21:00Z",
      "priority": 10
     }
    ],
