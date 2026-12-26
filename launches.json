@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-26T20:52:34Z",
+ "updated": "2026-12-26T21:21:50Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-   "slug": "soyuz-21bfregat-kosmos-eks-7tundra-7",
-   "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-26T05:30:00Z",
-   "precision": "Hour",
+   "slug": "soyuz-21bfregat-kosmos-2626-eks-7tundra-7",
+   "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
+   "net": "2026-12-26T03:30:00Z",
+   "precision": "Minute",
    "status": "Launch Successful",
    "status_abbrev": "Success",
    "rocket": "Soyuz 2.1b Fregat",
    "provider": "Russian Space Forces",
-   "mission": "Kosmos (EKS 7/Tundra 7?)",
+   "mission": "Kosmos 2626? (EKS 7/Tundra 7)",
    "orbit": "Elliptical Orbit",
-   "description": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+   "description": "Note: Payload identity and launch time are tentative, based on actual orbit parameters. Kosmos designation uncertain. The Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
    "pad": "43/4 (43R)",
    "location": "Plesetsk Cosmodrome, Russian Federation",
    "webcast_live": false,
@@ -26,13 +26,13 @@
     }
    ],
    "classified": true,
-   "why": "The payload is unconfirmed, but it may be a seventh Tundra (EKS) satellite for Russia's military. Tundra satellites form a space-based network that spots ballistic missile launches and gives early warning, working alongside ground radars.",
+   "why": "Russia's military launched a satellite it did not name, and the Defense Ministry says it is working normally. Analyst Anatoly Zak thinks it is a seventh Kupol (Tundra) satellite for the EKS network, which watches for ballistic missile launches, but this is unconfirmed.",
    "briefing_articles": [
     {
-     "title": "Russia launches Tundra missile warning satellite from Plesetsk",
-     "url": "https://www.nasaspaceflight.com/2022/11/kosmos-2563/",
-     "site": "NASASpaceflight",
-     "published": "2022-11-02T00:00:00Z",
+     "title": "Russia Launches Military Satellite on Soyuz-2.1b Rocket From Plesetsk",
+     "url": "https://thedefensepost.com/2026/12/26/russia-launches-military-satellite-on-soyuz-2-1b-rocket-from-plesetsk/",
+     "site": "The Defense Post",
+     "published": "2026-12-26T14:39:00Z",
      "impact": false
     },
     {
@@ -70,8 +70,23 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "China launched six more Yaogan-56 satellites, bringing the group to 18. Officials say they support land surveys, crop-yield estimates, disaster prevention and science experiments; Western trackers treat Yaogan satellites as government remote-sensing craft, and few details are public.",
+   "briefing_articles": [
+    {
+     "title": "Yaogan-56 Constellation Expands With New Satellite Launch [Long March 4B Y77]",
+     "url": "https://www.china-in-space.com/p/yaogan-56-constellation-expands-with-d40",
+     "site": "China in Space",
+     "published": "2026-12-26T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "China's Long March 4B lofts six Yaogan-56 satellites on the series' 690th flight",
+     "url": "https://nglobenews.com/en/article/china-long-march-4b-yaogan-56-six-satellites-690th-flight-2026-12-26",
+     "site": "N Global News",
+     "published": "2026-12-26T00:00:00Z",
+     "impact": false
+    }
+   ],
    "landing": [],
    "news": []
   },
@@ -167,10 +182,10 @@
      "impact": true
     },
     {
-     "title": "Geely constellation expands to 52 satellites with latest launch",
-     "url": "https://regional.chinadaily.com.cn/ezhejiang/etaizhou/2025-09/09/c_1123416.htm",
-     "site": "China Daily",
-     "published": "2025-09-09T00:00:00Z",
+     "title": "Geespace's GEESATCOM IoT constellation completes Phase 1 following $281m investment",
+     "url": "https://www.datacenterdynamics.com/en/news/geespaces-geesatcom-iot-constellation-completes-phase-1-following-281m-investment/",
+     "site": "DCD",
+     "published": "2025-10-03T00:00:00Z",
      "impact": true
     }
    ],
@@ -201,13 +216,13 @@
     }
    ],
    "classified": false,
-   "why": "BlackSky's Gen-3 satellites take sharp Earth photos, showing details about 35 cm across, and deliver them within hours. The company sells the images and AI analysis mainly to defense and intelligence agencies to track changes on the ground.",
+   "why": "Launch trackers expect a seventh BlackSky Gen-3 satellite, though this is not confirmed. Gen-3 satellites photograph details about 35 cm across and send first images within days of launch, mainly for government agencies tracking changes on the ground.",
    "briefing_articles": [
     {
-     "title": "BlackSky's Fifth Gen-3 Attains First Light in Hours, Expanding Constellation Capacity and Decision-Making Speed for Customers",
-     "url": "https://www.businesswire.com/news/home/20260913076796/en/",
-     "site": "BlackSky (Business Wire)",
-     "published": "2026-09-13T00:00:00Z",
+     "title": "BlackSky's Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch",
+     "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
+     "site": "BlackSky",
+     "published": "2026-12-17T00:00:00Z",
      "impact": false
     },
     {
@@ -259,25 +274,25 @@
    "why": "Six Italian radar satellites will begin a 12-satellite fleet that regularly images Italy to spot changes on the ground. Public bodies such as Civil Protection plan to use IRIDE data to watch landslide risk, wildfires, coastlines and infrastructure.",
    "briefing_articles": [
     {
-     "title": "Avio to launch six Nimbus Sar satellites for the Iride program",
-     "url": "https://www.avionews.it/item/1271971-avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program.html",
-     "site": "AVIONEWS",
-     "published": "2026-12-15T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
-     "url": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride",
-     "site": "CNES",
-     "published": "",
-     "impact": false
-    },
-    {
      "title": "Moving ahead with Italy's constellation of Earth observation satellites",
      "url": "https://www.esa.int/Applications/Observing_the_Earth/Moving_ahead_with_Italy_s_constellation_of_Earth_observation_satellites",
      "site": "ESA",
      "published": "2024-10-16T00:00:00Z",
      "impact": true
+    },
+    {
+     "title": "Avio: new launch data for flight VV31",
+     "url": "https://www.avionews.it/?item=1272098",
+     "site": "AVIONEWS",
+     "published": "2026-12-23T14:39:00Z",
+     "impact": false
+    },
+    {
+     "title": "Europe's Vega-C rocket launch postponed after Ariane 6 delay",
+     "url": "https://whtc.com/2026/12/22/europes-vega-c-rocket-launch-postponed-after-ariane-6-delay/",
+     "site": "Reuters (via WHTC)",
+     "published": "2026-12-22T00:00:00Z",
+     "impact": false
     }
    ],
    "landing": [],
@@ -1811,7 +1826,7 @@
     }
    ],
    "classified": false,
-   "why": "Rocket Lab put one Earth-imaging satellite into a 470 km orbit for a customer it kept confidential, adding to that customer's constellation. Launch trackers list it as a BlackSky Gen-3 satellite, but neither company has confirmed this.",
+   "why": "Rocket Lab put an Earth-imaging satellite into orbit for a customer it did not name. Three days later BlackSky said its sixth Gen-3 satellite, which sees details about 35 cm across, had sent first images within 36 hours of launch.",
    "briefing_articles": [
     {
      "title": "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026",
@@ -1821,10 +1836,10 @@
      "impact": false
     },
     {
-     "title": "A mystery in orbit: Rocket Lab launches satellite for undisclosed customer",
-     "url": "https://aerospaceglobalnews.com/news/rocket-lab-secret-earth-observation-satellite-launch/",
-     "site": "Aerospace Global News",
-     "published": "2026-12-16T00:00:00Z",
+     "title": "BlackSky's Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch",
+     "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
+     "site": "BlackSky",
+     "published": "2026-12-17T00:00:00Z",
      "impact": false
     }
    ],

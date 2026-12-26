@@ -121,7 +121,7 @@
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "description": "Note: Payload and customer identities were not publicly announced. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
    "classified": false,
-   "why": "Rocket Lab put one Earth-imaging satellite into a 470 km orbit for a customer it kept confidential, adding to that customer's constellation. Launch trackers list it as a BlackSky Gen-3 satellite, but neither company has confirmed this.",
+   "why": "Rocket Lab put an Earth-imaging satellite into orbit for a customer it did not name. Three days later BlackSky said its sixth Gen-3 satellite, which sees details about 35 cm across, had sent first images within 36 hours of launch.",
    "landing": []
   },
   "5ce59e3a-c343-430f-ae4e-e608ba536754": {
@@ -1134,7 +1134,7 @@
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
    "classified": true,
-   "why": "",
+   "why": "China launched six more Yaogan-56 satellites, bringing the group to 18. Officials say they support land surveys, crop-yield estimates, disaster prevention and science experiments; Western trackers treat Yaogan satellites as government remote-sensing craft, and few details are public.",
    "landing": []
   }
  }
