@@ -1120,6 +1120,22 @@
    "classified": true,
    "why": "China launched three Yaogan-51 satellites from Xichang on December 24. Officials say the series will be used for scientific experiments and electromagnetic environment detection; no other details have been released.",
    "landing": []
+  },
+  "517a5db1-26e7-499c-9b1b-67a81d88e7bd": {
+   "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+   "slug": "long-march-4b-yaogan-56-04-to-09",
+   "name": "Long March 4B | Yaogan 56-04 to 09",
+   "net": "2026-12-26T11:40:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Long March 4B",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
+   "classified": true,
+   "why": "",
+   "landing": []
   }
  }
 }

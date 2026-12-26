@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:49:17Z",
+ "updated": "2026-12-26T13:09:00Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -48,17 +48,17 @@
   },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-   "slug": "long-march-4b-unknown-payload",
-   "name": "Long March 4B | Unknown Payload",
+   "slug": "long-march-4b-yaogan-56-04-to-09",
+   "name": "Long March 4B | Yaogan 56-04 to 09",
    "net": "2026-12-26T11:40:00Z",
-   "precision": "Hour",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
    "rocket": "Long March 4B",
    "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Unknown Payload",
-   "orbit": "Unknown",
-   "description": "Details TBD.",
+   "mission": "Yaogan 56-04 to 09",
+   "orbit": "Low Earth Orbit",
+   "description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
    "pad": "Launch Area 94 (SLS-2 / 603)",
    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
    "webcast_live": false,
@@ -69,7 +69,7 @@
      "name": "China"
     }
    ],
-   "classified": false,
+   "classified": true,
    "why": "",
    "briefing_articles": [],
    "landing": [],
