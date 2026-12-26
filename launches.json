@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:49:58Z",
+ "updated": "2026-12-26T23:48:35Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -96,8 +96,8 @@
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net": "2026-12-26T22:28:02Z",
    "precision": "Second",
-   "status": "Launch in Flight",
-   "status_abbrev": "In Flight",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
    "rocket": "Falcon 9 Block 5",
    "provider": "SpaceX",
    "mission": "Starlink Group 15-21",

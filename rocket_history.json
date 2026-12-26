@@ -1136,6 +1136,22 @@
    "classified": true,
    "why": "China launched six more Yaogan-56 satellites, bringing the group to 18. Officials say they support land surveys, crop-yield estimates, disaster prevention and science experiments; Western trackers treat Yaogan satellites as government remote-sensing craft, and few details are public.",
    "landing": []
+  },
+  "3cdb9dee-b5cb-406c-bbd1-06a219930fb7": {
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "slug": "falcon-9-block-5-starlink-group-15-21",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "net": "2026-12-26T22:28:02Z",
+   "precision": "Second",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA",
+   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "classified": false,
+   "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
+   "landing": []
   }
  }
 }
