@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-26T19:50:22Z",
+ "checked": "2026-12-26T20:52:28Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-26T19:50:22Z",
+   "last_ok": "2026-12-26T20:52:28Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-26T19:50:22Z",
+   "last_ok": "2026-12-26T20:52:28Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-26T19:50:22Z",
+   "last_ok": "2026-12-26T20:52:28Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-26T19:50:22Z",
+   "last_ok": "2026-12-26T20:52:28Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-26T19:50:22Z",
+   "last_ok": "2026-12-26T20:52:28Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-26T19:50:22Z",
+   "last_ok": "2026-12-26T20:52:28Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-26T19:50:22Z",
+   "last_ok": "2026-12-26T20:52:28Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-26T19:50:22Z",
+   "last_ok": "2026-12-26T20:52:28Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-26T19:50:22Z",
+   "last_ok": "2026-12-26T20:52:28Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-26T19:50:22Z",
+   "last_ok": "2026-12-26T20:52:28Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
+   "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
+   "site": "Phys.org",
+   "published": "2026-12-26T20:52:03Z",
+   "about": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
+   "topic_hint": "Human spaceflight",
+   "flag": "",
+   "found": "2026-12-26T20:52:28Z"
+  },
   {
    "title": "The Rise of Sociology: Lessons for Lunar Living and Hibernation Research",
    "url": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
