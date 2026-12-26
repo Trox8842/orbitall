@@ -1,7 +1,7 @@
 {
  "launch_id": "548df42c-ae26-4cc9-921a-f0042941911a",
  "launch_name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
- "why_it_matters": "Rocket Lab put one Earth-imaging satellite into a 470 km orbit for a customer it kept confidential, adding to that customer's constellation. Launch trackers list it as a BlackSky Gen-3 satellite, but neither company has confirmed this.",
+ "why_it_matters": "Rocket Lab put an Earth-imaging satellite into orbit for a customer it did not name. Three days later BlackSky said its sixth Gen-3 satellite, which sees details about 35 cm across, had sent first images within 36 hours of launch.",
  "classified": false,
  "articles": [
   {
@@ -12,12 +12,12 @@
    "angle": "coverage"
   },
   {
-   "title": "A mystery in orbit: Rocket Lab launches satellite for undisclosed customer",
-   "url": "https://aerospaceglobalnews.com/news/rocket-lab-secret-earth-observation-satellite-launch/",
-   "site": "Aerospace Global News",
-   "published": "2026-12-16T00:00:00Z",
+   "title": "BlackSky's Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch",
+   "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
+   "site": "BlackSky",
+   "published": "2026-12-17T00:00:00Z",
    "angle": "coverage"
   }
  ],
- "updated": "2026-12-22T21:40:00Z"
+ "updated": "2026-12-26T21:21:26Z"
 }

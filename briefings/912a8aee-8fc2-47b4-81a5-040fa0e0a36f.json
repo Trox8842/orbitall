@@ -5,26 +5,26 @@
  "classified": false,
  "articles": [
   {
-   "title": "Avio to launch six Nimbus Sar satellites for the Iride program",
-   "url": "https://www.avionews.it/item/1271971-avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program.html",
-   "site": "AVIONEWS",
-   "published": "2026-12-15T00:00:00Z",
-   "angle": "coverage"
-  },
-  {
-   "title": "VV31 : lancement de Vega-C avec 6 satellites du programme IRIDE",
-   "url": "https://cnes.fr/evenements/vv31-lancement-de-vega-c-6-satellites-programme-iride",
-   "site": "CNES",
-   "published": "",
-   "angle": "coverage"
-  },
-  {
    "title": "Moving ahead with Italy's constellation of Earth observation satellites",
    "url": "https://www.esa.int/Applications/Observing_the_Earth/Moving_ahead_with_Italy_s_constellation_of_Earth_observation_satellites",
    "site": "ESA",
    "published": "2024-10-16T00:00:00Z",
    "angle": "impact"
+  },
+  {
+   "title": "Avio: new launch data for flight VV31",
+   "url": "https://www.avionews.it/?item=1272098",
+   "site": "AVIONEWS",
+   "published": "2026-12-23T14:39:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "Europe's Vega-C rocket launch postponed after Ariane 6 delay",
+   "url": "https://whtc.com/2026/12/22/europes-vega-c-rocket-launch-postponed-after-ariane-6-delay/",
+   "site": "Reuters (via WHTC)",
+   "published": "2026-12-22T00:00:00Z",
+   "angle": "coverage"
   }
  ],
- "updated": "2026-12-22T21:40:00Z"
+ "updated": "2026-12-26T21:21:26Z"
 }

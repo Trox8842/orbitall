@@ -1,14 +1,14 @@
 {
  "launch_id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
  "launch_name": "Electron | BlackSky Gen-3 7",
- "why_it_matters": "BlackSky's Gen-3 satellites take sharp Earth photos, showing details about 35 cm across, and deliver them within hours. The company sells the images and AI analysis mainly to defense and intelligence agencies to track changes on the ground.",
+ "why_it_matters": "Launch trackers expect a seventh BlackSky Gen-3 satellite, though this is not confirmed. Gen-3 satellites photograph details about 35 cm across and send first images within days of launch, mainly for government agencies tracking changes on the ground.",
  "classified": false,
  "articles": [
   {
-   "title": "BlackSky's Fifth Gen-3 Attains First Light in Hours, Expanding Constellation Capacity and Decision-Making Speed for Customers",
-   "url": "https://www.businesswire.com/news/home/20260913076796/en/",
-   "site": "BlackSky (Business Wire)",
-   "published": "2026-09-13T00:00:00Z",
+   "title": "BlackSky's Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch",
+   "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
+   "site": "BlackSky",
+   "published": "2026-12-17T00:00:00Z",
    "angle": "coverage"
   },
   {
@@ -19,5 +19,5 @@
    "angle": "coverage"
   }
  ],
- "updated": "2026-12-21T21:27:05Z"
+ "updated": "2026-12-26T21:21:26Z"
 }
