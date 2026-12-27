@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:52:55Z",
+ "updated": "2026-12-27T01:24:08Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -151,14 +151,14 @@
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
    "slug": "smart-dragon-3-geely-constellation-group-07",
-   "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-   "net": "2026-12-27T00:50:00Z",
-   "precision": "Hour",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
+   "name": "Smart Dragon 3 | Geely Constellation Group 07",
+   "net": "2026-12-27T00:51:00Z",
+   "precision": "Minute",
+   "status": "Launch in Flight",
+   "status_abbrev": "In Flight",
    "rocket": "Smart Dragon 3",
    "provider": "China Rocket Co. Ltd.",
-   "mission": "Geely Constellation Group 07?",
+   "mission": "Geely Constellation Group 07",
    "orbit": "Low Earth Orbit",
    "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
    "pad": "Haiyang offshore launch location",
@@ -254,6 +254,16 @@
    "webcast_live": false,
    "streams": [
     {
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
+     "publisher": "Avio SpA",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-28T09:17:00Z",
+     "priority": 10
+    },
+    {
      "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
      "publisher": "European Space Agency, ESA",
      "source": "youtube.com",
@@ -261,7 +271,7 @@
      "language": "English",
      "lang_code": "en",
      "start": "2026-12-28T09:25:00Z",
-     "priority": 10
+     "priority": 11
     }
    ],
    "flags": [
