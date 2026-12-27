@@ -23,16 +23,19 @@ from the last 24 hours, and news stories added in the last 24 hours.
 
 ## What to post
 
-At most **two posts a day**, the most important first:
+**No daily limit** (owner's decision, Dec 26, 2026: timely information is what will make the site succeed).
+Write a post for everything below that is worth telling, the most important first, so he can stop early on a busy day:
 
-1. **Notable launch** before the next noon. Two notable launches go in one post.
+1. **Every notable launch** before the next noon, each in its own post. Template 2 is only for two launches
+   less than an hour apart.
 2. **Big news or a notable result**: a first, a landing or arrival, a major discovery, a
-   crewed flight, a failure that matters, a Starship flight. Pick the one that a curious
-   beginner would care about most.
-3. **Routine launch** (a Starlink batch, for example) only when there is nothing above.
-   Skip launches with an unknown payload.
+   crewed flight, a failure that matters, a Starship flight. One post for each, starting
+   with the one that a curious beginner would care about most.
+3. **Every routine launch** (a Falcon 9 Starlink batch, for example), each in its own post, even on days with
+   bigger news. Skip launches with an unknown payload.
 
-On Mondays, the week-ahead post comes first, plus at most one of the above. If there is
+On Mondays, the week-ahead post comes first, then all of the above. Never post the same launch or story twice
+in a day, and don't add filler to make more posts. If there is
 nothing worth posting, don't post.
 
 ## Templates

@@ -18,7 +18,7 @@ the best 1 to 3 articles, covered again only for a breakthrough or real change. 
 
 ## Every day
 
-1. **Noon posts.** Follow `SOCIAL.md`: `python3 scripts/social_queue.py` for the facts, at most two posts, each checked
+1. **Noon posts.** Follow `SOCIAL.md`: `python3 scripts/social_queue.py` for the facts, one post for every launch and big story (no daily limit), each checked
    with `--count` (280 characters). Read `launches.json` again just before sending, because launches move.
    Don't use a story in `social_log.json` from the last 7 days; log the one you use with
    `python3 scripts/story_post.py --log <slug>`. On Mondays the week-ahead post comes first. Nothing worth posting is a
