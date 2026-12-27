@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-27T22:52:57Z",
+ "checked": "2026-12-27T23:48:17Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-27T22:52:57Z",
+   "last_ok": "2026-12-27T23:48:17Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-27T22:52:57Z",
+   "last_ok": "2026-12-27T23:48:17Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-27T22:52:57Z",
+   "last_ok": "2026-12-27T23:48:17Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-27T22:52:57Z",
+   "last_ok": "2026-12-27T23:48:17Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-27T22:52:57Z",
+   "last_ok": "2026-12-27T23:48:17Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-27T22:52:57Z",
+   "last_ok": "2026-12-27T23:48:17Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-27T22:52:57Z",
+   "last_ok": "2026-12-27T23:48:17Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-27T22:52:57Z",
+   "last_ok": "2026-12-27T23:48:17Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-27T22:52:57Z",
+   "last_ok": "2026-12-27T23:48:17Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-27T22:52:57Z",
+   "last_ok": "2026-12-27T23:48:17Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Young Star System PDS 70 Mirrors Our Early Solar System",
+   "url": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
+   "site": "Universe Today",
+   "published": "2026-12-27T22:49:33Z",
+   "about": "Our solar system features a somewhat uniform architecture of smaller, rocky (terrestrial) planets orbiting close to our Sun and larger, gas giant planets orbiting farther out. However, this architecture was almost instantly challenged when ",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-27T23:48:17Z"
+  },
   {
    "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
    "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
