@@ -1,65 +1,7 @@
 {
- "updated": "2026-12-27T21:50:32Z",
+ "updated": "2026-12-27T22:53:03Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "slug": "falcon-9-block-5-starlink-group-15-21",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "net": "2026-12-26T22:28:02Z",
-   "precision": "Second",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "Starlink Group 15-21",
-   "orbit": "Low Earth Orbit",
-   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX",
-     "publisher": "SpaceX",
-     "source": "x.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-26T22:20:12Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=usLQWdGPMII",
-     "publisher": "The Space Devs",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-26T22:20:28Z",
-     "priority": 1
-    }
-   ],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
-   "briefing_articles": [],
-   "landing": [],
-   "news": [
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
-     "roundup": true
-    }
-   ]
-  },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
    "slug": "smart-dragon-3-geely-constellation-group-07",
@@ -1124,6 +1066,108 @@
      "site": "SpaceNews",
      "published": "2026-06-16T20:48:57Z",
      "roundup": false
+    }
+   ]
+  },
+  {
+   "id": "a5e81552-ecdd-4d89-b6bd-b594e22ca891",
+   "slug": "new-glenn-raven-1",
+   "name": "New Glenn | Raven-1",
+   "net": "2027-02-28T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "New Glenn",
+   "provider": "Blue Origin",
+   "mission": "Raven-1",
+   "orbit": "Geostationary Transfer Orbit",
+   "description": "The first mission of Raven (formerly known as Blue Ring), Blue Origin's all-in-one, high-powered hybrid solar electric and chemical propelled spacecraft, will test the spacecraft's operations in Geostationary Transfer Orbit (GTO), as well as subsequent…",
+   "pad": "Launch Complex 36A",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": [
+    {
+     "title": "Blue Origin attempts end of year return and eyes Artemis IV selection",
+     "url": "https://www.nasaspaceflight.com/2026/10/blue-origin-update-2/",
+     "site": "NASASpaceflight",
+     "published": "2026-10-29T21:02:54Z",
+     "roundup": false
+    },
+    {
+     "title": "Blue Origin Advances LC-36 Rebuild for Year-End New Glenn Return to Flight",
+     "url": "https://www.nasaspaceflight.com/2026/10/blue-origin-lc-36-rebuild-new-glenn/",
+     "site": "NASASpaceflight",
+     "published": "2026-10-11T14:29:52Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "slug": "falcon-9-block-5-starlink-group-15-21",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "net": "2026-12-26T22:28:02Z",
+   "precision": "Second",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "Starlink Group 15-21",
+   "orbit": "Low Earth Orbit",
+   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX",
+     "publisher": "SpaceX",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-26T22:20:12Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=usLQWdGPMII",
+     "publisher": "The Space Devs",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-26T22:20:28Z",
+     "priority": 1
+    }
+   ],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
+   "briefing_articles": [],
+   "landing": [],
+   "news": [
+    {
+     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-14T22:58:33Z",
+     "roundup": true
     }
    ]
   },
