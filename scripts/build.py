@@ -765,7 +765,7 @@ def spacex_page(home, upcoming, recent, now, stamp, readable, stories=(), future
         "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
                    f' • {len(news)} SpaceX stories',
         "JSONLD": news_jsonld(news, "SpaceX news"),
-        "ROCKETS": "",
+        "ROCKETS": "", "TOPICS": "",
     }, (SECOND_SIGNUP,))
     # The next launch goes below the news: move the countdown and the launch card down
     moved = []
@@ -1168,7 +1168,7 @@ def rocket_page(home, g, guides, upcoming, history, now, stamp, readable):
         "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
                    f' • {len(up)} upcoming {name} launch{"" if len(up) == 1 else "es"}',
         "JSONLD": "",
-        "ROCKETS": rocket_links(guides, g["slug"], "Rockets"),
+        "ROCKETS": rocket_links(guides, g["slug"], "Rockets"), "TOPICS": "",
     }, drop)
     # The answer goes right under the logo, above the page buttons and the newsletter box
     nav = '  <nav class="jump-nav" aria-label="Pages">'
@@ -1262,7 +1262,8 @@ def main():
                          f' • {len(upcoming)} upcoming launches')
     page = replace_block(page, "JSONLD", json_ld(upcoming))
     guides = load_guides()
-    page = replace_block(page, "ROCKETS", topic_links(categories, explainers) + "\n" + rocket_links(guides))
+    page = replace_block(page, "TOPICS", topic_links(categories, explainers))
+    page = replace_block(page, "ROCKETS", rocket_links(guides))
     INDEX.write_text(page, "utf-8")
     for path, html_text in (
             (SPACEX_PAGE, spacex_page(page, upcoming, recent, now, stamp, readable,
