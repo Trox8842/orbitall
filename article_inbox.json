@@ -1,54 +1,54 @@
 {
- "checked": "2026-12-26T23:48:28Z",
+ "checked": "2026-12-27T00:13:53Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-26T23:48:28Z",
+   "last_ok": "2026-12-27T00:13:53Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-26T23:48:28Z",
+   "last_ok": "2026-12-27T00:13:53Z",
    "error": ""
   },
   "Phys.org": {
-   "ok": true,
+   "ok": false,
    "last_ok": "2026-12-26T23:48:28Z",
-   "error": ""
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-26T23:48:28Z",
+   "last_ok": "2026-12-27T00:13:53Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-26T23:48:28Z",
+   "last_ok": "2026-12-27T00:13:53Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-26T23:48:28Z",
+   "last_ok": "2026-12-27T00:13:53Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-26T23:48:28Z",
+   "last_ok": "2026-12-27T00:13:53Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-26T23:48:28Z",
+   "last_ok": "2026-12-27T00:13:53Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-26T23:48:28Z",
+   "last_ok": "2026-12-27T00:13:53Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-26T23:48:28Z",
+   "last_ok": "2026-12-27T00:13:53Z",
    "error": ""
   }
  },
