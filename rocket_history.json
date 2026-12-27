@@ -1166,7 +1166,7 @@
    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "description": "Note: Payload and customer identities were not publicly announced. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
    "classified": false,
-   "why": "Launch trackers expect a seventh BlackSky Gen-3 satellite, though this is not confirmed. Gen-3 satellites photograph details about 35 cm across and send first images within days of launch, mainly for government agencies tracking changes on the ground.",
+   "why": "Electron put one Earth-imaging satellite for an unnamed customer into a 470 km orbit on Dec 27. Launch trackers list it as a seventh BlackSky Gen-3, which photographs details about 35 cm across mainly for government users, but the customer is not confirmed.",
    "landing": []
   }
  }

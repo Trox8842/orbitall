@@ -1,58 +1,78 @@
 {
- "checked": "2026-12-27T20:52:34Z",
+ "checked": "2026-12-27T21:26:03Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-27T20:52:34Z",
+   "last_ok": "2026-12-27T21:26:03Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-27T20:52:34Z",
+   "last_ok": "2026-12-27T21:26:03Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-27T20:52:34Z",
+   "last_ok": "2026-12-27T21:26:03Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-27T20:52:34Z",
+   "last_ok": "2026-12-27T21:26:03Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-27T20:52:34Z",
+   "last_ok": "2026-12-27T21:26:03Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-27T20:52:34Z",
+   "last_ok": "2026-12-27T21:26:03Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-27T20:52:34Z",
+   "last_ok": "2026-12-27T21:26:03Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-27T20:52:34Z",
+   "last_ok": "2026-12-27T21:26:03Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-27T20:52:34Z",
+   "last_ok": "2026-12-27T21:26:03Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-27T20:52:34Z",
+   "last_ok": "2026-12-27T21:26:03Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+   "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
+   "site": "Spaceflight Now",
+   "published": "2026-12-27T21:16:14Z",
+   "about": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to resolve a potentially major problem.",
+   "topic_hint": "Human spaceflight",
+   "flag": "",
+   "found": "2026-12-27T21:26:03Z"
+  },
+  {
+   "title": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+   "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/",
+   "site": "Spaceflight Now",
+   "published": "2026-12-27T20:55:45Z",
+   "about": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
+   "topic_hint": "Human spaceflight",
+   "flag": "",
+   "found": "2026-12-27T21:26:03Z"
+  },
   {
    "title": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
    "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/",

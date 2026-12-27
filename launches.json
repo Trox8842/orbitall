@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:52:41Z",
+ "updated": "2026-12-27T21:26:08Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -95,20 +95,20 @@
     }
    ],
    "classified": false,
-   "why": "Launch trackers expect more satellites for Geely's Geesatcom network, though the payload is not yet confirmed. The network gives connected cars, fishing boats and remote equipment a satellite data link, including for rescues and emergencies.",
+   "why": "A Smart Dragon-3 launched from the sea put 12 Geely satellites in orbit on Dec 27, completing the 72-satellite first phase of Geespace's network. It gives cars, fishing boats and remote equipment a low-data satellite link for tracking, monitoring and emergencies.",
    "briefing_articles": [
     {
-     "title": "Geely Launches 11 Satellites for 52-Satellite Constellation in Second Launch Within a Month",
-     "url": "https://www.geely.com/en/news/2025/geely-satellites-second-launch-month",
-     "site": "Geely",
-     "published": "2025-09-09T00:00:00Z",
-     "impact": true
+     "title": "China's Smart Dragon-3 rocket launches satellite group from sea",
+     "url": "https://en.people.cn/n3/2026/1227/c90000-20533377.html",
+     "site": "People's Daily Online (Xinhua)",
+     "published": "2026-12-27T00:00:00Z",
+     "impact": false
     },
     {
-     "title": "Geespace's GEESATCOM IoT constellation completes Phase 1 following $281m investment",
-     "url": "https://www.datacenterdynamics.com/en/news/geespaces-geesatcom-iot-constellation-completes-phase-1-following-281m-investment/",
-     "site": "DCD",
-     "published": "2025-10-03T00:00:00Z",
+     "title": "Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
+     "url": "https://carnewschina.com/2026/12/27/geely-completes-72-satellite-first-phase-of-its-own-starlink-but-not-for-broadband-yet/",
+     "site": "CarNewsChina",
+     "published": "2026-12-27T00:00:00Z",
      "impact": true
     }
    ],
@@ -139,20 +139,20 @@
     }
    ],
    "classified": false,
-   "why": "Launch trackers expect a seventh BlackSky Gen-3 satellite, though this is not confirmed. Gen-3 satellites photograph details about 35 cm across and send first images within days of launch, mainly for government agencies tracking changes on the ground.",
+   "why": "Electron put one Earth-imaging satellite for an unnamed customer into a 470 km orbit on Dec 27. Launch trackers list it as a seventh BlackSky Gen-3, which photographs details about 35 cm across mainly for government users, but the customer is not confirmed.",
    "briefing_articles": [
+    {
+     "title": "MISSION SUCCESS: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch",
+     "url": "https://www.globenewswire.com/news-release/2026/12/27/3427544/0/en/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch.html",
+     "site": "Rocket Lab (GlobeNewswire)",
+     "published": "2026-12-27T00:00:00Z",
+     "impact": false
+    },
     {
      "title": "BlackSky's Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch",
      "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
      "site": "BlackSky",
      "published": "2026-12-17T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "BlackSky Beams Gen-3 Images Home at Record Speed",
-     "url": "https://payloadspace.com/blacksky-beams-gen-3-images-home-at-record-speed/",
-     "site": "Payload",
-     "published": "2025-11-25T00:00:00Z",
      "impact": false
     }
    ],
@@ -1304,18 +1304,11 @@
      "impact": false
     },
     {
-     "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-     "url": "https://nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
+     "title": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
+     "url": "https://nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch",
      "site": "NASA",
-     "published": "2026-12-18T20:21:49Z",
-     "impact": true
-    },
-    {
-     "title": "LOX'd & Loaded (LOXSAT) mission page",
-     "url": "https://rocketlabcorp.com/missions/missions-launched/loxsat/",
-     "site": "Rocket Lab",
      "published": "",
-     "impact": false
+     "impact": true
     }
    ],
    "landing": [],
