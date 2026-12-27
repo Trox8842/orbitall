@@ -829,6 +829,19 @@ HUMAN_INTRO = ("Astronauts, spacewalks, space stations and the ships that carry 
                "what is happening with the people living and working in space.")
 
 
+def spacex_teaser(stories):
+    """One card on the home page, before Deep space news: the newest SpaceX story."""
+    if not stories:
+        return ""
+    return ('  <section class="deep-space" id="spacex" aria-label="SpaceX">\n'
+            '    <h2 class="section-title">SpaceX</h2>\n'
+            '    <p class="section-intro">Starship, reusable rockets and the road to the Moon and Mars: '
+            'what SpaceX is building and why it matters.</p>\n'
+            f'    <div class="news-grid teaser">\n{story_card(stories[0])}\n    </div>\n'
+            '    <p class="see-all"><a href="spacex/">See all SpaceX stories →</a></p>\n'
+            '  </section>\n')
+
+
 def human_teaser(stories):
     """One card on the home page: the newest Human spaceflight story."""
     if not stories:
@@ -1236,7 +1249,8 @@ def main():
     # SpaceX and Human spaceflight stories have their own pages, so they stay off Deep space news
     deep = [s for s in all_news if s["topic"] not in (HUMAN, "SpaceX")][:NEWS_PAGE_MAX]
     recent_deep = [s for s in deep if s["date"] >= now - timedelta(days=NEWS_DAYS)]
-    page = replace_block(page, "DEEPSPACE", deep_space_html(recent_deep[:HOME_TEASER], more="deep-space-news/"))
+    page = replace_block(page, "DEEPSPACE", spacex_teaser([s for s in all_news if s["topic"] == "SpaceX"])
+                         + deep_space_html(recent_deep[:HOME_TEASER], more="deep-space-news/"))
     categories, explainers, futures = load_futures(now)
     in_stories = {article_key(a["url"]) for s in load_news(now, 365, 5000) + load_news(now, 365, 5000, FUTURES_DIR)
                   for a in s["articles"]}
