@@ -105,8 +105,9 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
 
 ## On the site
 
-`SpaceX` stories also lead the SpaceX page (`spacex/`), together with any Future of Space story whose
+`SpaceX` stories go only on the SpaceX page (`spacex/`), never on the Deep space news page (owner's request,
+Dec 26, 2026). They lead that page, together with any Future of Space story whose
 summary names SpaceX. That page is about SpaceX news and innovation, with only its next launch at the end.
-The home page previews the 3 newest stories, and the Deep space news page
+The home page previews the 3 newest Deep space news stories, and the Deep space news page
 (`deep-space-news/`) shows up to 200 from the last 90 days, then the "More articles" links by topic. Older files can stay in `news/`;
 they simply stop showing.

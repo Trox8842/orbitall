@@ -786,7 +786,7 @@ def spacex_page(home, upcoming, recent, now, stamp, readable, stories=(), future
 
 
 NEWS_TOPICS = ["Moon", "Mars", "Planets", "Asteroids & comets", "Sun", "Telescopes", "Exoplanets",
-               "Deep space", "SpaceX"]
+               "Deep space"]
 NEWS_TITLE = "Deep Space News: Moon, Mars &amp; Beyond | OrbitAll"
 NEWS_DESC = ("The latest deep space news in plain English: Moon missions, Mars rovers, planetary probes, "
              "asteroids and telescope discoveries, with links to every source.")
@@ -1223,7 +1223,8 @@ def main():
         page = page.replace('    <a href="deep-space-news/">', f'    <a href="{HUMAN_FOLDER}/">{HUMAN}</a>\n    <a href="deep-space-news/">', 1)
     all_news = load_news(now, NEWS_PAGE_DAYS, 5000)
     human = [s for s in all_news if s["topic"] == HUMAN][:NEWS_PAGE_MAX]
-    deep = [s for s in all_news if s["topic"] != HUMAN][:NEWS_PAGE_MAX]
+    # SpaceX and Human spaceflight stories have their own pages, so they stay off Deep space news
+    deep = [s for s in all_news if s["topic"] not in (HUMAN, "SpaceX")][:NEWS_PAGE_MAX]
     recent_deep = [s for s in deep if s["date"] >= now - timedelta(days=NEWS_DAYS)]
     page = replace_block(page, "DEEPSPACE", deep_space_html(recent_deep[:HOME_TEASER], more="deep-space-news/"))
     categories, explainers, futures = load_futures(now)
