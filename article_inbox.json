@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-27T13:11:30Z",
+ "checked": "2026-12-27T13:57:40Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-27T13:11:30Z",
+   "last_ok": "2026-12-27T13:57:40Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-27T13:11:30Z",
+   "last_ok": "2026-12-27T13:57:40Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-27T13:11:30Z",
+   "last_ok": "2026-12-27T13:57:40Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-27T13:11:30Z",
+   "last_ok": "2026-12-27T13:57:40Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-27T13:11:30Z",
+   "last_ok": "2026-12-27T13:57:40Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-27T13:11:30Z",
+   "last_ok": "2026-12-27T13:57:40Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-27T13:11:30Z",
+   "last_ok": "2026-12-27T13:57:40Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-27T13:11:30Z",
+   "last_ok": "2026-12-27T13:57:40Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-27T13:11:30Z",
+   "last_ok": "2026-12-27T13:57:40Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-27T13:11:30Z",
+   "last_ok": "2026-12-27T13:57:40Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
+   "url": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
+   "site": "Universe Today",
+   "published": "2026-12-27T13:11:16Z",
+   "about": "We’ve been reporting on the various efforts to plan and execute a sample return mission from Venus for a number of years now. Supporters of that concept received some great news recently, as the “Venus Atmosphere and Cloud Particle Sample R",
+   "topic_hint": "Planets",
+   "flag": "",
+   "found": "2026-12-27T13:57:40Z"
+  },
   {
    "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
