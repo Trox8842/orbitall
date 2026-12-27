@@ -1,23 +1,23 @@
 {
  "launch_id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
- "launch_name": "Smart Dragon 3 | Geely Constellation Group 07?",
- "why_it_matters": "Launch trackers expect more satellites for Geely's Geesatcom network, though the payload is not yet confirmed. The network gives connected cars, fishing boats and remote equipment a satellite data link, including for rescues and emergencies.",
+ "launch_name": "Smart Dragon 3 | Geely Constellation Group 07",
+ "why_it_matters": "A Smart Dragon-3 launched from the sea put 12 Geely satellites in orbit on Dec 27, completing the 72-satellite first phase of Geespace's network. It gives cars, fishing boats and remote equipment a low-data satellite link for tracking, monitoring and emergencies.",
  "classified": false,
  "articles": [
   {
-   "title": "Geely Launches 11 Satellites for 52-Satellite Constellation in Second Launch Within a Month",
-   "url": "https://www.geely.com/en/news/2025/geely-satellites-second-launch-month",
-   "site": "Geely",
-   "published": "2025-09-09T00:00:00Z",
-   "angle": "impact"
+   "title": "China's Smart Dragon-3 rocket launches satellite group from sea",
+   "url": "https://en.people.cn/n3/2026/1227/c90000-20533377.html",
+   "site": "People's Daily Online (Xinhua)",
+   "published": "2026-12-27T00:00:00Z",
+   "angle": "coverage"
   },
   {
-   "title": "Geespace's GEESATCOM IoT constellation completes Phase 1 following $281m investment",
-   "url": "https://www.datacenterdynamics.com/en/news/geespaces-geesatcom-iot-constellation-completes-phase-1-following-281m-investment/",
-   "site": "DCD",
-   "published": "2025-10-03T00:00:00Z",
+   "title": "Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
+   "url": "https://carnewschina.com/2026/12/27/geely-completes-72-satellite-first-phase-of-its-own-starlink-but-not-for-broadband-yet/",
+   "site": "CarNewsChina",
+   "published": "2026-12-27T00:00:00Z",
    "angle": "impact"
   }
  ],
- "updated": "2026-12-26T21:21:26Z"
+ "updated": "2026-12-27T21:26:00Z"
 }
