@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-27T04:08:24Z",
+ "checked": "2026-12-27T05:05:14Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-27T04:08:24Z",
+   "last_ok": "2026-12-27T05:05:14Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-27T04:08:24Z",
+   "last_ok": "2026-12-27T05:05:14Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-27T04:08:24Z",
+   "last_ok": "2026-12-27T05:05:14Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-27T04:08:24Z",
+   "last_ok": "2026-12-27T05:05:14Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-27T04:08:24Z",
+   "last_ok": "2026-12-27T05:05:14Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-27T04:08:24Z",
+   "last_ok": "2026-12-27T05:05:14Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-27T04:08:24Z",
+   "last_ok": "2026-12-27T05:05:14Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-27T04:08:24Z",
+   "last_ok": "2026-12-27T05:05:14Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-27T04:08:24Z",
+   "last_ok": "2026-12-27T05:05:14Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-27T04:08:24Z",
+   "last_ok": "2026-12-27T05:05:14Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Anatomy of a Mission Concept I: Venus Phantom",
+   "url": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom",
+   "site": "Universe Today",
+   "published": "2026-12-27T04:52:41Z",
+   "about": "Universe Today takes great pride in showcasing the latest under-the-radar research and proposed missions that could challenge our understanding of our place in the cosmos. In this series, we aim to highlight recent mission concepts that mig",
+   "topic_hint": "Planets",
+   "flag": "",
+   "found": "2026-12-27T05:05:14Z"
+  },
   {
    "title": "A Crucial Building Block for Life Just Turned Up in Titan’s Clouds",
    "url": "https://www.universetoday.com/articles/a-crucial-building-block-for-life-just-turned-up-in-titans-clouds",
