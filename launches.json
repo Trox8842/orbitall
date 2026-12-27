@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:24:08Z",
+ "updated": "2026-12-27T03:03:56Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -154,8 +154,8 @@
    "name": "Smart Dragon 3 | Geely Constellation Group 07",
    "net": "2026-12-27T00:51:00Z",
    "precision": "Minute",
-   "status": "Launch in Flight",
-   "status_abbrev": "In Flight",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
    "rocket": "Smart Dragon 3",
    "provider": "China Rocket Co. Ltd.",
    "mission": "Geely Constellation Group 07",
@@ -164,7 +164,18 @@
    "pad": "Haiyang offshore launch location",
    "location": "Haiyang Oriental Spaceport",
    "webcast_live": false,
-   "streams": [],
+   "streams": [
+    {
+     "url": "https://weibo.com/l/wblive/p/show/1022:2321325380658007769309",
+     "publisher": "Weibo",
+     "source": "weibo.com",
+     "official": false,
+     "language": "Chinese",
+     "lang_code": "zn",
+     "start": null,
+     "priority": 10
+    }
+   ],
    "flags": [
     {
      "code": "cn",
