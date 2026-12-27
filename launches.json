@@ -1,51 +1,7 @@
 {
- "updated": "2026-12-27T10:52:04Z",
+ "updated": "2026-12-27T11:53:24Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
-   "slug": "long-march-4b-yaogan-56-04-to-09",
-   "name": "Long March 4B | Yaogan 56-04 to 09",
-   "net": "2026-12-26T11:40:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Long March 4B",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Yaogan 56-04 to 09",
-   "orbit": "Low Earth Orbit",
-   "description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
-   "pad": "Launch Area 94 (SLS-2 / 603)",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": true,
-   "why": "China launched six more Yaogan-56 satellites, bringing the group to 18. Officials say they support land surveys, crop-yield estimates, disaster prevention and science experiments; Western trackers treat Yaogan satellites as government remote-sensing craft, and few details are public.",
-   "briefing_articles": [
-    {
-     "title": "Yaogan-56 Constellation Expands With New Satellite Launch [Long March 4B Y77]",
-     "url": "https://www.china-in-space.com/p/yaogan-56-constellation-expands-with-d40",
-     "site": "China in Space",
-     "published": "2026-12-26T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "China's Long March 4B lofts six Yaogan-56 satellites on the series' 690th flight",
-     "url": "https://nglobenews.com/en/article/china-long-march-4b-yaogan-56-six-satellites-690th-flight-2026-12-26",
-     "site": "N Global News",
-     "published": "2026-12-26T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": []
-  },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "slug": "falcon-9-block-5-starlink-group-15-21",
@@ -163,7 +119,7 @@
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
    "slug": "electron-blacksky-gen-3-7",
    "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-27T12:15:00Z",
+   "net": "2026-12-27T12:45:00Z",
    "precision": "Hour",
    "status": "Go for Launch",
    "status_abbrev": "Go",
@@ -1117,6 +1073,101 @@
    "classified": false,
    "why": "",
    "briefing_articles": [],
+   "landing": [],
+   "news": []
+  },
+  {
+   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+   "slug": "falcon-heavy-griffin-mission-one",
+   "name": "Falcon Heavy | Griffin Mission One",
+   "net": "2027-02-28T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Falcon Heavy",
+   "provider": "SpaceX",
+   "mission": "Griffin Mission One",
+   "orbit": "Lunar Orbit",
+   "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar…",
+   "pad": "Launch Complex 39A",
+   "location": "Kennedy Space Center, FL, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": [
+    {
+     "title": "NASA Provides Progress Update on Moon Base Rovers",
+     "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/",
+     "site": "NASA",
+     "published": "2026-10-20T15:00:10Z",
+     "roundup": false
+    },
+    {
+     "title": "NASA JPL Testing Readies Voyager Technologies Lander for Moon Mission",
+     "url": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
+     "site": "NASA",
+     "published": "2026-10-13T13:00:00Z",
+     "roundup": false
+    },
+    {
+     "title": "Astrobotic unveils Griffin-1 lunar lander",
+     "url": "https://spacenews.com/astrobotic-unveils-griffin-1-lunar-lander/",
+     "site": "SpaceNews",
+     "published": "2026-06-16T20:48:57Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
+   "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+   "slug": "long-march-4b-yaogan-56-04-to-09",
+   "name": "Long March 4B | Yaogan 56-04 to 09",
+   "net": "2026-12-26T11:40:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Long March 4B",
+   "provider": "China Aerospace Science and Technology Corporation",
+   "mission": "Yaogan 56-04 to 09",
+   "orbit": "Low Earth Orbit",
+   "description": "6 Chinese military “remote sensing” satellite of unknown purposes.",
+   "pad": "Launch Area 94 (SLS-2 / 603)",
+   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": true,
+   "why": "China launched six more Yaogan-56 satellites, bringing the group to 18. Officials say they support land surveys, crop-yield estimates, disaster prevention and science experiments; Western trackers treat Yaogan satellites as government remote-sensing craft, and few details are public.",
+   "briefing_articles": [
+    {
+     "title": "Yaogan-56 Constellation Expands With New Satellite Launch [Long March 4B Y77]",
+     "url": "https://www.china-in-space.com/p/yaogan-56-constellation-expands-with-d40",
+     "site": "China in Space",
+     "published": "2026-12-26T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "China's Long March 4B lofts six Yaogan-56 satellites on the series' 690th flight",
+     "url": "https://nglobenews.com/en/article/china-long-march-4b-yaogan-56-six-satellites-690th-flight-2026-12-26",
+     "site": "N Global News",
+     "published": "2026-12-26T00:00:00Z",
+     "impact": false
+    }
+   ],
    "landing": [],
    "news": []
   },
