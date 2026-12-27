@@ -1152,6 +1152,22 @@
    "classified": false,
    "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
    "landing": []
+  },
+  "5aa3575e-f3ff-48ec-969f-e7e4c669f866": {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "slug": "electron-the-fast-and-the-curious-blacksky-gen-3-7",
+   "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
+   "net": "2026-12-27T13:56:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Electron",
+   "provider": "Rocket Lab",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "description": "Note: Payload and customer identities were not publicly announced. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "classified": false,
+   "why": "Launch trackers expect a seventh BlackSky Gen-3 satellite, though this is not confirmed. Gen-3 satellites photograph details about 35 cm across and send first images within days of launch, mainly for government agencies tracking changes on the ground.",
+   "landing": []
   }
  }
 }
