@@ -1181,6 +1181,11 @@
       color: var(--text);
     }
 
+    .about h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.35rem; color: var(--text); margin-bottom: 0.6rem; }
+    .about p + p { margin-top: 0.8rem; }
+    .about a { color: var(--accent); font-weight: 600; }
+    .about .about-note { font-size: 0.85rem; border-top: 1px solid rgba(100, 140, 255, 0.1); padding-top: 0.8rem; }
+
     .error {
       background: rgba(248, 113, 113, 0.08);
       border: 1px solid rgba(248, 113, 113, 0.25);
@@ -1595,19 +1600,23 @@
 
 <!-- /BUILD:RECENT -->
 
-  <div class="about">
-    <strong>About OrbitAll</strong><br>
-    OrbitAll is a free, one-person project that gathers public space launch information, and the latest news from
-    the Moon, Mars and deep space, into one clean place.
-    Launch data comes from The Space Devs Launch Library 2 and is refreshed several times a day.
-    "NET" means "no earlier than": launch dates often move, so check the status before you plan around one.
-    Visits are counted with Cloudflare Web Analytics, which doesn't use cookies or collect personal data.
+  <div class="about" id="about">
+    <h2>About OrbitAll</h2>
+    <p><strong>Space is moving fast. OrbitAll helps you keep up.</strong></p>
+    <p>See what's launching around the world, with live countdowns in your own time zone, where to watch, and how each
+    launch turned out. Then catch up on the stories that matter, from SpaceX and the space station to the Moon, Mars and
+    deep space, in plain English, with links to the original sources. We look for what each mission means for
+    life here on Earth.</p>
+    <p>Want the highlights without the searching? <a href="#email">Get the weekly Mission Briefing</a>: what's launching,
+    where to watch and the week's biggest space stories, in your inbox every Monday.</p>
+    <p class="about-note">Launch data comes from The Space Devs Launch Library 2 and is updated every hour. "NET" means
+    "no earlier than": launch dates often move, so check the status before you plan around one. Visits are counted with
+    Cloudflare Web Analytics, which doesn't use cookies or collect personal data.</p>
   </div>
 
   <footer>
     Follow OrbitAll on <a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">X</a> and <a href="https://bsky.app/profile/orbit-all.bsky.social" target="_blank" rel="me noopener">Bluesky</a><br>
-    Data from <a href="https://thespacedevs.com/" target="_blank" rel="noopener">The Space Devs – Launch Library 2</a><br>
-    Built as a free personal project
+    Data from <a href="https://thespacedevs.com/" target="_blank" rel="noopener">The Space Devs – Launch Library 2</a>
   </footer>
 
   <script>
