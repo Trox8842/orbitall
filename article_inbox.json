@@ -1,54 +1,54 @@
 {
- "checked": "2026-12-27T05:57:53Z",
+ "checked": "2026-12-27T07:20:32Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-27T05:57:53Z",
+   "last_ok": "2026-12-27T07:20:32Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-27T05:57:53Z",
+   "last_ok": "2026-12-27T07:20:32Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-27T05:57:53Z",
+   "last_ok": "2026-12-27T07:20:32Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-27T05:57:53Z",
+   "last_ok": "2026-12-27T07:20:32Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-27T05:57:53Z",
+   "last_ok": "2026-12-27T07:20:32Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-27T05:57:53Z",
+   "last_ok": "2026-12-27T07:20:32Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-27T05:57:53Z",
+   "last_ok": "2026-12-27T07:20:32Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-27T05:57:53Z",
+   "last_ok": "2026-12-27T07:20:32Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-27T05:57:53Z",
+   "last_ok": "2026-12-27T07:20:32Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-27T05:57:53Z",
+   "last_ok": "2026-12-27T07:20:32Z",
    "error": ""
   }
  },
@@ -962,6 +962,16 @@
    "topic_hint": "Communications from space",
    "flag": "",
    "found": "2026-12-25T21:03:56Z"
+  },
+  {
+   "title": "ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand",
+   "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/",
+   "site": "European Spaceflight",
+   "published": "2026-12-22T06:00:46Z",
+   "about": "ArianeGroup is expanding its production capacity for ammonium perchlorate, a key component of solid rocket propellant, by 60% at its facility in Toulouse. A spokesperson for the company said that an anticipated increase in the launch cadenc",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-27T07:20:32Z"
   },
   {
    "title": "International Space Station down to one coolant loop after failure",
