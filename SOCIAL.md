@@ -10,6 +10,9 @@ Accounts: X [@OrbitAll88](https://x.com/OrbitAll88), Bluesky
 himself. So every post must be true for someone reading it at noon Eastern, and covers
 launches from **that noon to the next noon**.
 
+**Evening posts are extra** (owner's request, Dec 26, 2026): at about 7 PM Eastern he can post what changed since
+noon. See "Evening posts" below.
+
 **Story posts are extra**: on Mondays, Wednesdays and Thursdays at 9 AM Eastern he also posts one
 random story from the website (template 6, owner's request, Dec 22, 2026). Once the pages have more
 stories, he plans to go to five days a week.
@@ -40,6 +43,23 @@ Write a post for everything below that is worth telling, the most important firs
 On Mondays, the week-ahead post comes first, then all of the above. Never post the same launch or story twice
 in a day, and don't add filler to make more posts. If there is
 nothing worth posting, don't post.
+
+## Evening posts (about 7 PM Eastern, every day)
+
+```
+python3 scripts/social_queue.py --evening             # only what changed since the noon posts
+python3 scripts/social_queue.py --log-launch <slug>   # after writing a result post
+```
+
+News while people are still talking about it. In this order:
+
+1. **Results** of launches since noon (template 3).
+2. **Moved launches** that the noon posts gave a time for (template 7), and launches added since noon (template 1).
+3. **Big news** added or confirmed since noon (template 4).
+
+Every post must be true for someone reading it at 7 PM Eastern. Don't repeat a noon post: a launch comes back only with a
+result or a new time. Don't post a result until it is confirmed. If nothing changed, there is no evening post and no message.
+Log each result with `--log-launch` and each website story with `story_post.py --log`, so noon doesn't repeat them.
 
 ## Templates
 
@@ -164,6 +184,18 @@ python3 scripts/story_post.py --log <slug>    # after the post is written; commi
   ```
 - A noon big-news post should not repeat a story from `social_log.json` used in the last 7 days, and
   should be logged with `--log` too when the run is allowed to push.
+
+### 7. Launch moved (evening)
+
+```
+🕒 New time: <Launch name> is now set for <time> ET <tonight / weekday>.
+<Why it matters, one short line.>
+Countdown + your local time: https://orbitallspace.com/#<slug>
+#<RocketOrAgency> #SpaceLaunch
+```
+
+If there is no new time yet, write "<Launch name> won't launch tonight. A new date hasn't been set." Give a reason for the
+delay only if the launch company or agency has said it.
 
 ## Rules
 

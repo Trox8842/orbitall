@@ -51,6 +51,7 @@ the best 1 to 3 articles, covered again only for a breakthrough or real change. 
    | OrbitAll Future of Space news | Tue, Fri 3:17 PM | new `futures/` files or `article_log.json` decisions |
    | OrbitAll daily mission briefings | daily 4:19 PM | updated `briefings/`, unless `briefing_queue.py` is empty |
    | OrbitAll story post, 9 AM | Mon, Wed, Thu 8:41 AM | a new line in `social_log.json` |
+   | OrbitAll evening posts | daily 6:41 PM | last run succeeded; `launch:` lines in `social_log.json` on days with a result |
    | OrbitAll weekly newsletter draft | Sun 4:02 PM | last run succeeded |
    | OrbitAll monthly Google Search Console check | fires Mondays, works on the 1st Monday | last run succeeded |
    | OrbitAll Monday visitor report | Mon 5:11 PM, from Jan 11, 2027 | last run succeeded |
