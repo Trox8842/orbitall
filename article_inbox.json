@@ -1,58 +1,78 @@
 {
- "checked": "2026-12-27T15:51:23Z",
+ "checked": "2026-12-27T16:53:24Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-27T15:51:23Z",
+   "last_ok": "2026-12-27T16:53:24Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-27T15:51:23Z",
+   "last_ok": "2026-12-27T16:53:24Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-27T15:51:23Z",
+   "last_ok": "2026-12-27T16:53:24Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-27T15:51:23Z",
+   "last_ok": "2026-12-27T16:53:24Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-27T15:51:23Z",
+   "last_ok": "2026-12-27T16:53:24Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-27T15:51:23Z",
+   "last_ok": "2026-12-27T16:53:24Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-27T15:51:23Z",
+   "last_ok": "2026-12-27T16:53:24Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-27T15:51:23Z",
+   "last_ok": "2026-12-27T16:53:24Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-27T15:51:23Z",
+   "last_ok": "2026-12-27T16:53:24Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-27T15:51:23Z",
+   "last_ok": "2026-12-27T16:53:24Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "What’s Happening in Space Policy December 27, 2026-January 3, 2027",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/",
+   "site": "SpacePolicyOnline.com",
+   "published": "2026-12-27T16:17:55Z",
+   "about": "Here is SpacePolicy Online.com’s list of space policy events for the week plus a day of December 27, 2026-January 3, 2027 and any insight we can offer about them. The […]",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-27T16:53:24Z"
+  },
+  {
+   "title": "The Moon may be hiding 100 million years of exploding stars",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+   "site": "ScienceDaily",
+   "published": "2026-12-27T15:12:28Z",
+   "about": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how billions of meteorite impac",
+   "topic_hint": "Moon",
+   "flag": "",
+   "found": "2026-12-27T16:53:24Z"
+  },
   {
    "title": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
    "url": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
