@@ -1023,6 +1023,16 @@ def rocket_links(guides, current="", label="Browse by rocket"):
             f'      <span>{esc(label)}:</span>\n{links}\n    </nav>')
 
 
+def topic_links(categories, explainers):
+    """Home page row for pages and topics without a button at the top, so every page is one tap away."""
+    row = [(f"/{WEBB_FOLDER}/", "James Webb Telescope")]
+    row += [(f"/future-of-space/#{c['id']}", c["short"]) for c in categories]
+    row += [(f"/future-of-space/{e['slug']}/", e["button"].replace(",", "")) for e in explainers]
+    links = "\n".join(f'      <a href="{href}">{esc(text)}</a>' for href, text in row)
+    return ('    <nav class="rocket-links" aria-label="Browse by topic">\n'
+            f'      <span>Browse by topic:</span>\n{links}\n    </nav>')
+
+
 def next_sentence(g, upcoming):
     """The question people type into Google, answered in one sentence."""
     name = esc(g["name"])
@@ -1238,7 +1248,7 @@ def main():
                          f' • {len(upcoming)} upcoming launches')
     page = replace_block(page, "JSONLD", json_ld(upcoming))
     guides = load_guides()
-    page = replace_block(page, "ROCKETS", rocket_links(guides))
+    page = replace_block(page, "ROCKETS", topic_links(categories, explainers) + "\n" + rocket_links(guides))
     INDEX.write_text(page, "utf-8")
     for path, html_text in (
             (SPACEX_PAGE, spacex_page(page, upcoming, recent, now, stamp, readable,

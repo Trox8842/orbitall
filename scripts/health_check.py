@@ -9,6 +9,7 @@ Prints OK or CHECK lines. It changes nothing.
 
 import argparse
 import json
+import re
 import subprocess
 import sys
 from collections import Counter
@@ -76,6 +77,11 @@ def main():
     seen = Counter(title_key(s["articles"][0]["title"]) for _, s in everything if s.get("articles"))
     twice = [t for t, n in seen.items() if n > 1]
     say(not twice, "stories with the same headline: " + (", ".join(twice) or "none"))
+
+    home = (ROOT / "index.html").read_text("utf-8")
+    pages = re.findall(r"<loc>https://orbitallspace\.com/([^<]+)", (ROOT / "sitemap.xml").read_text("utf-8"))
+    missing = [p for p in pages if f'href="{p}"' not in home and f'href="/{p}"' not in home]
+    say(not missing, "pages without a link on the home page: " + (", ".join(missing) or "none"))
 
     print(f"\nADDED SINCE {since:%b %d %H:%M} UTC")
     fresh = [(n, s) for n, s in everything if (parse_date(s.get("added")) or since) > since]
