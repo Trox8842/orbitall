@@ -10,7 +10,21 @@ did it, hands the owner his noon posts, and reports in one short message. The ow
 - It never posts, signs in or sends anything for the owner. He pastes the posts into X and Bluesky himself.
 - The one file it may commit is `social_log.json`, to record a website story used in a post.
 
-## The owner's objective (check the site against it)
+## The primary goal: more views and more subscribers
+
+Owner's decision, Dec 26, 2026: every decision about this website, from how timely the information is to how it is
+presented, is made to bring more views and newsletter subscribers from our content. Every check and suggestion starts here:
+
+- **Timely:** is anything on the site or in a post late, out of date or overtaken by news? Say so first.
+- **Easy to find and read:** can a new visitor on a phone find it, read it and see what to open next?
+- **A next step:** does each page and post lead to another story, the launch list or the newsletter sign-up?
+- **Suggestions:** put the one likely to bring the most views or subscribers first, and say why. Use real numbers
+  (the visitor report, Search Console) when there are any; never guess them.
+- **Trust brings people back:** never trade facts for clicks. No clickbait, hype, opinion or filler.
+- **Revenue comes later:** don't add or suggest affiliate links or sponsors until views have grown significantly (the
+  visitor report tracks the milestones). They will need a clear notice to readers.
+
+## The owner's objective for articles (check the site against it)
 
 OrbitAll goes through all the articles so readers don't have to; their time is valuable. Every pertinent subject once,
 the best 1 to 3 articles, covered again only for a breakthrough or real change. Facts and reporting only, never opinion.
@@ -50,7 +64,7 @@ the best 1 to 3 articles, covered again only for a breakthrough or real change. 
 
 `python3 scripts/health_check.py --days 7` and `python3 scripts/article_inbox.py --report 7`. Add, in under 120 words:
 stories, links and briefings added; articles waiting; topics with nothing new in 14 days; and **one** suggested improvement
-drawn from what you saw. Open the links of 5 stories added this week, chosen at random, and check that each loads, matches its
+drawn from what you saw, the one most likely to bring more views or subscribers. Open the links of 5 stories added this week, chosen at random, and check that each loads, matches its
 summary, and isn't opinion or a repeat.
 
 ## When the owner asks

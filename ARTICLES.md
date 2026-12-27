@@ -1,5 +1,8 @@
 # Articles: how OrbitAll catches everything
 
+**Primary goal (owner, Dec 26, 2026): more views and newsletter subscribers from our content.** Be timely, clear and worth
+sharing, and give readers a next step. Never trade facts for clicks. Details: `MANAGER.md`.
+
 The goal is to give readers **every pertinent subject** in OrbitAll's categories, **without repeats** (owner's
 decision, Dec 25, 2026). OrbitAll reads through everything so its readers don't have to: their time is
 valuable, and nobody needs hundreds of articles on a topic when 10 will do. This page is the shared

@@ -1,5 +1,8 @@
 # Social posts for X and Bluesky: rules and templates
 
+**Primary goal (owner, Dec 26, 2026): more views and newsletter subscribers from our content.** Be timely, clear and worth
+sharing, and give readers a next step. Never trade facts for clicks. Details: `MANAGER.md`.
+
 Accounts: X [@OrbitAll88](https://x.com/OrbitAll88), Bluesky
 [@orbit-all.bsky.social](https://bsky.app/profile/orbit-all.bsky.social).
 

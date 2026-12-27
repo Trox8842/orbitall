@@ -1,5 +1,8 @@
 # Weekly newsletter: template and procedure
 
+**Primary goal (owner, Dec 26, 2026): more views and newsletter subscribers from our content.** Be timely, clear and worth
+sharing, and give readers a next step. Never trade facts for clicks. Details: `MANAGER.md`.
+
 OrbitAll's newsletter goes out every **Monday at 7:00 AM Eastern**. The "OrbitAll weekly
 newsletter draft" scheduled task writes it every **Sunday at 4 PM Eastern** from this
 template, and the owner reviews it and sends it from Buttondown. The subscribe panel
