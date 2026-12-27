@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:57:48Z",
+ "updated": "2026-12-27T14:51:45Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -119,10 +119,10 @@
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
    "slug": "electron-blacksky-gen-3-7",
    "name": "Electron | BlackSky Gen-3 7",
-   "net": "2026-12-27T12:45:00Z",
-   "precision": "Hour",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
+   "net": "2026-12-27T13:56:00Z",
+   "precision": "Minute",
+   "status": "Launch in Flight",
+   "status_abbrev": "In Flight",
    "rocket": "Electron",
    "provider": "Rocket Lab",
    "mission": "BlackSky Gen-3 7",
