@@ -457,7 +457,8 @@ def load_news(now, days=NEWS_DAYS, limit=NEWS_MAX, folder=NEWS_DIR):
         summary = (s.get("summary") or "").strip()
         if not dt or dt < since or dt > now + timedelta(days=1) or not arts or not summary:
             continue
-        stories.append({"slug": f.stem[11:], "date": dt, "topic": s.get("topic") or s.get("category") or "", "summary": summary,
+        stories.append({"slug": f.stem[11:], "file": f.stem, "kind": "futures" if folder == FUTURES_DIR else "news",
+                        "headline": " ".join((s.get("headline") or "").split()), "date": dt, "topic": s.get("topic") or s.get("category") or "", "summary": summary,
                         "mission": s.get("mission") or s.get("project") or "", "articles": arts,
                         "why": (s.get("why") or "").strip(), "big_picture": (s.get("big_picture") or "").strip()})
     stories.sort(key=lambda s: s["date"], reverse=True)
@@ -467,10 +468,21 @@ def load_news(now, days=NEWS_DAYS, limit=NEWS_MAX, folder=NEWS_DIR):
 def story_card(s, tags=None):
     lead, others = s["articles"][0], s["articles"][1:]
     date = f"{s['date'].strftime('%b')} {s['date'].day}, {s['date'].year}"
-    meta = " · ".join(x for x in (lead.get("site"), date) if x)
     tags = "".join(f'<span class="news-tag">{esc(t)}</span>' for t in (tags or (s["topic"], s["mission"])) if t)
     big = s.get("big_picture") or s.get("why")     # news stories use big_picture, Future of Space stories use why
     why = f'\n        <p class="news-why"><strong>THE BIG PICTURE:</strong> {esc(big)}</p>' if big else ""
+    path = story_path(s)
+    if path:   # the headline opens OrbitAll's own page; the sources are listed under it
+        links = ", ".join(f'<a href="{esc(a["url"])}" target="_blank" rel="noopener">{esc(a.get("site") or "Source")}</a>'
+                          for a in s["articles"])
+        return (f'      <article class="news-card" id="{esc(s["slug"])}">\n'
+                f'        <div class="news-tags">{tags}</div>\n'
+                f'        <h3 class="news-title"><a href="{path}">{esc(headline(s))}</a></h3>\n'
+                f'        <p class="news-meta">{esc(date)}</p>\n'
+                f'        <p class="news-summary">{esc(s["summary"])}</p>{why}\n'
+                f'        <p class="news-more">Sources: {links}</p>\n'
+                f'      </article>')
+    meta = " · ".join(x for x in (lead.get("site"), date) if x)
     more_html = ""
     if others:
         links = ", ".join(f'<a href="{esc(a["url"])}" target="_blank" rel="noopener">'
@@ -483,6 +495,205 @@ def story_card(s, tags=None):
             f'        <p class="news-meta">{esc(meta)}</p>\n'
             f'        <p class="news-summary">{esc(s["summary"])}</p>{why}{more_html}\n'
             f'      </article>')
+
+
+# ---- Story pages: <section>/<file name>/ ------------------------------------
+# Each story has its own page for STORY_DAYS days. After that the build deletes the page, and 404.html
+# sends anyone who follows an old link to the story's section page. So the site never grows without end.
+STORY_DAYS = 90
+STORY_CUTOFF = None          # set in main(): stories older than this have no page
+STORY_FOLDER = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$")
+STORY_CSS = """
+    .story-brand { text-align: center; margin: 0 0 1.2rem; }
+    .story-brand .logo { max-width: 110px; }
+    .story-page { max-width: 760px; margin: 1.4rem auto 2rem; }
+    .story-page .news-card { padding: 1.5rem 1.6rem; gap: 0.7rem; }
+    .story-page h1 { font-family: 'Space Grotesk', sans-serif; font-size: 1.85rem; font-weight: 600; line-height: 1.25; margin: 0.2rem 0 0; }
+    .story-page .news-summary { font-size: 1.12rem; }
+    .story-page h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; margin: 1rem 0 0.2rem; }
+    .story-page .news-meta a { color: var(--accent); }
+    .story-sources { margin: 0; padding-left: 1.2rem; }
+    .story-sources li { margin: 0.5rem 0; }
+    .story-sources a { color: var(--accent); }
+    .story-sources span { color: var(--muted); font-size: 0.92rem; }
+    .story-related { margin: 0; padding-left: 1.2rem; }
+    .story-related li { margin: 0.45rem 0; }
+    .story-related a { color: var(--text); }
+    .story-related a:hover, .story-related a:focus-visible { color: var(--accent); }
+    @media (max-width: 600px) { .story-page h1 { font-size: 1.5rem; } .story-page .news-card { padding: 1.15rem 1.1rem; } }
+"""
+
+
+STORY_MORE = {"deep-space-news": "deep space news", "human-spaceflight": "human spaceflight news",
+              "spacex": "SpaceX news", "future-of-space": "Future of Space stories"}
+
+
+def story_section(s):
+    if s.get("kind") == "futures":
+        return "future-of-space", "Future of Space"
+    if s["topic"] == "Human spaceflight":
+        return "human-spaceflight", "Human spaceflight"
+    if s["topic"] == "SpaceX":
+        return "spacex", "SpaceX"
+    return "deep-space-news", "Deep space news"
+
+
+def story_path(s):
+    """The story's own page, from the top of the site, or "" if it has none (too old)."""
+    if STORY_CUTOFF is None or not s.get("file") or s["date"] < STORY_CUTOFF:
+        return ""
+    return f"/{story_section(s)[0]}/{s['file']}/"
+
+
+def headline(s):
+    return s.get("headline") or " ".join(s["articles"][0]["title"].split())
+
+
+def short_text(text, limit=158):
+    text = " ".join(text.split())
+    if len(text) <= limit:
+        return text
+    return text[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+def story_page(home, s, related):
+    """A lean page for one story, using the home page's styles, counters, sign-up box and footer."""
+    def part(pattern):
+        m = re.search(pattern, home, re.S)
+        if not m:
+            sys.exit(f"story page: could not find {pattern} in index.html")
+        return m.group(0)
+    style = part(r"<style>.*?</style>").replace("</style>", STORY_CSS + "  </style>")
+    fonts = part(r'<link rel="preconnect" href="https://fonts\.googleapis\.com">.*?rel="stylesheet">')
+    counters = part(r"<!-- Google Analytics -->.*?<!-- End Cloudflare Web Analytics -->")
+    footer = part(r"<footer>.*?</footer>")
+    signup = part(r'  <section class="newsletter" aria-label="Newsletter signup">.*?</section>')
+    sky = part(r'<canvas id="sky" aria-hidden="true"></canvas>')
+    sky_script = part(r'<script>\s*// ---- Night sky background.*?</script>')
+    folder, section = story_section(s)
+    url = SITE_URL + story_path(s).lstrip("/")
+    title = esc(headline(s))
+    desc = esc(short_text(s["summary"]))
+    date = f"{s['date'].strftime('%B')} {s['date'].day}, {s['date'].year}"
+    big = s.get("big_picture") or s.get("why")
+    tags = "".join(f'<span class="news-tag">{esc(t)}</span>' for t in (s["topic"], s["mission"]) if t)
+    sources = "\n".join(
+        f'          <li><a href="{esc(a["url"])}" target="_blank" rel="noopener">{esc(" ".join(a["title"].split()))}</a> '
+        f'<span>{esc(a.get("site") or "")}</span></li>' for a in s["articles"])
+    more = "\n".join(f'          <li><a href="{story_path(r)}">{esc(headline(r))}</a></li>' for r in related)
+    more = (f'        <h2>More {esc(STORY_MORE[folder])}</h2>\n'
+            f'        <ul class="story-related">\n{more}\n        </ul>\n') if related else ""
+    nav = "\n".join(f'    <a href="{h}"{" aria-current=\"page\"" if h == f"/{folder}/" else ""}>{n}</a>'
+                     for h, n in [("/", "All launches"), ("/spacex/", "SpaceX"), ("/human-spaceflight/", "Human spaceflight"),
+                                  ("/deep-space-news/", "Deep space news"), ("/future-of-space/", "Future of Space"),
+                                  ("/recent-launches/", "Recent launches")])
+    data = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": headline(s)[:110],
+            "description": short_text(s["summary"]), "datePublished": s["date"].strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "mainEntityOfPage": url, "image": [SITE_URL + "images/og-image.png"],
+            "author": {"@type": "Organization", "name": "OrbitAll", "url": SITE_URL},
+            "publisher": {"@type": "Organization", "name": "OrbitAll", "url": SITE_URL,
+                          "logo": {"@type": "ImageObject", "url": SITE_URL + "images/orbitall-logo.png"}},
+            "isBasedOn": [a["url"] for a in s["articles"]]}
+    jsonld = json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{title} | OrbitAll</title>
+  <meta name="description" content="{desc}">
+  <link rel="canonical" href="{url}">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#05070f">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="OrbitAll">
+  <meta property="og:title" content="{title}">
+  <meta property="og:description" content="{desc}">
+  <meta property="og:url" content="{url}">
+  <meta property="og:image" content="{SITE_URL}images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OrbitAll logo: a blue planet with orbit rings">
+  <meta property="article:published_time" content="{s['date'].strftime('%Y-%m-%dT%H:%M:%SZ')}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{SITE_URL}images/og-image.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48.png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script type="application/ld+json">
+{jsonld}
+</script>
+  {fonts}
+  {style}
+</head>
+<body>
+  {sky}
+  <p class="story-brand"><a href="/"><picture><source srcset="/images/orbitall-logo.webp" type="image/webp">
+    <img src="/images/orbitall-logo.png" alt="OrbitAll home" class="logo" width="560" height="688"></picture></a></p>
+  <nav class="jump-nav" aria-label="Pages">
+{nav}
+  </nav>
+  <main class="story-page">
+    <article class="news-card">
+      <div class="news-tags">{tags}</div>
+      <h1>{title}</h1>
+      <p class="news-meta">{date} · <a href="/{folder}/">{esc(section)}</a></p>
+      <p class="news-summary">{esc(s["summary"])}</p>
+{f'      <p class="news-why"><strong>THE BIG PICTURE:</strong> {esc(big)}</p>' if big else ""}
+      <h2>Read the reporting</h2>
+      <ol class="story-sources">
+{sources}
+      </ol>
+{more}      <p class="see-all"><a href="/{folder}/">See all {esc(section if section == "SpaceX" else section.lower())} stories →</a></p>
+      <p class="related-credit">Picked and summarized by OrbitAll with AI help from the reports above.</p>
+    </article>
+  </main>
+{signup}
+  {footer}
+  <script>
+    function handleNewsletter(n = "") {{
+      const msg = document.getElementById("newsletter-msg" + n);
+      msg.style.display = "block";
+      msg.style.color = "var(--success)";
+      msg.textContent = "Almost done! Check your inbox and spam folder, then click the confirmation link to finish signing up.";
+      setTimeout(() => {{ document.getElementById("email" + n).value = ""; }}, 500);
+    }}
+  </script>
+  {sky_script}
+  {counters}
+</body>
+</html>
+"""
+
+
+def write_story_pages(home, stories):
+    """Write a page for every story younger than STORY_DAYS and delete older story pages. Returns their paths."""
+    by_section = {}
+    for s in stories:
+        if story_path(s):
+            by_section.setdefault(story_section(s)[0], []).append(s)
+    written = []
+    for folder, group in by_section.items():
+        group.sort(key=lambda s: s["date"], reverse=True)
+        for s in group:
+            related = [r for r in group if r is not s][:4]
+            path = ROOT / story_path(s).strip("/") / "index.html"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            html_text = story_page(home, s, related)
+            if not path.exists() or path.read_text("utf-8") != html_text:
+                path.write_text(html_text, "utf-8")
+            written.append((story_path(s).strip("/"), s))
+    keep = {p for p, _ in written}
+    for folder in ("deep-space-news", "human-spaceflight", "spacex", "future-of-space"):
+        base = ROOT / folder
+        if not base.exists():
+            continue
+        for d in base.iterdir():
+            if d.is_dir() and STORY_FOLDER.match(d.name) and f"{folder}/{d.name}" not in keep:
+                for f in d.iterdir():
+                    f.unlink()
+                d.rmdir()
+    return written
 
 
 CREDIT = ('    <p class="related-credit">Stories picked and summarized by OrbitAll with AI help; '
@@ -796,8 +1007,9 @@ NO_UPCOMING = (r'  <section class="countdown-box".*?</section>\n', r'  <main>.*?
 
 
 def news_jsonld(stories, name="Deep space news"):
-    items = [{"@type": "ListItem", "position": i, "url": s["articles"][0]["url"],
-              "name": " ".join(s["articles"][0]["title"].split())} for i, s in enumerate(stories, 1)]
+    items = [{"@type": "ListItem", "position": i,
+              "url": (SITE_URL + story_path(s).lstrip("/")) if story_path(s) else s["articles"][0]["url"],
+              "name": headline(s)} for i, s in enumerate(stories, 1)]
     data = {"@context": "https://schema.org", "@type": "ItemList", "name": name,
             "itemListElement": items}
     text = json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
@@ -1227,6 +1439,8 @@ def main():
         l["news"] = news.get(l["id"], [])
 
     now = datetime.now(timezone.utc)
+    global STORY_CUTOFF
+    STORY_CUTOFF = now - timedelta(days=STORY_DAYS)
     upcoming = [l for l in launches if not is_finished(l, now)]
     recent = [l for l in launches if is_finished(l, now)]
     recent.sort(key=lambda l: l["net"] or "", reverse=True)   # newest first
@@ -1284,6 +1498,8 @@ def main():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(rocket_page(page, g, guides, upcoming, history, now, stamp, readable), "utf-8")
 
+    story_pages = write_story_pages(page, load_news(now, STORY_DAYS, 5000) + load_news(now, STORY_DAYS, 5000, FUTURES_DIR))
+
     DATA_FILE.write_text(json.dumps({"updated": stamp, "source": "The Space Devs Launch Library 2",
                                      "launches": launches}, ensure_ascii=False, indent=1) + "\n", "utf-8")
     SITEMAP.write_text(
@@ -1293,7 +1509,9 @@ def main():
         + "".join(f'  <url><loc>{SITE_URL}{p}/</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
                   for p in ["spacex", HUMAN_FOLDER, "deep-space-news", WEBB_FOLDER, "future-of-space", "recent-launches"]
                   + [f"future-of-space/{e['slug']}" for e in explainers]
-                  + [f"rockets/{g['slug']}" for g in guides]) +
+                  + [f"rockets/{g['slug']}" for g in guides])
+        + "".join(f'  <url><loc>{SITE_URL}{p}/</loc><lastmod>{s["date"].strftime("%Y-%m-%d")}</lastmod></url>\n'
+                  for p, s in sorted(story_pages, key=lambda x: x[1]["date"], reverse=True)) +
         '</urlset>\n', "utf-8")
     print(f"Wrote {len(launches)} launches at {stamp}")
 

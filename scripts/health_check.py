@@ -74,13 +74,14 @@ def main():
     bad = [a["url"] for _, s in everything + stories("briefings") for a in s.get("articles") or []
            if is_opinion(a.get("title") or "", a["url"])]
     say(not bad, "linked articles that look like opinion: " + (", ".join(bad) or "none"))
-    seen = Counter(title_key(s["articles"][0]["title"]) for _, s in everything if s.get("articles"))
+    seen = Counter(title_key(s.get("headline") or s["articles"][0]["title"]) for _, s in everything if s.get("articles"))
     twice = [t for t, n in seen.items() if n > 1]
     say(not twice, "stories with the same headline: " + (", ".join(twice) or "none"))
 
     home = (ROOT / "index.html").read_text("utf-8")
     pages = re.findall(r"<loc>https://orbitallspace\.com/([^<]+)", (ROOT / "sitemap.xml").read_text("utf-8"))
-    missing = [p for p in pages if f'href="{p}"' not in home and f'href="/{p}"' not in home]
+    story = re.compile(r"/\d{4}-\d{2}-\d{2}-[a-z0-9-]+/$")    # story pages are linked from their section, not the home page
+    missing = [p for p in pages if not story.search(p) and f'href="{p}"' not in home and f'href="/{p}"' not in home]
     say(not missing, "pages without a link on the home page: " + (", ".join(missing) or "none"))
 
     # Visitor count: each page needs both counters exactly once, and both must skip browsers that opened ?count=off.

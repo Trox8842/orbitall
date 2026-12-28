@@ -30,7 +30,8 @@ news gets it.
 3. Choose the best 1 to 3 ("Choosing the best 1 to 3" in `ARTICLES.md`) and open the `https://` articles per story with WebFetch, best first. Prefer agencies, regulators,
    companies' own announcements and established outlets. Skip a story if sources are thin or disagree.
    Never use opinion pieces or a campaign group's own press release.
-4. Write two short texts in your own words:
+4. Write a `headline` (our own words, at most 90 characters, saying what happened; the story's own page uses it for 90
+   days), then two short texts in your own words:
    - `summary` (at most 280 characters): what happened, with the date or number that matters. Say
      "plans", "aims" or "expects" for anything that hasn't happened.
    - `why` (at most 200 characters; the site shows it as "**THE BIG PICTURE:**", so don't type the label): what it could change for people on Earth. Say "could" unless a
@@ -44,6 +45,7 @@ news gets it.
      "date": "2026-12-21T12:00:00Z",
      "category": "Communications from space",
      "project": "AST SpaceMobile",
+     "headline": "AT&T, T-Mobile and Verizon pick AST SpaceMobile for phone service from space",
      "summary": "...",
      "why": "...",
      "articles": [{"title": "Headline as published", "url": "https://...", "site": "Light Reading",

@@ -106,7 +106,8 @@ def deep_space_stories(start, end):
         if story.get("topic") == "Human spaceflight":
             continue                     # this list fills the "Deep space this week" section
         if start <= when(story.get("added") or story["date"]) < end:
-            found.append(story)
+            section = "spacex" if story.get("topic") == "SpaceX" else "deep-space-news"
+            found.append({**story, "page": f"{SITE}{section}/{f.stem}/"})
     return sorted(found, key=lambda s: when(s["date"]), reverse=True)
 
 
@@ -161,6 +162,7 @@ def main():
         day = datetime.fromisoformat(s["date"].replace("Z", "+00:00")).astimezone(ET)
         print(f"{s['topic']} | {s.get('mission') or 'no single mission'} | news from {day.strftime('%a %b ')}{day.day}")
         print(f"  Summary: {s['summary']}")
+        print(f"  On OrbitAll: {s['page']}")
         for a in s["articles"]:
             print(f"  Read: {a['title']} ({a['site']}) {a['url']}")
         print()

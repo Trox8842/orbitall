@@ -56,7 +56,7 @@ def stories():
                 continue
             page = "future-of-space/" if folder == "futures" else "spacex/" if topic == "SpaceX" else "human-spaceflight/" if topic == "Human spaceflight" else "deep-space-news/"
             found.append({**s, "slug": f.stem[11:], "topic": topic, "when": date,
-                          "link": f"{SITE}{page}#{f.stem[11:]}"})
+                          "link": f"{SITE}{page}{f.stem}/"})   # the story's own page (kept 90 days)
     return found
 
 

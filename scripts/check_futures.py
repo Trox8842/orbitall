@@ -43,6 +43,8 @@ def main():
             (s.get("category") in categories, f"category must be one of: {', '.join(sorted(categories))}"),
             (0 < len(summary) <= MAX_SUMMARY, f"summary is {len(summary)} characters (1 to {MAX_SUMMARY})"),
             (0 < len(why) <= MAX_WHY, f"why is {len(why)} characters (1 to {MAX_WHY})"),
+            (len(" ".join((s.get("headline") or "").split())) <= 90, "headline is over 90 characters"),
+            (s.get("headline") or (s.get("added") or "") < "2026-12-29", "headline is empty (every story needs its own headline)"),
             (1 <= len(arts) <= 3, "needs 1 to 3 articles"),
             (parse(s.get("added", "")), "added must be an ISO time"),
         ]

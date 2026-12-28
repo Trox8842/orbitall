@@ -63,7 +63,11 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
      is not paywalled and is not opinion (see `ARTICLES.md`).
    - The first article is the headline link, so make it the clearest one.
 
-4. Write the **summary**: 1–2 sentences, at most 280 characters, clear everyday words, factual and
+4. Write the **headline** (owner's request, Dec 28, 2026: every story has its own page with it as the title): our own
+   words, at most 90 characters, factual, no question marks or teasers, saying what happened ("Gaia data points to a
+   second planet at Proxima Centauri"). Never copy the source's headline.
+
+   Then write the **summary**: 1–2 sentences, at most 280 characters, clear everyday words, factual and
    neutral, in your own words (never copy sentences). Say what happened; why it matters goes in `big_picture`.
    Attribute claims that aren't settled ("researchers say", "NASA expects"). No hype, no
    speculation. If the sources disagree or are thin, skip the story.
@@ -85,6 +89,7 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
      "date": "2026-12-17T15:00:00Z",
      "topic": "Moon",
      "mission": "Artemis II",
+     "headline": "Our own headline, at most 90 characters",
      "summary": "One or two clear sentences, at most 280 characters.",
      "big_picture": "Why it matters, in one or two sentences, at most 200 characters.",
      "articles": [
@@ -116,6 +121,10 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
 If you look at the live site in a browser, open `https://orbitallspace.com/?count=off` in it first (see `README.md`).
 
 ## On the site
+
+Every story has its own page for 90 days at `<section>/<file name>/` (for example
+`deep-space-news/2026-12-26-proxima-c-gaia/`), with the headline, summary, The Big Picture, the sources and more stories.
+After 90 days the build deletes the page and old links go to the section page (`404.html`). Owner's decision, Dec 28, 2026.
 
 `SpaceX` stories go only on the SpaceX page (`spacex/`), never on the Deep space news page (owner's request,
 Dec 26, 2026). They lead that page, together with any Future of Space story whose

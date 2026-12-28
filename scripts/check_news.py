@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NEWS_DIR = ROOT / "news"
-MAX_SUMMARY, MAX_BIG_PICTURE = 280, 200
+MAX_SUMMARY, MAX_BIG_PICTURE, MAX_HEADLINE = 280, 200, 90
 TOPICS = {"Moon", "Mars", "Planets", "Asteroids & comets", "Sun", "Telescopes", "Deep space", "Exoplanets",
           "SpaceX", "Human spaceflight"}
 NAME = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.json$")
@@ -76,6 +76,11 @@ def check():
             problems.append(f"{name}: summary is empty")
         elif len(summary) > MAX_SUMMARY:
             problems.append(f"{name}: summary is {len(summary)} characters (max {MAX_SUMMARY})")
+        head = " ".join((s.get("headline") or "").split())
+        if not head and (s.get("added") or "") >= "2026-12-29":
+            problems.append(f"{name}: headline is empty (every story needs its own headline, see NEWS.md)")
+        elif len(head) > MAX_HEADLINE:
+            problems.append(f"{name}: headline is {len(head)} characters (max {MAX_HEADLINE})")
         big = (s.get("big_picture") or "").strip()
         if not big:
             problems.append(f"{name}: big_picture is empty (every story needs The Big Picture, see NEWS.md)")

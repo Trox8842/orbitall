@@ -134,7 +134,9 @@ Only after the result is in the launch data or in a reliable source you opened. 
   the topic instead ("Moon articles"). Never drop it.
 - Too long? First shorten the news lines, then the question, then the call to action to "👉 Read more space articles on our
   website:". Never drop the source or a "may".
-- Link to the page the story is on: `human-spaceflight/`, `deep-space-news/`, `spacex/` or `future-of-space/`. If it isn't on OrbitAll,
+- Link to the story's own page, `https://orbitallspace.com/<section>/<file name>/` (for example
+  `https://orbitallspace.com/deep-space-news/2026-12-26-proxima-c-gaia/`), so readers land on the story, not a long list.
+  Story pages last 90 days; for an older story link its section page. If it isn't on OrbitAll,
   link to the original article with "More:" instead of the call to action.
 - Emoji by topic: 🌙 Moon, 🔴 Mars, 🪐 planets and exoplanets, ☄️ asteroids and comets, ☀️ Sun,
   🔭 telescopes, 🛰️ deep space, 🚀 SpaceX, 🧑‍🚀 human spaceflight.

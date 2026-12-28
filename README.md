@@ -25,6 +25,11 @@ Test locally with `python scripts/build.py` (no packages needed).
   `futures/`, what SpaceX is building (`SPACEX_PROJECTS` in `scripts/build.py`), then only its next launch.
 - `future-of-space/` and its explainer pages come from `futures/*.json` and `futures_guides.json` (see `FUTURES.md`).
 
+## Story pages
+- Every story in `news/` and `futures/` from the last 90 days gets its own page at `<section>/<file name>/`
+  (`STORY_DAYS` in `scripts/build.py`), listed in `sitemap.xml`. Headlines on the section pages open it.
+- After 90 days the build deletes the page; `404.html` sends old links to the section page, so the site doesn't grow without end.
+
 ## Rocket pages
 - `scripts/build.py` also writes `rockets/<rocket>/` for every rocket in `rocket_guides.json` (Falcon 9, Starship,
   Electron, Ariane 6, Long March). To add a rocket, add an entry there: `match` is the text to look for in the

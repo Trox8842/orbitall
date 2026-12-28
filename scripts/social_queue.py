@@ -55,7 +55,7 @@ def print_news(start, end):
             slug = f.stem[11:]
             note = f"  ALREADY POSTED {used[slug]}" if slug in used else ""
             print(f"- [{topic}] {s.get('mission') or s.get('project') or ''}: {s['summary']}{note}")
-            print(f"  Source: {s['articles'][0]['site']} {s['articles'][0]['url']} | Page: {SITE}{page} | Slug: {slug}")
+            print(f"  Source: {s['articles'][0]['site']} {s['articles'][0]['url']} | Page: {SITE}{page}{f.stem}/ | Slug: {slug}")
     if not found:
         print("None.")
 
