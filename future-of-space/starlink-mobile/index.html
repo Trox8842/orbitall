@@ -1319,7 +1319,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-28T19:12:50Z">Dec 28, 2026, 7:12 PM UTC</time>
+    Updated <time id="updated-time" datetime="2026-12-28T19:19:29Z">Dec 28, 2026, 7:19 PM UTC</time>
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
@@ -1823,7 +1823,7 @@
         note.style.cssText = "position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;padding:16px;border-radius:10px;" +
           "background:#fff;color:#111;font:600 16px/1.4 system-ui,sans-serif;text-align:center;box-shadow:0 4px 24px rgba(0,0,0,.5)";
         note.textContent = !saved ? "This browser didn't save the setting. Try a normal (not private) window."
-          : skip ? "Done: Google Analytics won't count this browser." : "Google Analytics is counting this browser again.";
+          : skip ? "Done: OrbitAll won't count this browser." : "OrbitAll is counting this browser again.";
         document.body.appendChild(note);
         setTimeout(function () { note.remove(); }, 10000);
         history.replaceState(null, "", location.pathname + location.hash);
@@ -1844,6 +1844,16 @@
       document.head.appendChild(s);
     })();
   </script><!-- End Google Analytics -->
-  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0546e0ffca974d2db9d71ab860f82aa2"}'></script><!-- End Cloudflare Web Analytics -->
+  <!-- Cloudflare Web Analytics --><script>
+    // Not loaded in a browser where ?count=off was opened (see Google Analytics above).
+    (function () {
+      try { if (localStorage.getItem("orbitall-no-count") === "1") return; } catch (e) {}
+      var s = document.createElement("script");
+      s.type = "module";
+      s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+      s.setAttribute("data-cf-beacon", '{"token": "0546e0ffca974d2db9d71ab860f82aa2"}');
+      document.body.appendChild(s);
+    })();
+  </script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
