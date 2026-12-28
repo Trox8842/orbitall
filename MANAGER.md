@@ -47,6 +47,7 @@ the best 1 to 3 articles, covered again only for a breakthrough or real change. 
 
    | Task | When (Eastern) | Result to look for |
    |---|---|---|
+   | OrbitAll morning news | daily 8:20 AM | last run succeeded; new `news/` or `futures/` files on days with big news |
    | OrbitAll deep space news | Mon, Thu 2:38 PM | new `news/` files or `article_log.json` decisions |
    | OrbitAll Future of Space news | Tue, Fri 3:17 PM | new `futures/` files or `article_log.json` decisions |
    | OrbitAll daily mission briefings | daily 4:19 PM | updated `briefings/`, unless `briefing_queue.py` is empty |

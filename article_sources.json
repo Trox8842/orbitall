@@ -57,6 +57,7 @@
     ["Space defense", ["golden dome", "space force", "missile", "military", "defen[cs]e", "pentagon", "anti-satellite"]],
     ["Communications from space", ["direct-to-(device|cell)", "\\bd2d\\b", "iris²|iris2", "amazon leo", "ast spacemobile", "satellite (phone|internet)", "laser communic", "starlink"]],
     ["Moon Base and the lunar economy", ["moon base", "lunar (base|economy|habitat|power)", "gateway"]],
+    ["Moon", ["griffin[- ](\\d|mission|lander|moon|lunar)", "peregrine[- ](\\d|mission|lander|moon|lunar)", "astrobotic", "voyager (technologies|space|lunar).{0,80}(moon|lunar|lander)", "\\bclps\\b", "intuitive machines", "blue moon (mark|mk|lander)", "blue ghost", "firefly.{0,60}(moon|lunar|lander)", "\\bispace\\b.{0,60}(moon|lunar|lander)"]],
     ["SpaceX", ["spacex", "starship", "super heavy", "falcon heavy"]],
     ["Exoplanets", ["exoplanet", "exomoon", "habitable", "super-earth", "host star"]],
     ["Mars", ["\\bmars\\b", "martian", "perseverance", "curiosity (rover|blog)"]],
@@ -66,6 +67,6 @@
     ["Sun", ["\\bsun\\b", "solar (wind|storm|flare|orbiter|probe)", "space weather", "corona"]],
     ["Planets", ["jupiter", "saturn", "venus", "mercury", "uranus", "neptune", "titan", "europa", "enceladus", "pluto", "dwarf planet"]],
     ["Telescopes", ["webb", "hubble", "roman (space )?telescope", "roman.s", "euclid", "chandra", "rubin", "gaia", "galax", "black hole", "telescope", "dark matter", "supernova", "star\\b", "stars\\b"]],
-    ["Deep space", ["voyager", "new horizons", "interstellar", "deep space"]]
+    ["Deep space", ["voyager(?! (technologies|space|lunar))", "new horizons", "interstellar", "deep space"]]
   ]
 }

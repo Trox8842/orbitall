@@ -37,6 +37,14 @@ is one subject however many outlets report it; "Starship refuels in orbit" would
   update that story's file instead of adding one.
 - Two studies on the same object are separate subjects only if their findings differ.
 
+## One release, more than one story
+
+Before leaving an agency or company release, read it to the end and ask: does it also hold a **second development**, such as
+a new launch or landing date, a delay, a cancellation, a failure or a test result? (Owner's request, Dec 28, 2026: NASA's
+Dec. 21 contract release also said Griffin-1 was now aimed at early 2027, and the site missed it.) If so, and the site
+doesn't have it yet, give it its own story. The same release may be linked in both. Compare a new date with the last one the site or a source
+gave, and check when the change first came out, so that old news is never presented as new.
+
 ## Choosing the best 1 to 3
 
 A big discovery can have dozens of articles. The reader should get the 1 to 3 that explain it fully, so
@@ -105,6 +113,20 @@ the owner's request) and Future of Space. `NEWS.md` and `FUTURES.md` say what ea
 7. Run `python3 scripts/article_inbox.py --report` and put the result in the message to the owner: articles
    published this week, how many were used, how many left out and why, how many are waiting, and any source
    that has stopped working. If `no category` holds something big, name it.
+
+## The morning run (daily, 8:20 AM Eastern)
+
+Owner's request, Dec 28, 2026: OrbitAll should be known for news while it is current. The four afternoon runs clear the inbox;
+this short run publishes the biggest new stories **before the noon posts are written**.
+
+1. `git pull`, then `python3 scripts/article_inbox.py`. Read the headlines from the last 48 hours only (72 on Mondays).
+2. Search for what the feeds miss: one search for the day's biggest space news, one beyond the US, and one or two for the
+   **Moon lander companies by name**: Voyager Technologies (Astrobotic; Griffin, Peregrine), Intuitive Machines, Firefly
+   (Blue Ghost), Blue Origin (Blue Moon) and ispace. Their own news feeds are missing or empty.
+3. Publish only real developments from the last 48 hours (72 on Mondays), biggest first, in `news/` or `futures/`, by all the rules on this page.
+   Usually 0 to 5 stories. If nothing is big enough, publish nothing.
+4. Record decisions only for the articles used and their plain repeats. Leave the rest waiting for the afternoon run.
+5. At most 30 web searches and page fetches in total.
 
 ## Mission briefings
 
