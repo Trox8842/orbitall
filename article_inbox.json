@@ -1,58 +1,78 @@
 {
- "checked": "2026-12-28T16:05:22Z",
+ "checked": "2026-12-28T17:09:01Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-28T16:05:22Z",
+   "last_ok": "2026-12-28T17:09:01Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-28T16:05:22Z",
+   "last_ok": "2026-12-28T17:09:01Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-28T16:05:22Z",
+   "last_ok": "2026-12-28T17:09:01Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-28T16:05:22Z",
+   "last_ok": "2026-12-28T17:09:01Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-28T16:05:22Z",
+   "last_ok": "2026-12-28T17:09:01Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-28T16:05:22Z",
+   "last_ok": "2026-12-28T17:09:01Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-28T16:05:22Z",
+   "last_ok": "2026-12-28T17:09:01Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-28T16:05:22Z",
+   "last_ok": "2026-12-28T17:09:01Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-28T16:05:22Z",
+   "last_ok": "2026-12-28T17:09:01Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-28T16:05:22Z",
+   "last_ok": "2026-12-28T17:09:01Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Strange distortions in cosmic light could unmask dark matter",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+   "site": "ScienceDaily",
+   "published": "2026-12-28T16:53:48Z",
+   "about": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true n",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-28T17:09:01Z"
+  },
+  {
+   "title": "Avio’s Vega C launches all-Italian radar constellation",
+   "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+   "site": "NASASpaceflight",
+   "published": "2026-12-28T16:38:40Z",
+   "about": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com.",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-28T17:09:01Z"
+  },
   {
    "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
    "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",

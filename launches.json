@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:05:27Z",
+ "updated": "2026-12-28T17:09:09Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -8,8 +8,8 @@
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-28T09:44:25Z",
    "precision": "Second",
-   "status": "Payload Deployed",
-   "status_abbrev": "Deployed",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
    "rocket": "Vega-C",
    "provider": "Avio S.p.A",
    "mission": "IRIDE 1",
@@ -1321,7 +1321,7 @@
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
    "slug": "soyuz-21bfregat-kosmos-2626-eks-7tundra-7",
    "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
-   "net": "2026-12-26T03:30:00Z",
+   "net": "2026-12-26T03:06:00Z",
    "precision": "Minute",
    "status": "Launch Successful",
    "status_abbrev": "Success",
