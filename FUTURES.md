@@ -33,7 +33,7 @@ news gets it.
 4. Write two short texts in your own words:
    - `summary` (at most 280 characters): what happened, with the date or number that matters. Say
      "plans", "aims" or "expects" for anything that hasn't happened.
-   - `why` (at most 200 characters; the site shows it as "**The Big Picture:**", so don't type the label): what it could change for people on Earth. Say "could" unless a
+   - `why` (at most 200 characters; the site shows it as "**THE BIG PICTURE:**", so don't type the label): what it could change for people on Earth. Say "could" unless a
      source states it.
 5. `Space defense` rules: say who claims what, include the other side or the critics, take no
    position, and never describe how a weapon works.

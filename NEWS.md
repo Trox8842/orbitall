@@ -69,7 +69,7 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
    speculation. If the sources disagree or are thin, skip the story.
 
    Then write **`big_picture`** (owner's rule, Dec 28, 2026: every story has one). The site shows it under the
-   summary as "**The Big Picture:**".
+   summary as "**THE BIG PICTURE:**".
    - 1-2 plain sentences, at most 200 characters, in our own words. Don't type the label; the site adds it.
    - Say why the story matters: what it could lead to, what it could settle, a first or a record, or what is at stake.
    - Add something new. Never repeat the summary.
