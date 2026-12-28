@@ -1,62 +1,7 @@
 {
- "updated": "2026-12-28T00:06:57Z",
+ "updated": "2026-12-28T00:52:50Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-   "slug": "smart-dragon-3-geely-constellation-group-07",
-   "name": "Smart Dragon 3 | Geely Constellation Group 07",
-   "net": "2026-12-27T00:51:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Smart Dragon 3",
-   "provider": "China Rocket Co. Ltd.",
-   "mission": "Geely Constellation Group 07",
-   "orbit": "Low Earth Orbit",
-   "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
-   "pad": "Haiyang offshore launch location",
-   "location": "Haiyang Oriental Spaceport",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://weibo.com/l/wblive/p/show/1022:2321325380658007769309",
-     "publisher": "Weibo",
-     "source": "weibo.com",
-     "official": false,
-     "language": "Chinese",
-     "lang_code": "zn",
-     "start": null,
-     "priority": 10
-    }
-   ],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": false,
-   "why": "A Smart Dragon-3 launched from the sea put 12 Geely satellites in orbit on Dec 27, completing the 72-satellite first phase of Geespace's network. It gives cars, fishing boats and remote equipment a low-data satellite link for tracking, monitoring and emergencies.",
-   "briefing_articles": [
-    {
-     "title": "China's Smart Dragon-3 rocket launches satellite group from sea",
-     "url": "https://en.people.cn/n3/2026/1227/c90000-20533377.html",
-     "site": "People's Daily Online (Xinhua)",
-     "published": "2026-12-27T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
-     "url": "https://carnewschina.com/2026/12/27/geely-completes-72-satellite-first-phase-of-its-own-starlink-but-not-for-broadband-yet/",
-     "site": "CarNewsChina",
-     "published": "2026-12-27T00:00:00Z",
-     "impact": true
-    }
-   ],
-   "landing": [],
-   "news": []
-  },
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
    "slug": "electron-the-fast-and-the-curious-blacksky-gen-3-7",
@@ -1112,6 +1057,112 @@
      "roundup": false
     }
    ]
+  },
+  {
+   "id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
+   "slug": "ariane-62-block-2-plato",
+   "name": "Ariane 62 Block 2 | PLATO",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Ariane 62 Block 2",
+   "provider": "Arianespace",
+   "mission": "PLATO",
+   "orbit": "Sun-Earth L2",
+   "description": "Plato, for PLAnetary Transits and Oscillations of stars, is a European Space Agency (ESA) mission with 26 cameras to study terrestrial exoplanets in orbits up to the habitable zone of Sun-like stars. Its goal is to measure the sizes of exoplanets and discover…",
+   "pad": "Ariane Launch Area 4",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "fr",
+     "name": "France"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": [
+    {
+     "title": "Meet the winners of Plato’s Find-a-New-Earth Art Challenge",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/plato/meet-the-winners-of-plato-s-find-a-new-earth-art-challenge",
+     "site": "ESA",
+     "published": "2026-11-24T10:21:57Z",
+     "roundup": false
+    },
+    {
+     "title": "Plato's electronics ready for space",
+     "url": "https://www.esa.int/ESA_Multimedia/Images/2026/07/Plato_s_electronics_ready_for_space",
+     "site": "ESA",
+     "published": "2026-07-20T12:30:00Z",
+     "roundup": false
+    },
+    {
+     "title": "ESA Selects Ariane 6 to Launch Deep Space CubeSat",
+     "url": "https://europeanspaceflight.com/esa-selects-ariane-6-to-launch-deep-space-cubesat/",
+     "site": "European Spaceflight",
+     "published": "2026-07-16T14:59:50Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
+   "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+   "slug": "smart-dragon-3-geely-constellation-group-07",
+   "name": "Smart Dragon 3 | Geely Constellation Group 07",
+   "net": "2026-12-27T00:51:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Smart Dragon 3",
+   "provider": "China Rocket Co. Ltd.",
+   "mission": "Geely Constellation Group 07",
+   "orbit": "Low Earth Orbit",
+   "description": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+   "pad": "Haiyang offshore launch location",
+   "location": "Haiyang Oriental Spaceport",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://weibo.com/l/wblive/p/show/1022:2321325380658007769309",
+     "publisher": "Weibo",
+     "source": "weibo.com",
+     "official": false,
+     "language": "Chinese",
+     "lang_code": "zn",
+     "start": null,
+     "priority": 10
+    }
+   ],
+   "flags": [
+    {
+     "code": "cn",
+     "name": "China"
+    }
+   ],
+   "classified": false,
+   "why": "A Smart Dragon-3 launched from the sea put 12 Geely satellites in orbit on Dec 27, completing the 72-satellite first phase of Geespace's network. It gives cars, fishing boats and remote equipment a low-data satellite link for tracking, monitoring and emergencies.",
+   "briefing_articles": [
+    {
+     "title": "China's Smart Dragon-3 rocket launches satellite group from sea",
+     "url": "https://en.people.cn/n3/2026/1227/c90000-20533377.html",
+     "site": "People's Daily Online (Xinhua)",
+     "published": "2026-12-27T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "Geely completes 72-satellite first phase of its own “Starlink”, but not for broadband yet",
+     "url": "https://carnewschina.com/2026/12/27/geely-completes-72-satellite-first-phase-of-its-own-starlink-but-not-for-broadband-yet/",
+     "site": "CarNewsChina",
+     "published": "2026-12-27T00:00:00Z",
+     "impact": true
+    }
+   ],
+   "landing": [],
+   "news": []
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
