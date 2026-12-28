@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-28T06:17:00Z",
+ "checked": "2026-12-28T07:53:25Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-28T06:17:00Z",
+   "last_ok": "2026-12-28T07:53:25Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-28T06:17:00Z",
+   "last_ok": "2026-12-28T07:53:25Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-28T06:17:00Z",
+   "last_ok": "2026-12-28T07:53:25Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-28T06:17:00Z",
+   "last_ok": "2026-12-28T07:53:25Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-28T06:17:00Z",
+   "last_ok": "2026-12-28T07:53:25Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-28T06:17:00Z",
+   "last_ok": "2026-12-28T07:53:25Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-28T06:17:00Z",
+   "last_ok": "2026-12-28T07:53:25Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-28T06:17:00Z",
+   "last_ok": "2026-12-28T07:53:25Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-28T06:17:00Z",
+   "last_ok": "2026-12-28T07:53:25Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-28T06:17:00Z",
+   "last_ok": "2026-12-28T07:53:25Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
+   "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
+   "site": "European Spaceflight",
+   "published": "2026-12-28T06:30:54Z",
+   "about": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inland Spain. In a 16 December article, European Spaceflight examined questions surrounding th",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-28T07:53:25Z"
+  },
   {
    "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",

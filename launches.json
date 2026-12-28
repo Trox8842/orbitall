@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:17:10Z",
+ "updated": "2026-12-28T07:53:28Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -2046,79 +2046,6 @@
      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
      "site": "NASASpaceflight",
      "published": "2026-12-08T19:55:38Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-   "slug": "long-march-12-satnet-leo-group-31",
-   "name": "Long March 12 | SatNet LEO Group 31",
-   "net": "2026-12-14T07:25:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Long March 12",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "SatNet LEO Group 31",
-   "orbit": "Low Earth Orbit",
-   "description": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group. The constellation will eventually consists of 13000 satellites.",
-   "pad": "Commercial LC-2",
-   "location": "Wenchang Space Launch Site, People's Republic of China",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://www.youtube.com/watch?v=olmTsPOEWuA",
-     "publisher": "ThatSpaceDogeGuy",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-14T07:03:31Z",
-     "priority": 11
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=f_72kKO26wk",
-     "publisher": "International Rocket Launches",
-     "source": "youtube.com",
-     "official": false,
-     "language": "Chinese",
-     "lang_code": "zn",
-     "start": "2026-12-14T06:24:57Z",
-     "priority": 10
-    }
-   ],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": false,
-   "why": "China's state-run low-orbit internet network grew again as a Long March 12 placed its 31st group of satellites into the planned orbit. The constellation is being built to provide internet service from space.",
-   "briefing_articles": [
-    {
-     "title": "China sends 31st group of low-orbit internet satellites into space",
-     "url": "https://news.cgtn.com/news/2026-12-14/China-sends-31st-group-of-low-orbit-internet-satellites-into-space-1SS0AMhdFwQ/p.html",
-     "site": "CGTN",
-     "published": "2026-12-14T10:21:00Z",
-     "impact": false
-    },
-    {
-     "title": "Successful launch",
-     "url": "https://www.globaltimes.cn/page/202612/1376254.shtml",
-     "site": "Global Times",
-     "published": "2026-12-14T16:42:00Z",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": [
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
      "roundup": true
     }
    ]
