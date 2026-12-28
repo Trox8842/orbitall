@@ -675,8 +675,10 @@ def write_story_pages(home, stories):
     written = []
     for folder, group in by_section.items():
         group.sort(key=lambda s: s["date"], reverse=True)
-        for s in group:
-            related = [r for r in group if r is not s][:4]
+        for i, s in enumerate(group):
+            # The 4 stories just before this one (newer ones for the oldest pages), so a new story
+            # doesn't rewrite every older page: fewer changed files in the repo each run.
+            related = (group[i + 1:] + group[:i][::-1])[:4]
             path = ROOT / story_path(s).strip("/") / "index.html"
             path.parent.mkdir(parents=True, exist_ok=True)
             html_text = story_page(home, s, related)
