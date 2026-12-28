@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-28T19:19:11Z",
+ "checked": "2026-12-28T19:55:30Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-28T19:19:11Z",
+   "last_ok": "2026-12-28T19:55:30Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-28T19:19:11Z",
+   "last_ok": "2026-12-28T19:55:30Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-28T19:19:11Z",
+   "last_ok": "2026-12-28T19:55:30Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-28T19:19:11Z",
+   "last_ok": "2026-12-28T19:55:30Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-28T19:19:11Z",
+   "last_ok": "2026-12-28T19:55:30Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-28T19:19:11Z",
+   "last_ok": "2026-12-28T19:55:30Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-28T19:19:11Z",
+   "last_ok": "2026-12-28T19:55:30Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-28T19:19:11Z",
+   "last_ok": "2026-12-28T19:55:30Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-28T19:19:11Z",
+   "last_ok": "2026-12-28T19:55:30Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-28T19:19:11Z",
+   "last_ok": "2026-12-28T19:55:30Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "New study reveals masses of both stars in HD 70510",
+   "url": "https://phys.org/news/2026-12-reveals-masses-stars-hd.html",
+   "site": "Phys.org",
+   "published": "2026-12-28T19:40:01Z",
+   "about": "Stellar masses are essential for understanding how stars are structured and how they evolve. Binary systems provide valuable mass constraints, but the unknown orbital inclination often prevents astronomers from determining the individual ma",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-28T19:55:30Z"
+  },
   {
    "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
    "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
