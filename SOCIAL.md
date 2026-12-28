@@ -132,7 +132,8 @@ Only after the result is in the launch data or in a reliable source you opened. 
   link to the original article with "More:" instead of the call to action.
 - Emoji by topic: 🌙 Moon, 🔴 Mars, 🪐 planets and exoplanets, ☄️ asteroids and comets, ☀️ Sun,
   🔭 telescopes, 🛰️ deep space, 🚀 SpaceX, 🧑‍🚀 human spaceflight.
-- Keep "may", "researchers say" and "if confirmed" when the source has them.
+- Keep "may", "researchers say" and "if confirmed" when the source has them. For an unconfirmed discovery, put the "may" words
+  in capitals (see Rules).
 
 ### 5. Week ahead (Monday at noon)
 
@@ -212,6 +213,10 @@ delay only if the launch company or agency has said it.
 - Classified missions: say "classified mission" and nothing more about the payload.
 - Launches move: check times on the day, never reuse a draft without checking.
 - Facts only from the site's data or a source you opened. In your own words.
+- **Unconfirmed discoveries: put the "not sure yet" words in capitals** (owner's request, Dec 28, 2026), so readers see that it
+  isn't confirmed: "Webb MAY HAVE FOUND 3 moons around a young, Jupiter-like world. If confirmed, ..." This goes for any
+  type of discovery, in every post (noon, evening and story). Capitalize only those few words ("MAY HAVE FOUND",
+  "MAY BE", "POSSIBLE"), once per post, and never on something that is confirmed. Never cut them to save space.
 - Same friendly, plain tone as the newsletter. No hype.
 - Leave out politics, company finance, rumors and opinion. The one exception is the light preference in our quick answer
   (template 4).
