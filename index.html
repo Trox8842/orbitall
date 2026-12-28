@@ -1039,6 +1039,10 @@
       min-width: 0;
     }
 
+    /* A story with a photo shows it at the top of its card (see PHOTOS.md) */
+    .news-photo { display: block; margin: -1.15rem -1.3rem 0.35rem; }
+    .news-photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 15px 15px 0 0; }
+
     /* A link to one story (from X or Bluesky) lands on its card */
     .news-card[id] { scroll-margin-top: 1.5rem; }
     .news-card:target { outline: 2px solid var(--accent); outline-offset: 3px; }

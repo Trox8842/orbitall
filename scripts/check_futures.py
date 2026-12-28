@@ -12,6 +12,9 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from check_news import photo_problems   # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 MAX_SUMMARY, MAX_WHY = 280, 200
 NAME = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.json$")
@@ -49,6 +52,8 @@ def main():
             (parse(s.get("added", "")), "added must be an ISO time"),
         ]
         problems += [f"{f.name}: {msg}" for ok, msg in checks if not ok]
+        if "photo" in s:
+            problems += [f"{f.name}: photo {m}" for m in photo_problems(s["photo"])]
         for i, a in enumerate(arts, 1):
             url = a.get("url", "")
             if not url.startswith("https://") or not a.get("title") or not a.get("site"):

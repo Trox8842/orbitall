@@ -45,6 +45,8 @@ jobs:
         run: python scripts/collect_articles.py
 
       - name: Build page with the latest launches
+        env:
+          ORBITALL_CONTACT_EMAIL: ${{ vars.ORBITALL_CONTACT_EMAIL }}   # set by the owner in the repository's settings
         run: python scripts/build.py
 
       - name: Commit if anything changed

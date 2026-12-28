@@ -57,8 +57,22 @@ def _wrap(draw, text, fnt, width):
     return lines + [line]
 
 
-def draw(headline, tag, section, section_name, date):
-    img = _background(int(hashlib.md5(headline.encode()).hexdigest()[:8], 16))
+def _photo_background(photo):
+    """The story's photo, cropped to fill the image and darkened so the headline stays readable."""
+    with Image.open(photo) as src:
+        im = src.convert("RGB")
+    scale = max(W / im.width, H / im.height)
+    im = im.resize((round(im.width * scale), round(im.height * scale)), Image.LANCZOS)
+    left, top = (im.width - W) // 2, (im.height - H) // 2
+    im = im.crop((left, top, left + W, top + H))
+    across = Image.linear_gradient("L").rotate(90).resize((W, H))     # 0 at the left edge, 255 at the right
+    dark = Image.new("RGB", (W, H), (5, 7, 15))
+    return Image.composite(dark, im, across.point(lambda v: int(205 - v * 0.6)))   # darker on the left, under the text
+
+
+def draw(headline, tag, section, section_name, date, photo=None):
+    img = (_photo_background(photo) if photo else
+           _background(int(hashlib.md5(headline.encode()).hexdigest()[:8], 16)))
     d = ImageDraw.Draw(img)
     acc = ACCENT.get(section, ACCENT["deep-space-news"])
     d.rectangle((0, 0, 14, H), fill=acc)
@@ -88,9 +102,16 @@ def draw(headline, tag, section, section_name, date):
     return img
 
 
-def write(path, headline, tag, section, section_name, date):
-    """Save the image at path unless an identical one is already there. Returns True if it wrote one."""
-    key = hashlib.sha1("|".join((VERSION, headline, tag, section, section_name, date)).encode()).hexdigest()
+def write(path, headline, tag, section, section_name, date, photo=None):
+    """Save the image at path unless an identical one is already there. Returns True if it wrote one.
+    photo: an optional photo file (the story's photo.jpg) used as the background."""
+    photo_key = ""
+    if photo and Path(photo).exists():
+        photo_key = photo_source(photo) or str(Path(photo).stat().st_size)
+    else:
+        photo = None
+    parts = (VERSION, headline, tag, section, section_name, date) + ((photo_key,) if photo_key else ())
+    key = hashlib.sha1("|".join(parts).encode()).hexdigest()      # unchanged for pictures without a photo
     if path.exists():
         try:
             with Image.open(path) as old:
@@ -98,6 +119,33 @@ def write(path, headline, tag, section, section_name, date):
                     return False
         except Exception:
             pass
-    draw(headline, tag, section, section_name, date).save(path, "JPEG", quality=78, optimize=True,
+    draw(headline, tag, section, section_name, date, photo).save(path, "JPEG", quality=78, optimize=True,
                                                           progressive=True, comment=key.encode())
     return True
+
+
+def save_photo(data, path, source_url):
+    """Save downloaded photo bytes as a web-sized JPEG (at most 1600 px wide), remembering where it came from."""
+    from io import BytesIO
+    with Image.open(BytesIO(data)) as src:
+        im = src.convert("RGB")
+    if im.width < 600 or im.height < 315:
+        raise ValueError(f"photo is too small ({im.width}x{im.height})")
+    if im.width > 1600:
+        im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
+    im.save(path, "JPEG", quality=80, optimize=True, progressive=True, comment=source_url.encode())
+    return im.size
+
+
+def photo_source(path):
+    """The address a saved photo.jpg was downloaded from ("" if none)."""
+    try:
+        with Image.open(path) as im:
+            return (im.info.get("comment") or b"").decode("utf-8", "ignore")
+    except Exception:
+        return ""
+
+
+def photo_size(path):
+    with Image.open(path) as im:
+        return im.size

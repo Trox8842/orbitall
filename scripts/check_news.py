@@ -51,6 +51,32 @@ def recent():
             print(f"    {a.get('url', '')}")
 
 
+# Photo licenses OrbitAll may use (see PHOTOS.md). Never "non-commercial" (NC) or "no derivatives" (ND) licenses.
+PHOTO_LICENSES = {"Public domain", "CC0", "CC BY 2.0", "CC BY 3.0", "CC BY 4.0", "CC BY-SA 2.0", "CC BY-SA 3.0",
+                  "CC BY-SA 3.0 IGO", "CC BY-SA 4.0"}
+
+
+def photo_problems(ph):
+    """Problems with a story's optional "photo" entry (an empty list if it is fine)."""
+    if not isinstance(ph, dict):
+        return ['must be an object with url, page, credit, license and alt']
+    out = []
+    if not (ph.get("url") or "").startswith("https://"):
+        out.append("url must be the https:// address of the image file itself")
+    if not (ph.get("page") or "").startswith("https://"):
+        out.append("page must be the https:// page where the image and its license are shown")
+    if not (ph.get("credit") or "").strip():
+        out.append("needs a credit, as the source asks for it (e.g. NASA/JPL-Caltech)")
+    if ph.get("license") not in PHOTO_LICENSES:
+        out.append(f"license must be one of: {', '.join(sorted(PHOTO_LICENSES))}")
+    alt = (ph.get("alt") or "").strip()
+    if not alt or len(alt) > 150:
+        out.append("alt must describe the picture in 1 to 150 characters")
+    if len((ph.get("caption") or "")) > 200:
+        out.append("caption is over 200 characters")
+    return out
+
+
 def check():
     problems, count, urls_seen = [], 0, {}
     now = datetime.now(timezone.utc)
@@ -81,6 +107,8 @@ def check():
             problems.append(f"{name}: headline is empty (every story needs its own headline, see NEWS.md)")
         elif len(head) > MAX_HEADLINE:
             problems.append(f"{name}: headline is {len(head)} characters (max {MAX_HEADLINE})")
+        if "photo" in s:
+            problems += [f"{name}: photo {m}" for m in photo_problems(s["photo"])]
         big = (s.get("big_picture") or "").strip()
         if not big:
             problems.append(f"{name}: big_picture is empty (every story needs The Big Picture, see NEWS.md)")

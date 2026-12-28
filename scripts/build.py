@@ -15,6 +15,7 @@ Uses only the Python standard library.
 import argparse
 import html
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -461,7 +462,8 @@ def load_news(now, days=NEWS_DAYS, limit=NEWS_MAX, folder=NEWS_DIR):
                         "headline": " ".join((s.get("headline") or "").split()), "date": dt, "topic": s.get("topic") or s.get("category") or "", "summary": summary,
                         "mission": s.get("mission") or s.get("project") or "", "articles": arts,
                         "why": (s.get("why") or "").strip(), "big_picture": (s.get("big_picture") or "").strip(),
-                        "added": parse_time(s.get("added") or "") or dt})
+                        "added": parse_time(s.get("added") or "") or dt,
+                        "photo": s.get("photo") if isinstance(s.get("photo"), dict) else None})
     stories.sort(key=lambda s: s["date"], reverse=True)
     return stories[:limit]
 
@@ -476,7 +478,11 @@ def story_card(s, tags=None):
     if path:   # the headline opens OrbitAll's own page; the sources are listed under it
         links = ", ".join(f'<a href="{esc(a["url"])}" target="_blank" rel="noopener">{esc(a.get("site") or "Source")}</a>'
                           for a in s["articles"])
-        return (f'      <article class="news-card" id="{esc(s["slug"])}">\n'
+        photo = photo_file(s)
+        thumb = (f'        <a class="news-photo" href="{path}" tabindex="-1" aria-hidden="true">'
+                 f'<img src="{path}photo.jpg" alt="" loading="lazy" decoding="async"></a>\n') if photo else ""
+        return (f'      <article class="news-card{" has-photo" if photo else ""}" id="{esc(s["slug"])}">\n'
+                f'{thumb}'
                 f'        <div class="news-tags">{tags}</div>\n'
                 f'        <h3 class="news-title"><a href="{path}">{esc(headline(s))}</a></h3>\n'
                 f'        <p class="news-meta">{esc(date)}</p>\n'
@@ -519,6 +525,10 @@ STORY_CSS = """
     .story-page .news-summary { font-size: 1.12rem; }
     .story-page h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; margin: 1rem 0 0.2rem; }
     .story-page .news-meta a { color: var(--accent); }
+    .story-photo { margin: 0.3rem 0 0.2rem; }
+    .story-photo img { display: block; width: 100%; height: auto; border-radius: 12px; }
+    .story-photo figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 0.45rem; }
+    .story-photo figcaption a { color: var(--muted); }
     .story-sources { margin: 0; padding-left: 1.2rem; }
     .story-sources li { margin: 0.5rem 0; }
     .story-sources a { color: var(--accent); }
@@ -556,6 +566,47 @@ def headline(s):
     return s.get("headline") or " ".join(s["articles"][0]["title"].split())
 
 
+def photo_file(s):
+    """The story's downloaded photo (story folder/photo.jpg), or None. See PHOTOS.md."""
+    if not s.get("photo") or not story_path(s):
+        return None
+    f = ROOT / story_path(s).strip("/") / "photo.jpg"
+    return f if f.exists() else None
+
+
+def fetch_photos(stories):
+    """Download each story's photo once (the GitHub Action has the internet access and Pillow for it).
+    A photo is fetched again only if its address in the story file changes. Failures never stop the build."""
+    if not story_image:
+        return
+    for s in stories:
+        url = (s.get("photo") or {}).get("url") or ""
+        if not story_path(s) or not url.startswith(("https://", "file://")):
+            continue
+        f = ROOT / story_path(s).strip("/") / "photo.jpg"
+        if f.exists() and story_image.photo_source(f) == url:
+            continue
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                data = resp.read(25_000_000)
+            f.parent.mkdir(parents=True, exist_ok=True)
+            story_image.save_photo(data, f, url)
+            print(f"Photo saved for {s['file']}")
+        except Exception as err:
+            print(f"Photo for {s['file']} not saved: {err}")
+
+
+def photo_caption(s):
+    ph = s["photo"]
+    credit = esc(ph.get("credit") or "")
+    if (ph.get("page") or "").startswith("https://"):
+        credit = f'<a href="{esc(ph["page"])}" target="_blank" rel="noopener">{credit}</a>'
+    lic = ph.get("license") or ""
+    lic = f" ({esc(lic)})" if lic and not lic.lower().startswith("public domain") else ""
+    return f'{esc(ph.get("caption") or "")} Credit: {credit}{lic}'.strip()
+
+
 def short_text(text, limit=158):
     text = " ".join(text.split())
     if len(text) <= limit:
@@ -580,6 +631,14 @@ def story_page(home, s, related, image=None):
     folder, section = story_section(s)
     url = SITE_URL + story_path(s).lstrip("/")
     image = image or SITE_URL + "images/og-image.png"
+    photo = photo_file(s)
+    figure, images = "", [image]
+    if photo:
+        pw, phh = story_image.photo_size(photo)
+        figure = (f'      <figure class="story-photo">\n        <img src="photo.jpg" alt="{esc(s["photo"].get("alt") or "")}" '
+                  f'width="{pw}" height="{phh}" fetchpriority="high">\n'
+                  f'        <figcaption>{photo_caption(s)}</figcaption>\n      </figure>\n')
+        images = [url + "photo.jpg", image]
     image_alt = esc(headline(s)) if image.endswith("preview.jpg") else "OrbitAll logo: a blue planet with orbit rings"
     title = esc(headline(s))
     desc = esc(short_text(s["summary"]))
@@ -602,7 +661,7 @@ def story_page(home, s, related, image=None):
                                   ("/recent-launches/", "Recent launches")])
     data = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": headline(s)[:110],
             "description": short_text(s["summary"]), "datePublished": published_iso, "dateModified": published_iso, "isAccessibleForFree": True,
-            "mainEntityOfPage": url, "image": [image],
+            "mainEntityOfPage": url, "image": images,
             "author": {"@type": "Organization", "name": "OrbitAll", "url": SITE_URL + "about/"},
             "publisher": {"@type": "NewsMediaOrganization", "name": "OrbitAll", "url": SITE_URL,
                           "logo": {"@type": "ImageObject", "url": SITE_URL + "images/orbitall-logo.png"}},
@@ -653,7 +712,7 @@ def story_page(home, s, related, image=None):
       <div class="news-tags">{tags}</div>
       <h1>{title}</h1>
       <p class="news-meta">By <a href="/about/">OrbitAll</a> · <time datetime="{published_iso}">Published {published}</time>{news_from} · <a href="/{folder}/">{esc(section)}</a></p>
-      <p class="news-summary">{esc(s["summary"])}</p>
+{figure}      <p class="news-summary">{esc(s["summary"])}</p>
 {f'      <p class="news-why"><strong>THE BIG PICTURE:</strong> {esc(big)}</p>' if big else ""}
       <h2>Read the reporting</h2>
       <ol class="story-sources">
@@ -775,7 +834,8 @@ def write_story_pages(home, stories):
             if story_image:
                 tag = s["topic"] if not s["mission"] or len(s["topic"] + s["mission"]) > 34 else f'{s["topic"]} · {s["mission"]}'
                 date = f"{s['date'].strftime('%b')} {s['date'].day}, {s['date'].year}"
-                story_image.write(path.parent / "preview.jpg", headline(s), tag, folder, story_section(s)[1], date)
+                story_image.write(path.parent / "preview.jpg", headline(s), tag, folder, story_section(s)[1], date,
+                                  photo_file(s))
                 image = SITE_URL + story_path(s).lstrip("/") + "preview.jpg"
             html_text = story_page(home, s, related, image)
             if not path.exists() or path.read_text("utf-8") != html_text:
@@ -1322,16 +1382,20 @@ ABOUT_SECTIONS = [
         "and take no position.",
         "No hype, no clickbait, and no paid placements."]),
     ("Corrections", [
-        "If a story gets something wrong, please email thomastroxell88@gmail.com. We fix the story as soon as we have checked it."]),
+        "If a story gets something wrong, please tell us (see Contact below). We fix the story as soon as we have checked it."]),
     ("Where the launch data comes from", [
         "Launch times and results come from The Space Devs Launch Library 2 and are updated every hour. Launch "
         "dates often move, so check the status before you plan around one."]),
 ]
 ABOUT_PUBLISHER = "Thomas Troxell"
-ABOUT_EMAIL = "thomastroxell88@gmail.com"
-ABOUT_CONTACT = (f'Publisher: {ABOUT_PUBLISHER}. Email <a href="mailto:{ABOUT_EMAIL}">{ABOUT_EMAIL}</a> for questions, '
-                 'tips and corrections, or reach us on <a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">X</a> or '
-                 '<a href="https://bsky.app/profile/orbit-all.bsky.social" target="_blank" rel="me noopener">Bluesky</a>.')
+# The contact email is not kept in this file. The owner sets it as the GitHub repository variable
+# ORBITALL_CONTACT_EMAIL (Settings > Secrets and variables > Actions > Variables), and the workflow passes it in.
+ABOUT_EMAIL = os.environ.get("ORBITALL_CONTACT_EMAIL", "").strip()
+SOCIAL_LINKS = ('<a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">X</a> or '
+                '<a href="https://bsky.app/profile/orbit-all.bsky.social" target="_blank" rel="me noopener">Bluesky</a>')
+ABOUT_CONTACT = (f'Publisher: {ABOUT_PUBLISHER}. Email <a href="mailto:{esc(ABOUT_EMAIL)}">{esc(ABOUT_EMAIL)}</a> for questions, '
+                 f'tips and corrections, or reach us on {SOCIAL_LINKS}.' if ABOUT_EMAIL else
+                 f'Publisher: {ABOUT_PUBLISHER}. For questions, tips and corrections, reach us on {SOCIAL_LINKS}.')
 
 
 def about_page(home, stamp, readable):
@@ -1346,8 +1410,10 @@ def about_page(home, stamp, readable):
             "logo": SITE_URL + "images/orbitall-logo.png",
             "sameAs": ["https://x.com/OrbitAll88", "https://bsky.app/profile/orbit-all.bsky.social"],
             "publishingPrinciples": SITE_URL + "about/", "correctionsPolicy": SITE_URL + "about/",
-            "email": ABOUT_EMAIL, "founder": {"@type": "Person", "name": ABOUT_PUBLISHER},
-            "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "email": ABOUT_EMAIL}}
+            "founder": {"@type": "Person", "name": ABOUT_PUBLISHER}}
+    if ABOUT_EMAIL:
+        data["email"] = ABOUT_EMAIL
+        data["contactPoint"] = {"@type": "ContactPoint", "contactType": "editorial", "email": ABOUT_EMAIL}
     jsonld = '<script type="application/ld+json">\n' + json.dumps(data, indent=1) + "\n</script>"
     return subpage(home, "about", ABOUT_TITLE, ABOUT_DESC,
                    "<strong>About OrbitAll:</strong> who we are, how stories are made and how to reach us", {
@@ -1601,6 +1667,7 @@ def main():
     now = datetime.now(timezone.utc)
     global STORY_CUTOFF
     STORY_CUTOFF = now - timedelta(days=STORY_DAYS)
+    fetch_photos(load_news(now, STORY_DAYS, 5000) + load_news(now, STORY_DAYS, 5000, FUTURES_DIR))
     upcoming = [l for l in launches if not is_finished(l, now)]
     recent = [l for l in launches if is_finished(l, now)]
     recent.sort(key=lambda l: l["net"] or "", reverse=True)   # newest first

@@ -32,6 +32,12 @@ Test locally with `python scripts/build.py` (no packages needed).
 - Each story page has its own preview image (`preview.jpg`, 1200x630) for shared links, drawn by `scripts/story_image.py`
   with Pillow (installed by the GitHub Action) and the Inter font in `scripts/fonts` (SIL Open Font License).
 
+## Story photos
+- A story file may have a `photo` (see `PHOTOS.md`). The GitHub Action downloads it as `photo.jpg` in the story's folder
+  and shows it on the story page, its card and behind the headline in the shared-link picture.
+  `python3 scripts/photo_list.py` lists stories without one. The contact email on the About page comes from the
+  repository variable `ORBITALL_CONTACT_EMAIL` (Settings > Secrets and variables > Actions > Variables).
+
 ## Feeds, Google News and About
 - RSS feeds of the newest 50 stories: `feed.xml` (everything) and `<section>/feed.xml`, linked from every page's head and footer.
 - `news-sitemap.xml` lists story pages published in the last 2 days, the Google News format; `robots.txt` points to it.
