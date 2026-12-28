@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:09:05Z",
+ "updated": "2026-12-28T12:01:52Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -52,8 +52,8 @@
    "name": "Vega-C | IRIDE 1",
    "net": "2026-12-28T09:44:25Z",
    "precision": "Second",
-   "status": "Launch in Flight",
-   "status_abbrev": "In Flight",
+   "status": "Payload Deployed",
+   "status_abbrev": "Deployed",
    "rocket": "Vega-C",
    "provider": "Avio S.p.A",
    "mission": "IRIDE 1",
@@ -61,7 +61,7 @@
    "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
    "pad": "Ariane Launch Area 1 (ELV)",
    "location": "Guiana Space Centre, French Guiana",
-   "webcast_live": true,
+   "webcast_live": false,
    "streams": [
     {
      "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
