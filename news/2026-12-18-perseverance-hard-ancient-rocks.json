@@ -13,5 +13,13 @@
       "published": "2026-12-18T12:00:00Z"
     }
   ],
-  "added": "2026-12-21T19:50:00Z"
+  "added": "2026-12-21T19:50:00Z",
+  "photo": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/missions/mars2020/2026/perseverance-rover-updates/Mars_Perseverance_SI1_2064_0850174200_195ECM_N0930254SRLC08068_000025J.jpg",
+    "page": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+    "credit": "NASA/JPL-Caltech",
+    "license": "Public domain",
+    "alt": "Close-up of the rough, uneven surface of a Martian rock ground down by Perseverance's abrasion tool",
+    "caption": "The rough “Tsipale” abrasion patch, imaged by Perseverance's WATSON camera."
+  }
 }

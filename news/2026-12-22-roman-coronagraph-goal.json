@@ -13,5 +13,13 @@
       "published": "2026-12-22T12:00:00Z"
     }
   ],
-  "added": "2026-12-28T20:30:00Z"
+  "added": "2026-12-28T20:30:00Z",
+  "photo": {
+    "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/E2-dark_hole_data_illustration.jpg",
+    "page": "https://www.jpl.nasa.gov/images/pia26279-roman-coronagraph-digging-the-dark-hole/",
+    "credit": "NASA/JPL-Caltech",
+    "license": "Public domain",
+    "alt": "Three camera readouts from Roman's coronagraph, with starlight fading from left to right as a dark region grows",
+    "caption": "Readouts from the Roman Coronagraph's camera in a test, showing its deformable mirrors removing more and more starlight."
+  }
 }

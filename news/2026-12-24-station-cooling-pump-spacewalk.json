@@ -25,5 +25,13 @@
       "published": "2026-12-28T02:16:00Z"
     }
   ],
-  "added": "2026-12-25T21:10:18Z"
+  "added": "2026-12-25T21:10:18Z",
+  "photo": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2023/03/s130e012150.jpg",
+    "page": "https://www.nasa.gov/image-article/international-space-station-46/",
+    "credit": "NASA",
+    "license": "Public domain",
+    "alt": "The International Space Station with its solar arrays, above Earth's horizon and the blackness of space",
+    "caption": "The International Space Station, photographed from space shuttle Endeavour in February 2010."
+  }
 }

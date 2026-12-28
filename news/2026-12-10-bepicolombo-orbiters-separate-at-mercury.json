@@ -19,5 +19,13 @@
       "published": "2026-12-11T00:00:00Z"
     }
   ],
-  "added": "2026-12-19T03:05:47Z"
+  "added": "2026-12-19T03:05:47Z",
+  "photo": {
+    "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2025/01/best_images_from_bepicolombo_s_sixth_mercury_flyby/26527094-1-eng-GB/Best_images_from_BepiColombo_s_sixth_Mercury_flyby.jpg",
+    "page": "https://www.esa.int/media/best-images-from-bepicolombo-s-sixth-mercury-flyby",
+    "credit": "ESA/BepiColombo/MTM",
+    "license": "CC BY-SA 3.0 IGO",
+    "alt": "Black-and-white views of Mercury's cratered surface taken by BepiColombo's monitoring cameras",
+    "caption": "Mercury seen by BepiColombo's monitoring cameras during its sixth flyby, on 8 January 2025."
+  }
 }
