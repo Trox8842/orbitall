@@ -1,58 +1,88 @@
 {
- "checked": "2026-12-28T15:06:40Z",
+ "checked": "2026-12-28T16:05:22Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-28T15:06:40Z",
+   "last_ok": "2026-12-28T16:05:22Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-28T15:06:40Z",
+   "last_ok": "2026-12-28T16:05:22Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-28T15:06:40Z",
+   "last_ok": "2026-12-28T16:05:22Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-28T15:06:40Z",
+   "last_ok": "2026-12-28T16:05:22Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-28T15:06:40Z",
+   "last_ok": "2026-12-28T16:05:22Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-28T15:06:40Z",
+   "last_ok": "2026-12-28T16:05:22Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-28T15:06:40Z",
+   "last_ok": "2026-12-28T16:05:22Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-28T15:06:40Z",
+   "last_ok": "2026-12-28T16:05:22Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-28T15:06:40Z",
+   "last_ok": "2026-12-28T16:05:22Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-28T15:06:40Z",
+   "last_ok": "2026-12-28T16:05:22Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "site": "NASA",
+   "published": "2026-12-28T15:25:51Z",
+   "about": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-28T16:05:22Z"
+  },
+  {
+   "title": "Webb Telescope Brings Hidden Stars to Light",
+   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "site": "NASA",
+   "published": "2026-12-28T15:13:01Z",
+   "about": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashe",
+   "topic_hint": "Telescopes",
+   "flag": "photo page, not an article",
+   "found": "2026-12-28T16:05:22Z"
+  },
+  {
+   "title": "Avio Completes Third and Final Vega C Mission of 2026",
+   "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+   "site": "European Spaceflight",
+   "published": "2026-12-28T15:02:43Z",
+   "about": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The launch took place fi",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-28T16:05:22Z"
+  },
   {
    "title": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
    "url": "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html",
