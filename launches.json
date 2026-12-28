@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:01:52Z",
+ "updated": "2026-12-28T13:28:58Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -1987,65 +1987,6 @@
      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
      "site": "NASASpaceflight",
      "published": "2026-12-14T22:58:33Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-   "slug": "electron-insight-in-shining-armor-blacksky-gen-3-6",
-   "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
-   "net": "2026-12-14T12:34:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Electron",
-   "provider": "Rocket Lab",
-   "mission": "Insight In Shining Armor (BlackSky Gen-3 6)",
-   "orbit": "Low Earth Orbit",
-   "description": "Note: Payload and customer identities were not publicly announced. 6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "pad": "Rocket Lab Launch Complex 1A",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "Rocket Lab put an Earth-imaging satellite into orbit for a customer it did not name. Three days later BlackSky said its sixth Gen-3 satellite, which sees details about 35 cm across, had sent first images within 36 hours of launch.",
-   "briefing_articles": [
-    {
-     "title": "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026",
-     "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and",
-     "site": "Rocket Lab",
-     "published": "2026-12-15T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "BlackSky's Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch",
-     "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
-     "site": "BlackSky",
-     "published": "2026-12-17T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": [
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
-     "roundup": true
-    },
-    {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-08T19:55:38Z",
      "roundup": true
     }
    ]
