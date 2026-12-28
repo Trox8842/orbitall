@@ -121,6 +121,8 @@ Only after the result is in the launch data or in a reliable source you opened. 
   - A light preference that leaves room to disagree. Never a view on the news itself, politics, or one company or country
     against another, and never a made-up personal story. Any fact in it must be true.
   - Vary the wording, and don't repeat a recent question or answer.
+  - The owner's own view (Dec 27, 2026): the next big step in space is permanent infrastructure on the Moon. When a
+    question touches on that, answer with it, as a theory and not a fact.
 - Leave the question and the answer out when the news is serious: a failure with injuries or a loss, or a weapon.
 - **Every news post has the 👉 call to action** (owner's request, Dec 23, 2026). "Space articles" can name
   the topic instead ("Moon articles"). Never drop it.
@@ -180,9 +182,9 @@ python3 scripts/story_post.py --log <slug>    # after the post is written; commi
 - The question and our quick answer follow template 4's rules. Example of the style:
 
   ```
-  🚀 SpaceX just caught an entire Starship, booster and ship. That's a first for any orbital rocket.
+  🚀 SpaceX caught an entire Starship, booster and ship: a first for an orbital rocket.
 
-  What's the next big step in space? Our vote: people on Mars.
+  What's the next big step in space? Our theory: permanent infrastructure on the Moon.
 
   👉 Read more SpaceX articles and get launch times on our website: https://orbitallspace.com/spacex/
   #Starship #SpaceX
