@@ -1,51 +1,7 @@
 {
- "updated": "2026-12-28T13:28:58Z",
+ "updated": "2026-12-28T15:06:46Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "slug": "electron-the-fast-and-the-curious-blacksky-gen-3-7",
-   "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
-   "net": "2026-12-27T13:56:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Electron",
-   "provider": "Rocket Lab",
-   "mission": "The Fast And The Curious (BlackSky Gen-3 7)",
-   "orbit": "Low Earth Orbit",
-   "description": "Note: Payload and customer identities were not publicly announced. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "pad": "Rocket Lab Launch Complex 1A",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "Electron put one Earth-imaging satellite for an unnamed customer into a 470 km orbit on Dec 27. Launch trackers list it as a seventh BlackSky Gen-3, which photographs details about 35 cm across mainly for government users, but the customer is not confirmed.",
-   "briefing_articles": [
-    {
-     "title": "MISSION SUCCESS: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch",
-     "url": "https://www.globenewswire.com/news-release/2026/12/27/3427544/0/en/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch.html",
-     "site": "Rocket Lab (GlobeNewswire)",
-     "published": "2026-12-27T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "BlackSky's Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch",
-     "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
-     "site": "BlackSky",
-     "published": "2026-12-17T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": []
-  },
   {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "slug": "vega-c-iride-1",
@@ -1108,6 +1064,101 @@
      "roundup": false
     }
    ]
+  },
+  {
+   "id": "a5556e79-a01f-48c6-b822-69bbadb4460d",
+   "slug": "falcon-9-block-5-crew-14",
+   "name": "Falcon 9 Block 5 | Crew-14",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "Crew-14",
+   "orbit": "Low Earth Orbit",
+   "description": "SpaceX Crew-14 is the fourteenth crewed operational flight of a Crew Dragon spacecraft to the International Space Station as part of NASA's Commercial Crew Program.",
+   "pad": "Space Launch Complex 40",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": [
+    {
+     "title": "NASA Shares SpaceX Crew-14 Assignments for Space Station Mission",
+     "url": "https://www.nasa.gov/news-release/nasa-shares-spacex-crew-14-assignments-for-space-station-mission/",
+     "site": "NASA",
+     "published": "2026-09-24T21:15:46Z",
+     "roundup": false
+    },
+    {
+     "title": "NASA will pay Boeing more than twice as much as SpaceX for crew seats",
+     "url": "https://arstechnica.com/science/2022/09/nasa-will-pay-boeing-more-than-twice-as-much-as-spacex-for-crew-seats/",
+     "site": "Arstechnica",
+     "published": "2022-09-01T13:31:26Z",
+     "roundup": true
+    },
+    {
+     "title": "NASA and SpaceX finalize extension of commercial crew contract",
+     "url": "https://spacenews.com/nasa-and-spacex-finalize-extension-of-commercial-crew-contract/",
+     "site": "SpaceNews",
+     "published": "2022-09-01T07:41:20Z",
+     "roundup": true
+    }
+   ]
+  },
+  {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "slug": "electron-the-fast-and-the-curious-blacksky-gen-3-7",
+   "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
+   "net": "2026-12-27T13:56:00Z",
+   "precision": "Minute",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Electron",
+   "provider": "Rocket Lab",
+   "mission": "The Fast And The Curious (BlackSky Gen-3 7)",
+   "orbit": "Low Earth Orbit",
+   "description": "Note: Payload and customer identities were not publicly announced. 7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "pad": "Rocket Lab Launch Complex 1A",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "Electron put one Earth-imaging satellite for an unnamed customer into a 470 km orbit on Dec 27. Launch trackers list it as a seventh BlackSky Gen-3, which photographs details about 35 cm across mainly for government users, but the customer is not confirmed.",
+   "briefing_articles": [
+    {
+     "title": "MISSION SUCCESS: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch",
+     "url": "https://www.globenewswire.com/news-release/2026/12/27/3427544/0/en/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch.html",
+     "site": "Rocket Lab (GlobeNewswire)",
+     "published": "2026-12-27T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "BlackSky's Newest Gen-3 Satellite Delivers First-light Imagery Within 36 Hours of Launch",
+     "url": "https://blacksky.com/press-releases/blackskys-newest-gen-3-satellite-delivers-first-light-imagery-within-36-hours-of-launch/",
+     "site": "BlackSky",
+     "published": "2026-12-17T00:00:00Z",
+     "impact": false
+    }
+   ],
+   "landing": [],
+   "news": []
   },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
