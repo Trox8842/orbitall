@@ -1,0 +1,23 @@
+{
+ "launch_id": "21561fba-dc41-41b3-9d18-e13339fc3396",
+ "launch_name": "H3-30 | IGS Optical Time Diversification 1",
+ "why_it_matters": "Japan's government uses its Information Gathering Satellites for security and crisis management. This optical satellite will photograph sites at different times of day, part of a plan to see any spot at least twice daily. It is also the first H3 launch run by Mitsubishi Heavy Industries.",
+ "classified": true,
+ "articles": [
+  {
+   "title": "Japan to Transfer H3 Rocket Launch Operations to Mitsubishi",
+   "url": "https://www.nippon.com/en/articles/-/57796",
+   "site": "Nippon.com (Jiji Press)",
+   "published": "2026-11-20T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "情報収集衛星を搭載する「H3」ロケット11号機の打ち上げ予定日が発表 2027年1月に打ち上げへ",
+   "url": "https://sorae.info/space/20261123-h3f11.html",
+   "site": "sorae (Japanese)",
+   "published": "2026-11-23T00:00:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-28T21:26:37Z"
+}

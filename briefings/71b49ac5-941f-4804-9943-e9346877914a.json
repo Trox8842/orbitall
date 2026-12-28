@@ -5,26 +5,19 @@
  "classified": true,
  "articles": [
   {
-   "title": "China Launches Fifth Yaogan-50 Satellite From Taiyuan",
-   "url": "https://thedefensepost.com/2026/12/19/china-launches-fifth-yaogan-50-satellite-from-taiyuan/",
-   "site": "The Defense Post",
-   "published": "2026-12-19T00:00:00Z",
-   "angle": "coverage"
-  },
-  {
-   "title": "China launches new remote sensing satellite into orbit",
-   "url": "https://saudigazette.com.sa/article/667082/world/china-launches-new-remote-sensing-satellite-into-orbit",
-   "site": "Saudi Gazette",
-   "published": "2026-12-19T13:22:00Z",
-   "angle": "coverage"
-  },
-  {
    "title": "China launches new remote sensing satellite",
    "url": "https://www.globaltimes.cn/page/202612/1376530.shtml",
    "site": "Global Times",
    "published": "2026-12-19T00:57:00Z",
    "angle": "coverage"
+  },
+  {
+   "title": "China Launches Fifth Yaogan-50 Satellite From Taiyuan",
+   "url": "https://thedefensepost.com/2026/12/19/china-launches-fifth-yaogan-50-satellite-from-taiyuan/",
+   "site": "The Defense Post",
+   "published": "2026-12-19T00:00:00Z",
+   "angle": "coverage"
   }
  ],
- "updated": "2026-12-24T21:20:44Z"
+ "updated": "2026-12-28T21:26:37Z"
 }

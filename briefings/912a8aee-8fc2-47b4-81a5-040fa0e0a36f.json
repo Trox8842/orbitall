@@ -1,30 +1,23 @@
 {
  "launch_id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
  "launch_name": "Vega-C | IRIDE 1",
- "why_it_matters": "Six Italian radar satellites will begin a 12-satellite fleet that regularly images Italy to spot changes on the ground. Public bodies such as Civil Protection plan to use IRIDE data to watch landslide risk, wildfires, coastlines and infrastructure.",
+ "why_it_matters": "Six Italian radar satellites reached orbit on December 28, bringing Italy's IRIDE Earth observation fleet to 45 satellites. Italian public bodies will use their high-resolution images to track ground movement, fires, coastlines and key infrastructure.",
  "classified": false,
  "articles": [
   {
-   "title": "Moving ahead with Italy's constellation of Earth observation satellites",
-   "url": "https://www.esa.int/Applications/Observing_the_Earth/Moving_ahead_with_Italy_s_constellation_of_Earth_observation_satellites",
+   "title": "Six radar satellites join Italy's IRIDE",
+   "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
    "site": "ESA",
-   "published": "2024-10-16T00:00:00Z",
+   "published": "2026-12-28T00:00:00Z",
    "angle": "impact"
   },
   {
-   "title": "Avio: new launch data for flight VV31",
-   "url": "https://www.avionews.it/?item=1272098",
-   "site": "AVIONEWS",
-   "published": "2026-12-23T14:39:00Z",
-   "angle": "coverage"
-  },
-  {
-   "title": "Europe's Vega-C rocket launch postponed after Ariane 6 delay",
-   "url": "https://whtc.com/2026/12/22/europes-vega-c-rocket-launch-postponed-after-ariane-6-delay/",
-   "site": "Reuters (via WHTC)",
-   "published": "2026-12-22T00:00:00Z",
+   "title": "Avio Completes Third and Final Vega C Mission of 2026",
+   "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026",
+   "site": "European Spaceflight",
+   "published": "2026-12-28T00:00:00Z",
    "angle": "coverage"
   }
  ],
- "updated": "2026-12-26T21:21:26Z"
+ "updated": "2026-12-28T21:26:37Z"
 }
