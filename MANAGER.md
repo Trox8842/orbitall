@@ -44,6 +44,7 @@ the best 1 to 3 articles, covered again only for a breakthrough or real change. 
    `gh run list -R Trox8842/orbitall --limit 10` for failed runs, and open the home page and one other page
    (a different one each day) with WebFetch to see that they load and look complete. WebFetch may show a copy that is a few hours
    old, so trust `launches.json` for how fresh the data is.
+   If you use a browser instead, open `https://orbitallspace.com/?count=off` in it first, so Claude's visits aren't counted (see `README.md`).
 3. **Task check.** List the scheduled tasks and compare them with the table. Flag one that is missing, turned off,
    failed, or whose last run is older than its schedule allows. Then look for its result, because a run can end
    "succeeded" without doing its job: new files in `news/`, `futures/` or `briefings/`, or a new line in `social_log.json`.

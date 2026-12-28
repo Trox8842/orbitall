@@ -44,3 +44,7 @@ Test locally with `python scripts/build.py` (no packages needed).
   sets no analytics cookies in the EU/EEA, the UK or Switzerland. Edit it in `index.html` only.
 - Opening `https://orbitallspace.com/?count=off` once in a browser stops Google Analytics counting it (the owner's own
   visits); `?count=on` starts again. Cloudflare still counts it.
+- **Claude's own visits must not be counted** (owner's rule, Dec 28, 2026). Before looking at the live site in any browser
+  (built-in, cloud or Chrome), open `https://orbitallspace.com/?count=off` first and check the "Done" note. A browser that
+  starts fresh each time needs it every session. WebFetch is fine: it doesn't run the counter. Open as few live pages as
+  the check needs, because Cloudflare still counts them. Never put this link in a post, story or newsletter.

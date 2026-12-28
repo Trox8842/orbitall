@@ -113,6 +113,8 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
 7. End with a short summary: the stories added (topic and first words of each summary) and
    anything skipped, with the coverage report from `ARTICLES.md`.
 
+If you look at the live site in a browser, open `https://orbitallspace.com/?count=off` in it first (see `README.md`).
+
 ## On the site
 
 `SpaceX` stories go only on the SpaceX page (`spacex/`), never on the Deep space news page (owner's request,
