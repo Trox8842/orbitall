@@ -498,6 +498,12 @@ def story_card(s, tags=None):
 
 
 # ---- Story pages: <section>/<file name>/ ------------------------------------
+try:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import story_image                 # needs Pillow; without it pages use the site's own preview image
+except ImportError:
+    story_image = None
+
 # Each story has its own page for STORY_DAYS days. After that the build deletes the page, and 404.html
 # sends anyone who follows an old link to the story's section page. So the site never grows without end.
 STORY_DAYS = 90
@@ -556,7 +562,7 @@ def short_text(text, limit=158):
     return text[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 
-def story_page(home, s, related):
+def story_page(home, s, related, image=None):
     """A lean page for one story, using the home page's styles, counters, sign-up box and footer."""
     def part(pattern):
         m = re.search(pattern, home, re.S)
@@ -572,6 +578,8 @@ def story_page(home, s, related):
     sky_script = part(r'<script>\s*// ---- Night sky background.*?</script>')
     folder, section = story_section(s)
     url = SITE_URL + story_path(s).lstrip("/")
+    image = image or SITE_URL + "images/og-image.png"
+    image_alt = esc(headline(s)) if image.endswith("preview.jpg") else "OrbitAll logo: a blue planet with orbit rings"
     title = esc(headline(s))
     desc = esc(short_text(s["summary"]))
     date = f"{s['date'].strftime('%B')} {s['date'].day}, {s['date'].year}"
@@ -589,7 +597,7 @@ def story_page(home, s, related):
                                   ("/recent-launches/", "Recent launches")])
     data = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": headline(s)[:110],
             "description": short_text(s["summary"]), "datePublished": s["date"].strftime("%Y-%m-%dT%H:%M:%SZ"),
-            "mainEntityOfPage": url, "image": [SITE_URL + "images/og-image.png"],
+            "mainEntityOfPage": url, "image": [image],
             "author": {"@type": "Organization", "name": "OrbitAll", "url": SITE_URL},
             "publisher": {"@type": "Organization", "name": "OrbitAll", "url": SITE_URL,
                           "logo": {"@type": "ImageObject", "url": SITE_URL + "images/orbitall-logo.png"}},
@@ -610,13 +618,13 @@ def story_page(home, s, related):
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{SITE_URL}images/og-image.png">
+  <meta property="og:image" content="{image}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="OrbitAll logo: a blue planet with orbit rings">
+  <meta property="og:image:alt" content="{image_alt}">
   <meta property="article:published_time" content="{s['date'].strftime('%Y-%m-%dT%H:%M:%SZ')}">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="{SITE_URL}images/og-image.png">
+  <meta name="twitter:image" content="{image}">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
   <link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48.png">
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
@@ -681,7 +689,13 @@ def write_story_pages(home, stories):
             related = (group[i + 1:] + group[:i][::-1])[:4]
             path = ROOT / story_path(s).strip("/") / "index.html"
             path.parent.mkdir(parents=True, exist_ok=True)
-            html_text = story_page(home, s, related)
+            image = None
+            if story_image:
+                tag = s["topic"] if not s["mission"] or len(s["topic"] + s["mission"]) > 34 else f'{s["topic"]} · {s["mission"]}'
+                date = f"{s['date'].strftime('%b')} {s['date'].day}, {s['date'].year}"
+                story_image.write(path.parent / "preview.jpg", headline(s), tag, folder, story_section(s)[1], date)
+                image = SITE_URL + story_path(s).lstrip("/") + "preview.jpg"
+            html_text = story_page(home, s, related, image)
             if not path.exists() or path.read_text("utf-8") != html_text:
                 path.write_text(html_text, "utf-8")
             written.append((story_path(s).strip("/"), s))

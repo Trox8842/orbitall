@@ -29,6 +29,8 @@ Test locally with `python scripts/build.py` (no packages needed).
 - Every story in `news/` and `futures/` from the last 90 days gets its own page at `<section>/<file name>/`
   (`STORY_DAYS` in `scripts/build.py`), listed in `sitemap.xml`. Headlines on the section pages open it.
 - After 90 days the build deletes the page; `404.html` sends old links to the section page, so the site doesn't grow without end.
+- Each story page has its own preview image (`preview.jpg`, 1200x630) for shared links, drawn by `scripts/story_image.py`
+  with Pillow (installed by the GitHub Action) and the Inter font in `scripts/fonts` (SIL Open Font License).
 
 ## Rocket pages
 - `scripts/build.py` also writes `rockets/<rocket>/` for every rocket in `rocket_guides.json` (Falcon 9, Starship,

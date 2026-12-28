@@ -17,6 +17,7 @@ on:
       - "article_log.json"
       - "article_sources.json"
       - "rocket_guides.json"
+      - "scripts/story_image.py"
       - ".github/workflows/update-launches.yml"
 
 permissions:
@@ -35,6 +36,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Install Pillow (draws the story preview images)
+        run: pip install "pillow==11.3.0"
 
       - name: Collect new articles for the news runs
         continue-on-error: true       # a feed problem never stops the launch list
