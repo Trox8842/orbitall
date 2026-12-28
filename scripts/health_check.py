@@ -83,6 +83,18 @@ def main():
     missing = [p for p in pages if f'href="{p}"' not in home and f'href="/{p}"' not in home]
     say(not missing, "pages without a link on the home page: " + (", ".join(missing) or "none"))
 
+    # Visitor count: each page needs both counters exactly once, and both must skip browsers that opened ?count=off.
+    parts = {'gtag("config", "G-K107FGLV17"': 1, "static.cloudflareinsights.com/beacon.min.js": 1,
+             'localStorage.getItem("orbitall-no-count") === "1") return;': 1, "if (skip) return;": 1}
+    wrong = []
+    for p in ["", *pages]:
+        f = ROOT / p / "index.html" if not p.endswith(".html") else ROOT / p
+        html = f.read_text("utf-8") if f.exists() else ""
+        if any(html.count(text) != n for text, n in parts.items()):
+            wrong.append(p or "home page")
+    say(not wrong, "pages where the visitor counters are missing, doubled or not skipping our own visits: "
+        + (", ".join(wrong) or "none"))
+
     print(f"\nADDED SINCE {since:%b %d %H:%M} UTC")
     fresh = [(n, s) for n, s in everything if (parse_date(s.get("added")) or since) > since]
     for name, s in fresh:

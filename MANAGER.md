@@ -21,6 +21,12 @@ presented, is made to bring more views and newsletter subscribers from our conte
 - **Suggestions:** put the one likely to bring the most views or subscribers first, and say why. Use real numbers
   (the visitor report, Search Console) when there are any; never guess them.
 - **Trust brings people back:** never trade facts for clicks. No clickbait, hype, opinion or filler.
+- **A true visitor count** (owner's priority, Dec 28, 2026): income decisions will rest on it, so protect it every day.
+  - Report the "likely human" visits and Google's engaged sessions, never the raw count alone, and call them estimates.
+  - Never let our own visits in: open `https://orbitallspace.com/?count=off` before looking at the live site in a browser.
+  - `scripts/health_check.py` checks that both counters are on every page once and skip our own visits. A CHECK there
+    goes at the top of the problems, because visits missed or counted twice can't be corrected later.
+  - Tell the owner before any change to the counters, and note its date, so a jump or dip isn't mistaken for readers.
 - **Revenue comes later:** don't add or suggest affiliate links or sponsors until views have grown significantly (the
   visitor report tracks the milestones). They will need a clear notice to readers.
 
