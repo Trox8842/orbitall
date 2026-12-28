@@ -1,58 +1,88 @@
 {
- "checked": "2026-12-28T04:20:38Z",
+ "checked": "2026-12-28T06:17:00Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-28T04:20:38Z",
+   "last_ok": "2026-12-28T06:17:00Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-28T04:20:38Z",
+   "last_ok": "2026-12-28T06:17:00Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-28T04:20:38Z",
+   "last_ok": "2026-12-28T06:17:00Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-28T04:20:38Z",
+   "last_ok": "2026-12-28T06:17:00Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-28T04:20:38Z",
+   "last_ok": "2026-12-28T06:17:00Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-28T04:20:38Z",
+   "last_ok": "2026-12-28T06:17:00Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-28T04:20:38Z",
+   "last_ok": "2026-12-28T06:17:00Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-28T04:20:38Z",
+   "last_ok": "2026-12-28T06:17:00Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-28T04:20:38Z",
+   "last_ok": "2026-12-28T06:17:00Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-28T04:20:38Z",
+   "last_ok": "2026-12-28T06:17:00Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "site": "NASA",
+   "published": "2026-12-28T05:05:00Z",
+   "about": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
+   "topic_hint": "Moon",
+   "flag": "picture of the day",
+   "found": "2026-12-28T06:17:00Z"
+  },
+  {
+   "title": "Counting Down to 2027: Four",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+   "site": "NASA",
+   "published": "2026-12-28T05:01:00Z",
+   "about": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-28T06:17:00Z"
+  },
+  {
+   "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+   "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
+   "site": "NASASpaceflight",
+   "published": "2026-12-28T04:44:00Z",
+   "about": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com.",
+   "topic_hint": "Moon",
+   "flag": "",
+   "found": "2026-12-28T06:17:00Z"
+  },
   {
    "title": "Alien Rings Could Be Brighter Than Their Own Planets",
    "url": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets",
