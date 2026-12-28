@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-28T09:23:55Z",
+ "checked": "2026-12-28T11:09:00Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-28T09:23:55Z",
+   "last_ok": "2026-12-28T11:09:00Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-28T09:23:55Z",
+   "last_ok": "2026-12-28T11:09:00Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-28T09:23:55Z",
+   "last_ok": "2026-12-28T11:09:00Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-28T09:23:55Z",
+   "last_ok": "2026-12-28T11:09:00Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-28T09:23:55Z",
+   "last_ok": "2026-12-28T11:09:00Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-28T09:23:55Z",
+   "last_ok": "2026-12-28T11:09:00Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-28T09:23:55Z",
+   "last_ok": "2026-12-28T11:09:00Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-28T09:23:55Z",
+   "last_ok": "2026-12-28T11:09:00Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-28T09:23:55Z",
+   "last_ok": "2026-12-28T11:09:00Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-28T09:23:55Z",
+   "last_ok": "2026-12-28T11:09:00Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "ISS astronauts partially repair cooling system during second spacewalk",
+   "url": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html",
+   "site": "Phys.org",
+   "published": "2026-12-28T10:50:10Z",
+   "about": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, NASA said.",
+   "topic_hint": "Human spaceflight",
+   "flag": "",
+   "found": "2026-12-28T11:09:00Z"
+  },
   {
    "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
    "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/",
