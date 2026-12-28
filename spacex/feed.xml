@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>OrbitAll: SpaceX</title>
+    <link>https://orbitallspace.com/spacex/</link>
+    <description>SpaceX news: Starship, the Moon lander, Starlink and more.</description>
+    <language>en</language>
+    <atom:link href="https://orbitallspace.com/spacex/feed.xml" rel="self" type="application/rss+xml"/>
+    <image><url>https://orbitallspace.com/images/apple-touch-icon.png</url><title>OrbitAll: SpaceX</title><link>https://orbitallspace.com/spacex/</link></image>
+    <item>
+      <title>First Super Heavy booster stands on SpaceX&#x27;s Florida launch pad</title>
+      <link>https://orbitallspace.com/spacex/2026-12-18-starship-booster-florida-pad/</link>
+      <guid isPermaLink="true">https://orbitallspace.com/spacex/2026-12-18-starship-booster-florida-pad/</guid>
+      <pubDate>Mon, 28 Dec 2026 20:30:00 +0000</pubDate>
+      <category>SpaceX</category>
+      <description>&lt;p&gt;SpaceX placed a Super Heavy booster on its Florida launch mount at Launch Complex 39A for the first time on Dec. 17. Booster 24, flown in without engines, was there to test propellant loading with the new pad.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The Big Picture:&lt;/strong&gt; SpaceX has talked of a first Starship flight from Florida in early 2027. Launching from Kennedy would matter for NASA&amp;#x27;s Artemis Moon landings, which use a Starship lander.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href=&quot;https://newspaceeconomy.ca/2026/12/18/spacex-super-heavy-booster-24-pad-39a-florida/&quot;&gt;New Space Economy&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://orbitallspace.com/spacex/2026-12-18-starship-booster-florida-pad/preview.jpg" length="61561" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>SpaceX catches both halves of Starship for the first time</title>
+      <link>https://orbitallspace.com/spacex/2026-12-22-starship-double-catch/</link>
+      <guid isPermaLink="true">https://orbitallspace.com/spacex/2026-12-22-starship-double-catch/</guid>
+      <pubDate>Wed, 23 Dec 2026 02:30:00 +0000</pubDate>
+      <category>SpaceX</category>
+      <description>&lt;p&gt;SpaceX caught both parts of its giant Starship rocket on one mission, the booster on Dec. 21 and the ship on Dec. 22 after about 22 hours in orbit. No orbital rocket had ever been fully recovered before.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The Big Picture:&lt;/strong&gt; Most rockets are thrown away or only partly reused. Flying every part again could make launches much cheaper, which is SpaceX&amp;#x27;s goal.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href=&quot;https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890&quot;&gt;ABC News&lt;/a&gt;, &lt;a href=&quot;https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/&quot;&gt;Reuters via The Spokesman-Review&lt;/a&gt;, &lt;a href=&quot;https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204&quot;&gt;Gizmodo&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://orbitallspace.com/spacex/2026-12-22-starship-double-catch/preview.jpg" length="57713" type="image/jpeg"/>
+    </item>
+  </channel>
+</rss>
