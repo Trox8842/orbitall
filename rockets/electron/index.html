@@ -1495,7 +1495,9 @@
     where to watch and the week's biggest space stories, in your inbox every Monday.</p>
     <p class="about-note">Launch data comes from The Space Devs Launch Library 2 and is updated every hour. "NET" means
     "no earlier than": launch dates often move, so check the status before you plan around one. Visits are counted with
-    Cloudflare Web Analytics, which doesn't use cookies or collect personal data.</p>
+    Cloudflare Web Analytics, which doesn't use cookies, and Google Analytics, which uses cookies to tell new visitors from
+    returning ones, except in the EU/EEA, the UK and Switzerland, where its cookies are off. Advertising cookies are off for
+    everyone. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses this data</a>.</p>
   </div>
 
   <footer>
@@ -1884,6 +1886,26 @@
       start();
     })();
   </script>
+  <!-- Google Analytics --><script>
+    // Counts readers on the live site only, and skips browsers that say they are automated.
+    // No ad cookies anywhere; no analytics cookies in the EU/EEA, the UK or Switzerland.
+    (function () {
+      if (!/(^|\.)orbitallspace\.com$/.test(location.hostname) || navigator.webdriver) return;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      var off = { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" };
+      gtag("consent", "default", Object.assign({ analytics_storage: "granted" }, off));
+      gtag("consent", "default", Object.assign({ analytics_storage: "denied", region: ["AT", "BE", "BG", "HR", "CY", "CZ",
+        "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IS", "IE", "IT", "LV", "LI", "LT", "LU", "MT", "NL", "NO", "PL", "PT",
+        "RO", "SK", "SI", "ES", "SE", "GB", "CH"] }, off));
+      gtag("js", new Date());
+      gtag("config", "G-K107FGLV17", { allow_google_signals: false, allow_ad_personalization_signals: false });
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=G-K107FGLV17";
+      document.head.appendChild(s);
+    })();
+  </script><!-- End Google Analytics -->
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0546e0ffca974d2db9d71ab860f82aa2"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -39,3 +39,6 @@ Test locally with `python scripts/build.py` (no packages needed).
 ## Visitor counter
 - Cloudflare Web Analytics: one script line just before `</body>` in `index.html`. `scripts/build.py` copies it to every
   other page. Keep the privacy sentence in the About note in step with it.
+- Google Analytics (added Dec 27, 2026, ID G-K107FGLV17): the block just above the Cloudflare line in `index.html`, copied
+  the same way. Runs only on orbitallspace.com, skips browsers that report they are automated, never sets ad cookies, and
+  sets no analytics cookies in the EU/EEA, the UK or Switzerland. Edit it in `index.html` only.
