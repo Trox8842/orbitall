@@ -62,6 +62,7 @@ Never tell readers our writing is "plain English" or "explained simply" (condesc
    | OrbitAll deep space news | Mon, Thu 2:38 PM | new `news/` files or `article_log.json` decisions |
    | OrbitAll Future of Space news | Tue, Fri 3:17 PM | new `futures/` files or `article_log.json` decisions |
    | OrbitAll daily mission briefings | daily 4:19 PM | updated `briefings/`, unless `briefing_queue.py` is empty |
+   | OrbitAll story photos | Mon, Thu 5:23 PM | `photo` entries in new `news/` or `futures/` files and `photo.jpg` on the site (`scripts/photo_list.py --all`) |
    | OrbitAll story post, 9 AM | Mon, Wed, Thu 8:41 AM | a new line in `social_log.json` |
    | OrbitAll evening posts | daily 6:41 PM | last run succeeded; `launch:` lines in `social_log.json` on days with a result |
    | OrbitAll weekly newsletter draft | Sun 4:02 PM | last run succeeded |
