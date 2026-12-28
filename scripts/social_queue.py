@@ -110,6 +110,7 @@ def evening(day):
         print(f"  When: {when_et(l)} | Status: {l['status']}{extra}")
         print(f"  Why: {l.get('why') or l.get('description') or 'nothing on the site yet'}")
         print(f"  Stream listed: {'yes' if l.get('streams') else 'no'} | Link: {SITE}#{l['slug']}")
+        print("  Picture: Rocket liftoff (images/social/rocket-liftoff.jpg)")
 
     for title, rows in (("RESULTS SINCE NOON", results), ("MOVED OR CHANGED SINCE NOON", moved),
                         ("NEW SINCE NOON, launching before the next noon", added)):
@@ -169,6 +170,7 @@ def main():
         print(f"  When: {when_et(l)} -> say \"{day_word(l, noon)}\" | Status: {l['status']}")
         print(f"  Why: {l.get('why') or l.get('description') or 'nothing on the site yet'}")
         print(f"  Stream listed: {'yes' if l.get('streams') else 'no'} | Link: {SITE}#{l['slug']}")
+        print("  Picture: Rocket liftoff (images/social/rocket-liftoff.jpg)")
     if not coming:
         print("None.")
 

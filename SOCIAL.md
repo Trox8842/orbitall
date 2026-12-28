@@ -77,6 +77,9 @@ Watch live + your local time: https://orbitallspace.com/#<slug>
   weekday: `<flag> Early tomorrow: <Launch name> is set for <time> ET <weekday>.`
 - No stream listed yet: write "Countdown + your local time:" instead of "Watch live".
 - Time known only to the hour: "around <time> ET".
+- **Picture** (owner's request, Dec 28, 2026): attach the Rocket liftoff picture,
+  `images/social/rocket-liftoff.jpg`, to every launch post (templates 1, 2 and 7). Tell the owner to attach it;
+  on Bluesky he removes the link preview card first. Story posts keep their own pictures (template 6).
 
 ### 2. Two launches
 
