@@ -469,9 +469,8 @@ def story_card(s, tags=None):
     date = f"{s['date'].strftime('%b')} {s['date'].day}, {s['date'].year}"
     meta = " · ".join(x for x in (lead.get("site"), date) if x)
     tags = "".join(f'<span class="news-tag">{esc(t)}</span>' for t in (tags or (s["topic"], s["mission"])) if t)
-    why = f'\n        <p class="news-why"><strong>Why it matters on Earth:</strong> {esc(s["why"])}</p>' if s.get("why") else ""
-    if s.get("big_picture"):
-        why = f'\n        <p class="news-why"><strong>The Big Picture:</strong> {esc(s["big_picture"])}</p>'
+    big = s.get("big_picture") or s.get("why")     # news stories use big_picture, Future of Space stories use why
+    why = f'\n        <p class="news-why"><strong>The Big Picture:</strong> {esc(big)}</p>' if big else ""
     more_html = ""
     if others:
         links = ", ".join(f'<a href="{esc(a["url"])}" target="_blank" rel="noopener">'
