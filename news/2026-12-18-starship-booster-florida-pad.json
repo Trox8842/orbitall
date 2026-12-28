@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-18T12:00:00Z",
+  "topic": "SpaceX",
+  "mission": "Starship",
+  "summary": "SpaceX placed a Super Heavy booster on its Florida launch mount at Launch Complex 39A for the first time on Dec. 17. Booster 24, flown in without engines, was there to test propellant loading with the new pad.",
+  "big_picture": "SpaceX has talked of a first Starship flight from Florida in early 2027. Launching from Kennedy would matter for NASA's Artemis Moon landings, which use a Starship lander.",
+  "articles": [
+    {
+      "title": "SpaceX Mounts First Super Heavy Booster at Florida's Pad 39A",
+      "url": "https://newspaceeconomy.ca/2026/12/18/spacex-super-heavy-booster-24-pad-39a-florida/",
+      "site": "New Space Economy",
+      "published": "2026-12-18T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-28T20:30:00Z"
+}

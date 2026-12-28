@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-09T12:00:00Z",
+  "topic": "Exoplanets",
+  "mission": "TESS",
+  "summary": "UCLA astronomers watched the giant planet TOI-2535 b stop passing in front of its star in 2026. They say a hidden neighbor planet is tilting its orbit out of our view, and it should line up again in 30 to 50 years.",
+  "big_picture": "It is the first known planet to vanish this way and the most extreme case yet of planets pulling on each other's orbits, which may explain how some giant planets end up close to their stars.",
+  "articles": [
+    {
+      "title": "First known 'disappearing planet' is pulled by its neighbor, wobbling like a top",
+      "url": "https://newsroom.ucla.edu/releases/first-known-disappearing-planet-neighbor-wobble-like-top",
+      "site": "UCLA",
+      "published": "2026-11-09T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-28T20:30:00Z"
+}

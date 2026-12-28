@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-24T12:00:00Z",
+  "topic": "Exoplanets",
+  "mission": "Hubble Space Telescope",
+  "summary": "Hubble saw hydrogen from the young planet DS Tucanae A b flowing toward its star instead of away. Researchers say the star's magnetic field is catching the planet's escaping air and funneling it to the star's poles, a process never seen before.",
+  "big_picture": "The planet may lose more than four Earth masses of gas per billion years. It shows how a young star's magnetism can shape what its planets become.",
+  "articles": [
+    {
+      "title": "NASA's Hubble Telescope Spots Host Star Stripping Planet's Atmosphere",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "site": "NASA",
+      "published": "2026-12-24T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-28T20:30:00Z"
+}

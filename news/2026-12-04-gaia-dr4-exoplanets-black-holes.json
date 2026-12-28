@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04T12:00:00Z",
+  "topic": "Exoplanets",
+  "mission": "Gaia",
+  "summary": "ESA's Gaia released its biggest data set yet, 66 months of measurements of 2.8 billion stars. It points to several thousand possible planets, hundreds of them nearly confirmed, and 23 newly found dormant black holes.",
+  "big_picture": "Researchers say it gives the first full census of temperate giant planets heavier than Jupiter. Most candidates still need other telescopes to confirm them.",
+  "articles": [
+    {
+      "title": "Gaia's Biggest Data Release Yet Reveals Thousands of Possible Exoplanets and Record Black Holes",
+      "url": "https://www.sci.news/astronomy/gaias-data-release-4-15240.html",
+      "site": "Sci.News",
+      "published": "2026-12-04T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-28T20:30:00Z"
+}

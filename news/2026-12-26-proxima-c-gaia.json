@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-26T12:00:00Z",
+  "topic": "Exoplanets",
+  "mission": "Gaia",
+  "summary": "A Paris Observatory team found a slight wobble in Gaia's data on Proxima Centauri that points to a second planet, Proxima c, likely cold and between Earth and Neptune in size. Outside experts call the evidence encouraging but not yet proof.",
+  "big_picture": "Proxima Centauri is the closest star to the Sun, and astronomers had argued for years over whether planet c is real. A confirmation would give our nearest neighbor at least two planets.",
+  "articles": [
+    {
+      "title": "Nearby exoplanet Proxima c might really exist, Gaia data shows",
+      "url": "https://earthsky.org/space/exoplanet-proxima-c-proxima-centauri-gaia/",
+      "site": "EarthSky",
+      "published": "2026-12-26T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-28T20:30:00Z"
+}

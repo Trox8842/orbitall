@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22T12:00:00Z",
+  "topic": "Telescopes",
+  "mission": "Nancy Grace Roman Space Telescope",
+  "summary": "The coronagraph on NASA's Roman telescope blocked a star's light by a factor of more than 10 million in tests on the star 11 Ursae Minoris, Dec. 1-4. NASA says that beats the minimum it needed for the instrument to succeed.",
+  "big_picture": "Blocking starlight is what lets a telescope see faint planets right next to their stars, the technique future missions would need to look for Earth-like worlds.",
+  "articles": [
+    {
+      "title": "NASA's Roman Coronagraph Achieves Key Goal",
+      "url": "https://www.jpl.nasa.gov/news/nasas-roman-coronagraph-achieves-key-goal/",
+      "site": "NASA JPL",
+      "published": "2026-12-22T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-28T20:30:00Z"
+}
