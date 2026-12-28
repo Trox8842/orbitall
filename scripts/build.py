@@ -604,7 +604,7 @@ def story_page(home, s, related, image=None):
             "description": short_text(s["summary"]), "datePublished": published_iso, "dateModified": published_iso, "isAccessibleForFree": True,
             "mainEntityOfPage": url, "image": [image],
             "author": {"@type": "Organization", "name": "OrbitAll", "url": SITE_URL + "about/"},
-            "publisher": {"@type": "Organization", "name": "OrbitAll", "url": SITE_URL,
+            "publisher": {"@type": "NewsMediaOrganization", "name": "OrbitAll", "url": SITE_URL,
                           "logo": {"@type": "ImageObject", "url": SITE_URL + "images/orbitall-logo.png"}},
             "isBasedOn": [a["url"] for a in s["articles"]]}
     jsonld = json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
@@ -1301,7 +1301,7 @@ ABOUT_DESC = ("Who runs OrbitAll, how each story is picked and written, the rule
               "and how to report a mistake.")
 ABOUT_SECTIONS = [
     ("What OrbitAll is", [
-        "OrbitAll is an independent space news and launch site. It lists every upcoming rocket launch with a live "
+        "OrbitAll is an independent space news and launch site published by Thomas Troxell. It lists every upcoming rocket launch with a live "
         "countdown and where to watch, and covers SpaceX, astronauts and space stations, deep space exploration "
         "and the space projects that could change life on Earth."]),
     ("How stories are picked", [
@@ -1322,12 +1322,15 @@ ABOUT_SECTIONS = [
         "and take no position.",
         "No hype, no clickbait, and no paid placements."]),
     ("Corrections", [
-        "If a story gets something wrong, please tell us. We fix the story as soon as we have checked it."]),
+        "If a story gets something wrong, please email thomastroxell88@gmail.com. We fix the story as soon as we have checked it."]),
     ("Where the launch data comes from", [
         "Launch times and results come from The Space Devs Launch Library 2 and are updated every hour. Launch "
         "dates often move, so check the status before you plan around one."]),
 ]
-ABOUT_CONTACT = ('Reach us on <a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">X</a> or '
+ABOUT_PUBLISHER = "Thomas Troxell"
+ABOUT_EMAIL = "thomastroxell88@gmail.com"
+ABOUT_CONTACT = (f'Publisher: {ABOUT_PUBLISHER}. Email <a href="mailto:{ABOUT_EMAIL}">{ABOUT_EMAIL}</a> for questions, '
+                 'tips and corrections, or reach us on <a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">X</a> or '
                  '<a href="https://bsky.app/profile/orbit-all.bsky.social" target="_blank" rel="me noopener">Bluesky</a>.')
 
 
@@ -1342,7 +1345,9 @@ def about_page(home, stamp, readable):
     data = {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "OrbitAll", "url": SITE_URL,
             "logo": SITE_URL + "images/orbitall-logo.png",
             "sameAs": ["https://x.com/OrbitAll88", "https://bsky.app/profile/orbit-all.bsky.social"],
-            "publishingPrinciples": SITE_URL + "about/", "correctionsPolicy": SITE_URL + "about/"}
+            "publishingPrinciples": SITE_URL + "about/", "correctionsPolicy": SITE_URL + "about/",
+            "email": ABOUT_EMAIL, "founder": {"@type": "Person", "name": ABOUT_PUBLISHER},
+            "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "email": ABOUT_EMAIL}}
     jsonld = '<script type="application/ld+json">\n' + json.dumps(data, indent=1) + "\n</script>"
     return subpage(home, "about", ABOUT_TITLE, ABOUT_DESC,
                    "<strong>About OrbitAll:</strong> who we are, how stories are made and how to reach us", {
