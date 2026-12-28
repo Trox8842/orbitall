@@ -672,8 +672,7 @@ def json_ld(launches, name="Upcoming rocket launches", page_url=SITE_URL):
 
 
 SPACEX_TITLE = "SpaceX News: Starship, Starlink &amp; Next Launch | OrbitAll"
-SPACEX_DESC = ("The latest SpaceX news: Starship, the Moon lander, Starlink and AI satellites, why each matters, "
-               "and a countdown to the next SpaceX launch.")
+SPACEX_DESC = ("SpaceX news as it happens: Starship flights, the Artemis Moon lander, Starlink and Starmind, why each step matters, and when the next SpaceX launch is.")
 # "What SpaceX is building" on the SpaceX page: name, text, link text, link
 SPACEX_PROJECTS = [
     ("Starship", "The largest rocket ever flown, built so that every part comes back and flies again. In December 2026, "
@@ -789,11 +788,9 @@ def spacex_page(home, upcoming, recent, now, stamp, readable, stories=(), future
 NEWS_TOPICS = ["Moon", "Mars", "Planets", "Asteroids & comets", "Sun", "Telescopes", "Exoplanets",
                "Deep space"]
 NEWS_TITLE = "Deep Space News: Moon, Mars &amp; Beyond | OrbitAll"
-NEWS_DESC = ("Deep space news from the Moon, Mars, the planets, asteroids, the Sun, telescopes and exoplanets. "
-             "Each story says why it matters and links its sources.")
+NEWS_DESC = ("The latest discoveries from the Moon, Mars, the planets, asteroids, the Sun and the big telescopes. We read the coverage and link the best reports on each.")
 RECENT_TITLE = "Recent Rocket Launches &amp; Results | OrbitAll"
-RECENT_DESC = ("Rocket launches from the last two weeks and how they went: successes, failures and what "
-               "each mission carried, plus mission briefings and news.")
+RECENT_DESC = ("How every rocket launch of the past two weeks went: successes, failures, what each one carried and why the mission matters, from SpaceX to China and Europe.")
 # Home-page parts the news and results pages leave out (they have no upcoming launches)
 NO_UPCOMING = (r'  <section class="countdown-box".*?</section>\n', r'  <main>.*?</main>\n')
 
@@ -824,8 +821,7 @@ def news_page(home, stories, stamp, readable, more=None):
 HUMAN = "Human spaceflight"
 HUMAN_FOLDER = "human-spaceflight"
 HUMAN_TITLE = "Human Spaceflight News: Astronauts &amp; Stations | OrbitAll"
-HUMAN_DESC = ("Human spaceflight news: astronauts, spacewalks, the ISS, China's Tiangong and new crew ships. "
-              "Each story says why it matters and links its sources.")
+HUMAN_DESC = ("What's happening with astronauts: spacewalks, the ISS, China's Tiangong, new crew ships and private stations, with the best reports on each story.")
 HUMAN_INTRO = ("Astronauts, spacewalks, space stations and the ships that carry people: "
                "what is happening with the people living and working in space.")
 
@@ -873,8 +869,7 @@ def human_page(home, stories, stamp, readable, more=None):
 # ---- James Webb news: deep-space-news/james-webb/ (from the same news/*.json files) ----
 WEBB_FOLDER = "deep-space-news/james-webb"
 WEBB_TITLE = "James Webb Telescope News: Latest Discoveries | OrbitAll"
-WEBB_DESC = ("The latest James Webb Space Telescope news: first stars, distant galaxies, "
-             "exoplanets and possible moons, with links to every source.")
+WEBB_DESC = ("The latest James Webb Space Telescope discoveries: the first stars, distant galaxies, black holes and new worlds, with the best reports on each find.")
 WEBB_DAYS = 365              # Webb stories stay on their own page this long
 WEBB_ABOUT = ("The James Webb Space Telescope is the largest telescope ever sent to space. It launched on "
               "December 25, 2021, and circles the Sun about 1.5 million km (1 million miles) from Earth. It sees "
@@ -919,8 +914,7 @@ def recent_page(home, recent, stamp, readable):
 
 # ---- Future of Space: future-of-space/ and its explainer pages ------------------
 FUTURES_TITLE = "Future of Space: Projects Changing Life on Earth | OrbitAll"
-FUTURES_DESC = ("Space projects that could change life on Earth: data centers in space, phone service from "
-                "satellites, space defense, the Moon Base and space junk.")
+FUTURES_DESC = ("The space projects that could change life on Earth: data centers in orbit, phone service from satellites, space defense, the Moon Base and space junk.")
 SECOND_SIGNUP = r'  <section class="newsletter newsletter-second".*?</section>\n'
 
 
@@ -1150,8 +1144,8 @@ def rocket_page(home, g, guides, upcoming, history, now, stamp, readable):
     up = [l for l in upcoming if guide_for(l, [g])]
     past = [l for l in history if guide_for(l, [g])]
     plural = "rockets" if g["slug"] == "long-march" else "rocket"
-    desc = (f"When is the next {name} launch? Live countdown, every upcoming {name} launch, where to watch, "
-            f"past results and a guide to the rocket.")
+    desc = (f"When is the next {name} launch? Live countdown in your time zone, every upcoming {name} launch, "
+            f"where to watch, past results and what the {plural} {'do' if plural == 'rockets' else 'does'}.")
     title = f"{name} Launch Schedule: Next Launch &amp; Results | OrbitAll"
     spot = spotlight_for(g, past)
     if spot:
