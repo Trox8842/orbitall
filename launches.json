@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:32:09Z",
+ "updated": "2026-12-28T03:07:13Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -2119,86 +2119,6 @@
      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
      "site": "NASASpaceflight",
      "published": "2026-12-14T22:58:33Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-   "slug": "falcon-9-block-5-ussf-321",
-   "name": "Falcon 9 Block 5 | USSF-321",
-   "net": "2026-12-14T02:10:58Z",
-   "precision": "Second",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "USSF-321",
-   "orbit": "Polar Orbit",
-   "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program. The Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force…",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
-     "publisher": "X",
-     "source": "x.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-14T01:57:55Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=XZOgRpGg8hc",
-     "publisher": "The Space Devs",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-14T02:29:39Z",
-     "priority": 7
-    }
-   ],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "A classified U.S. Space Force launch. Reports link it to a program building satellites that can track aircraft and missiles from orbit, reducing reliance on surveillance planes; the Space Force has not said what was on board.",
-   "briefing_articles": [
-    {
-     "title": "SpaceX launches latest US military mission to track airborne threats from space",
-     "url": "https://aerospaceglobalnews.com/news/ussf-321-spacex-falcon-9-sb-amti-space-force-launch/",
-     "site": "Aerospace Global News",
-     "published": "2026-12-14T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "SpaceX Launched Another Military Mission For A Satellite Network That Went From Proposal To Orbit In Six Months",
-     "url": "https://dailygalaxy.com/2026/12/spacex-launched-another-military-mission/",
-     "site": "The Daily Galaxy",
-     "published": "2026-12-14T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": [
-    {
-     "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
-     "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-14T01:15:02Z",
-     "roundup": false
-    },
-    {
-     "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-08T19:55:38Z",
      "roundup": true
     }
    ]
