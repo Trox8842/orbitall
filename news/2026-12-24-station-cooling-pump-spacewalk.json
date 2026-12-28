@@ -3,6 +3,7 @@
   "topic": "Human spaceflight",
   "mission": "International Space Station",
   "summary": "Two astronauts installed a spare cooling pump on the space station on Dec. 27, after a stuck connector stopped them on Christmas Eve. A third spacewalk, no earlier than Dec. 29, 7:30 AM ET, will connect its four fluid lines. Until then the station is using its other cooling loop.",
+  "big_picture": "The station has two cooling loops, and with one down some systems must stay off. If the second failed too, the crew might have to stop most US-side work or come home early.",
   "articles": [
     {
       "title": "Stuck coolant line connector throws wrench into spacewalk timeline",

@@ -64,9 +64,18 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
    - The first article is the headline link, so make it the clearest one.
 
 4. Write the **summary**: 1–2 sentences, at most 280 characters, plain English, factual and
-   neutral, in your own words (never copy sentences). Say what happened and why it matters.
+   neutral, in your own words (never copy sentences). Say what happened; why it matters goes in `big_picture`.
    Attribute claims that aren't settled ("researchers say", "NASA expects"). No hype, no
    speculation. If the sources disagree or are thin, skip the story.
+
+   Then write **`big_picture`** (owner's rule, Dec 28, 2026: every story has one). The site shows it under the
+   summary as "**The Big Picture:**".
+   - 1-2 plain sentences, at most 200 characters, in our own words. Don't type the label; the site adds it.
+   - Say why the story matters: what it could lead to, what it could settle, a first or a record, or what is at stake.
+   - Add something new. Never repeat the summary.
+   - Explain facts from a source you opened, never our opinion, praise or a prediction of our own. Keep "could",
+     "may" and "NASA says" when the source has them.
+   - If the lead article doesn't say why it matters, look in the story's other sources or the mission's official page.
 
 5. Save one file per story at `news/<date>-<short-slug>.json`, where `<date>` is the story
    date (the lead article's publish date, YYYY-MM-DD):
@@ -77,6 +86,7 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
      "topic": "Moon",
      "mission": "Artemis II",
      "summary": "One or two plain-English sentences, at most 280 characters.",
+     "big_picture": "Why it matters, in one or two sentences, at most 200 characters.",
      "articles": [
        {"title": "Headline as published", "url": "https://...", "site": "NASA",
         "published": "2026-12-17T15:00:00Z"}

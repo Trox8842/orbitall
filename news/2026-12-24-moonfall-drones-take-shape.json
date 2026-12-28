@@ -3,6 +3,7 @@
   "topic": "Moon",
   "mission": "MoonFall",
   "summary": "NASA's JPL has finished designing MoonFall, three rocket-powered drones that will hop across the Moon's south pole to scout landing sites for astronauts. The team is now building hardware and aims to launch on a Blue Origin New Glenn by the end of 2028.",
+  "big_picture": "The drones can survey ground that astronauts and rovers can't reach. Their sensors will look for buried ice and measure radiation to help keep future crews safe.",
   "articles": [
     {
       "title": "'These are small spacecraft in their own right': NASA previews the lunar drones it will use to explore the Moon's South Pole",

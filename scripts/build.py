@@ -459,7 +459,7 @@ def load_news(now, days=NEWS_DAYS, limit=NEWS_MAX, folder=NEWS_DIR):
             continue
         stories.append({"slug": f.stem[11:], "date": dt, "topic": s.get("topic") or s.get("category") or "", "summary": summary,
                         "mission": s.get("mission") or s.get("project") or "", "articles": arts,
-                        "why": (s.get("why") or "").strip()})
+                        "why": (s.get("why") or "").strip(), "big_picture": (s.get("big_picture") or "").strip()})
     stories.sort(key=lambda s: s["date"], reverse=True)
     return stories[:limit]
 
@@ -470,6 +470,8 @@ def story_card(s, tags=None):
     meta = " · ".join(x for x in (lead.get("site"), date) if x)
     tags = "".join(f'<span class="news-tag">{esc(t)}</span>' for t in (tags or (s["topic"], s["mission"])) if t)
     why = f'\n        <p class="news-why"><strong>Why it matters on Earth:</strong> {esc(s["why"])}</p>' if s.get("why") else ""
+    if s.get("big_picture"):
+        why = f'\n        <p class="news-why"><strong>The Big Picture:</strong> {esc(s["big_picture"])}</p>'
     more_html = ""
     if others:
         links = ", ".join(f'<a href="{esc(a["url"])}" target="_blank" rel="noopener">'
