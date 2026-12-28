@@ -811,6 +811,10 @@
       min-width: 0;
     }
 
+    /* A story with a photo shows it at the top of its card (see PHOTOS.md) */
+    .news-photo { display: block; margin: -1.15rem -1.3rem 0.35rem; }
+    .news-photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 15px 15px 0 0; }
+
     /* A link to one story (from X or Bluesky) lands on its card */
     .news-card[id] { scroll-margin-top: 1.5rem; }
     .news-card:target { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -1399,7 +1403,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-28T20:58:11Z">Dec 28, 2026, 8:58 PM UTC</time> • 1 upcoming Long March launch
+    Updated <time id="updated-time" datetime="2026-12-28T21:07:35Z">Dec 28, 2026, 9:07 PM UTC</time> • 1 upcoming Long March launch
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>

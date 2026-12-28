@@ -41,15 +41,9 @@
  ],
  "publishingPrinciples": "https://orbitallspace.com/about/",
  "correctionsPolicy": "https://orbitallspace.com/about/",
- "email": "thomastroxell88@gmail.com",
  "founder": {
   "@type": "Person",
   "name": "Thomas Troxell"
- },
- "contactPoint": {
-  "@type": "ContactPoint",
-  "contactType": "editorial",
-  "email": "thomastroxell88@gmail.com"
  }
 }
 </script>
@@ -835,6 +829,10 @@
       min-width: 0;
     }
 
+    /* A story with a photo shows it at the top of its card (see PHOTOS.md) */
+    .news-photo { display: block; margin: -1.15rem -1.3rem 0.35rem; }
+    .news-photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 15px 15px 0 0; }
+
     /* A link to one story (from X or Bluesky) lands on its card */
     .news-card[id] { scroll-margin-top: 1.5rem; }
     .news-card:target { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -1344,7 +1342,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-28T20:58:11Z">Dec 28, 2026, 8:58 PM UTC</time>
+    Updated <time id="updated-time" datetime="2026-12-28T21:07:35Z">Dec 28, 2026, 9:07 PM UTC</time>
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>
@@ -1374,7 +1372,7 @@
     </div>
     <h2 class="section-title">Corrections</h2>
     <div class="guide-box">
-      <p>If a story gets something wrong, please email thomastroxell88@gmail.com. We fix the story as soon as we have checked it.</p>
+      <p>If a story gets something wrong, please tell us (see Contact below). We fix the story as soon as we have checked it.</p>
     </div>
     <h2 class="section-title">Where the launch data comes from</h2>
     <div class="guide-box">
@@ -1382,7 +1380,7 @@
     </div>
     <h2 class="section-title">Contact</h2>
     <div class="guide-box">
-      <p>Publisher: Thomas Troxell. Email <a href="mailto:thomastroxell88@gmail.com">thomastroxell88@gmail.com</a> for questions, tips and corrections, or reach us on <a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">X</a> or <a href="https://bsky.app/profile/orbit-all.bsky.social" target="_blank" rel="me noopener">Bluesky</a>.</p>
+      <p>Publisher: Thomas Troxell. For questions, tips and corrections, reach us on <a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">X</a> or <a href="https://bsky.app/profile/orbit-all.bsky.social" target="_blank" rel="me noopener">Bluesky</a>.</p>
       <p>Follow new stories in a news reader such as Feedly with our <a href="/feed.xml">RSS feed</a>.</p>
     </div>
   </section>

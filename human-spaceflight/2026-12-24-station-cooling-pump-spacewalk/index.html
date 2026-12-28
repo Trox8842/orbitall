@@ -837,6 +837,10 @@
       min-width: 0;
     }
 
+    /* A story with a photo shows it at the top of its card (see PHOTOS.md) */
+    .news-photo { display: block; margin: -1.15rem -1.3rem 0.35rem; }
+    .news-photo img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 15px 15px 0 0; }
+
     /* A link to one story (from X or Bluesky) lands on its card */
     .news-card[id] { scroll-margin-top: 1.5rem; }
     .news-card:target { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -1302,6 +1306,10 @@
     .story-page .news-summary { font-size: 1.12rem; }
     .story-page h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; margin: 1rem 0 0.2rem; }
     .story-page .news-meta a { color: var(--accent); }
+    .story-photo { margin: 0.3rem 0 0.2rem; }
+    .story-photo img { display: block; width: 100%; height: auto; border-radius: 12px; }
+    .story-photo figcaption { color: var(--muted); font-size: 0.85rem; margin-top: 0.45rem; }
+    .story-photo figcaption a { color: var(--muted); }
     .story-sources { margin: 0; padding-left: 1.2rem; }
     .story-sources li { margin: 0.5rem 0; }
     .story-sources a { color: var(--accent); }
