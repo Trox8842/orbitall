@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-28T21:55:22Z",
+ "checked": "2026-12-28T22:41:37Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-28T21:55:22Z",
+   "last_ok": "2026-12-28T22:41:37Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-28T21:55:22Z",
+   "last_ok": "2026-12-28T22:41:37Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-28T21:55:22Z",
+   "last_ok": "2026-12-28T22:41:37Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-28T21:55:22Z",
+   "last_ok": "2026-12-28T22:41:37Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-28T21:55:22Z",
+   "last_ok": "2026-12-28T22:41:37Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-28T21:55:22Z",
+   "last_ok": "2026-12-28T22:41:37Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-28T21:55:22Z",
+   "last_ok": "2026-12-28T22:41:37Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-28T21:55:22Z",
+   "last_ok": "2026-12-28T22:41:37Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-28T21:55:22Z",
+   "last_ok": "2026-12-28T22:41:37Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-28T21:55:22Z",
+   "last_ok": "2026-12-28T22:41:37Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "The Double Cluster in Perseus isn't a true binary after all",
+   "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+   "site": "Phys.org",
+   "published": "2026-12-28T22:40:01Z",
+   "about": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between Perseus and Cassiopeia on a clear, dark night, you can see them ",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-28T22:41:37Z"
+  },
   {
    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
