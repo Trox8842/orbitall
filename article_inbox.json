@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-28T17:59:56Z",
+ "checked": "2026-12-28T18:56:36Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-28T17:59:56Z",
+   "last_ok": "2026-12-28T18:56:36Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-28T17:59:56Z",
+   "last_ok": "2026-12-28T18:56:36Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-28T17:59:56Z",
+   "last_ok": "2026-12-28T18:56:36Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-28T17:59:56Z",
+   "last_ok": "2026-12-28T18:56:36Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-28T17:59:56Z",
+   "last_ok": "2026-12-28T18:56:36Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-28T17:59:56Z",
+   "last_ok": "2026-12-28T18:56:36Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-28T17:59:56Z",
+   "last_ok": "2026-12-28T18:56:36Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-28T17:59:56Z",
+   "last_ok": "2026-12-28T18:56:36Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-28T17:59:56Z",
+   "last_ok": "2026-12-28T18:56:36Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-28T17:59:56Z",
+   "last_ok": "2026-12-28T18:56:36Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+   "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+   "site": "Phys.org",
+   "published": "2026-12-28T18:00:06Z",
+   "about": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to identify evidence of a class of carbon-based molecules not previ",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-28T18:56:36Z"
+  },
   {
    "title": "Strange distortions in cosmic light could unmask dark matter",
    "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
