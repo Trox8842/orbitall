@@ -114,7 +114,7 @@ the owner's request) and Future of Space. `NEWS.md` and `FUTURES.md` say what ea
    published this week, how many were used, how many left out and why, how many are waiting, and any source
    that has stopped working. If `no category` holds something big, name it.
 
-## The morning run (daily, 9:00 AM Eastern)
+## The morning run (daily, starts 8:33 AM Eastern, ready about 9:00)
 
 Owner's request, Dec 28, 2026: OrbitAll should be known for news while it is current. The four afternoon runs clear the inbox;
 this short run publishes the biggest new stories **before the noon posts are written**.
