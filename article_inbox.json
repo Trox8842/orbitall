@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-28T03:07:08Z",
+ "checked": "2026-12-28T04:20:38Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-28T03:07:08Z",
+   "last_ok": "2026-12-28T04:20:38Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-28T03:07:08Z",
+   "last_ok": "2026-12-28T04:20:38Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-28T03:07:08Z",
+   "last_ok": "2026-12-28T04:20:38Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-28T03:07:08Z",
+   "last_ok": "2026-12-28T04:20:38Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-28T03:07:08Z",
+   "last_ok": "2026-12-28T04:20:38Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-28T03:07:08Z",
+   "last_ok": "2026-12-28T04:20:38Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-28T03:07:08Z",
+   "last_ok": "2026-12-28T04:20:38Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-28T03:07:08Z",
+   "last_ok": "2026-12-28T04:20:38Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-28T03:07:08Z",
+   "last_ok": "2026-12-28T04:20:38Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-28T03:07:08Z",
+   "last_ok": "2026-12-28T04:20:38Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Alien Rings Could Be Brighter Than Their Own Planets",
+   "url": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets",
+   "site": "Universe Today",
+   "published": "2026-12-28T03:17:08Z",
+   "about": "NASA’s Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, specifically searching for exoplanet biosignatures, is providing researchers with a plethora of scientific ",
+   "topic_hint": "Exoplanets",
+   "flag": "",
+   "found": "2026-12-28T04:20:38Z"
+  },
   {
    "title": "Young Star System PDS 70 Mirrors Our Early Solar System",
    "url": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
