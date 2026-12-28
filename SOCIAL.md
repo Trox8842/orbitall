@@ -107,7 +107,7 @@ Only after the result is in the launch data or in a reliable source you opened. 
 <emoji> <What happened, one plain sentence.>
 <Why it matters, one line.> (Source: <NASA / ESA / outlet>)
 
-<One question anyone can answer.>
+<One question anyone can answer.> <Our quick answer.>
 
 👉 Read more space articles and get launch times on our website: https://orbitallspace.com/deep-space-news/
 #<MissionOrAgency> #Space
@@ -116,10 +116,15 @@ Only after the result is in the launch data or in a reliable source you opened. 
 - **End with a question** (owner's request, Dec 22, 2026), so people reply. One short question a
   beginner can answer in a few words, with no right answer: a choice ("Moon or Mars first?") or a
   personal one ("Would you ride one?"). Not a quiz, and nothing that invites a political argument.
-- Leave the question out when the news is serious: a failure with injuries or a loss, or a weapon.
+- **Answer it ourselves** (owner's request, Dec 27, 2026), so the post sounds like a conversation. Right after the
+  question, on the same line, in 2 to 8 words, as "we" or "our": "We'd pick Saturn, for the rings." "Our vote: Europa."
+  - A light preference that leaves room to disagree. Never a view on the news itself, politics, or one company or country
+    against another, and never a made-up personal story. Any fact in it must be true.
+  - Vary the wording, and don't repeat a recent question or answer.
+- Leave the question and the answer out when the news is serious: a failure with injuries or a loss, or a weapon.
 - **Every news post has the 👉 call to action** (owner's request, Dec 23, 2026). "Space articles" can name
   the topic instead ("Moon articles"). Never drop it.
-- Too long? First shorten the news lines, then the call to action to "👉 Read more space articles on our
+- Too long? First shorten the news lines, then the question, then the call to action to "👉 Read more space articles on our
   website:". Never drop the source or a "may".
 - Link to the page the story is on: `human-spaceflight/`, `deep-space-news/`, `spacex/` or `future-of-space/`. If it isn't on OrbitAll,
   link to the original article with "More:" instead of the call to action.
@@ -154,7 +159,7 @@ python3 scripts/story_post.py --log <slug>    # after the post is written; commi
 ```
 <emoji> <What happened, one plain sentence.> <A second short one if it fits.>
 
-<One question anyone can answer.>
+<One question anyone can answer.> <Our quick answer.>
 
 👉 Read more space articles and get launch times on our website: <LINK from the script>
 #<MissionOrTopic> #Space
@@ -167,17 +172,17 @@ python3 scripts/story_post.py --log <slug>    # after the post is written; commi
 - **Every story post has a call to action** (owner's request, Dec 23, 2026): the 👉 line tells people to
   read more articles and get information on the website. Never drop it. "Space articles" can name the
   topic instead ("Read more Moon articles and get launch times on our website:").
-- If the post is too long, first shorten the story, then the call to action to "👉 Read more space
+- If the post is too long, first shorten the story, then the question, then the call to action to "👉 Read more space
   articles on our website:". Don't go shorter than that.
 - **Picture:** the script names one of the five OrbitAll pictures in `images/social/` for the story's topic
   (Rocket launch, Satellites and Earth, Moon, Mars, Deep space). Tell the owner which one to attach. On
   Bluesky he removes the link preview card first, because a post shows a picture or the card, not both.
-- The question follows template 4's rules. Example of the style:
+- The question and our quick answer follow template 4's rules. Example of the style:
 
   ```
-  🚀 SpaceX just caught an entire Starship: the booster on Monday, the ship on Tuesday. That's a first for any orbital rocket.
+  🚀 SpaceX just caught an entire Starship, booster and ship. That's a first for any orbital rocket.
 
-  What's the next big step in space travel?
+  What's the next big step in space? Our vote: people on Mars.
 
   👉 Read more SpaceX articles and get launch times on our website: https://orbitallspace.com/spacex/
   #Starship #SpaceX
@@ -206,4 +211,5 @@ delay only if the launch company or agency has said it.
 - Launches move: check times on the day, never reuse a draft without checking.
 - Facts only from the site's data or a source you opened. In your own words.
 - Same friendly, plain tone as the newsletter. No hype.
-- Leave out politics, company finance, rumors and opinion.
+- Leave out politics, company finance, rumors and opinion. The one exception is the light preference in our quick answer
+  (template 4).
