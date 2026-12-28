@@ -42,3 +42,5 @@ Test locally with `python scripts/build.py` (no packages needed).
 - Google Analytics (added Dec 27, 2026, ID G-K107FGLV17): the block just above the Cloudflare line in `index.html`, copied
   the same way. Runs only on orbitallspace.com, skips browsers that report they are automated, never sets ad cookies, and
   sets no analytics cookies in the EU/EEA, the UK or Switzerland. Edit it in `index.html` only.
+- Opening `https://orbitallspace.com/?count=off` once in a browser stops Google Analytics counting it (the owner's own
+  visits); `?count=on` starts again. Cloudflare still counts it.
