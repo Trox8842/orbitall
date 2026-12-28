@@ -17,6 +17,9 @@ noon. See "Evening posts" below.
 random story from the website (template 6, owner's request, Dec 22, 2026). Once the pages have more
 stories, he plans to go to five days a week.
 
+**"Why it matters" posts are extra** (owner's request, Dec 28, 2026): they come with the noon posts on days with a good
+one. Template 8.
+
 ## Get the facts
 
 ```
@@ -207,6 +210,37 @@ Countdown + your local time: https://orbitallspace.com/#<slug>
 
 If there is no new time yet, write "<Launch name> won't launch tonight. A new date hasn't been set." Give a reason for the
 delay only if the launch company or agency has said it.
+
+### 8. Why it matters (with the noon posts, only on days with a good one)
+
+The first post says what happened. This one explains why it matters, in our own words. The orbitall-why-it-matters
+skill has the full steps; these rules win.
+
+```
+<emoji> Why <launch or story> matters: <the point in a few words>.
+
+<One or two plain sentences that explain it.>
+
+<One question anyone can answer.> <Our quick answer.>
+
+👉 Read more <topic> articles: <LINK to the story>
+#<MissionOrTopic>
+```
+
+For a launch, the link line is "👉 Launch time: https://orbitallspace.com/#<slug>".
+
+- **How many:** at most one news story a day and two launches a week (Monday to Sunday). No strong "why" means no post. Don't fill the gap.
+- **News:** pick from stories in `news/` and `futures/` whose `added` date is in the last 3 days, whatever the category. If two are
+  equal, take the category that has waited longest. Leave out space defense, injuries or deaths, legal and regulatory
+  fights, and company finance.
+- **Launches:** only one with something that sets it apart. The shared Starlink note is true of every batch, so it isn't enough.
+- **Open a source** and find a fact the first post left out. Explain facts; the only preference is the quick answer.
+- **Never on the same day** as another post about that story or launch, including the week-ahead list and launch day.
+- **Once per story or launch.** This is the one exception to the 7-day rule in template 6, because it says something new.
+- **Log it** in `social_log.json` as `{"slug": "why:<slug>", "date": "<day it is to be posted>"}` when it is handed over, by editing the file
+  (`--log` doesn't take the `why:` form). Skip anything that already has a `why:` line.
+- Check the length with `python3 scripts/story_post.py --check post.txt`. The question and answer follow template 4's rules.
+- **Picture:** the one for the story's topic (template 6); for satellite launches, Satellites and Earth.
 
 ## Rules
 

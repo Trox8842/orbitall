@@ -8,7 +8,7 @@ did it, hands the owner his noon posts, and reports in one short message. The ow
 - It **reports and suggests**. It never edits stories, pages, rules, skills or scheduled tasks by itself, and
   never re-runs another task. If something needs fixing, it says what and offers to do it; the owner decides.
 - It never posts, signs in or sends anything for the owner. He pastes the posts into X and Bluesky himself.
-- The one file it may commit is `social_log.json`, to record a website story used in a post.
+- The one file it may commit is `social_log.json`, to record a website story or launch used in a post.
 
 ## The primary goal: more views and more subscribers
 
@@ -36,7 +36,10 @@ the best 1 to 3 articles, covered again only for a breakthrough or real change. 
    with `--count` (280 characters). Read `launches.json` again just before sending, because launches move.
    Don't use a story in `social_log.json` from the last 7 days; log the one you use with
    `python3 scripts/story_post.py --log <slug>`. On Mondays the week-ahead post comes first. Nothing worth posting is a
-   fine answer. Name the picture to attach for a story post (`images/social/`), as template 6 explains.
+   fine answer. Then look for "why it matters" posts (template 8, orbitall-why-it-matters skill): at most one news story a day
+   and two launches a week, labeled "Extra: why it matters", placed after the other posts and logged as `why:<slug>`.
+   For these only, a story logged in the last 7 days is allowed, but not one posted today.
+   Leave them out without comment when there is no good one. Name the picture to attach for a story post (`images/social/`), as template 6 explains.
 2. **Site check.** `python3 scripts/health_check.py` prints OK and CHECK lines. Then
    `gh run list -R Trox8842/orbitall --limit 10` for failed runs, and open the home page and one other page
    (a different one each day) with WebFetch to see that they load and look complete. WebFetch may show a copy that is a few hours
