@@ -460,7 +460,8 @@ def load_news(now, days=NEWS_DAYS, limit=NEWS_MAX, folder=NEWS_DIR):
         stories.append({"slug": f.stem[11:], "file": f.stem, "kind": "futures" if folder == FUTURES_DIR else "news",
                         "headline": " ".join((s.get("headline") or "").split()), "date": dt, "topic": s.get("topic") or s.get("category") or "", "summary": summary,
                         "mission": s.get("mission") or s.get("project") or "", "articles": arts,
-                        "why": (s.get("why") or "").strip(), "big_picture": (s.get("big_picture") or "").strip()})
+                        "why": (s.get("why") or "").strip(), "big_picture": (s.get("big_picture") or "").strip(),
+                        "added": parse_time(s.get("added") or "") or dt})
     stories.sort(key=lambda s: s["date"], reverse=True)
     return stories[:limit]
 
@@ -583,6 +584,10 @@ def story_page(home, s, related, image=None):
     title = esc(headline(s))
     desc = esc(short_text(s["summary"]))
     date = f"{s['date'].strftime('%B')} {s['date'].day}, {s['date'].year}"
+    added = max(s.get("added") or s["date"], s["date"])
+    published_iso = added.strftime("%Y-%m-%dT%H:%M:%SZ")
+    published = f"{added.strftime('%b')} {added.day}, {added.year}"
+    news_from = "" if added.date() == s["date"].date() else f" · News from {s['date'].strftime('%b')} {s['date'].day}, {s['date'].year}"
     big = s.get("big_picture") or s.get("why")
     tags = "".join(f'<span class="news-tag">{esc(t)}</span>' for t in (s["topic"], s["mission"]) if t)
     sources = "\n".join(
@@ -596,9 +601,9 @@ def story_page(home, s, related, image=None):
                                   ("/deep-space-news/", "Deep space news"), ("/future-of-space/", "Future of Space"),
                                   ("/recent-launches/", "Recent launches")])
     data = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": headline(s)[:110],
-            "description": short_text(s["summary"]), "datePublished": s["date"].strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "description": short_text(s["summary"]), "datePublished": published_iso, "dateModified": published_iso, "isAccessibleForFree": True,
             "mainEntityOfPage": url, "image": [image],
-            "author": {"@type": "Organization", "name": "OrbitAll", "url": SITE_URL},
+            "author": {"@type": "Organization", "name": "OrbitAll", "url": SITE_URL + "about/"},
             "publisher": {"@type": "Organization", "name": "OrbitAll", "url": SITE_URL,
                           "logo": {"@type": "ImageObject", "url": SITE_URL + "images/orbitall-logo.png"}},
             "isBasedOn": [a["url"] for a in s["articles"]]}
@@ -622,7 +627,9 @@ def story_page(home, s, related, image=None):
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="{image_alt}">
-  <meta property="article:published_time" content="{s['date'].strftime('%Y-%m-%dT%H:%M:%SZ')}">
+  <meta property="article:published_time" content="{published_iso}">
+  <link rel="alternate" type="application/rss+xml" title="OrbitAll: all stories" href="/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="OrbitAll: {esc(section)}" href="/{folder}/feed.xml">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="{image}">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
@@ -645,7 +652,7 @@ def story_page(home, s, related, image=None):
     <article class="news-card">
       <div class="news-tags">{tags}</div>
       <h1>{title}</h1>
-      <p class="news-meta">{date} · <a href="/{folder}/">{esc(section)}</a></p>
+      <p class="news-meta">By <a href="/about/">OrbitAll</a> · <time datetime="{published_iso}">Published {published}</time>{news_from} · <a href="/{folder}/">{esc(section)}</a></p>
       <p class="news-summary">{esc(s["summary"])}</p>
 {f'      <p class="news-why"><strong>THE BIG PICTURE:</strong> {esc(big)}</p>' if big else ""}
       <h2>Read the reporting</h2>
@@ -672,6 +679,81 @@ def story_page(home, s, related, image=None):
 </body>
 </html>
 """
+
+
+FEED_MAX = 50              # newest stories in each RSS feed
+FEEDS = {"": ("OrbitAll: space news", "Every new OrbitAll story: SpaceX, astronauts, deep space and the future of space."),
+         "deep-space-news": ("OrbitAll: Deep space news", "New discoveries from the Moon, Mars, the planets, the Sun and the big telescopes."),
+         "human-spaceflight": ("OrbitAll: Human spaceflight", "Astronauts, spacewalks, space stations and crew ships."),
+         "spacex": ("OrbitAll: SpaceX", "SpaceX news: Starship, the Moon lander, Starlink and more."),
+         "future-of-space": ("OrbitAll: Future of Space", "Space projects that could change life on Earth.")}
+
+
+def rfc822(dt):
+    return dt.strftime("%a, %d %b %Y %H:%M:%S +0000")
+
+
+def feed_xml(folder, stories):
+    """An RSS 2.0 feed of the newest stories (all sections, or one), linking to their OrbitAll pages."""
+    title, desc = FEEDS[folder]
+    home_url = SITE_URL + (folder + "/" if folder else "")
+    self_url = home_url + "feed.xml"
+    items = []
+    for s in stories[:FEED_MAX]:
+        url = SITE_URL + story_path(s).lstrip("/")
+        big = s.get("big_picture") or s.get("why")
+        body = f"<p>{esc(s['summary'])}</p>" + (f"<p><strong>The Big Picture:</strong> {esc(big)}</p>" if big else "")
+        body += "<p>Sources: " + ", ".join(f'<a href="{esc(a["url"])}">{esc(a.get("site") or "Source")}</a>' for a in s["articles"]) + "</p>"
+        image = ROOT / story_path(s).strip("/") / "preview.jpg"
+        enclosure = (f'\n      <enclosure url="{url}preview.jpg" length="{image.stat().st_size}" type="image/jpeg"/>'
+                     if image.exists() else "")
+        added = max(s.get("added") or s["date"], s["date"])
+        items.append(f"""    <item>
+      <title>{esc(headline(s))}</title>
+      <link>{url}</link>
+      <guid isPermaLink="true">{url}</guid>
+      <pubDate>{rfc822(added)}</pubDate>
+      <category>{esc(s["topic"])}</category>
+      <description>{esc(body)}</description>{enclosure}
+    </item>""")
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{esc(title)}</title>
+    <link>{home_url}</link>
+    <description>{esc(desc)}</description>
+    <language>en</language>
+    <atom:link href="{self_url}" rel="self" type="application/rss+xml"/>
+    <image><url>{SITE_URL}images/apple-touch-icon.png</url><title>{esc(title)}</title><link>{home_url}</link></image>
+{chr(10).join(items)}
+  </channel>
+</rss>
+"""
+
+
+def news_sitemap(stories, now):
+    """Google News sitemap: story pages OrbitAll published in the last 2 days (Google's rule)."""
+    rows = []
+    for s in stories:
+        added = max(s.get("added") or s["date"], s["date"])
+        if story_path(s) and added >= now - timedelta(days=2):
+            rows.append(f"""  <url>
+    <loc>{SITE_URL}{story_path(s).lstrip("/")}</loc>
+    <news:news>
+      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>{added.strftime("%Y-%m-%dT%H:%M:%SZ")}</news:publication_date>
+      <news:title>{esc(headline(s))}</news:title>
+    </news:news>
+  </url>""")
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n' + "\n".join(rows) + ("\n" if rows else "")
+            + "</urlset>\n")
+
+
+def write_if_changed(path, text):
+    if not path.exists() or path.read_text("utf-8") != text:
+        path.write_text(text, "utf-8")
 
 
 def write_story_pages(home, stories):
@@ -1213,6 +1295,63 @@ def explainer_page(home, e, categories, stories, stamp, readable):
     }, NO_UPCOMING + (SECOND_SIGNUP,))
 
 
+# ---- About: about/ (who publishes OrbitAll and how; Google News asks for this) ----
+ABOUT_TITLE = "About OrbitAll: How Our Space News Is Made | OrbitAll"
+ABOUT_DESC = ("Who runs OrbitAll, how each story is picked and written, the rules we follow, how to reach us "
+              "and how to report a mistake.")
+ABOUT_SECTIONS = [
+    ("What OrbitAll is", [
+        "OrbitAll is an independent space news and launch site. It lists every upcoming rocket launch with a live "
+        "countdown and where to watch, and covers SpaceX, astronauts and space stations, deep space exploration "
+        "and the space projects that could change life on Earth."]),
+    ("How stories are picked", [
+        "We read the coverage of each subject so readers don't have to, then link the 1 to 3 reports that explain it "
+        "best: usually the space agency, mission team or university first, then reporting that adds what it means "
+        "and what outside experts say.",
+        "Each subject is covered once. It is covered again only when something real changes: a new result, a "
+        "failure, a decision or an outcome."]),
+    ("How stories are written", [
+        "Each story is a short summary in our own words and The Big Picture, a line on why it matters, with links "
+        "to the original reporting. Stories are researched and written with AI help (Claude, made by Anthropic), "
+        "following OrbitAll's written rules. Every fact comes from a source we link, and the sources are checked "
+        "before a story is published."]),
+    ("Our rules", [
+        "Facts and reporting only. We never link opinion pieces, editorials, sponsored posts or a group's own "
+        "campaign material, so readers can form their own views.",
+        "When a claim isn't settled, the story says who makes it. On disputed subjects we give each side's account "
+        "and take no position.",
+        "No hype, no clickbait, and no paid placements."]),
+    ("Corrections", [
+        "If a story gets something wrong, please tell us. We fix the story as soon as we have checked it."]),
+    ("Where the launch data comes from", [
+        "Launch times and results come from The Space Devs Launch Library 2 and are updated every hour. Launch "
+        "dates often move, so check the status before you plan around one."]),
+]
+ABOUT_CONTACT = ('Reach us on <a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">X</a> or '
+                 '<a href="https://bsky.app/profile/orbit-all.bsky.social" target="_blank" rel="me noopener">Bluesky</a>.')
+
+
+def about_page(home, stamp, readable):
+    parts = []
+    for heading, paras in ABOUT_SECTIONS:
+        parts.append(f'    <h2 class="section-title">{esc(heading)}</h2>\n    <div class="guide-box">\n'
+                     + "\n".join(f"      <p>{esc(x)}</p>" for x in paras) + "\n    </div>")
+    parts.append(f'    <h2 class="section-title">Contact</h2>\n    <div class="guide-box">\n      <p>{ABOUT_CONTACT}</p>\n'
+                 f'      <p>Follow new stories in a news reader such as Feedly with our <a href="/feed.xml">RSS feed</a>.</p>\n    </div>')
+    body = '  <section class="rocket-guide" id="about-orbitall" aria-label="About OrbitAll">\n' + "\n".join(parts) + "\n  </section>"
+    data = {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "OrbitAll", "url": SITE_URL,
+            "logo": SITE_URL + "images/orbitall-logo.png",
+            "sameAs": ["https://x.com/OrbitAll88", "https://bsky.app/profile/orbit-all.bsky.social"],
+            "publishingPrinciples": SITE_URL + "about/", "correctionsPolicy": SITE_URL + "about/"}
+    jsonld = '<script type="application/ld+json">\n' + json.dumps(data, indent=1) + "\n</script>"
+    return subpage(home, "about", ABOUT_TITLE, ABOUT_DESC,
+                   "<strong>About OrbitAll:</strong> who we are, how stories are made and how to reach us", {
+        "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "", "DEEPSPACE": body,
+        "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>',
+        "JSONLD": jsonld,
+    }, NO_UPCOMING + (SECOND_SIGNUP,))
+
+
 # ---- Rocket pages: rockets/<slug>/ ------------------------------------------
 def load_guides():
     return json.loads(GUIDES_FILE.read_text("utf-8")) if GUIDES_FILE.exists() else []
@@ -1501,6 +1640,8 @@ def main():
         path.parent.mkdir(exist_ok=True)
         path.write_text(html_text, "utf-8")
 
+    (ROOT / "about").mkdir(exist_ok=True)
+    (ROOT / "about" / "index.html").write_text(about_page(page, stamp, readable), "utf-8")
     FUTURES_PAGE.parent.mkdir(exist_ok=True)
     FUTURES_PAGE.write_text(futures_page(page, categories, explainers, futures, stamp, readable, more), "utf-8")
     for e in explainers:
@@ -1514,7 +1655,13 @@ def main():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(rocket_page(page, g, guides, upcoming, history, now, stamp, readable), "utf-8")
 
-    story_pages = write_story_pages(page, load_news(now, STORY_DAYS, 5000) + load_news(now, STORY_DAYS, 5000, FUTURES_DIR))
+    paged = load_news(now, STORY_DAYS, 5000) + load_news(now, STORY_DAYS, 5000, FUTURES_DIR)
+    story_pages = write_story_pages(page, paged)
+    newest = sorted(paged, key=lambda s: (max(s["added"], s["date"]), s["date"]), reverse=True)
+    for folder in FEEDS:
+        mine = [s for s in newest if not folder or story_section(s)[0] == folder]
+        write_if_changed(ROOT / folder / "feed.xml", feed_xml(folder, mine))
+    write_if_changed(ROOT / "news-sitemap.xml", news_sitemap(newest, now))
 
     DATA_FILE.write_text(json.dumps({"updated": stamp, "source": "The Space Devs Launch Library 2",
                                      "launches": launches}, ensure_ascii=False, indent=1) + "\n", "utf-8")
@@ -1523,7 +1670,7 @@ def main():
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         f'  <url><loc>{SITE_URL}</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
         + "".join(f'  <url><loc>{SITE_URL}{p}/</loc><lastmod>{stamp[:10]}</lastmod><changefreq>hourly</changefreq></url>\n'
-                  for p in ["spacex", HUMAN_FOLDER, "deep-space-news", WEBB_FOLDER, "future-of-space", "recent-launches"]
+                  for p in ["spacex", HUMAN_FOLDER, "deep-space-news", WEBB_FOLDER, "future-of-space", "recent-launches", "about"]
                   + [f"future-of-space/{e['slug']}" for e in explainers]
                   + [f"rockets/{g['slug']}" for g in guides])
         + "".join(f'  <url><loc>{SITE_URL}{p}/</loc><lastmod>{s["date"].strftime("%Y-%m-%d")}</lastmod></url>\n'

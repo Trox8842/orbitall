@@ -32,6 +32,12 @@ Test locally with `python scripts/build.py` (no packages needed).
 - Each story page has its own preview image (`preview.jpg`, 1200x630) for shared links, drawn by `scripts/story_image.py`
   with Pillow (installed by the GitHub Action) and the Inter font in `scripts/fonts` (SIL Open Font License).
 
+## Feeds, Google News and About
+- RSS feeds of the newest 50 stories: `feed.xml` (everything) and `<section>/feed.xml`, linked from every page's head and footer.
+- `news-sitemap.xml` lists story pages published in the last 2 days, the Google News format; `robots.txt` points to it.
+- Story pages show "By OrbitAll", the date OrbitAll published the story and, if different, the date of the news. `about/` says
+  who publishes OrbitAll, how stories are made, the rules and how to report a mistake (`ABOUT_SECTIONS` in `scripts/build.py`).
+
 ## Rocket pages
 - `scripts/build.py` also writes `rockets/<rocket>/` for every rocket in `rocket_guides.json` (Falcon 9, Starship,
   Electron, Ariane 6, Long March). To add a rocket, add an entry there: `match` is the text to look for in the
