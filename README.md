@@ -37,14 +37,13 @@ Test locally with `python scripts/build.py` (no packages needed).
 - `deep-space-news/james-webb/` lists every story in `news/` from the last year that mentions Webb. Nothing extra to fill in.
 
 ## Visitor counter
-- Cloudflare Web Analytics: one script line just before `</body>` in `index.html`. `scripts/build.py` copies it to every
+- Cloudflare Web Analytics: one small script just before `</body>` in `index.html`. `scripts/build.py` copies it to every
   other page. Keep the privacy sentence in the About note in step with it.
 - Google Analytics (added Dec 27, 2026, ID G-K107FGLV17): the block just above the Cloudflare line in `index.html`, copied
   the same way. Runs only on orbitallspace.com, skips browsers that report they are automated, never sets ad cookies, and
   sets no analytics cookies in the EU/EEA, the UK or Switzerland. Edit it in `index.html` only.
-- Opening `https://orbitallspace.com/?count=off` once in a browser stops Google Analytics counting it (the owner's own
-  visits); `?count=on` starts again. Cloudflare still counts it.
+- Opening `https://orbitallspace.com/?count=off` once in a browser stops Google Analytics and Cloudflare counting it
+  (the owner's own visits); `?count=on` starts again.
 - **Claude's own visits must not be counted** (owner's rule, Dec 28, 2026). Before looking at the live site in any browser
   (built-in, cloud or Chrome), open `https://orbitallspace.com/?count=off` first and check the "Done" note. A browser that
-  starts fresh each time needs it every session. WebFetch is fine: it doesn't run the counter. Open as few live pages as
-  the check needs, because Cloudflare still counts them. Never put this link in a post, story or newsletter.
+  starts fresh each time needs it every session. WebFetch is fine: it doesn't run the counter. Never put this link in a post, story or newsletter.
