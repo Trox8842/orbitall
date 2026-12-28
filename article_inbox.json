@@ -1,58 +1,78 @@
 {
- "checked": "2026-12-28T22:57:43Z",
+ "checked": "2026-12-28T23:55:27Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-28T22:57:43Z",
+   "last_ok": "2026-12-28T23:55:27Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-28T22:57:43Z",
+   "last_ok": "2026-12-28T23:55:27Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-28T22:57:43Z",
+   "last_ok": "2026-12-28T23:55:27Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-28T22:57:43Z",
+   "last_ok": "2026-12-28T23:55:27Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-28T22:57:43Z",
+   "last_ok": "2026-12-28T23:55:27Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-28T22:57:43Z",
+   "last_ok": "2026-12-28T23:55:27Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-28T22:57:43Z",
+   "last_ok": "2026-12-28T23:55:27Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-28T22:57:43Z",
+   "last_ok": "2026-12-28T23:55:27Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-28T22:57:43Z",
+   "last_ok": "2026-12-28T23:55:27Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-28T22:57:43Z",
+   "last_ok": "2026-12-28T23:55:27Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "The STASH Hibernation Experiment Enters Phase II Development",
+   "url": "https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development",
+   "site": "Universe Today",
+   "published": "2026-12-28T23:29:56Z",
+   "about": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-28T23:55:27Z"
+  },
+  {
+   "title": "NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development",
+   "url": "https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development",
+   "site": "Universe Today",
+   "published": "2026-12-28T23:28:33Z",
+   "about": "The Hybrid Observatory for Earthlike Exoplanets (HOEE), a starshade that will work with ground-based telescopes to find Earth-like exoplanets, has been selected for NIAC 2026 Phase II development.",
+   "topic_hint": "Exoplanets",
+   "flag": "",
+   "found": "2026-12-28T23:55:27Z"
+  },
   {
    "title": "The Double Cluster in Perseus isn't a true binary after all",
    "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
