@@ -21,6 +21,13 @@ OrbitAll links **reporting and facts**, and readers form their own opinions. Nev
 A news report that quotes people who disagree is fine: the test is whether **the article itself** argues a
 side. A headline can hide this, so open the article. If you can't tell, leave it out.
 
+## Never talk down to readers (owner's rule, Dec 28, 2026)
+
+Write clearly, but never *tell* readers it is simple. No "plain English", "plain-English guide", "explained simply",
+"in simple terms", "for beginners" or the like, anywhere a reader can see it: page titles, meta descriptions,
+subtitles, summaries, The Big Picture, briefings, posts or the newsletter. The owner finds it condescending.
+`scripts/health_check.py` flags it on the site.
+
 ## One subject, one entry
 
 A subject is one event, discovery, decision or mission step, not a whole mission. "Starship's first double catch"

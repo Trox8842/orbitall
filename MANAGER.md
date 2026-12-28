@@ -34,6 +34,7 @@ presented, is made to bring more views and newsletter subscribers from our conte
 
 OrbitAll goes through all the articles so readers don't have to; their time is valuable. Every pertinent subject once,
 the best 1 to 3 articles, covered again only for a breakthrough or real change. Facts and reporting only, never opinion.
+Never tell readers our writing is "plain English" or "explained simply" (condescending, owner's rule Dec 28, 2026).
 `ARTICLES.md` has the full rules.
 
 ## Every day

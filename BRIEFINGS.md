@@ -1,7 +1,7 @@
 # Mission briefings: daily research procedure
 
 This is the procedure the daily "OrbitAll mission briefings" scheduled task follows.
-It adds a plain-English **Why it matters** note and a few **Impact** articles to each
+It adds a short **Why it matters** note and a few **Impact** articles to each
 launch's Mission Briefing on the site. Space-news articles from the Spaceflight News API
 are added automatically by `scripts/build.py`; this procedure only covers the research
 that needs a person (or Claude) to search the web.
@@ -45,7 +45,7 @@ that needs a person (or Claude) to search the web.
      `ARTICLES.md` explains.
    - Mark an article `"angle": "impact"` if it is mainly about benefits to people or
      the planet, otherwise `"angle": "coverage"`.
-   - Write **Why it matters**: 1–2 sentences, at most 300 characters, plain English for a
+   - Write **Why it matters**: 1–2 sentences, at most 300 characters, clear everyday words for a
      curious beginner, factual and neutral, no hype. Base it only on what the sources say,
      in your own words; never copy sentences from an article.
    - If nothing reliable is found, skip the launch this run (do not invent anything).
@@ -56,7 +56,7 @@ that needs a person (or Claude) to search the web.
    {
      "launch_id": "22e117bf-041c-49d5-9d09-7b180036e143",
      "launch_name": "Ariane 62 | Metop-SG B1",
-     "why_it_matters": "One or two plain-English sentences.",
+     "why_it_matters": "One or two clear sentences.",
      "classified": false,
      "articles": [
        {"title": "Headline as published", "url": "https://...", "site": "ESA",

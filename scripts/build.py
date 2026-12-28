@@ -672,8 +672,8 @@ def json_ld(launches, name="Upcoming rocket launches", page_url=SITE_URL):
 
 
 SPACEX_TITLE = "SpaceX News: Starship, Starlink &amp; Next Launch | OrbitAll"
-SPACEX_DESC = ("The latest SpaceX news in plain English: Starship, Starlink, AI satellites and the Moon lander, "
-               "plus a live countdown to the next SpaceX launch.")
+SPACEX_DESC = ("The latest SpaceX news: Starship, the Moon lander, Starlink and AI satellites, why each matters, "
+               "and a countdown to the next SpaceX launch.")
 # "What SpaceX is building" on the SpaceX page: name, text, link text, link
 SPACEX_PROJECTS = [
     ("Starship", "The largest rocket ever flown, built so that every part comes back and flies again. In December 2026, "
@@ -789,8 +789,8 @@ def spacex_page(home, upcoming, recent, now, stamp, readable, stories=(), future
 NEWS_TOPICS = ["Moon", "Mars", "Planets", "Asteroids & comets", "Sun", "Telescopes", "Exoplanets",
                "Deep space"]
 NEWS_TITLE = "Deep Space News: Moon, Mars &amp; Beyond | OrbitAll"
-NEWS_DESC = ("The latest deep space news in plain English: Moon missions, Mars rovers, planetary probes, "
-             "asteroids and telescope discoveries, with links to every source.")
+NEWS_DESC = ("Deep space news from the Moon, Mars, the planets, asteroids, the Sun, telescopes and exoplanets. "
+             "Each story says why it matters and links its sources.")
 RECENT_TITLE = "Recent Rocket Launches &amp; Results | OrbitAll"
 RECENT_DESC = ("Rocket launches from the last two weeks and how they went: successes, failures and what "
                "each mission carried, plus mission briefings and news.")
@@ -810,7 +810,7 @@ def news_jsonld(stories, name="Deep space news"):
 def news_page(home, stories, stamp, readable, more=None):
     return subpage(home, "deep-space-news", NEWS_TITLE, NEWS_DESC,
                    "<strong>Deep space news:</strong> the latest from the Moon, Mars, the planets and beyond, "
-                   "in plain English with links to every source", {
+                   "with links to every source", {
         "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "",
         "DEEPSPACE": f'    <p class="explainer-link"><a href="/{WEBB_FOLDER}/">James Webb Telescope news →</a></p>\n'
                      + deep_space_html(stories, extra=more_html(more or {}, NEWS_TOPICS)),
@@ -824,8 +824,8 @@ def news_page(home, stories, stamp, readable, more=None):
 HUMAN = "Human spaceflight"
 HUMAN_FOLDER = "human-spaceflight"
 HUMAN_TITLE = "Human Spaceflight News: Astronauts &amp; Stations | OrbitAll"
-HUMAN_DESC = ("The latest human spaceflight news in plain English: astronauts, spacewalks, the International "
-              "Space Station, new space stations and crew ships, with links to every source.")
+HUMAN_DESC = ("Human spaceflight news: astronauts, spacewalks, the ISS, China's Tiangong and new crew ships. "
+              "Each story says why it matters and links its sources.")
 HUMAN_INTRO = ("Astronauts, spacewalks, space stations and the ships that carry people: "
                "what is happening with the people living and working in space.")
 
@@ -861,8 +861,8 @@ def human_page(home, stories, stamp, readable, more=None):
                             intro=HUMAN_INTRO, extra=lists)
             or f'  <section class="deep-space" id="human-news">\n    <p class="section-intro">New stories are on the way.</p>\n{lists}  </section>')
     return subpage(home, HUMAN_FOLDER, HUMAN_TITLE, HUMAN_DESC,
-                   "<strong>Human spaceflight:</strong> astronauts, spacewalks and space stations, in plain "
-                   "English with links to every source", {
+                   "<strong>Human spaceflight:</strong> astronauts, spacewalks and space stations, "
+                   "with links to every source", {
         "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "", "DEEPSPACE": body,
         "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
                    f' • {len(stories)} stor{"y" if len(stories) == 1 else "ies"}',
@@ -873,7 +873,7 @@ def human_page(home, stories, stamp, readable, more=None):
 # ---- James Webb news: deep-space-news/james-webb/ (from the same news/*.json files) ----
 WEBB_FOLDER = "deep-space-news/james-webb"
 WEBB_TITLE = "James Webb Telescope News: Latest Discoveries | OrbitAll"
-WEBB_DESC = ("The latest James Webb Space Telescope news in plain English: first stars, distant galaxies, "
+WEBB_DESC = ("The latest James Webb Space Telescope news: first stars, distant galaxies, "
              "exoplanets and possible moons, with links to every source.")
 WEBB_DAYS = 365              # Webb stories stay on their own page this long
 WEBB_ABOUT = ("The James Webb Space Telescope is the largest telescope ever sent to space. It launched on "
@@ -896,7 +896,7 @@ def webb_page(home, stories, stamp, readable):
               f'      <p class="related-credit">Facts from <a href="{WEBB_SOURCE}" target="_blank" rel="noopener">NASA</a>. '
               'Written by OrbitAll with AI help.</p>\n    </div>\n  </section>')
     return subpage(home, WEBB_FOLDER, WEBB_TITLE, WEBB_DESC,
-                   "<strong>James Webb Telescope news:</strong> the latest discoveries, in plain English "
+                   "<strong>James Webb Telescope news:</strong> the latest discoveries, "
                    "with links to every source", {
         "LAUNCHES": "", "RECENT": "", "COUNTDOWN": "", "DEEPSPACE": body,
         "UPDATED": f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
@@ -919,8 +919,8 @@ def recent_page(home, recent, stamp, readable):
 
 # ---- Future of Space: future-of-space/ and its explainer pages ------------------
 FUTURES_TITLE = "Future of Space: Projects Changing Life on Earth | OrbitAll"
-FUTURES_DESC = ("Space projects that will change life on Earth, explained simply: data centers in space, "
-                "satellite phone service, space defense, the Moon Base and space junk.")
+FUTURES_DESC = ("Space projects that could change life on Earth: data centers in space, phone service from "
+                "satellites, space defense, the Moon Base and space junk.")
 SECOND_SIGNUP = r'  <section class="newsletter newsletter-second".*?</section>\n'
 
 
@@ -1151,7 +1151,7 @@ def rocket_page(home, g, guides, upcoming, history, now, stamp, readable):
     past = [l for l in history if guide_for(l, [g])]
     plural = "rockets" if g["slug"] == "long-march" else "rocket"
     desc = (f"When is the next {name} launch? Live countdown, every upcoming {name} launch, where to watch, "
-            f"past results and a plain-English guide.")
+            f"past results and a guide to the rocket.")
     title = f"{name} Launch Schedule: Next Launch &amp; Results | OrbitAll"
     spot = spotlight_for(g, past)
     if spot:

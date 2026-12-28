@@ -63,7 +63,7 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
      is not paywalled and is not opinion (see `ARTICLES.md`).
    - The first article is the headline link, so make it the clearest one.
 
-4. Write the **summary**: 1–2 sentences, at most 280 characters, plain English, factual and
+4. Write the **summary**: 1–2 sentences, at most 280 characters, clear everyday words, factual and
    neutral, in your own words (never copy sentences). Say what happened; why it matters goes in `big_picture`.
    Attribute claims that aren't settled ("researchers say", "NASA expects"). No hype, no
    speculation. If the sources disagree or are thin, skip the story.
@@ -85,7 +85,7 @@ test flights count even when they don't leave Earth orbit. A deep-space mission'
      "date": "2026-12-17T15:00:00Z",
      "topic": "Moon",
      "mission": "Artemis II",
-     "summary": "One or two plain-English sentences, at most 280 characters.",
+     "summary": "One or two clear sentences, at most 280 characters.",
      "big_picture": "Why it matters, in one or two sentences, at most 200 characters.",
      "articles": [
        {"title": "Headline as published", "url": "https://...", "site": "NASA",

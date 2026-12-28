@@ -95,6 +95,17 @@ def main():
     say(not wrong, "pages where the visitor counters are missing, doubled or not skipping our own visits: "
         + (", ".join(wrong) or "none"))
 
+    # Owner's rule (Dec 28, 2026): never tell readers the writing is "plain English" or "explained simply".
+    talk_down = re.compile(r"plain[- ]english|explained simply|simply explained|in simple terms|for beginners|jargon[- ]free", re.I)
+    found = []
+    for p in ["", *pages]:
+        f = ROOT / p / "index.html" if not p.endswith(".html") else ROOT / p
+        if f.exists() and talk_down.search(f.read_text("utf-8")):
+            found.append(p or "home page")
+    for folder in ("news", "futures", "briefings"):
+        found += [f"{folder}/{n}" for n, s in stories(folder) if talk_down.search(json.dumps(s, ensure_ascii=False))]
+    say(not found, 'pages or stories that call our writing "plain English" or similar: ' + (", ".join(found) or "none"))
+
     print(f"\nADDED SINCE {since:%b %d %H:%M} UTC")
     fresh = [(n, s) for n, s in everything if (parse_date(s.get("added")) or since) > since]
     for name, s in fresh:
