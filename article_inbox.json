@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-29T20:34:32Z",
+ "checked": "2026-12-29T20:59:21Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-29T20:34:32Z",
+   "last_ok": "2026-12-29T20:59:21Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-29T20:34:32Z",
+   "last_ok": "2026-12-29T20:59:21Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-29T20:34:32Z",
+   "last_ok": "2026-12-29T20:59:21Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-29T20:34:32Z",
+   "last_ok": "2026-12-29T20:59:21Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-29T20:34:32Z",
+   "last_ok": "2026-12-29T20:59:21Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-29T20:34:32Z",
+   "last_ok": "2026-12-29T20:59:21Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-29T20:34:32Z",
+   "last_ok": "2026-12-29T20:59:21Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-29T20:34:32Z",
+   "last_ok": "2026-12-29T20:59:21Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-29T20:34:32Z",
+   "last_ok": "2026-12-29T20:59:21Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-29T20:34:32Z",
+   "last_ok": "2026-12-29T20:59:21Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "JWST Spies More of the Earliest Stars in the Universe",
+   "url": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+   "site": "Universe Today",
+   "published": "2026-12-29T20:38:59Z",
+   "about": "The hunt for the first stars to form in the Universe continues to heat up with new data from the James Webb Space Telescope (Webb/JWST). They show up in a study of an ancient galaxy named Hebe that appears as it looked when the Universe was",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-29T20:59:21Z"
+  },
   {
    "title": "SLS for Artemis III Heads to Pad for Testing",
    "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/",
