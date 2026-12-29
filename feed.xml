@@ -8,6 +8,15 @@
     <atom:link href="https://orbitallspace.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image><url>https://orbitallspace.com/images/apple-touch-icon.png</url><title>OrbitAll: space news</title><link>https://orbitallspace.com/</link></image>
     <item>
+      <title>Artemis III rocket reaches the launch pad for a fueling test</title>
+      <link>https://orbitallspace.com/deep-space-news/2026-12-29-artemis-iii-short-stack-pad/</link>
+      <guid isPermaLink="true">https://orbitallspace.com/deep-space-news/2026-12-29-artemis-iii-short-stack-pad/</guid>
+      <pubDate>Tue, 29 Dec 2026 13:40:03 +0000</pubDate>
+      <category>Moon</category>
+      <description>&lt;p&gt;The core stage and two boosters of NASA&amp;#x27;s Artemis III rocket reached Launch Pad 39B in Florida on Dec. 28. On Jan. 6 at the earliest, teams plan to fill the core stage with super-cold fuel and practice the countdown, without firing the engines.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The Big Picture:&lt;/strong&gt; The test checks redesigned fuel line fittings meant to stop the hydrogen leaks that delayed Artemis I and II. Artemis III is to test Moon landers in Earth orbit in 2027, before a planned 2028 landing.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href=&quot;https://starlust.org/artemis-iii-sls-rocket-short-stack-reaches-kennedy-launch-pad-for-tanking-test-in-early-2027&quot;&gt;Starlust&lt;/a&gt;, &lt;a href=&quot;https://thenextweb.com/news/artemis-iii-rocket-rollout-hydrogen-leak-test&quot;&gt;The Next Web&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://orbitallspace.com/deep-space-news/2026-12-29-artemis-iii-short-stack-pad/preview.jpg" length="56856" type="image/jpeg"/>
+    </item>
+    <item>
       <title>SpaceX confirms it slowed Starlink in Ukraine, citing drone use</title>
       <link>https://orbitallspace.com/future-of-space/2026-12-24-spacex-confirms-starlink-limits-ukraine/</link>
       <guid isPermaLink="true">https://orbitallspace.com/future-of-space/2026-12-24-spacex-confirms-starlink-limits-ukraine/</guid>
@@ -447,15 +456,6 @@
       <category>Moon Base and the lunar economy</category>
       <description>&lt;p&gt;NASA picked eight companies to compete for up to $10 billion of Moon cargo deliveries over 10 years. It also chose Blue Origin to take a nuclear-powered rover, PROMISE, to the lunar south pole, with launch targeted for late 2028.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The Big Picture:&lt;/strong&gt; It is public money going to private companies, and it shapes who builds the first lasting outpost beyond Earth.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href=&quot;https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/&quot;&gt;NASA&lt;/a&gt;, &lt;a href=&quot;https://spacepolicyonline.com/news/nasa-shares-moon-base-progress-contract-awards/&quot;&gt;SpacePolicyOnline&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://orbitallspace.com/future-of-space/2026-11-07-nasa-moon-base-awards/preview.jpg" length="70129" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>US regulators approve Amazon&#x27;s purchase of Globalstar</title>
-      <link>https://orbitallspace.com/future-of-space/2026-10-27-amazon-globalstar-approval/</link>
-      <guid isPermaLink="true">https://orbitallspace.com/future-of-space/2026-10-27-amazon-globalstar-approval/</guid>
-      <pubDate>Wed, 23 Dec 2026 02:10:00 +0000</pubDate>
-      <category>Communications from space</category>
-      <description>&lt;p&gt;US regulators approved Amazon&amp;#x27;s plan to buy satellite company Globalstar, though the deal hasn&amp;#x27;t closed yet. Amazon wants to connect phones straight to satellites, and has asked to launch up to 5,105 of them for the job.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The Big Picture:&lt;/strong&gt; A second giant competing with Starlink could mean more choice, and pressure on prices.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href=&quot;https://www.satellitetoday.com/connectivity/2026/10/27/amazon-secures-fcc-approval-for-globalstar-acquisition/&quot;&gt;Via Satellite&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://orbitallspace.com/future-of-space/2026-10-27-amazon-globalstar-approval/preview.jpg" length="59977" type="image/jpeg"/>
     </item>
   </channel>
 </rss>
