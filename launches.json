@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:55:33Z",
+ "updated": "2026-12-29T02:07:17Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -1919,7 +1919,7 @@
    "provider": "Rocket Lab",
    "mission": "Blizzard",
    "orbit": "Suborbital",
-   "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+   "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program. This launch was the first HASTE launch conducted for the U.S. Space Force’s Space Systems Command’s System Delta 80's Rocket Systems Launch Program (RSLP)…",
    "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
    "location": "Wallops Flight Facility, Virginia, USA",
    "webcast_live": false,

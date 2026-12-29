@@ -103,7 +103,7 @@
    "rocket": "Electron",
    "provider": "Rocket Lab",
    "location": "Wallops Flight Facility, Virginia, USA",
-   "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+   "description": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program. This launch was the first HASTE launch conducted for the U.S. Space Force’s Space Systems Command’s System Delta 80's Rocket Systems Launch Program (RSLP)…",
    "classified": true,
    "why": "A short suborbital test flight from Virginia for the U.S. Space Force, the first under a new contract for test launches that help check missile-defense hardware in real flight. Rocket Lab says it met all objectives; payload details were not released.",
    "landing": []
