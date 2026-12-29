@@ -48,8 +48,8 @@ Never tell readers our writing is "plain English" or "explained simply" (condesc
    For these only, a story logged in the last 7 days is allowed, but not one posted today.
    Leave them out without comment when there is no good one. Name the picture to attach for a story post (`images/social/`), as template 6 explains.
    **Facebook** (owner's decision, Dec 29, 2026: the manager oversees the Page): on Mondays, Wednesdays and Fridays add one
-   Facebook post, by template 9 in `SOCIAL.md`. Log it as `fb:<slug>`. The manager can't see the Page itself, so ask
-   the owner for its follower count in the Sunday review.
+   Facebook post, by template 9 in `SOCIAL.md`. Log it as `fb:<slug>`. The manager is responsible for every
+   Facebook post, start to finish: subject, text, picture, posting time and what to change next. The owner does the pasting.
 2. **Site check.** `python3 scripts/health_check.py` prints OK and CHECK lines. Then
    `gh run list -R Trox8842/orbitall --limit 10` for failed runs, and open the home page and one other page
    (a different one each day) with WebFetch to see that they load and look complete. WebFetch may show a copy that is a few hours
@@ -83,6 +83,26 @@ Never tell readers our writing is "plain English" or "explained simply" (condesc
 stories, links and briefings added; articles waiting; topics with nothing new in 14 days; and **one** suggested improvement
 drawn from what you saw, the one most likely to bring more views or subscribers. Open the links of 5 stories added this week, chosen at random, and check that each loads, matches its
 summary, and isn't opinion or a repeat.
+
+### Facebook reach review (Sundays, from Jan 3, 2027)
+
+Owner's decision, Dec 29, 2026: the manager analyzes how far the Facebook posts reach and adjusts them.
+
+1. **Get the numbers.** The manager can't see the Page. In the Sunday message ask for one or two screenshots: on the OrbitAll
+   Page, **See dashboard** (or Professional dashboard), then **Insights**, last 28 days, plus the list of posts. Do the
+   review in that session when he sends them. No numbers, no analysis: never guess them.
+2. **Read, for each post:** viewers (Meta's newer name for reach), the share who are **not** followers, comments, shares,
+   reactions and link clicks. For the Page: followers and the change. Then newsletter sign-ups and Facebook visits, if known.
+3. **Compare like with like:** subject, picture type, question, length, day and time, link or no link. Work out interactions
+   divided by viewers with code. With few viewers or under about 12 posts, call any pattern "too early to say".
+4. **Change one thing at a time** for the next two weeks, say what and why, and check it at the next review. Good first tests:
+   a real mission photo instead of an OrbitAll picture, then posting time, then the kind of question.
+5. **Know the rules.** Once a month, look for changes on Meta's own pages (transparency.meta.com "ranking and content", the
+   Facebook Help Center on links). Meta doesn't publish how much each signal counts, so report what the results
+   show and never claim to know the algorithm.
+6. **Never** use engagement bait ("like if you agree", "tag a friend"), clickbait, bought followers or paid boosts. Real questions
+   are fine. Accuracy comes before reach.
+7. **Report in under 80 words:** followers, best and weakest post, what we learned, the one change for next week.
 
 ## When the owner asks
 

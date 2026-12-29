@@ -247,7 +247,8 @@ For a launch, the link line is "👉 Launch time: https://orbitallspace.com/#<sl
 ### 9. Facebook (Monday, Wednesday and Friday, with the noon posts)
 
 The OrbitAll Facebook Page opened on Dec 29, 2026. The owner posts there himself, 3 times a week to start. It is a 60-day
-trial: around Feb 27, 2027, the manager reviews followers, sign-ups and visits with him.
+trial: around Feb 27, 2027, the manager reviews followers, sign-ups and visits with him. The manager is responsible for all
+Facebook posts and reviews their reach every Sunday (`MANAGER.md`); its findings there shape this template.
 
 ```
 <emoji> <The news in one to three sentences.>
