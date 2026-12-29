@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:59:28Z",
+ "updated": "2026-12-29T21:26:05Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -206,8 +206,23 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "A classified launch for the US National Reconnaissance Office, expected to add satellites to its large low-orbit spy satellite network. The NRO says the network has cut the time to get images to users from hours to minutes; details of these satellites are secret.",
+   "briefing_articles": [
+    {
+     "title": "NRO's proliferated architecture exceeding expectations, PDDNRO tells Space Symposium",
+     "url": "https://www.nro.gov/news-media-featured-stories/news-media-archive/News-Article/Article/4457615/nros-proliferated-architecture-exceeding-expectations-pddnro-tells-space-sympos/",
+     "site": "National Reconnaissance Office",
+     "published": "2026-04-14T00:00:00Z",
+     "impact": false
+    },
+    {
+     "title": "NRO's Proliferated Satellite Constellation Outperforming Expectations",
+     "url": "https://www.airandspaceforces.com/nro-proliferated-satellite-constellation-outperforming",
+     "site": "Air & Space Forces Magazine",
+     "published": "2025-12-03T00:00:00Z",
+     "impact": false
+    }
+   ],
    "landing": [],
    "news": []
   },
@@ -1707,7 +1722,7 @@
    "briefing_articles": [
     {
      "title": "China launches new internet satellites",
-     "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
+     "url": "https://global.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
      "site": "China Daily (Xinhua)",
      "published": "2026-12-21T06:05:00Z",
      "impact": false

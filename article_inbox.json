@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-29T20:59:21Z",
+ "checked": "2026-12-29T21:25:58Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-29T20:59:21Z",
+   "last_ok": "2026-12-29T21:25:58Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-29T20:59:21Z",
+   "last_ok": "2026-12-29T21:25:58Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-29T20:59:21Z",
+   "last_ok": "2026-12-29T21:25:58Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-29T20:59:21Z",
+   "last_ok": "2026-12-29T21:25:58Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-29T20:59:21Z",
+   "last_ok": "2026-12-29T21:25:58Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-29T20:59:21Z",
+   "last_ok": "2026-12-29T21:25:58Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-29T20:59:21Z",
+   "last_ok": "2026-12-29T21:25:58Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-29T20:59:21Z",
+   "last_ok": "2026-12-29T21:25:58Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-29T20:59:21Z",
+   "last_ok": "2026-12-29T21:25:58Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-29T20:59:21Z",
+   "last_ok": "2026-12-29T21:25:58Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "site": "NASA",
+   "published": "2026-12-29T21:05:59Z",
+   "about": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-29T21:25:58Z"
+  },
   {
    "title": "JWST Spies More of the Earliest Stars in the Universe",
    "url": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
