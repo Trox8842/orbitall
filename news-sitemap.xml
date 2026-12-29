@@ -41,19 +41,19 @@
     </news:news>
   </url>
   <url>
-    <loc>https://orbitallspace.com/deep-space-news/2026-12-26-proxima-c-gaia/</loc>
-    <news:news>
-      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T20:30:00Z</news:publication_date>
-      <news:title>Gaia data points to a second planet at Proxima Centauri</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://orbitallspace.com/deep-space-news/2026-12-26-record-distant-quasar/</loc>
     <news:news>
       <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T20:30:00Z</news:publication_date>
       <news:title>Astronomers find the most distant quasar yet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://orbitallspace.com/deep-space-news/2026-12-26-proxima-c-gaia/</loc>
+    <news:news>
+      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T20:30:00Z</news:publication_date>
+      <news:title>Gaia data points to a second planet at Proxima Centauri</news:title>
     </news:news>
   </url>
   <url>
@@ -81,19 +81,19 @@
     </news:news>
   </url>
   <url>
-    <loc>https://orbitallspace.com/deep-space-news/2026-12-23-ryugu-freshwater-ocean/</loc>
-    <news:news>
-      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T20:30:00Z</news:publication_date>
-      <news:title>Asteroid Ryugu once held a nearly fresh underground ocean</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://orbitallspace.com/deep-space-news/2026-12-23-change-6-past-liquid-water/</loc>
     <news:news>
       <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T20:30:00Z</news:publication_date>
       <news:title>Chang&#x27;e-6 soil holds signs of past liquid water on the Moon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://orbitallspace.com/deep-space-news/2026-12-23-ryugu-freshwater-ocean/</loc>
+    <news:news>
+      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T20:30:00Z</news:publication_date>
+      <news:title>Asteroid Ryugu once held a nearly fresh underground ocean</news:title>
     </news:news>
   </url>
   <url>
@@ -169,14 +169,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://orbitallspace.com/deep-space-news/2026-12-08-imap-heliosphere-structures/</loc>
-    <news:news>
-      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T20:30:00Z</news:publication_date>
-      <news:title>NASA&#x27;s IMAP finds new structures at the edge of the solar system</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://orbitallspace.com/deep-space-news/2026-12-08-gdc-space-weather-vendors/</loc>
     <news:news>
       <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
@@ -190,6 +182,14 @@
       <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T20:30:00Z</news:publication_date>
       <news:title>NASA&#x27;s Roman Space Telescope sends its first images</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://orbitallspace.com/deep-space-news/2026-12-08-imap-heliosphere-structures/</loc>
+    <news:news>
+      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T20:30:00Z</news:publication_date>
+      <news:title>NASA&#x27;s IMAP finds new structures at the edge of the solar system</news:title>
     </news:news>
   </url>
   <url>

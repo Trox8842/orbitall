@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-29T16:05:00Z",
+ "checked": "2026-12-29T17:06:29Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-29T16:05:00Z",
+   "last_ok": "2026-12-29T17:06:29Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-29T16:05:00Z",
+   "last_ok": "2026-12-29T17:06:29Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-29T16:05:00Z",
+   "last_ok": "2026-12-29T17:06:29Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-29T16:05:00Z",
+   "last_ok": "2026-12-29T17:06:29Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-29T16:05:00Z",
+   "last_ok": "2026-12-29T17:06:29Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-29T16:05:00Z",
+   "last_ok": "2026-12-29T17:06:29Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-29T16:05:00Z",
+   "last_ok": "2026-12-29T17:06:29Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-29T16:05:00Z",
+   "last_ok": "2026-12-29T17:06:29Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-29T16:05:00Z",
+   "last_ok": "2026-12-29T17:06:29Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-29T16:05:00Z",
+   "last_ok": "2026-12-29T17:06:29Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+   "site": "ScienceDaily",
+   "published": "2026-12-29T15:52:13Z",
+   "about": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh",
+   "topic_hint": "Moon",
+   "flag": "",
+   "found": "2026-12-29T17:06:29Z"
+  },
   {
    "title": "Dramatic, Colorful Scene in Orion A",
    "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
