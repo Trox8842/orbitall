@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-29T10:08:31Z",
+ "checked": "2026-12-29T11:06:25Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-29T10:08:31Z",
+   "last_ok": "2026-12-29T11:06:25Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-29T10:08:31Z",
+   "last_ok": "2026-12-29T11:06:25Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-29T10:08:31Z",
+   "last_ok": "2026-12-29T11:06:25Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-29T10:08:31Z",
+   "last_ok": "2026-12-29T11:06:25Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-29T10:08:31Z",
+   "last_ok": "2026-12-29T11:06:25Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-29T10:08:31Z",
+   "last_ok": "2026-12-29T11:06:25Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-29T10:08:31Z",
+   "last_ok": "2026-12-29T11:06:25Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-29T10:08:31Z",
+   "last_ok": "2026-12-29T11:06:25Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-29T10:08:31Z",
+   "last_ok": "2026-12-29T11:06:25Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-29T10:08:31Z",
+   "last_ok": "2026-12-29T11:06:25Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Why E.T. Might Use Galactic Stellar Beacons To Attract Attention",
+   "url": "https://www.universetoday.com/articles/why-et-might-use-galactic-stellar-beacons-to-attract-attention",
+   "site": "Universe Today",
+   "published": "2026-12-29T10:09:41Z",
+   "about": "When searching for extraterrestrial intelligence, a civilization that felt particularly isolated might simply use a stellar beacon as a last-ditch effort to attract as much attention as possible. Or so says the author of a new independent p",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-29T11:06:25Z"
+  },
   {
    "title": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
    "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
