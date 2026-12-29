@@ -1354,34 +1354,6 @@
     <a href="/recent-launches/">Recent launches</a>
   </nav>
   <main class="story-page">
-  <aside class="event-bar" aria-label="Spacewalk" data-start="2026-12-29T12:30:00Z" data-opens="2026-12-29T10:59:18Z" data-ends="2026-12-29T20:30:00Z">
-    <span class="live-badge">● LIVE NOW</span>
-    <span class="event-title">🧑‍🚀 Spacewalk outside the space station</span>
-    <time datetime="2026-12-29T12:30:00Z">Planned start: Dec 29, 2026, 12:30 PM UTC</time>
-    <a class="watch-link" href="https://plus.nasa.gov/scheduled-video/u-s-spacewalk-104/" target="_blank" rel="noopener nofollow">▶ Watch on NASA+</a>
-    <a class="watch-link watch-youtube" href="https://www.youtube.com/watch?v=3af5fzL9pCg" target="_blank" rel="noopener nofollow">▶ Watch on YouTube · NASA</a>
-  </aside>
-  <script>
-    // Shows the spacewalk bar only from a day before until it ends, with times in the reader's time zone
-    (function () {
-      const bar = document.querySelector(".event-bar"), d = bar.dataset, at = k => new Date(d[k]).getTime();
-      const time = bar.querySelector("time"), start = new Date(d.start);
-      const clock = start.toLocaleTimeString([], { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
-      function update() {
-        const now = Date.now(), today = new Date(), next = new Date();
-        next.setDate(next.getDate() + 1);
-        const live = now >= at("opens") && now <= at("ends");
-        bar.hidden = now > at("ends") || now < at("start") - 24 * 3600000;
-        bar.classList.toggle("is-live", live);
-        const day = start.toDateString() === today.toDateString() ? "today"
-          : start.toDateString() === next.toDateString() ? "tomorrow"
-          : start.toLocaleDateString([], { weekday: "long" });
-        time.textContent = "Planned start: " + day + ", " + clock;
-      }
-      update();
-      setInterval(update, 30000);
-    })();
-  </script>
     <article class="news-card">
       <div class="news-tags"><span class="news-tag">Human spaceflight</span><span class="news-tag">International Space Station</span></div>
       <h1>Spacewalkers install a spare cooling pump on the space station</h1>

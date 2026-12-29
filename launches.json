@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:00:49Z",
+ "updated": "2026-12-29T19:16:16Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -2059,8 +2059,8 @@
    "place": "International Space Station",
    "start": "2026-12-29T12:30:00Z",
    "opens": "2026-12-29T10:59:18Z",
-   "ends": "2026-12-29T20:30:00Z",
-   "webcast_live": true,
+   "ends": "2026-12-29T19:02:06Z",
+   "webcast_live": false,
    "streams": [
     {
      "url": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-104/",
