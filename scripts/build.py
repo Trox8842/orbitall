@@ -513,6 +513,113 @@ except ImportError:
 
 # Each story has its own page for STORY_DAYS days. After that the build deletes the page, and 404.html
 # sends anyone who follows an old link to the story's section page. So the site never grows without end.
+# ---- Live spacewalks ----------------------------------------------------------
+# A bar on the home page and on the matching story page, from a day before a spacewalk until it
+# ends, with a link to the official stream. The script in the bar keeps it right between builds.
+EVENTS_URL = "https://ll.thespacedevs.com/2.3.0/events/upcoming/?limit=20&mode=detailed"
+EVENT_TYPES = {"EVA"}        # Launch Library's name for a spacewalk
+EVENT_LEAD_HOURS = 24        # the bar appears this long before the start
+EVENT_MAX_HOURS = 9          # the longest a bar stays up when no end time is listed
+EVENT_STORY_DAYS = 10        # a story this recent about spacewalks on the same station gets the bar
+
+
+def simplify_event(e):
+    """The parts of a Launch Library event the site needs, or None if it isn't a timed spacewalk with a stream."""
+    start = parse_time(e.get("date"))
+    if ((e.get("type") or {}).get("name") not in EVENT_TYPES or not start
+            or (e.get("date_precision") or {}).get("name") not in EXACT):
+        return None
+    vids = e.get("vid_urls") or []
+    streams = [s for s in pick_streams(vids) if s["official"]]
+    if not streams:
+        return None
+    streams.sort(key=lambda s: SITE_NAMES.get(s["source"]) != "NASA+")     # NASA's own service first
+    early, late = start - timedelta(hours=STREAM_LEAD_HOURS), start + timedelta(hours=EVENT_MAX_HOURS)
+    # Ignore stream times that belong to an earlier date (they can stay behind when a spacewalk slips)
+    opens = [t for t in (parse_time(v.get("start_time")) for v in vids) if t and early <= t <= start]
+    ends = [t for t in (parse_time(v.get("end_time")) for v in vids) if t and start < t <= late]
+    loc = e.get("location")
+    iso = "%Y-%m-%dT%H:%M:%SZ"
+    return {"id": e.get("id"), "name": e.get("name") or "", "place": (loc.get("name") if isinstance(loc, dict) else loc) or "",
+            "start": start.strftime(iso), "opens": min(opens, default=start).strftime(iso),
+            "ends": max(ends, default=late).strftime(iso), "webcast_live": bool(e.get("webcast_live")), "streams": streams}
+
+
+def current_event(events, now):
+    """The spacewalk to show now: under way, or starting before the next few builds need it."""
+    for e in sorted(events, key=lambda e: e["start"]):
+        start = parse_time(e["start"])
+        # An hour after the planned start, trust the feed: no live webcast means it is over
+        over = now > parse_time(e["ends"]) or (now > start + timedelta(hours=1) and not e["webcast_live"])
+        if not over and start - timedelta(hours=EVENT_LEAD_HOURS + 3) <= now:
+            return e
+    return None
+
+
+def event_story(e, stories, now):
+    """The newest recent story about spacewalks at the same station, or None."""
+    if not e or not e["place"]:
+        return None
+    found = [s for s in stories if s["topic"] == "Human spaceflight" and s["mission"] == e["place"] and story_path(s)
+             and s["date"] >= now - timedelta(days=EVENT_STORY_DAYS)
+             and re.search(r"spacewalk", headline(s) + " " + s["summary"], re.I)]
+    return max(found, key=lambda s: s["date"], default=None)
+
+
+EVENT_SCRIPT = """  <script>
+    // Shows the spacewalk bar only from a day before until it ends, with times in the reader's time zone
+    (function () {
+      const bar = document.querySelector(".event-bar"), d = bar.dataset, at = k => new Date(d[k]).getTime();
+      const time = bar.querySelector("time"), start = new Date(d.start);
+      const clock = start.toLocaleTimeString([], { hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+      function update() {
+        const now = Date.now(), today = new Date(), next = new Date();
+        next.setDate(next.getDate() + 1);
+        const live = now >= at("opens") && now <= at("ends");
+        bar.hidden = now > at("ends") || now < at("start") - LEAD * 3600000;
+        bar.classList.toggle("is-live", live);
+        const day = start.toDateString() === today.toDateString() ? "today"
+          : start.toDateString() === next.toDateString() ? "tomorrow"
+          : start.toLocaleDateString([], { weekday: "long" });
+        time.textContent = "Planned start: " + day + ", " + clock;
+      }
+      update();
+      setInterval(update, 30000);
+    })();
+  </script>""".replace("LEAD", str(EVENT_LEAD_HOURS))
+
+
+def event_html(e, now, link="", limit=1):
+    """The bar. link: the story to read (home page). limit: how many streams to offer."""
+    if not e:
+        return ""
+    start = parse_time(e["start"])
+    place = "the space station" if e["place"] == "International Space Station" else e["place"] or "the station"
+    title = f"Spacewalk outside {esc(place)}"
+    if link:
+        title = f'<a href="{esc(link)}">{title}</a>'
+    links = []
+    for s in e["streams"][:limit]:
+        site = SITE_NAMES.get(s["source"], s["source"] or "the web")
+        who = f' · {s["publisher"]}' if s["publisher"] and not site.startswith(s["publisher"]) else ""
+        cls = "watch-link" + (" watch-youtube" if site == "YouTube" else "")
+        links.append(f'    <a class="{cls}" href="{esc(s["url"])}" target="_blank" rel="noopener nofollow">▶ Watch on {esc(site + who)}</a>')
+    hidden = "" if start - timedelta(hours=EVENT_LEAD_HOURS) <= now else " hidden"
+    return (f'  <aside class="event-bar" aria-label="Spacewalk" data-start="{e["start"]}" data-opens="{e["opens"]}" data-ends="{e["ends"]}"{hidden}>\n'
+            f'    <span class="live-badge">● LIVE NOW</span>\n'
+            f'    <span class="event-title">🧑‍🚀 {title}</span>\n'
+            f'    <time datetime="{e["start"]}">Planned start: {esc(describe_when(start, "Minute"))}</time>\n'
+            + "\n".join(links) + "\n  </aside>\n" + EVENT_SCRIPT)
+
+
+def previous_events():
+    """The events saved by the last build, for when the feed can't be reached."""
+    try:
+        return json.loads(DATA_FILE.read_text("utf-8")).get("events", [])
+    except Exception:
+        return []
+
+
 STORY_DAYS = 90
 STORY_CUTOFF = None          # set in main(): stories older than this have no page
 STORY_FOLDER = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$")
@@ -614,7 +721,7 @@ def short_text(text, limit=158):
     return text[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 
-def story_page(home, s, related, image=None):
+def story_page(home, s, related, image=None, event=""):
     """A lean page for one story, using the home page's styles, counters, sign-up box and footer."""
     def part(pattern):
         m = re.search(pattern, home, re.S)
@@ -708,7 +815,7 @@ def story_page(home, s, related, image=None):
 {nav}
   </nav>
   <main class="story-page">
-    <article class="news-card">
+{event}    <article class="news-card">
       <div class="news-tags">{tags}</div>
       <h1>{title}</h1>
       <p class="news-meta">By <a href="/about/">OrbitAll</a> · <time datetime="{published_iso}">Published {published}</time>{news_from} · <a href="/{folder}/">{esc(section)}</a></p>
@@ -815,7 +922,7 @@ def write_if_changed(path, text):
         path.write_text(text, "utf-8")
 
 
-def write_story_pages(home, stories):
+def write_story_pages(home, stories, event_for=None, event=""):
     """Write a page for every story younger than STORY_DAYS and delete older story pages. Returns their paths."""
     by_section = {}
     for s in stories:
@@ -837,7 +944,7 @@ def write_story_pages(home, stories):
                 story_image.write(path.parent / "preview.jpg", headline(s), tag, folder, story_section(s)[1], date,
                                   photo_file(s))
                 image = SITE_URL + story_path(s).lstrip("/") + "preview.jpg"
-            html_text = story_page(home, s, related, image)
+            html_text = story_page(home, s, related, image, event if s is event_for else "")
             if not path.exists() or path.read_text("utf-8") != html_text:
                 path.write_text(html_text, "utf-8")
             written.append((story_path(s).strip("/"), s))
@@ -1071,7 +1178,7 @@ def subpage(home, folder, title, desc, subtitle, blocks, drop=()):
     blocks: BUILD block name -> new content. drop: regexes of home-page parts to leave out."""
     url = SITE_URL + folder + "/"
     page = home
-    for name, content in {"FUTURES": "", **blocks}.items():
+    for name, content in {"FUTURES": "", "EVENT": "", **blocks}.items():
         page = replace_block(page, name, content)
     for pat in drop:
         page, n = re.subn(pat, "", page, count=1, flags=re.S)
@@ -1664,6 +1771,14 @@ def main():
     for l in launches:
         l["news"] = news.get(l["id"], [])
 
+    # Spacewalks: never let a problem here break the launch list
+    try:
+        found = raw.get("events", []) if args.from_file else fetch(EVENTS_URL).get("results", [])
+        events = [x for x in map(simplify_event, found) if x]
+    except Exception as err:
+        print(f"Events unavailable, keeping the previous ones: {err}")
+        events = previous_events()
+
     now = datetime.now(timezone.utc)
     global STORY_CUTOFF
     STORY_CUTOFF = now - timedelta(days=STORY_DAYS)
@@ -1692,6 +1807,10 @@ def main():
                   for a in s["articles"]}
     more = more_articles(log, now, in_stories)
     page = replace_block(page, "FUTURES", human_teaser(human) + futures_teaser(futures))
+    paged = load_news(now, STORY_DAYS, 5000) + load_news(now, STORY_DAYS, 5000, FUTURES_DIR)
+    event = current_event(events, now)
+    event_for = event_story(event, paged, now)
+    page = replace_block(page, "EVENT", event_html(event, now, link=story_path(event_for) if event_for else ""))
     page = replace_block(page, "COUNTDOWN", "    " + countdown_html(upcoming, now))
     page = replace_block(page, "UPDATED",
                          f'    Updated <time id="updated-time" datetime="{stamp}">{readable}</time>'
@@ -1727,8 +1846,8 @@ def main():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(rocket_page(page, g, guides, upcoming, history, now, stamp, readable), "utf-8")
 
-    paged = load_news(now, STORY_DAYS, 5000) + load_news(now, STORY_DAYS, 5000, FUTURES_DIR)
-    story_pages = write_story_pages(page, paged)
+    story_bar = event_html(event, now, limit=2) + "\n" if event_for else ""
+    story_pages = write_story_pages(page, paged, event_for, story_bar)
     newest = sorted(paged, key=lambda s: (max(s["added"], s["date"]), s["date"]), reverse=True)
     for folder in FEEDS:
         mine = [s for s in newest if not folder or story_section(s)[0] == folder]
@@ -1736,7 +1855,7 @@ def main():
     write_if_changed(ROOT / "news-sitemap.xml", news_sitemap(newest, now))
 
     DATA_FILE.write_text(json.dumps({"updated": stamp, "source": "The Space Devs Launch Library 2",
-                                     "launches": launches}, ensure_ascii=False, indent=1) + "\n", "utf-8")
+                                     "launches": launches, "events": events}, ensure_ascii=False, indent=1) + "\n", "utf-8")
     SITEMAP.write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
