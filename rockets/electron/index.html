@@ -446,6 +446,25 @@
       .is-live .live-badge { animation: none; }
     }
 
+    /* Live spacewalk bar (home page and the matching story) */
+    .event-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem 0.9rem;
+      margin: 0 0 1.2rem;
+      padding: 0.75rem 1rem;
+      background: var(--card, rgba(12, 18, 38, 0.85));
+      border: 1px solid rgba(125, 211, 252, 0.45);
+      border-radius: 14px;
+      text-align: center;
+    }
+    .event-bar[hidden] { display: none; }
+    .event-bar .event-title { font-weight: 600; }
+    .event-bar .event-title a { color: var(--text); }
+    .event-bar time { color: var(--muted); font-size: 0.95rem; }
+
     .countdown-box .watch {
       justify-content: center;
       margin-top: 0.9rem;
@@ -1307,6 +1326,9 @@
     <a href="/recent-launches/">Recent launches</a>
   </nav>
 
+  <!-- BUILD:EVENT -->
+
+<!-- /BUILD:EVENT -->
 
   <section class="newsletter" aria-label="Newsletter signup">
     <h2>Get your weekly mission briefing</h2>
@@ -1329,7 +1351,7 @@
   <div class="status-bar">
     <div id="last-updated">
 <!-- BUILD:UPDATED -->
-    Updated <time id="updated-time" datetime="2026-12-29T17:06:34Z">Dec 29, 2026, 5:06 PM UTC</time> • 1 upcoming Electron launch
+    Updated <time id="updated-time" datetime="2026-12-29T17:48:12Z">Dec 29, 2026, 5:48 PM UTC</time> • 1 upcoming Electron launch
 <!-- /BUILD:UPDATED -->
     </div>
     <div class="tz-note" id="tz-note">Times shown in UTC</div>

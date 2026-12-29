@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:06:34Z",
+ "updated": "2026-12-29T17:48:12Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -2048,6 +2048,39 @@
      "site": "NASASpaceflight",
      "published": "2026-12-14T22:58:33Z",
      "roundup": true
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": 1590,
+   "name": "US EVA-104",
+   "place": "International Space Station",
+   "start": "2026-12-29T12:30:00Z",
+   "opens": "2026-12-29T10:59:18Z",
+   "ends": "2026-12-29T20:30:00Z",
+   "webcast_live": true,
+   "streams": [
+    {
+     "url": "https://plus.nasa.gov/scheduled-video/u-s-spacewalk-104/",
+     "publisher": "NASA",
+     "source": "plus.nasa.gov",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-29T11:00:00Z",
+     "priority": 11
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3af5fzL9pCg",
+     "publisher": "NASA",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-29T10:59:18Z",
+     "priority": 10
     }
    ]
   }

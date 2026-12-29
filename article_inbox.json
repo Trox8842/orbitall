@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-29T17:06:29Z",
+ "checked": "2026-12-29T17:48:08Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-29T17:06:29Z",
+   "last_ok": "2026-12-29T17:48:08Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-29T17:06:29Z",
+   "last_ok": "2026-12-29T17:48:08Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-29T17:06:29Z",
+   "last_ok": "2026-12-29T17:48:08Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-29T17:06:29Z",
+   "last_ok": "2026-12-29T17:48:08Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-29T17:06:29Z",
+   "last_ok": "2026-12-29T17:48:08Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-29T17:06:29Z",
+   "last_ok": "2026-12-29T17:48:08Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-29T17:06:29Z",
+   "last_ok": "2026-12-29T17:48:08Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-29T17:06:29Z",
+   "last_ok": "2026-12-29T17:48:08Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-29T17:06:29Z",
+   "last_ok": "2026-12-29T17:48:08Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-29T17:06:29Z",
+   "last_ok": "2026-12-29T17:48:08Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+   "site": "NASASpaceflight",
+   "published": "2026-12-29T17:03:20Z",
+   "about": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com.",
+   "topic_hint": "",
+   "flag": "launch preview or live page",
+   "found": "2026-12-29T17:48:08Z"
+  },
   {
    "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
    "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",

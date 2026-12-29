@@ -471,6 +471,25 @@
       .is-live .live-badge { animation: none; }
     }
 
+    /* Live spacewalk bar (home page and the matching story) */
+    .event-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem 0.9rem;
+      margin: 0 0 1.2rem;
+      padding: 0.75rem 1rem;
+      background: var(--card, rgba(12, 18, 38, 0.85));
+      border: 1px solid rgba(125, 211, 252, 0.45);
+      border-radius: 14px;
+      text-align: center;
+    }
+    .event-bar[hidden] { display: none; }
+    .event-bar .event-title { font-weight: 600; }
+    .event-bar .event-title a { color: var(--text); }
+    .event-bar time { color: var(--muted); font-size: 0.95rem; }
+
     .countdown-box .watch {
       justify-content: center;
       margin-top: 0.9rem;
