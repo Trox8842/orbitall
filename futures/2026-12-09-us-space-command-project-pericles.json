@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09T17:40:00Z",
+  "category": "Space defense",
+  "project": "Project Pericles",
+  "headline": "US Space Command reveals a plan for fighting a war in orbit",
+  "summary": "The head of US Space Command said on Dec. 9 that it has written a plan for war in orbit, called Project Pericles. It covers weapons in space that the US acknowledged in September, and still needs approval. China's defense ministry says it opposes weaponizing space.",
+  "why": "Defense One reports that recent disclosures have renewed concern about the militarization of space, which also holds the satellites used for navigation, weather and banking.",
+  "articles": [
+    {
+      "title": "SPACECOM reveals 'Project Pericles,' its orbital warfighting plan",
+      "url": "https://breakingdefense.com/2026/12/spacecom-reveals-project-pericles-its-orbital-warfighting-plan/",
+      "site": "Breaking Defense",
+      "published": "2026-12-09T17:40:00Z"
+    },
+    {
+      "title": "The Space Force has a war plan for its orbital weapons, combatant commander says",
+      "url": "https://www.defenseone.com/threats/2026/12/space-force-has-war-plan-its-orbital-weapons-combatant-commander-says/417689/",
+      "site": "Defense One",
+      "published": "2026-12-10T00:00:00Z"
+    },
+    {
+      "title": "Project Pericles: US Space Command’s Orbital War Plan Explained",
+      "url": "https://thedefensepost.com/2026/12/16/project-pericles-guide/",
+      "site": "The Defense Post",
+      "published": "2026-12-16T10:39:00Z"
+    }
+  ],
+  "added": "2026-12-29T20:34:10Z"
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29T18:51:00Z",
+  "category": "Communications from space",
+  "project": "Lunarlink",
+  "headline": "SpaceX asks to put a 605-satellite communications network around the Moon",
+  "summary": "SpaceX asked US regulators on Dec. 28 to approve Lunarlink, a planned network of 605 satellites. It says 288 would orbit the Moon to serve the surface, and 317 would serve ships traveling between Earth and the Moon. No launch date or cost was given.",
+  "why": "Astronauts lose contact behind the Moon: Artemis II was cut off for about 40 minutes in April. Relay satellites could close that gap and link the far side to Earth.",
+  "articles": [
+    {
+      "title": "SpaceX seeks to bring high-speed internet to the Moon with 605 satellites",
+      "url": "https://aerotime.aero/articles/spacex-lunarlink-moon-internet-605-satellites",
+      "site": "AeroTime",
+      "published": "2026-12-29T18:51:00Z"
+    },
+    {
+      "title": "SpaceX asks the FCC to approve a 605-satellite communications network for the moon",
+      "url": "https://qz.com/spacex-fcc-lunarlink-moon-satellite-network-122926",
+      "site": "Quartz",
+      "published": "2026-12-29T15:40:00Z"
+    }
+  ],
+  "added": "2026-12-29T20:34:10Z"
+}

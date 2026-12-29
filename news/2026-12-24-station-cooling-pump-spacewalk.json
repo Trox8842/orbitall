@@ -2,27 +2,27 @@
   "date": "2026-12-24T13:35:32Z",
   "topic": "Human spaceflight",
   "mission": "International Space Station",
-  "headline": "Spacewalkers install a spare cooling pump on the space station",
-  "summary": "Two astronauts installed a spare cooling pump on the space station on Dec. 27, after a stuck connector stopped them on Christmas Eve. A third spacewalk on Dec. 29 will reconnect its four ammonia lines. Until then the station is using its other cooling loop.",
-  "big_picture": "The station has two cooling loops, and with one down some systems must stay off. If the second failed too, the crew might have to stop most US-side work or come home early.",
+  "headline": "Spacewalkers restore the space station's cooling with a spare pump",
+  "summary": "The space station's second cooling loop is working again after two astronauts connected a spare pump on Dec. 29, in their third spacewalk in six days. The loop had been down since Dec. 21. Equipment that was switched off will be powered up over the coming days.",
+  "big_picture": "The station has two cooling loops. If the second had also failed, the crew might have had to stop most US-side work or come home early.",
   "articles": [
     {
-      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
-      "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
-      "site": "Spaceflight Now",
-      "published": "2026-12-24T13:35:32Z"
-    },
-    {
-      "title": "Spacewalkers Exit Station to Replace Faulty Pump with Spare",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/",
+      "title": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
       "site": "NASA",
-      "published": "2026-12-24T12:25:00Z"
+      "published": "2026-12-29T18:49:00Z"
     },
     {
       "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
       "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
       "site": "Spaceflight Now",
       "published": "2026-12-28T02:16:00Z"
+    },
+    {
+      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
+      "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+      "site": "Spaceflight Now",
+      "published": "2026-12-24T13:35:32Z"
     }
   ],
   "added": "2026-12-25T21:10:18Z",
