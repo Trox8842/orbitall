@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29T07:03:00Z",
+  "topic": "Moon",
+  "mission": "Artemis III",
+  "headline": "Artemis III rocket reaches the launch pad for a fueling test",
+  "summary": "The core stage and two boosters of NASA's Artemis III rocket reached Launch Pad 39B in Florida on Dec. 28. On Jan. 6 at the earliest, teams plan to fill the core stage with super-cold fuel and practice the countdown, without firing the engines.",
+  "big_picture": "The test checks redesigned fuel line fittings meant to stop the hydrogen leaks that delayed Artemis I and II. Artemis III is to test Moon landers in Earth orbit in 2027, before a planned 2028 landing.",
+  "articles": [
+    {
+      "title": "Artemis III update: SLS Moon rocket short stack reaches Kennedy launch pad for tanking test in early 2027",
+      "url": "https://starlust.org/artemis-iii-sls-rocket-short-stack-reaches-kennedy-launch-pad-for-tanking-test-in-early-2027",
+      "site": "Starlust",
+      "published": "2026-12-29T07:03:00Z"
+    },
+    {
+      "title": "NASA's Artemis III rocket heads to the pad to test a fix for fuel leaks",
+      "url": "https://thenextweb.com/news/artemis-iii-rocket-rollout-hydrogen-leak-test",
+      "site": "The Next Web",
+      "published": "2026-12-28T16:28:00Z"
+    }
+  ],
+  "added": "2026-12-29T13:40:03Z"
+}
