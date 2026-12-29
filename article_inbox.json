@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-29T17:58:47Z",
+ "checked": "2026-12-29T18:00:42Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-29T17:58:47Z",
+   "last_ok": "2026-12-29T18:00:42Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-29T17:58:47Z",
+   "last_ok": "2026-12-29T18:00:42Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-29T17:58:47Z",
+   "last_ok": "2026-12-29T18:00:42Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-29T17:58:47Z",
+   "last_ok": "2026-12-29T18:00:42Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-29T17:58:47Z",
+   "last_ok": "2026-12-29T18:00:42Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-29T17:58:47Z",
+   "last_ok": "2026-12-29T18:00:42Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-29T17:58:47Z",
+   "last_ok": "2026-12-29T18:00:42Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-29T17:58:47Z",
+   "last_ok": "2026-12-29T18:00:42Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-29T17:58:47Z",
+   "last_ok": "2026-12-29T18:00:42Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-29T17:58:47Z",
+   "last_ok": "2026-12-29T18:00:42Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+   "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+   "site": "Spaceflight Now",
+   "published": "2026-12-29T17:56:06Z",
+   "about": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+   "topic_hint": "Space defense",
+   "flag": "launch preview or live page",
+   "found": "2026-12-29T18:00:42Z"
+  },
   {
    "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
    "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
