@@ -1,58 +1,78 @@
 {
- "checked": "2026-12-29T02:07:00Z",
+ "checked": "2026-12-29T04:22:56Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-29T02:07:00Z",
+   "last_ok": "2026-12-29T04:22:56Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-29T02:07:00Z",
+   "last_ok": "2026-12-29T04:22:56Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-29T02:07:00Z",
+   "last_ok": "2026-12-29T04:22:56Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-29T02:07:00Z",
+   "last_ok": "2026-12-29T04:22:56Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-29T02:07:00Z",
+   "last_ok": "2026-12-29T04:22:56Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-29T02:07:00Z",
+   "last_ok": "2026-12-29T04:22:56Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-29T02:07:00Z",
+   "last_ok": "2026-12-29T04:22:56Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-29T02:07:00Z",
+   "last_ok": "2026-12-29T04:22:56Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-29T02:07:00Z",
+   "last_ok": "2026-12-29T04:22:56Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-29T02:07:00Z",
+   "last_ok": "2026-12-29T04:22:56Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "How White Dwarf Magnetism Could Power Alien Habitability",
+   "url": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability",
+   "site": "Universe Today",
+   "published": "2026-12-29T02:55:43Z",
+   "about": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet orbiting within a star’s habitable zone, that region where temperatures are just right for l",
+   "topic_hint": "Exoplanets",
+   "flag": "",
+   "found": "2026-12-29T04:22:56Z"
+  },
+  {
+   "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
+   "url": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
+   "site": "Universe Today",
+   "published": "2026-12-29T01:59:00Z",
+   "about": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it with the naked eye, we see a glowing cloud of gas and dust, g",
+   "topic_hint": "Exoplanets",
+   "flag": "",
+   "found": "2026-12-29T04:22:56Z"
+  },
   {
    "title": "The STASH Hibernation Experiment Enters Phase II Development",
    "url": "https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development",
