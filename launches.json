@@ -1,87 +1,7 @@
 {
- "updated": "2026-12-29T08:20:51Z",
+ "updated": "2026-12-29T10:08:39Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "slug": "vega-c-iride-1",
-   "name": "Vega-C | IRIDE 1",
-   "net": "2026-12-28T09:44:25Z",
-   "precision": "Second",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Vega-C",
-   "provider": "Avio S.p.A",
-   "mission": "IRIDE 1",
-   "orbit": "Low Earth Orbit",
-   "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-   "pad": "Ariane Launch Area 1 (ELV)",
-   "location": "Guiana Space Centre, French Guiana",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
-     "publisher": "Avio SpA",
-     "source": "youtube.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-28T09:22:26Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
-     "publisher": "European Space Agency, ESA",
-     "source": "youtube.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-28T09:23:33Z",
-     "priority": 11
-    }
-   ],
-   "flags": [
-    {
-     "code": "it",
-     "name": "Italy"
-    }
-   ],
-   "classified": false,
-   "why": "Six Italian radar satellites reached orbit on December 28, bringing Italy's IRIDE Earth observation fleet to 45 satellites. Italian public bodies will use their high-resolution images to track ground movement, fires, coastlines and key infrastructure.",
-   "briefing_articles": [
-    {
-     "title": "Six radar satellites join Italy's IRIDE",
-     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
-     "site": "ESA",
-     "published": "2026-12-28T00:00:00Z",
-     "impact": true
-    },
-    {
-     "title": "Avio Completes Third and Final Vega C Mission of 2026",
-     "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026",
-     "site": "European Spaceflight",
-     "published": "2026-12-28T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": [
-    {
-     "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
-     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
-     "site": "European Spaceflight",
-     "published": "2026-11-14T06:00:41Z",
-     "roundup": false
-    },
-    {
-     "title": "Arianespace wins Vega contract for Italian imaging satellite constellation",
-     "url": "https://spacenews.com/arianespace-wins-vega-contract-for-italian-imaging-satellite-constellation/",
-     "site": "SpaceNews",
-     "published": "2023-03-17T12:12:34Z",
-     "roundup": false
-    }
-   ]
-  },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "slug": "falcon-9-block-5-ussf-494",
@@ -1106,6 +1026,115 @@
      "url": "https://www.nasa.gov/news-release/nasa-assigns-astronaut-deniz-burnham-to-first-space-station-mission/",
      "site": "NASA",
      "published": "2026-07-30T16:11:41Z",
+     "roundup": false
+    }
+   ]
+  },
+  {
+   "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
+   "slug": "ariane-62-galileo-l16-foc-fm29-fm30",
+   "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "Quarter 1",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Ariane 62",
+   "provider": "Arianespace",
+   "mission": "Galileo L16 (FOC FM29 & FM30)",
+   "orbit": "Medium Earth Orbit",
+   "description": "Payload consists of two satellites for Europe's Galileo navigation system.",
+   "pad": "Ariane Launch Area 4",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "fr",
+     "name": "France"
+    }
+   ],
+   "classified": false,
+   "why": "",
+   "briefing_articles": [],
+   "landing": [],
+   "news": []
+  },
+  {
+   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+   "slug": "vega-c-iride-1",
+   "name": "Vega-C | IRIDE 1",
+   "net": "2026-12-28T09:44:25Z",
+   "precision": "Second",
+   "status": "Launch Successful",
+   "status_abbrev": "Success",
+   "rocket": "Vega-C",
+   "provider": "Avio S.p.A",
+   "mission": "IRIDE 1",
+   "orbit": "Low Earth Orbit",
+   "description": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+   "pad": "Ariane Launch Area 1 (ELV)",
+   "location": "Guiana Space Centre, French Guiana",
+   "webcast_live": false,
+   "streams": [
+    {
+     "url": "https://www.youtube.com/watch?v=bWJNVIyAQ1U",
+     "publisher": "Avio SpA",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-28T09:22:26Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
+     "publisher": "European Space Agency, ESA",
+     "source": "youtube.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2026-12-28T09:23:33Z",
+     "priority": 11
+    }
+   ],
+   "flags": [
+    {
+     "code": "it",
+     "name": "Italy"
+    }
+   ],
+   "classified": false,
+   "why": "Six Italian radar satellites reached orbit on December 28, bringing Italy's IRIDE Earth observation fleet to 45 satellites. Italian public bodies will use their high-resolution images to track ground movement, fires, coastlines and key infrastructure.",
+   "briefing_articles": [
+    {
+     "title": "Six radar satellites join Italy's IRIDE",
+     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+     "site": "ESA",
+     "published": "2026-12-28T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "Avio Completes Third and Final Vega C Mission of 2026",
+     "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026",
+     "site": "European Spaceflight",
+     "published": "2026-12-28T00:00:00Z",
+     "impact": false
+    }
+   ],
+   "landing": [],
+   "news": [
+    {
+     "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
+     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
+     "site": "European Spaceflight",
+     "published": "2026-11-14T06:00:41Z",
+     "roundup": false
+    },
+    {
+     "title": "Arianespace wins Vega contract for Italian imaging satellite constellation",
+     "url": "https://spacenews.com/arianespace-wins-vega-contract-for-italian-imaging-satellite-constellation/",
+     "site": "SpaceNews",
+     "published": "2023-03-17T12:12:34Z",
      "roundup": false
     }
    ]
