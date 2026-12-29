@@ -1498,8 +1498,9 @@ ABOUT_PUBLISHER = "Thomas Troxell"
 # The contact email is not kept in this file. The owner sets it as the GitHub repository variable
 # ORBITALL_CONTACT_EMAIL (Settings > Secrets and variables > Actions > Variables), and the workflow passes it in.
 ABOUT_EMAIL = os.environ.get("ORBITALL_CONTACT_EMAIL", "").strip()
-SOCIAL_LINKS = ('<a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">X</a> or '
-                '<a href="https://bsky.app/profile/orbit-all.bsky.social" target="_blank" rel="me noopener">Bluesky</a>')
+SOCIAL_LINKS = ('<a href="https://x.com/OrbitAll88" target="_blank" rel="me noopener">X</a>, '
+                '<a href="https://bsky.app/profile/orbit-all.bsky.social" target="_blank" rel="me noopener">Bluesky</a> or '
+                '<a href="https://www.facebook.com/profile.php?id=61598098956799" target="_blank" rel="me noopener">Facebook</a>')
 ABOUT_CONTACT = (f'Publisher: {ABOUT_PUBLISHER}. Email <a href="mailto:{esc(ABOUT_EMAIL)}">{esc(ABOUT_EMAIL)}</a> for questions, '
                  f'tips and corrections, or reach us on {SOCIAL_LINKS}.' if ABOUT_EMAIL else
                  f'Publisher: {ABOUT_PUBLISHER}. For questions, tips and corrections, reach us on {SOCIAL_LINKS}.')
@@ -1515,7 +1516,8 @@ def about_page(home, stamp, readable):
     body = '  <section class="rocket-guide" id="about-orbitall" aria-label="About OrbitAll">\n' + "\n".join(parts) + "\n  </section>"
     data = {"@context": "https://schema.org", "@type": "NewsMediaOrganization", "name": "OrbitAll", "url": SITE_URL,
             "logo": SITE_URL + "images/orbitall-logo.png",
-            "sameAs": ["https://x.com/OrbitAll88", "https://bsky.app/profile/orbit-all.bsky.social"],
+            "sameAs": ["https://x.com/OrbitAll88", "https://bsky.app/profile/orbit-all.bsky.social",
+                       "https://www.facebook.com/profile.php?id=61598098956799"],
             "publishingPrinciples": SITE_URL + "about/", "correctionsPolicy": SITE_URL + "about/",
             "founder": {"@type": "Person", "name": ABOUT_PUBLISHER}}
     if ABOUT_EMAIL:

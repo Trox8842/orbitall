@@ -4,7 +4,8 @@
 sharing, and give readers a next step. Never trade facts for clicks. Details: `MANAGER.md`.
 
 Accounts: X [@OrbitAll88](https://x.com/OrbitAll88), Bluesky
-[@orbit-all.bsky.social](https://bsky.app/profile/orbit-all.bsky.social).
+[@orbit-all.bsky.social](https://bsky.app/profile/orbit-all.bsky.social),
+Facebook [OrbitAll](https://www.facebook.com/profile.php?id=61598098956799).
 
 **The owner posts once a day, at about 12 PM Eastern** (work schedule), and pastes the posts
 himself. So every post must be true for someone reading it at noon Eastern, and covers
