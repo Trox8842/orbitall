@@ -1,58 +1,88 @@
 {
- "checked": "2026-12-29T04:22:56Z",
+ "checked": "2026-12-29T06:41:24Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-29T04:22:56Z",
+   "last_ok": "2026-12-29T06:41:24Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-29T04:22:56Z",
+   "last_ok": "2026-12-29T06:41:24Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-29T04:22:56Z",
+   "last_ok": "2026-12-29T06:41:24Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-29T04:22:56Z",
+   "last_ok": "2026-12-29T06:41:24Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-29T04:22:56Z",
+   "last_ok": "2026-12-29T06:41:24Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-29T04:22:56Z",
+   "last_ok": "2026-12-29T06:41:24Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-29T04:22:56Z",
+   "last_ok": "2026-12-29T06:41:24Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-29T04:22:56Z",
+   "last_ok": "2026-12-29T06:41:24Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-29T04:22:56Z",
+   "last_ok": "2026-12-29T06:41:24Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-29T04:22:56Z",
+   "last_ok": "2026-12-29T06:41:24Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "site": "NASA",
+   "published": "2026-12-29T05:05:00Z",
+   "about": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascina",
+   "topic_hint": "Planets",
+   "flag": "picture of the day",
+   "found": "2026-12-29T06:41:24Z"
+  },
+  {
+   "title": "Counting Down to 2027: Three",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "site": "NASA",
+   "published": "2026-12-29T05:00:00Z",
+   "about": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-29T06:41:24Z"
+  },
+  {
+   "title": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
+   "url": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
+   "site": "Universe Today",
+   "published": "2026-12-29T04:28:29Z",
+   "about": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we’ve been able to detect them around other sta",
+   "topic_hint": "Asteroids & comets",
+   "flag": "",
+   "found": "2026-12-29T06:41:24Z"
+  },
   {
    "title": "How White Dwarf Magnetism Could Power Alien Habitability",
    "url": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability",
