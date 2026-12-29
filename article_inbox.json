@@ -1,58 +1,78 @@
 {
- "checked": "2026-12-29T13:40:22Z",
+ "checked": "2026-12-29T15:05:13Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-29T13:40:22Z",
+   "last_ok": "2026-12-29T15:05:13Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-29T13:40:22Z",
+   "last_ok": "2026-12-29T15:05:13Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-29T13:40:22Z",
+   "last_ok": "2026-12-29T15:05:13Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-29T13:40:22Z",
+   "last_ok": "2026-12-29T15:05:13Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-29T13:40:22Z",
+   "last_ok": "2026-12-29T15:05:13Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-29T13:40:22Z",
+   "last_ok": "2026-12-29T15:05:13Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-29T13:40:22Z",
+   "last_ok": "2026-12-29T15:05:13Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-29T13:40:22Z",
+   "last_ok": "2026-12-29T15:05:13Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-29T13:40:22Z",
+   "last_ok": "2026-12-29T15:05:13Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-29T13:40:22Z",
+   "last_ok": "2026-12-29T15:05:13Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
+   "url": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
+   "site": "Phys.org",
+   "published": "2026-12-29T15:00:06Z",
+   "about": "Using routine satellite navigation data to investigate the changes in the Earth's upper atmosphere is a promising approach to improve space-weather monitoring, report researchers from Science Tokyo. The team analyzed GNSS measurements from ",
+   "topic_hint": "Moon",
+   "flag": "",
+   "found": "2026-12-29T15:05:13Z"
+  },
+  {
+   "title": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
+   "url": "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
+   "site": "Universe Today",
+   "published": "2026-12-29T13:39:01Z",
+   "about": "We’re beginning to ramp up the human exploration component of our move out into the wider solar system. But there are plenty of unmapped hazards that stand in the way of crewed missions on both the Moon and Mars. To map those out, and prote",
+   "topic_hint": "Mars",
+   "flag": "",
+   "found": "2026-12-29T15:05:13Z"
+  },
   {
    "title": "Why E.T. Might Use Galactic Stellar Beacons To Attract Attention",
    "url": "https://www.universetoday.com/articles/why-et-might-use-galactic-stellar-beacons-to-attract-attention",
