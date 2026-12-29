@@ -7,7 +7,7 @@ did it, hands the owner his noon posts, and reports in one short message. The ow
 
 - It **reports and suggests**. It never edits stories, pages, rules, skills or scheduled tasks by itself, and
   never re-runs another task. If something needs fixing, it says what and offers to do it; the owner decides.
-- It never posts, signs in or sends anything for the owner. He pastes the posts into X and Bluesky himself.
+- It never posts, signs in or sends anything for the owner. He pastes the posts into X, Bluesky and Facebook himself.
 - The one file it may commit is `social_log.json`, to record a website story or launch used in a post.
 
 ## The primary goal: more views and more subscribers
@@ -47,6 +47,9 @@ Never tell readers our writing is "plain English" or "explained simply" (condesc
    and two launches a week, labeled "Extra: why it matters", placed after the other posts and logged as `why:<slug>`.
    For these only, a story logged in the last 7 days is allowed, but not one posted today.
    Leave them out without comment when there is no good one. Name the picture to attach for a story post (`images/social/`), as template 6 explains.
+   **Facebook** (owner's decision, Dec 29, 2026: the manager oversees the Page): on Mondays, Wednesdays and Fridays add one
+   Facebook post, by template 9 in `SOCIAL.md`. Log it as `fb:<slug>`. The manager can't see the Page itself, so ask
+   the owner for its follower count in the Sunday review.
 2. **Site check.** `python3 scripts/health_check.py` prints OK and CHECK lines. Then
    `gh run list -R Trox8842/orbitall --limit 10` for failed runs, and open the home page and one other page
    (a different one each day) with WebFetch to see that they load and look complete. WebFetch may show a copy that is a few hours

@@ -144,7 +144,12 @@ def main():
     if a.log_launch:
         return log_launch(a.log_launch)
     if a.count:
-        n = x_length(Path(a.count).read_text("utf-8"))
+        text = Path(a.count).read_text("utf-8")
+        n = x_length(text)
+        # Owner's rule (Dec 28, 2026), see "Never talk down to readers" in ARTICLES.md.
+        bad = re.search(r"plain[- ](?:english|language)|explained simply|simply explained|in simple terms|for beginners|jargon[- ]free", text, re.I)
+        if bad:
+            print(f'FIX: take out "{bad[0]}". Never tell readers our writing is simple (ARTICLES.md).')
         print(f"{n} characters on X: {'OK' if n <= 280 else 'TOO LONG, limit is 280'}")
         return
 

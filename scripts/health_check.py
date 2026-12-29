@@ -97,7 +97,7 @@ def main():
         + (", ".join(wrong) or "none"))
 
     # Owner's rule (Dec 28, 2026): never tell readers the writing is "plain English" or "explained simply".
-    talk_down = re.compile(r"plain[- ]english|explained simply|simply explained|in simple terms|for beginners|jargon[- ]free", re.I)
+    talk_down = re.compile(r"plain[- ](?:english|language)|explained simply|simply explained|in simple terms|for beginners|jargon[- ]free", re.I)
     found = []
     for p in ["", *pages]:
         f = ROOT / p / "index.html" if not p.endswith(".html") else ROOT / p

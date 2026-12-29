@@ -23,10 +23,10 @@ side. A headline can hide this, so open the article. If you can't tell, leave it
 
 ## Never talk down to readers (owner's rule, Dec 28, 2026)
 
-Write clearly, but never *tell* readers it is simple. No "plain English", "plain-English guide", "explained simply",
+Write clearly, but never *tell* readers it is simple. No "plain English", "plain language", "explained simply",
 "in simple terms", "for beginners" or the like, anywhere a reader can see it: page titles, meta descriptions,
-subtitles, summaries, The Big Picture, briefings, posts or the newsletter. The owner finds it condescending.
-`scripts/health_check.py` flags it on the site.
+subtitles, summaries, The Big Picture, briefings, posts (X, Bluesky and Facebook), profile bios or the newsletter. The
+owner finds it condescending. `scripts/health_check.py` flags it on the site, and `scripts/social_queue.py --count` in posts.
 
 ## One subject, one entry
 

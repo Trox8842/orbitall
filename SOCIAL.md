@@ -1,4 +1,4 @@
-# Social posts for X and Bluesky: rules and templates
+# Social posts for X, Bluesky and Facebook: rules and templates
 
 **Primary goal (owner, Dec 26, 2026): more views and newsletter subscribers from our content.** Be timely, clear and worth
 sharing, and give readers a next step. Never trade facts for clicks. Details: `MANAGER.md`.
@@ -244,9 +244,35 @@ For a launch, the link line is "👉 Launch time: https://orbitallspace.com/#<sl
 - Check the length with `python3 scripts/story_post.py --check post.txt`. The question and answer follow template 4's rules.
 - **Picture:** the one for the story's topic (template 6); for satellite launches, Satellites and Earth.
 
+### 9. Facebook (Monday, Wednesday and Friday, with the noon posts)
+
+The OrbitAll Facebook Page opened on Dec 29, 2026. The owner posts there himself, 3 times a week to start. It is a 60-day
+trial: around Feb 27, 2027, the manager reviews followers, sign-ups and visits with him.
+
+```
+<emoji> <The news in one to three sentences.>
+
+THE BIG PICTURE: <why it matters, one to three sentences.>
+
+<One short question anyone can answer.> <Our quick answer.>
+```
+
+- **No links, not even "orbitallspace.com".** Facebook limits many Pages to 2 linked posts or comments a month, first comments
+  included. Suggest at most 2 linked posts a month, for the biggest story or the newsletter sign-up, and label them "uses a link".
+- Aim for a mix over the week: a big story, a launch or result, and a space anniversary if there is a good one.
+- 40 to 90 words. No hashtags needed. Name the picture to attach (`images/social/`).
+- Label it "Facebook", in its own code block, after the X and Bluesky posts. It may cover a story they also cover.
+- Log it in `social_log.json` as `fb:<slug>`, and don't use the same subject on Facebook twice.
+- Launch posts: check the time again just before sending, as for every post.
+- **Already handed over on Dec 29, 2026:** welcome (Dec 29), Artemis III at the pad (Wed Dec 30), New Horizons at Arrokoth
+  (Fri Jan 1) and Starlink 15-19 (Sat Jan 2). Don't write others that week. On Jan 2, give the owner the Starlink
+  Facebook post again with the launch time re-checked, or say it moved. The regular Mon, Wed, Fri posts start Jan 4.
+
 ## Rules
 
-- 280 characters at most, counted with `--count`. That also fits Bluesky (300).
+- **Never tell readers our writing is simple**: no "plain English", "plain language", "explained simply" or the like
+  (owner's rule, Dec 28, 2026). This goes for X, Bluesky, Facebook and profile bios. `--count` flags it.
+- 280 characters at most, counted with `--count`. That also fits Bluesky (300). Facebook has its own length (template 9).
 - Two hashtags at most: the rocket, mission, company or agency (#Starship, #Ariane6, #NASA) and
   one general tag (#SpaceLaunch, #RocketLaunch or #Space).
 - Classified missions: say "classified mission" and nothing more about the payload.
