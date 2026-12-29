@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:16:16Z",
+ "updated": "2026-12-29T20:06:42Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -211,8 +211,8 @@
    "name": "Atlas V N22 | Starliner-1",
    "net": "2027-01-19T19:35:00Z",
    "precision": "Minute",
-   "status": "To Be Confirmed",
-   "status_abbrev": "TBC",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
    "rocket": "Atlas V N22",
    "provider": "United Launch Alliance",
    "mission": "Starliner-1",
