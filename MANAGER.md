@@ -41,7 +41,9 @@ Never tell readers our writing is "plain English" or "explained simply" (condesc
 
 1. **Noon posts.** Follow `SOCIAL.md`: `python3 scripts/social_queue.py` for the facts, one post for every launch and big story (no daily limit), each checked
    with `--count` (280 characters). Read `launches.json` again just before sending, because launches move.
-   Don't use a story in `social_log.json` from the last 7 days; log the one you use with
+   **Scheduled events** (owner's request, Dec 29, 2026): also check for spacewalks, dockings, landings and other events due
+   from noon to the end of tomorrow, by "Scheduled events" in `SOCIAL.md`. The script can't see them. Post them before they start.
+   Don't use a story in `social_log.json` from the last 7 days (a new event or its result is allowed); log the one you use with
    `python3 scripts/story_post.py --log <slug>`. On Mondays the week-ahead post comes first. Nothing worth posting is a
    fine answer. Then look for "why it matters" posts (template 8, orbitall-why-it-matters skill): at most one news story a day
    and two launches a week, labeled "Extra: why it matters", placed after the other posts and logged as `why:<slug>`.

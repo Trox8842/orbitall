@@ -30,6 +30,22 @@ python3 scripts/social_queue.py --count post.txt   # length the way X counts it
 It lists the launches before the next noon (best first, with the wording to use), results
 from the last 24 hours, and news stories added in the last 24 hours.
 
+### Scheduled events (check every day)
+
+`social_queue.py` knows only launches and newly added stories, so it can't see these (owner's request, Dec 29, 2026, after
+a spacewalk was missed). For every noon run, search the web for events due **from that noon to the end of the next day**:
+spacewalks, dockings and undockings, crew returns and splashdowns, landings, flybys, orbit arrivals and big engine tests.
+
+- Start with NASA's live coverage schedule, NASA's space station blog and SpacePolicyOnline's calendar, then one search
+  for events outside the US. About 5 searches and page fetches is enough.
+- Read website stories from the last 14 days for dates that are coming up ("a third spacewalk on Dec. 29").
+- Open a source from the agency or company to confirm the date and time. "No earlier than" stays in the post.
+- Post it **before it starts**, with template 10. An event at 7 AM tomorrow goes in today's noon posts, because tomorrow's
+  noon is too late. If it is already under way at noon, say when it began.
+- An earlier post about the same mission doesn't rule it out: a new event is new information.
+- Log it by adding `{"slug": "event:<short-name>", "date": "<YYYY-MM-DD posted>"}` to `social_log.json`.
+- Nothing scheduled is a fine answer. Skip routine work, such as cargo ship undockings.
+
 ## What to post
 
 **No daily limit** (owner's decision, Dec 26, 2026: timely information is what will make the site succeed).
@@ -42,6 +58,9 @@ Write a post for everything below that is worth telling, the most important firs
    with the one that a curious beginner would care about most.
 3. **Every routine launch** (a Falcon 9 Starlink batch, for example), each in its own post, even on days with
    bigger news. Skip launches with an unknown payload.
+
+4. **Every notable scheduled event** from the check above (template 10). One that starts before the next noon goes ahead of
+   the news.
 
 On Mondays, the week-ahead post comes first, then all of the above. Never post the same launch or story twice
 in a day, and don't add filler to make more posts. If there is
@@ -58,7 +77,9 @@ News while people are still talking about it. In this order:
 
 1. **Results** of launches since noon (template 3).
 2. **Moved launches** that the noon posts gave a time for (template 7), and launches added since noon (template 1).
-3. **Big news** added or confirmed since noon (template 4).
+3. **Big news** added or confirmed since noon (template 4). Always look up the result of any event due today, and of any
+   `event:` line in `social_log.json` from the last 2 days: a result is new information, so post it once confirmed.
+4. **Events announced since noon** that start before the next noon (template 10).
 
 Every post must be true for someone reading it at 7 PM Eastern. Don't repeat a noon post: a launch comes back only with a
 result or a new time. Don't post a result until it is confirmed. If nothing changed, there is no evening post and no message.
@@ -268,6 +289,23 @@ THE BIG PICTURE: <why it matters, one to three sentences.>
 - **Already handed over on Dec 29, 2026:** welcome (Dec 29), Artemis III at the pad (Wed Dec 30), New Horizons at Arrokoth
   (Fri Jan 1) and Starlink 15-19 (Sat Jan 2). Don't write others that week. On Jan 2, give the owner the Starlink
   Facebook post again with the launch time re-checked, or say it moved. The regular Mon, Wed, Fri posts start Jan 4.
+
+### 10. Scheduled event (before it starts)
+
+```
+<emoji> <Tomorrow / Today / Tonight> at <time> ET: <what will happen, one plain sentence.>
+<Why it matters, one line.> (Source: <NASA / ESA / outlet>)
+
+<One question anyone can answer.> <Our quick answer.>
+
+👉 <Watch live: LINK to the official stream | Read more: LINK to our story>
+#<MissionOrAgency> #Space
+```
+
+- Use our story's link if OrbitAll has one, otherwise the official stream or event page.
+- For the next day, name the weekday too: "Tomorrow (Tuesday) at 7:30 AM ET".
+- The question and quick answer follow template 4, and are left out when the event is serious.
+- Say "planned" or "set for". Times slip, so check again just before handing the post over.
 
 ## Rules
 
