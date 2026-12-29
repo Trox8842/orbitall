@@ -1,0 +1,23 @@
+{
+ "launch_id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+ "launch_name": "Falcon 9 Block 5 | NROL-159",
+ "why_it_matters": "A classified launch for the US National Reconnaissance Office, expected to add satellites to its large low-orbit spy satellite network. The NRO says the network has cut the time to get images to users from hours to minutes; details of these satellites are secret.",
+ "classified": true,
+ "articles": [
+  {
+   "title": "NRO's proliferated architecture exceeding expectations, PDDNRO tells Space Symposium",
+   "url": "https://www.nro.gov/news-media-featured-stories/news-media-archive/News-Article/Article/4457615/nros-proliferated-architecture-exceeding-expectations-pddnro-tells-space-sympos/",
+   "site": "National Reconnaissance Office",
+   "published": "2026-04-14T00:00:00Z",
+   "angle": "coverage"
+  },
+  {
+   "title": "NRO's Proliferated Satellite Constellation Outperforming Expectations",
+   "url": "https://www.airandspaceforces.com/nro-proliferated-satellite-constellation-outperforming",
+   "site": "Air & Space Forces Magazine",
+   "published": "2025-12-03T00:00:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-29T21:25:36Z"
+}
