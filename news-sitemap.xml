@@ -96,36 +96,4 @@
       <news:title>Artemis III rocket reaches the launch pad for a fueling test</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://orbitallspace.com/future-of-space/2026-12-24-spacex-confirms-starlink-limits-ukraine/</loc>
-    <news:news>
-      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T21:25:00Z</news:publication_date>
-      <news:title>SpaceX confirms it slowed Starlink in Ukraine, citing drone use</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://orbitallspace.com/future-of-space/2026-12-18-nasa-moon-base-three-phases/</loc>
-    <news:news>
-      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T21:25:00Z</news:publication_date>
-      <news:title>NASA lays out its Moon Base plan in three phases</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://orbitallspace.com/deep-space-news/2026-12-23-webb-farthest-little-red-dot/</loc>
-    <news:news>
-      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T21:15:00Z</news:publication_date>
-      <news:title>Webb confirms the most distant &#x27;little red dot&#x27; yet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://orbitallspace.com/deep-space-news/2026-12-21-haumea-layered-interior/</loc>
-    <news:news>
-      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T21:15:00Z</news:publication_date>
-      <news:title>Hubble helps reveal what&#x27;s inside the dwarf planet Haumea</news:title>
-    </news:news>
-  </url>
 </urlset>

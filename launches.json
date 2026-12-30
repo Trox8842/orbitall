@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:58:55Z",
+ "updated": "2026-12-30T21:26:37Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -26,8 +26,23 @@
     }
    ],
    "classified": false,
-   "why": "",
-   "briefing_articles": [],
+   "why": "A Falcon 9 is due to carry more satellites for Amazon Leo, Amazon's planned network of over 3,000 satellites meant to bring fast internet to homes and communities that existing networks don't reach. More than 450 are already in orbit; this is the fifth of 13 Falcon 9 flights Amazon has booked.",
+   "briefing_articles": [
+    {
+     "title": "Amazon Leo mission updates: More than 450 satellites in orbit after latest mission",
+     "url": "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+     "site": "Amazon",
+     "published": "2026-12-19T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "SpaceX launches last mission from Florida of the year",
+     "url": "https://spectrumnews1.com/ky/louisville/space/2026/12/18/spacex-amazon-leo-4",
+     "site": "Spectrum News",
+     "published": "2026-12-18T20:20:00Z",
+     "impact": false
+    }
+   ],
    "landing": [],
    "news": [
     {
@@ -128,8 +143,16 @@
     }
    ],
    "classified": true,
-   "why": "",
-   "briefing_articles": [],
+   "why": "A classified U.S. Space Force launch; officials have not said what it carries. Launch trackers expect Starshield satellites for the Space Data Network Backbone, a planned low-orbit network for moving military data, which SpaceX must deliver as a working prototype by the end of 2027.",
+   "briefing_articles": [
+    {
+     "title": "Space Force awards $2.29B deal to SpaceX to accelerate 'backbone' SATCOM network",
+     "url": "https://defensescoop.com/2026/05/27/space-force-awards-spacex-contract-backbone-satcom-network/",
+     "site": "DefenseScoop",
+     "published": "2026-05-27T00:00:00Z",
+     "impact": false
+    }
+   ],
    "landing": [],
    "news": []
   },
@@ -1330,16 +1353,16 @@
    "why": "China launched six more Yaogan-56 satellites, bringing the group to 18. Officials say they support land surveys, crop-yield estimates, disaster prevention and science experiments; Western trackers treat Yaogan satellites as government remote-sensing craft, and few details are public.",
    "briefing_articles": [
     {
-     "title": "Yaogan-56 Constellation Expands With New Satellite Launch [Long March 4B Y77]",
-     "url": "https://www.china-in-space.com/p/yaogan-56-constellation-expands-with-d40",
-     "site": "China in Space",
-     "published": "2026-12-26T00:00:00Z",
+     "title": "China launches new remote sensing satellite group",
+     "url": "https://en.people.cn/n3/2026/1227/c90000-20533367.html",
+     "site": "People's Daily (Xinhua)",
+     "published": "2026-12-27T00:00:00Z",
      "impact": false
     },
     {
-     "title": "China's Long March 4B lofts six Yaogan-56 satellites on the series' 690th flight",
-     "url": "https://nglobenews.com/en/article/china-long-march-4b-yaogan-56-six-satellites-690th-flight-2026-12-26",
-     "site": "N Global News",
+     "title": "Yaogan-56 Constellation Expands With New Satellite Launch [Long March 4B Y77]",
+     "url": "https://www.china-in-space.com/p/yaogan-56-constellation-expands-with-d40",
+     "site": "China in Space",
      "published": "2026-12-26T00:00:00Z",
      "impact": false
     }
@@ -1558,13 +1581,6 @@
      "site": "ABC News",
      "published": "2026-12-22T20:03:00Z",
      "impact": true
-    },
-    {
-     "title": "Live coverage: SpaceX aims to launch Starship Flight 16 following 'significant leak' in propellant loading system",
-     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-20T20:24:00Z",
-     "impact": false
     }
    ],
    "landing": [
@@ -1904,13 +1920,6 @@
    "why": "A classified U.S. Space Force mission; officials have not said what it carried. Some reports link it to the Space Data Network Backbone, a planned low-orbit network for moving military data worldwide, but that is unconfirmed.",
    "briefing_articles": [
     {
-     "title": "SpaceX Launches Classified US Space Force Mission From California",
-     "url": "https://thedefensepost.com/2026/12/17/spacex-classified-us-space-mission/",
-     "site": "The Defense Post",
-     "published": "2026-12-17T00:00:00Z",
-     "impact": false
-    },
-    {
      "title": "SpaceX launches second classified US Space Force mission in four days",
      "url": "https://aerospaceglobalnews.com/news/spacex-ussf-491-launch-us-space-force-starshield/",
      "site": "Aerospace Global News",
@@ -1918,10 +1927,10 @@
      "impact": false
     },
     {
-     "title": "U.S. Space Force Advances Space Data Network Backbone for Global Warfighter Connectivity",
-     "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4501527/us-space-force-advances-space-data-network-backbone-for-global-warfighter-conne",
-     "site": "Space Systems Command",
-     "published": "",
+     "title": "Space Force awards $2.29B deal to SpaceX to accelerate 'backbone' SATCOM network",
+     "url": "https://defensescoop.com/2026/05/27/space-force-awards-spacex-contract-backbone-satcom-network/",
+     "site": "DefenseScoop",
+     "published": "2026-05-27T00:00:00Z",
      "impact": false
     }
    ],
