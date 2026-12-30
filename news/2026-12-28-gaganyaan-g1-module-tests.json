@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-28T12:00:00Z",
+  "topic": "Human spaceflight",
+  "mission": "Gaganyaan",
+  "headline": "India's Gaganyaan capsule passes its launch vibration test",
+  "summary": "ISRO says the spacecraft for G1, Gaganyaan's first uncrewed flight, finished environmental tests on Dec. 27, shaken 48% harder than expected at launch. After a few more checks it is due to ship to the launch site in January, for a flight planned by the end of March.",
+  "big_picture": "G1 is the first of three uncrewed flights India plans before it launches astronauts in 2028. The tests check that the crew and service modules work together in launch and orbit conditions.",
+  "articles": [
+    {
+      "title": "Orbital Module for G1 has Successfully completed its Environment Tests",
+      "url": "https://www.isro.gov.in/OrbitalModuleforG1.html",
+      "site": "ISRO",
+      "published": "2026-12-28T12:00:00Z"
+    },
+    {
+      "title": "India's human spaceflight program clears key tests for 2027 experimental mission",
+      "url": "https://www.arabnews.com/world/indias-human-spaceflight-program-clears-key-tests-for-2027-experimental-mission-3018139",
+      "site": "Arab News",
+      "published": "2026-12-29T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-30T13:40:12Z"
+}
