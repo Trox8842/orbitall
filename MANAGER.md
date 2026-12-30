@@ -49,9 +49,9 @@ Never tell readers our writing is "plain English" or "explained simply" (condesc
    and two launches a week, labeled "Extra: why it matters", placed after the other posts and logged as `why:<slug>`.
    For these only, a story logged in the last 7 days is allowed, but not one posted today.
    Leave them out without comment when there is no good one. Name the picture to attach for a story post (`images/social/`), as template 6 explains.
-   **Facebook** (owner's decision, Dec 29, 2026: the manager oversees the Page): on Mondays, Wednesdays and Fridays add one
-   Facebook post, by template 9 in `SOCIAL.md`. Log it as `fb:<slug>`. The manager is responsible for every
-   Facebook post, start to finish: subject, text, picture, posting time and what to change next. The owner does the pasting.
+   **Facebook** (owner's request, Dec 30, 2026): every X and Bluesky post, every day, also gets a Facebook version with the same
+   content, by template 9 in `SOCIAL.md`, right after it in the message. Log each as `fb:<slug>`. The manager is responsible for every
+   Facebook post, start to finish: text, picture, posting order and what to change next. The owner does the pasting.
 2. **Site check.** `python3 scripts/health_check.py` prints OK and CHECK lines. Then
    `gh run list -R Trox8842/orbitall --limit 10` for failed runs, and open the home page and one other page
    (a different one each day) with WebFetch to see that they load and look complete. WebFetch may show a copy that is a few hours

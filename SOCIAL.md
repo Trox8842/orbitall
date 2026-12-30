@@ -21,6 +21,9 @@ stories, he plans to go to five days a week.
 **"Why it matters" posts are extra** (owner's request, Dec 28, 2026): they come with the noon posts on days with a good
 one. Template 8.
 
+**Every post also gets a Facebook version** (owner's request, Dec 30, 2026): whatever is written for X and Bluesky (noon,
+evening, story, "why it matters", scheduled event, anniversary, week ahead) comes with the same content for Facebook. Template 9.
+
 ## Get the facts
 
 ```
@@ -84,6 +87,7 @@ News while people are still talking about it. In this order:
 
 Every post must be true for someone reading it at 7 PM Eastern. Don't repeat a noon post: a launch comes back only with a
 result or a new time. Don't post a result until it is confirmed. If nothing changed, there is no evening post and no message.
+Each post gets its Facebook version (template 9).
 Log each result with `--log-launch` and each website story with `story_post.py --log`, so noon doesn't repeat them.
 
 ## Templates
@@ -210,6 +214,7 @@ python3 scripts/story_post.py --log <slug>    # after the post is written; commi
 - **Picture:** the script names one of the five OrbitAll pictures in `images/social/` for the story's topic
   (Rocket launch, Satellites and Earth, Moon, Mars, Deep space). Tell the owner which one to attach. On
   Bluesky he removes the link preview card first, because a post shows a picture or the card, not both.
+- **Facebook:** add the Facebook version after the post (template 9).
 - The question and our quick answer follow template 4's rules. Example of the style:
 
   ```
@@ -266,11 +271,10 @@ For a launch, the link line is "👉 Launch time: https://orbitallspace.com/#<sl
 - Check the length with `python3 scripts/story_post.py --check post.txt`. The question and answer follow template 4's rules.
 - **Picture:** the one for the story's topic (template 6); for satellite launches, Satellites and Earth.
 
-### 9. Facebook (Monday, Wednesday and Friday, with the noon posts)
+### 9. Facebook (a version of every X and Bluesky post)
 
-The OrbitAll Facebook Page opened on Dec 29, 2026. The owner posts there himself, 3 times a week to start. It is a 60-day
-trial: around Feb 27, 2027, the manager reviews followers, sign-ups and visits with him. The manager is responsible for all
-Facebook posts and reviews their reach every Sunday (`MANAGER.md`); its findings there shape this template.
+Owner's request, Dec 30, 2026 (it replaces the 3 posts a week): **every post written for X and Bluesky also gets a Facebook
+version with the same content**, in the same message, whichever task or skill writes it. The owner pastes it himself.
 
 ```
 <emoji> <The news in one to three sentences.>
@@ -280,16 +284,24 @@ THE BIG PICTURE: <why it matters, one to three sentences.>
 <One short question anyone can answer.> <Our quick answer.>
 ```
 
-- **No links, not even "orbitallspace.com".** Facebook limits many Pages to 2 linked posts or comments a month, first comments
-  included. Suggest at most 2 linked posts a month, for the biggest story or the newsletter sign-up, and label them "uses a link".
-- Aim for a mix over the week: a big story, a launch or result, and a space anniversary if there is a good one.
-- 40 to 90 words. No hashtags needed. Name the picture to attach (`images/social/`).
-- Label it "Facebook", in its own code block, after the X and Bluesky posts. It may cover a story they also cover.
-- Log it in `social_log.json` as `fb:<slug>`, and don't use the same subject on Facebook twice.
+- **Same content, Facebook's shape.** Same story, facts, times, question, quick answer and picture as the X post. Use the extra room
+  for the source's "why". Any added fact must come from the site's data or a source you opened.
+- **No links, not even "orbitallspace.com", and no 👉 line.** Facebook limits many Pages to 2 linked posts or comments a month, first
+  comments included. Suggest at most 2 linked posts a month, for the biggest story or the newsletter sign-up, and label them "uses a link".
+- 40 to 90 words. No hashtags needed. The 280-character limit doesn't apply.
+- Keep every rule of the X post: "may" words and capitals for unconfirmed discoveries, "awaits peer review", classified missions, and no
+  question or quick answer when the news is serious. Write out the date with the weekday, because Facebook shows posts for days.
+- Lists (week ahead, two launches): keep the list, drop the link, and use THE BIG PICTURE for the launch that matters most.
+- **Handing over:** right after each X and Bluesky post, in its own code block labeled "Facebook". Say which to post first, and which can
+  wait for another day. Launches, results and scheduled events can't wait.
+- **Log it** as `fb:<slug>` in `social_log.json` (`fb:launch:<slug>`, `fb:why:<slug>`, `fb:event:<name>`), by editing the file, in every run
+  that may push. Before writing, check the log: the same post never goes on Facebook twice. A result, a new time or a
+  "why it matters" post is new information, so it may follow an earlier post on that subject.
 - Launch posts: check the time again just before sending, as for every post.
-- **Already handed over on Dec 29, 2026:** welcome (Dec 29), Artemis III at the pad (Wed Dec 30), New Horizons at Arrokoth
-  (Fri Jan 1) and Starlink 15-19 (Sat Jan 2). Don't write others that week. On Jan 2, give the owner the Starlink
-  Facebook post again with the launch time re-checked, or say it moved. The regular Mon, Wed, Fri posts start Jan 4.
+- The Page opened on Dec 29, 2026, as a 60-day trial: around Feb 27, 2027, the manager reviews followers, sign-ups and visits with him.
+  The manager reviews the reach every Sunday (`MANAGER.md`); its findings there shape this template.
+- **Already handed over:** Artemis III at the pad (Dec 30) and New Horizons at Arrokoth (Fri Jan 1): don't write them again. The Starlink
+  15-19 post for Sat Jan 2 is on hold, because the launch lost its date on Dec 30: write a new one when it has a date.
 
 ### 10. Scheduled event (before it starts)
 
