@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-30T07:30:40Z",
+ "checked": "2026-12-30T09:07:13Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-30T07:30:40Z",
+   "last_ok": "2026-12-30T09:07:13Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-30T07:30:40Z",
+   "last_ok": "2026-12-30T09:07:13Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-30T07:30:40Z",
+   "last_ok": "2026-12-30T09:07:13Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-30T07:30:40Z",
+   "last_ok": "2026-12-30T09:07:13Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-30T07:30:40Z",
+   "last_ok": "2026-12-30T09:07:13Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-30T07:30:40Z",
+   "last_ok": "2026-12-30T09:07:13Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-30T07:30:40Z",
+   "last_ok": "2026-12-30T09:07:13Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-30T07:30:40Z",
+   "last_ok": "2026-12-30T09:07:13Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-30T07:30:40Z",
+   "last_ok": "2026-12-30T09:07:13Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-30T07:30:40Z",
+   "last_ok": "2026-12-30T09:07:13Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+   "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+   "site": "Data Center Dynamics",
+   "published": "2026-12-30T08:00:49Z",
+   "about": "Environmental groups voice concern over turbines' portable status",
+   "topic_hint": "SpaceX",
+   "flag": "",
+   "found": "2026-12-30T09:07:13Z"
+  },
   {
    "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
    "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
