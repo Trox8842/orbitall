@@ -1,0 +1,23 @@
+{
+ "launch_id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+ "launch_name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+ "why_it_matters": "A Falcon 9 is due to carry more satellites for Amazon Leo, Amazon's planned network of over 3,000 satellites meant to bring fast internet to homes and communities that existing networks don't reach. More than 450 are already in orbit; this is the fifth of 13 Falcon 9 flights Amazon has booked.",
+ "classified": false,
+ "articles": [
+  {
+   "title": "Amazon Leo mission updates: More than 450 satellites in orbit after latest mission",
+   "url": "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+   "site": "Amazon",
+   "published": "2026-12-19T00:00:00Z",
+   "angle": "impact"
+  },
+  {
+   "title": "SpaceX launches last mission from Florida of the year",
+   "url": "https://spectrumnews1.com/ky/louisville/space/2026/12/18/spacex-amazon-leo-4",
+   "site": "Spectrum News",
+   "published": "2026-12-18T20:20:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-30T21:26:13Z"
+}

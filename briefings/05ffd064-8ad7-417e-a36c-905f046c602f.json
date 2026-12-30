@@ -5,13 +5,6 @@
  "classified": true,
  "articles": [
   {
-   "title": "SpaceX Launches Classified US Space Force Mission From California",
-   "url": "https://thedefensepost.com/2026/12/17/spacex-classified-us-space-mission/",
-   "site": "The Defense Post",
-   "published": "2026-12-17T00:00:00Z",
-   "angle": "coverage"
-  },
-  {
    "title": "SpaceX launches second classified US Space Force mission in four days",
    "url": "https://aerospaceglobalnews.com/news/spacex-ussf-491-launch-us-space-force-starshield/",
    "site": "Aerospace Global News",
@@ -19,12 +12,12 @@
    "angle": "coverage"
   },
   {
-   "title": "U.S. Space Force Advances Space Data Network Backbone for Global Warfighter Connectivity",
-   "url": "https://www.ssc.spaceforce.mil/Newsroom/Article/4501527/us-space-force-advances-space-data-network-backbone-for-global-warfighter-conne",
-   "site": "Space Systems Command",
-   "published": "",
+   "title": "Space Force awards $2.29B deal to SpaceX to accelerate 'backbone' SATCOM network",
+   "url": "https://defensescoop.com/2026/05/27/space-force-awards-spacex-contract-backbone-satcom-network/",
+   "site": "DefenseScoop",
+   "published": "2026-05-27T00:00:00Z",
    "angle": "coverage"
   }
  ],
- "updated": "2026-12-26T21:21:26Z"
+ "updated": "2026-12-30T21:26:13Z"
 }

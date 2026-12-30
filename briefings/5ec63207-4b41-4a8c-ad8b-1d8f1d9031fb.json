@@ -1,0 +1,16 @@
+{
+ "launch_id": "5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb",
+ "launch_name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+ "why_it_matters": "A classified U.S. Space Force launch; officials have not said what it carries. Launch trackers expect Starshield satellites for the Space Data Network Backbone, a planned low-orbit network for moving military data, which SpaceX must deliver as a working prototype by the end of 2027.",
+ "classified": true,
+ "articles": [
+  {
+   "title": "Space Force awards $2.29B deal to SpaceX to accelerate 'backbone' SATCOM network",
+   "url": "https://defensescoop.com/2026/05/27/space-force-awards-spacex-contract-backbone-satcom-network/",
+   "site": "DefenseScoop",
+   "published": "2026-05-27T00:00:00Z",
+   "angle": "coverage"
+  }
+ ],
+ "updated": "2026-12-30T21:26:13Z"
+}
