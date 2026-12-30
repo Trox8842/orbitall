@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:07:26Z",
+ "updated": "2026-12-30T04:13:59Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -21,12 +21,12 @@
    "streams": [
     {
      "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
-     "publisher": "SpaceX",
+     "publisher": "X",
      "source": "x.com",
      "official": true,
      "language": "English",
      "lang_code": "en",
-     "start": "2027-01-02T17:28:00Z",
+     "start": null,
      "priority": 10
     },
     {
@@ -2022,58 +2022,6 @@
      "site": "The Defense Post",
      "published": "2026-12-19T00:00:00Z",
      "impact": false
-    }
-   ],
-   "landing": [],
-   "news": [
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-   "slug": "kinetica-1-2-satellites",
-   "name": "Kinetica 1 | 2 satellites",
-   "net": "2026-12-16T03:21:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Kinetica 1",
-   "provider": "CAS Space",
-   "mission": "2 satellites",
-   "orbit": "Low Earth Orbit",
-   "description": "2 satellites launched on ride-share to 530 km, 55° LEO: * Taijing-6 SAR Earth observation satellite * China Mobile 03 prototype LEO communications satellite",
-   "pad": "Yellow Sea (launch location 6)",
-   "location": "Haiyang Oriental Spaceport",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": false,
-   "why": "A rocket launched from a ship put two Chinese satellites in orbit: Taijing-6, a radar imager that works day and night in any weather to help with disasters, the environment and infrastructure, and China Mobile-03, which tests phones linking directly to satellites.",
-   "briefing_articles": [
-    {
-     "title": "CAS Space launches two satellites in second sea-based rocket mission",
-     "url": "https://www.chinadailyhk.com/article/644346",
-     "site": "China Daily HK",
-     "published": "2026-12-16T06:38:00Z",
-     "impact": true
-    },
-    {
-     "title": "CAS Space's Kinetica-1 completes second sea launch 15 days after first",
-     "url": "https://www.globaltimes.cn/page/202612/1376351.shtml",
-     "site": "Global Times",
-     "published": "2026-12-16T04:30:00Z",
-     "impact": true
     }
    ],
    "landing": [],

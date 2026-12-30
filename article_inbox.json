@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-30T03:07:19Z",
+ "checked": "2026-12-30T04:13:49Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-30T03:07:19Z",
+   "last_ok": "2026-12-30T04:13:49Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-30T03:07:19Z",
+   "last_ok": "2026-12-30T04:13:49Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-30T03:07:19Z",
+   "last_ok": "2026-12-30T04:13:49Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-30T03:07:19Z",
+   "last_ok": "2026-12-30T04:13:49Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-30T03:07:19Z",
+   "last_ok": "2026-12-30T04:13:49Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-30T03:07:19Z",
+   "last_ok": "2026-12-30T04:13:49Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-30T03:07:19Z",
+   "last_ok": "2026-12-30T04:13:49Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-30T03:07:19Z",
+   "last_ok": "2026-12-30T04:13:49Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-30T03:07:19Z",
+   "last_ok": "2026-12-30T04:13:49Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-30T03:07:19Z",
+   "last_ok": "2026-12-30T04:13:49Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
+   "url": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+   "site": "Universe Today",
+   "published": "2026-12-30T03:13:58Z",
+   "about": "Studying protoplanets, also called planetary embryos or “baby” planets, is essential for understanding how the Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze proto",
+   "topic_hint": "Exoplanets",
+   "flag": "",
+   "found": "2026-12-30T04:13:49Z"
+  },
   {
    "title": "ISS Cooling Loop B Back in Operation",
    "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/",
