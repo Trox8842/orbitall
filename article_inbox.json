@@ -1,58 +1,78 @@
 {
- "checked": "2026-12-30T20:03:27Z",
+ "checked": "2026-12-30T20:58:49Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-30T20:03:27Z",
+   "last_ok": "2026-12-30T20:58:49Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-30T20:03:27Z",
+   "last_ok": "2026-12-30T20:58:49Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-30T20:03:27Z",
+   "last_ok": "2026-12-30T20:58:49Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-30T20:03:27Z",
+   "last_ok": "2026-12-30T20:58:49Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-30T20:03:27Z",
+   "last_ok": "2026-12-30T20:58:49Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-30T20:03:27Z",
+   "last_ok": "2026-12-30T20:58:49Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-30T20:03:27Z",
+   "last_ok": "2026-12-30T20:58:49Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-30T20:03:27Z",
+   "last_ok": "2026-12-30T20:58:49Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-30T20:03:27Z",
+   "last_ok": "2026-12-30T20:58:49Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-30T20:03:27Z",
+   "last_ok": "2026-12-30T20:58:49Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "2026 NASA Engineering & Safety Center Honor Awards",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "site": "NASA",
+   "published": "2026-12-30T20:20:27Z",
+   "about": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-30T20:58:49Z"
+  },
+  {
+   "title": "Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond",
+   "url": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
+   "site": "Breaking Defense",
+   "published": "2026-12-30T20:19:19Z",
+   "about": "Some former US government officials and outside experts expressed concerns about the document’s assertion of US “manifest destiny” in space and rhetoric that seems to be extending President Donald Trump’s “America First” mantra to the heave",
+   "topic_hint": "Mars",
+   "flag": "",
+   "found": "2026-12-30T20:58:49Z"
+  },
   {
    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
