@@ -1,58 +1,88 @@
 {
- "checked": "2026-12-30T16:04:48Z",
+ "checked": "2026-12-30T17:01:57Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-30T16:04:48Z",
+   "last_ok": "2026-12-30T17:01:57Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-30T16:04:48Z",
+   "last_ok": "2026-12-30T17:01:57Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-30T16:04:48Z",
+   "last_ok": "2026-12-30T17:01:57Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-30T16:04:48Z",
+   "last_ok": "2026-12-30T17:01:57Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-30T16:04:48Z",
+   "last_ok": "2026-12-30T17:01:57Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-30T16:04:48Z",
+   "last_ok": "2026-12-30T17:01:57Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-30T16:04:48Z",
+   "last_ok": "2026-12-30T17:01:57Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-30T16:04:48Z",
+   "last_ok": "2026-12-30T17:01:57Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-30T16:04:48Z",
+   "last_ok": "2026-12-30T17:01:57Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-30T16:04:48Z",
+   "last_ok": "2026-12-30T17:01:57Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+   "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+   "site": "Phys.org",
+   "published": "2026-12-30T17:00:01Z",
+   "about": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-30T17:01:57Z"
+  },
+  {
+   "title": "Snowy Chicago",
+   "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+   "site": "NASA",
+   "published": "2026-12-30T16:33:12Z",
+   "about": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right",
+   "topic_hint": "Human spaceflight",
+   "flag": "photo page, not an article",
+   "found": "2026-12-30T17:01:57Z"
+  },
+  {
+   "title": "Life on Mars could be hiding just millimeters beneath the surface",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+   "site": "ScienceDaily",
+   "published": "2026-12-30T15:49:22Z",
+   "about": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the s",
+   "topic_hint": "Mars",
+   "flag": "",
+   "found": "2026-12-30T17:01:57Z"
+  },
   {
    "title": "Giant radio bubbles offer clues to the origin of odd radio circles",
    "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
