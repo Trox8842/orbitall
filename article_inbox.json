@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-30T13:40:31Z",
+ "checked": "2026-12-30T15:06:17Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-30T13:40:31Z",
+   "last_ok": "2026-12-30T15:06:17Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-30T13:40:31Z",
+   "last_ok": "2026-12-30T15:06:17Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-30T13:40:31Z",
+   "last_ok": "2026-12-30T15:06:17Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-30T13:40:31Z",
+   "last_ok": "2026-12-30T15:06:17Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-30T13:40:31Z",
+   "last_ok": "2026-12-30T15:06:17Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-30T13:40:31Z",
+   "last_ok": "2026-12-30T15:06:17Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-30T13:40:31Z",
+   "last_ok": "2026-12-30T15:06:17Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-30T13:40:31Z",
+   "last_ok": "2026-12-30T15:06:17Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-30T13:40:31Z",
+   "last_ok": "2026-12-30T15:06:17Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-30T13:40:31Z",
+   "last_ok": "2026-12-30T15:06:17Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Giant radio bubbles offer clues to the origin of odd radio circles",
+   "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
+   "site": "Phys.org",
+   "published": "2026-12-30T14:30:02Z",
+   "about": "Astronomers have discovered two large, overlapping radio shells around the elliptical galaxy LEDA 217397. Each shell has a radius of nearly 114 kiloparsecs, or roughly 372,000 light-years. These structures may hold clues about the origin of",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-30T15:06:17Z"
+  },
   {
    "title": "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
    "url": "https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html",
