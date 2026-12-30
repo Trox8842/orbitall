@@ -8,6 +8,15 @@
     <atom:link href="https://orbitallspace.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image><url>https://orbitallspace.com/images/apple-touch-icon.png</url><title>OrbitAll: space news</title><link>https://orbitallspace.com/</link></image>
     <item>
+      <title>India&#x27;s Gaganyaan capsule passes its launch vibration test</title>
+      <link>https://orbitallspace.com/human-spaceflight/2026-12-28-gaganyaan-g1-module-tests/</link>
+      <guid isPermaLink="true">https://orbitallspace.com/human-spaceflight/2026-12-28-gaganyaan-g1-module-tests/</guid>
+      <pubDate>Wed, 30 Dec 2026 13:40:12 +0000</pubDate>
+      <category>Human spaceflight</category>
+      <description>&lt;p&gt;ISRO says the spacecraft for G1, Gaganyaan&amp;#x27;s first uncrewed flight, finished environmental tests on Dec. 27, shaken 48% harder than expected at launch. After a few more checks it is due to ship to the launch site in January, for a flight planned by the end of March.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The Big Picture:&lt;/strong&gt; G1 is the first of three uncrewed flights India plans before it launches astronauts in 2028. The tests check that the crew and service modules work together in launch and orbit conditions.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href=&quot;https://www.isro.gov.in/OrbitalModuleforG1.html&quot;&gt;ISRO&lt;/a&gt;, &lt;a href=&quot;https://www.arabnews.com/world/indias-human-spaceflight-program-clears-key-tests-for-2027-experimental-mission-3018139&quot;&gt;Arab News&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://orbitallspace.com/human-spaceflight/2026-12-28-gaganyaan-g1-module-tests/preview.jpg" length="63952" type="image/jpeg"/>
+    </item>
+    <item>
       <title>SpaceX asks to put a 605-satellite communications network around the Moon</title>
       <link>https://orbitallspace.com/future-of-space/2026-12-29-spacex-lunarlink-moon-network/</link>
       <guid isPermaLink="true">https://orbitallspace.com/future-of-space/2026-12-29-spacex-lunarlink-moon-network/</guid>
@@ -447,15 +456,6 @@
       <category>SpaceX</category>
       <description>&lt;p&gt;SpaceX caught both parts of its giant Starship rocket on one mission, the booster on Dec. 21 and the ship on Dec. 22 after about 22 hours in orbit. No orbital rocket had ever been fully recovered before.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The Big Picture:&lt;/strong&gt; Most rockets are thrown away or only partly reused. Flying every part again could make launches much cheaper, which is SpaceX&amp;#x27;s goal.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href=&quot;https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890&quot;&gt;ABC News&lt;/a&gt;, &lt;a href=&quot;https://www.spokesman.com/stories/2026/dec/22/spacexs-starship-lands-in-texas-completing-first-f/&quot;&gt;Reuters via The Spokesman-Review&lt;/a&gt;, &lt;a href=&quot;https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204&quot;&gt;Gizmodo&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://orbitallspace.com/spacex/2026-12-22-starship-double-catch/preview.jpg" length="57713" type="image/jpeg"/>
-    </item>
-    <item>
-      <title>SpaceX brings down about 1,000 Starlink satellites</title>
-      <link>https://orbitallspace.com/future-of-space/2026-12-10-starlink-retires-1000-satellites/</link>
-      <guid isPermaLink="true">https://orbitallspace.com/future-of-space/2026-12-10-starlink-retires-1000-satellites/</guid>
-      <pubDate>Wed, 23 Dec 2026 02:30:00 +0000</pubDate>
-      <category>Space junk and crowded orbits</category>
-      <description>&lt;p&gt;SpaceX is bringing down about 1,000 of its roughly 11,000 Starlink satellites. It has tightened its safety rules to require constant contact with the ground, and these don&amp;#x27;t meet them. They are designed to burn up completely on the way down.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;The Big Picture:&lt;/strong&gt; Satellites that can&amp;#x27;t always be reached are harder to steer clear of others. Some people also worry about what so many burning satellites leave in the air.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href=&quot;https://www.tomsguide.com/computing/internet/spacex-is-dropping-1-000-starlink-satellites-out-of-orbit-will-your-internet-speeds-take-a-hit&quot;&gt;Tom&amp;#x27;s Guide&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://orbitallspace.com/future-of-space/2026-12-10-starlink-retires-1000-satellites/preview.jpg" length="57349" type="image/jpeg"/>
     </item>
   </channel>
 </rss>

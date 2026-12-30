@@ -1,58 +1,78 @@
 {
- "checked": "2026-12-30T13:18:23Z",
+ "checked": "2026-12-30T13:40:31Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-30T13:18:23Z",
+   "last_ok": "2026-12-30T13:40:31Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-30T13:18:23Z",
+   "last_ok": "2026-12-30T13:40:31Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-30T13:18:23Z",
+   "last_ok": "2026-12-30T13:40:31Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-30T13:18:23Z",
+   "last_ok": "2026-12-30T13:40:31Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-30T13:18:23Z",
+   "last_ok": "2026-12-30T13:40:31Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-30T13:18:23Z",
+   "last_ok": "2026-12-30T13:40:31Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-30T13:18:23Z",
+   "last_ok": "2026-12-30T13:40:31Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-30T13:18:23Z",
+   "last_ok": "2026-12-30T13:40:31Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-30T13:18:23Z",
+   "last_ok": "2026-12-30T13:40:31Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-30T13:18:23Z",
+   "last_ok": "2026-12-30T13:40:31Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
+   "url": "https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html",
+   "site": "Phys.org",
+   "published": "2026-12-30T13:40:02Z",
+   "about": "Researchers have proposed a \"hot-dust clock\" to arrange luminous quasars by evolutionary stage. Using this evolutionary sequence, the researchers traced the long-term evolution of star formation rates in host galaxies and the extent to whic",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-30T13:40:31Z"
+  },
+  {
+   "title": "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
+   "url": "https://www.universetoday.com/articles/nasa-wants-to-swap-out-astronauts-cellular-batteries-to-survive-mars",
+   "site": "Universe Today",
+   "published": "2026-12-30T13:32:35Z",
+   "about": "Traveling to Mars is hard on human bodies. Outside of Earth’s protective magnetosphere, astronauts are constantly subjected to solar storms and galactic cosmic rays that can tear apart their tissue in a way that looks remarkably similar to ",
+   "topic_hint": "Mars",
+   "flag": "",
+   "found": "2026-12-30T13:40:31Z"
+  },
   {
    "title": "Organic molecule found on Titan could help spark life",
    "url": "https://earthsky.org/space/organic-molecule-found-on-titan-methanimine-prebiotic-molecule/",
