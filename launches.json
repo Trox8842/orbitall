@@ -1,57 +1,7 @@
 {
- "updated": "2026-12-30T06:11:39Z",
+ "updated": "2026-12-30T07:30:44Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
-  {
-   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-   "slug": "falcon-9-block-5-starlink-group-15-19",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "net": "2027-01-02T17:38:00Z",
-   "precision": "Minute",
-   "status": "Go for Launch",
-   "status_abbrev": "Go",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "Starlink Group 15-19",
-   "orbit": "Low Earth Orbit",
-   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
-     "publisher": "X",
-     "source": "x.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": null,
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=MZD8P9Wz-BY",
-     "publisher": "The Space Devs",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-30T18:11:00Z",
-     "priority": 1
-    }
-   ],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": false,
-   "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
-   "briefing_articles": [],
-   "landing": [],
-   "news": []
-  },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "slug": "falcon-9-block-5-ussf-494",
@@ -589,6 +539,35 @@
      "impact": false
     }
    ],
+   "landing": [],
+   "news": []
+  },
+  {
+   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "slug": "falcon-9-block-5-starlink-group-15-19",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "Month",
+   "status": "To Be Determined",
+   "status_abbrev": "TBD",
+   "rocket": "Falcon 9 Block 5",
+   "provider": "SpaceX",
+   "mission": "Starlink Group 15-19",
+   "orbit": "Low Earth Orbit",
+   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "pad": "Space Launch Complex 4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "webcast_live": false,
+   "streams": [],
+   "flags": [
+    {
+     "code": "us",
+     "name": "United States of America"
+    }
+   ],
+   "classified": false,
+   "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
+   "briefing_articles": [],
    "landing": [],
    "news": []
   },

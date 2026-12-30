@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-30T06:11:33Z",
+ "checked": "2026-12-30T07:30:40Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-30T06:11:33Z",
+   "last_ok": "2026-12-30T07:30:40Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-30T06:11:33Z",
+   "last_ok": "2026-12-30T07:30:40Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-30T06:11:33Z",
+   "last_ok": "2026-12-30T07:30:40Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-30T06:11:33Z",
+   "last_ok": "2026-12-30T07:30:40Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-30T06:11:33Z",
+   "last_ok": "2026-12-30T07:30:40Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-30T06:11:33Z",
+   "last_ok": "2026-12-30T07:30:40Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-30T06:11:33Z",
+   "last_ok": "2026-12-30T07:30:40Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-30T06:11:33Z",
+   "last_ok": "2026-12-30T07:30:40Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-30T06:11:33Z",
+   "last_ok": "2026-12-30T07:30:40Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-30T06:11:33Z",
+   "last_ok": "2026-12-30T07:30:40Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+   "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+   "site": "European Spaceflight",
+   "published": "2026-12-30T07:29:00Z",
+   "about": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21 December parliamentary question regarding contractual safeguar",
+   "topic_hint": "Space defense",
+   "flag": "",
+   "found": "2026-12-30T07:30:40Z"
+  },
   {
    "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
