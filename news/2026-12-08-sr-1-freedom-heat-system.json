@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-08T12:00:00Z",
+  "topic": "Mars",
+  "mission": "SR-1 Freedom",
+  "headline": "Johns Hopkins APL to build cooling system for NASA's nuclear-powered Mars spacecraft",
+  "summary": "NASA picked Johns Hopkins APL to build the system that sheds excess reactor heat on SR-1 Freedom, a fission-powered spacecraft due to launch in late 2028 and carry three helicopters to Mars. APL announced the work on Dec. 8; the contract is worth $39.3 million.",
+  "big_picture": "NASA says SR-1 would be the first fission-powered spacecraft to travel beyond Earth orbit, and could inform power for a Moon base and missions far from the Sun.",
+  "articles": [
+    {
+      "title": "Johns Hopkins APL to Develop Heat Rejection System for Pioneering Fission-Powered Spacecraft",
+      "url": "https://www.jhuapl.edu/news/news-releases/261208-apl-develops-heat-rejection-system-for-nasa-sr-1-freedom-fission-mission",
+      "site": "Johns Hopkins APL",
+      "published": "2026-12-08T12:00:00Z"
+    },
+    {
+      "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
+      "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
+      "site": "NASA",
+      "published": "2026-11-24T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-31T14:40:25Z"
+}
