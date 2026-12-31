@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-31T15:05:57Z",
+ "checked": "2026-12-31T16:03:05Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-31T15:05:57Z",
+   "last_ok": "2026-12-31T16:03:05Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-31T15:05:57Z",
+   "last_ok": "2026-12-31T16:03:05Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-31T15:05:57Z",
+   "last_ok": "2026-12-31T16:03:05Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-31T15:05:57Z",
+   "last_ok": "2026-12-31T16:03:05Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-31T15:05:57Z",
+   "last_ok": "2026-12-31T16:03:05Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-31T15:05:57Z",
+   "last_ok": "2026-12-31T16:03:05Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-31T15:05:57Z",
+   "last_ok": "2026-12-31T16:03:05Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-31T15:05:57Z",
+   "last_ok": "2026-12-31T16:03:05Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-31T15:05:57Z",
+   "last_ok": "2026-12-31T16:03:05Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-31T15:05:57Z",
+   "last_ok": "2026-12-31T16:03:05Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Artemis III SLS Short Stack Rolls Out",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "site": "NASA",
+   "published": "2026-12-31T15:38:20Z",
+   "about": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The ",
+   "topic_hint": "Moon",
+   "flag": "photo page, not an article",
+   "found": "2026-12-31T16:03:05Z"
+  },
   {
    "title": "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview",
    "url": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/",
