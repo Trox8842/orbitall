@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-31T19:58:34Z",
+ "checked": "2026-12-31T20:56:13Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-31T19:58:34Z",
+   "last_ok": "2026-12-31T20:56:13Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-31T19:58:34Z",
+   "last_ok": "2026-12-31T20:56:13Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-31T19:58:34Z",
+   "last_ok": "2026-12-31T20:56:13Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-31T19:58:34Z",
+   "last_ok": "2026-12-31T20:56:13Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-31T19:58:34Z",
+   "last_ok": "2026-12-31T20:56:13Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-31T19:58:34Z",
+   "last_ok": "2026-12-31T20:56:13Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-31T19:58:34Z",
+   "last_ok": "2026-12-31T20:56:13Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-31T19:58:34Z",
+   "last_ok": "2026-12-31T20:56:13Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-31T19:58:34Z",
+   "last_ok": "2026-12-31T20:56:13Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-31T19:58:34Z",
+   "last_ok": "2026-12-31T20:56:13Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Trump Signs 2026 NASA Authorization Into Law",
+   "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/",
+   "site": "SpacePolicyOnline.com",
+   "published": "2026-12-31T20:21:11Z",
+   "about": "President Trump has signed the 2026 NASA Authorization Act into law, the first reauthorization for NASA since 2022. Among its many provisions, the bill strongly supports NASA’s human spaceflight plans […]",
+   "topic_hint": "Human spaceflight",
+   "flag": "",
+   "found": "2026-12-31T20:56:13Z"
+  },
   {
    "title": "Trump’s National Space Security Strategy Aims to Lead the World in Space Domain",
    "url": "https://www.satellitetoday.com/government-military/2026/12/31/trumps-national-space-security-strategy-aims-to-lead-the-world-in-space-domain/",
