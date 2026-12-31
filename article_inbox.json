@@ -1,58 +1,78 @@
 {
- "checked": "2026-12-31T19:04:11Z",
+ "checked": "2026-12-31T19:57:10Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-31T19:04:11Z",
+   "last_ok": "2026-12-31T19:57:10Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-31T19:04:11Z",
+   "last_ok": "2026-12-31T19:57:10Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-31T19:04:11Z",
+   "last_ok": "2026-12-31T19:57:10Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-31T19:04:11Z",
+   "last_ok": "2026-12-31T19:57:10Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-31T19:04:11Z",
+   "last_ok": "2026-12-31T19:57:10Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-31T19:04:11Z",
+   "last_ok": "2026-12-31T19:57:10Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-31T19:04:11Z",
+   "last_ok": "2026-12-31T19:57:10Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-31T19:04:11Z",
+   "last_ok": "2026-12-31T19:57:10Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-31T19:04:11Z",
+   "last_ok": "2026-12-31T19:57:10Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-31T19:04:11Z",
+   "last_ok": "2026-12-31T19:57:10Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Trump’s National Space Security Strategy Aims to Lead the World in Space Domain",
+   "url": "https://www.satellitetoday.com/government-military/2026/12/31/trumps-national-space-security-strategy-aims-to-lead-the-world-in-space-domain/",
+   "site": "Via Satellite",
+   "published": "2026-12-31T19:15:23Z",
+   "about": "The White House’s National Space Security Strategy (NSSS) under President Trump’s Executive Order 14369, released in late December, argues for continued U.S. supremacy in space. The report, issued Dec. 29, […] The post Trump’s National Spac",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-31T19:57:10Z"
+  },
+  {
+   "title": "FCC Approves Starcloud’s Data Center in Space Constellation of 88,000 Satellites",
+   "url": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+   "site": "Via Satellite",
+   "published": "2026-12-31T19:09:14Z",
+   "about": "The FCC has issued a second approval for a massive satellite constellation — approving Starcloud to launch 88,000 satellites to form an orbital data center constellation. It is the second […] The post FCC Approves Starcloud’s Data Center in",
+   "topic_hint": "Data centers in space",
+   "flag": "",
+   "found": "2026-12-31T19:57:10Z"
+  },
   {
    "title": "SpaceX Files for 605-Satellite Lunarlink Constellation Around the Moon",
    "url": "https://www.satellitetoday.com/connectivity/2026/12/31/spacex-files-for-605-satellite-lunarlink-constellation-around-the-moon/",
