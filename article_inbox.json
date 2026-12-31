@@ -1,58 +1,88 @@
 {
- "checked": "2026-12-31T05:15:03Z",
+ "checked": "2026-12-31T06:12:01Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-31T05:15:03Z",
+   "last_ok": "2026-12-31T06:12:01Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-31T05:15:03Z",
+   "last_ok": "2026-12-31T06:12:01Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-31T05:15:03Z",
+   "last_ok": "2026-12-31T06:12:01Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-31T05:15:03Z",
+   "last_ok": "2026-12-31T06:12:01Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-31T05:15:03Z",
+   "last_ok": "2026-12-31T06:12:01Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-31T05:15:03Z",
+   "last_ok": "2026-12-31T06:12:01Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-31T05:15:03Z",
+   "last_ok": "2026-12-31T06:12:01Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-31T05:15:03Z",
+   "last_ok": "2026-12-31T06:12:01Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-31T05:15:03Z",
+   "last_ok": "2026-12-31T06:12:01Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-31T05:15:03Z",
+   "last_ok": "2026-12-31T06:12:01Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+   "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+   "site": "European Spaceflight",
+   "published": "2026-12-31T06:00:24Z",
+   "about": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant reduction in available SpaceX rideshare slots. In a 28 December Czech-language",
+   "topic_hint": "SpaceX",
+   "flag": "",
+   "found": "2026-12-31T06:12:01Z"
+  },
+  {
+   "title": "APOD: 2026 December 31 – A Year of Launches",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "site": "NASA",
+   "published": "2026-12-31T05:05:00Z",
+   "about": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinati",
+   "topic_hint": "",
+   "flag": "picture of the day",
+   "found": "2026-12-31T06:12:01Z"
+  },
+  {
+   "title": "Counting Down to 2027: One",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+   "site": "NASA",
+   "published": "2026-12-31T05:00:00Z",
+   "about": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2026-12-31T06:12:01Z"
+  },
   {
    "title": "UV Light Turns Titan's Icy Clouds into Organic Factories",
    "url": "https://www.universetoday.com/articles/uv-light-turns-titans-icy-clouds-into-organic-factories",
