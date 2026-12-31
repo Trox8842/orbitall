@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10T12:00:00Z",
+  "topic": "Asteroids & comets",
+  "mission": "Vera C. Rubin Observatory",
+  "headline": "Search of one month of Rubin data turns up about 6,200 possible new asteroids and comets",
+  "summary": "The Asteroid Institute used new software to link single sightings across nights in July 2025 Rubin Observatory images. Of the candidates reported, 4,825 were confirmed as new, including a few near-Earth objects.",
+  "big_picture": "The method finds objects that standard searches miss. One newly found asteroid is classed as potentially hazardous, though the institute says it poses no risk for at least a century.",
+  "articles": [
+    {
+      "title": "Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data",
+      "url": "https://www.universetoday.com/171569/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data/",
+      "site": "Universe Today",
+      "published": "2026-12-10T12:00:00Z"
+    }
+  ],
+  "added": "2026-12-31T20:30:00Z"
+}
