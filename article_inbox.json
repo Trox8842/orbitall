@@ -1,58 +1,78 @@
 {
- "checked": "2026-12-31T21:53:46Z",
+ "checked": "2026-12-31T22:46:58Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-31T21:53:46Z",
+   "last_ok": "2026-12-31T22:46:58Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-31T21:53:46Z",
+   "last_ok": "2026-12-31T22:46:58Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-31T21:53:46Z",
+   "last_ok": "2026-12-31T22:46:58Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-31T21:53:46Z",
+   "last_ok": "2026-12-31T22:46:58Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-31T21:53:46Z",
+   "last_ok": "2026-12-31T22:46:58Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-31T21:53:46Z",
+   "last_ok": "2026-12-31T22:46:58Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-31T21:53:46Z",
+   "last_ok": "2026-12-31T22:46:58Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-31T21:53:46Z",
+   "last_ok": "2026-12-31T22:46:58Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-31T21:53:46Z",
+   "last_ok": "2026-12-31T22:46:58Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-31T21:53:46Z",
+   "last_ok": "2026-12-31T22:46:58Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
+   "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/",
+   "site": "NASASpaceflight",
+   "published": "2026-12-31T22:26:38Z",
+   "about": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,… The post Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December appeared first on NASASpaceFlight.com.",
+   "topic_hint": "Human spaceflight",
+   "flag": "",
+   "found": "2026-12-31T22:46:58Z"
+  },
+  {
+   "title": "NASA's MAGGIE Mission Enters Phase II Development",
+   "url": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+   "site": "Universe Today",
+   "published": "2026-12-31T22:00:34Z",
+   "about": "The Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft, has entered 2026 NAIC Phase II development.",
+   "topic_hint": "Mars",
+   "flag": "",
+   "found": "2026-12-31T22:46:58Z"
+  },
   {
    "title": "Trump Signs 2026 NASA Authorization Into Law",
    "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/",
