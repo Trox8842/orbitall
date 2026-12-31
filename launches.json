@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:12:06Z",
+ "updated": "2026-12-31T07:34:13Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -1863,86 +1863,6 @@
    ],
    "landing": [],
    "news": [
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-   "slug": "falcon-9-block-5-ussf-491",
-   "name": "Falcon 9 Block 5 | USSF-491",
-   "net": "2026-12-17T06:19:16Z",
-   "precision": "Second",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Falcon 9 Block 5",
-   "provider": "SpaceX",
-   "mission": "USSF-491",
-   "orbit": "Low Earth Orbit",
-   "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program. The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated…",
-   "pad": "Space Launch Complex 4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "webcast_live": false,
-   "streams": [
-    {
-     "url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
-     "publisher": "X",
-     "source": "x.com",
-     "official": true,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-17T06:06:55Z",
-     "priority": 10
-    },
-    {
-     "url": "https://www.youtube.com/watch?v=BGvEVoGb7Ck",
-     "publisher": "The Space Devs",
-     "source": "youtube.com",
-     "official": false,
-     "language": "English",
-     "lang_code": "en",
-     "start": "2026-12-17T06:34:43Z",
-     "priority": 7
-    }
-   ],
-   "flags": [
-    {
-     "code": "us",
-     "name": "United States of America"
-    }
-   ],
-   "classified": true,
-   "why": "A classified U.S. Space Force mission; officials have not said what it carried. Some reports link it to the Space Data Network Backbone, a planned low-orbit network for moving military data worldwide, but that is unconfirmed.",
-   "briefing_articles": [
-    {
-     "title": "SpaceX launches second classified US Space Force mission in four days",
-     "url": "https://aerospaceglobalnews.com/news/spacex-ussf-491-launch-us-space-force-starshield/",
-     "site": "Aerospace Global News",
-     "published": "2026-12-17T00:00:00Z",
-     "impact": false
-    },
-    {
-     "title": "Space Force awards $2.29B deal to SpaceX to accelerate 'backbone' SATCOM network",
-     "url": "https://defensescoop.com/2026/05/27/space-force-awards-spacex-contract-backbone-satcom-network/",
-     "site": "DefenseScoop",
-     "published": "2026-05-27T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": [
-    {
-     "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-     "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-16T00:39:49Z",
-     "roundup": false
-    },
     {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
