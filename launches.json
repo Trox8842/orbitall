@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-31T17:05:06Z",
+ "updated": "2026-12-31T17:57:56Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
    "slug": "falcon-9-block-5-amazon-leo-lf-05",
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
-   "net": "2027-01-07T23:49:00Z",
+   "net": "2027-01-07T23:59:00Z",
    "precision": "Minute",
-   "status": "To Be Confirmed",
-   "status_abbrev": "TBC",
+   "status": "Go for Launch",
+   "status_abbrev": "Go",
    "rocket": "Falcon 9 Block 5",
    "provider": "SpaceX",
    "mission": "Amazon Leo (LF-05)",
@@ -18,7 +18,28 @@
    "pad": "Space Launch Complex 40",
    "location": "Cape Canaveral SFS, FL, USA",
    "webcast_live": false,
-   "streams": [],
+   "streams": [
+    {
+     "url": "https://x.com/i/broadcasts/2ReNZvEprgWVBZ",
+     "publisher": "SpaceX",
+     "source": "x.com",
+     "official": true,
+     "language": "English",
+     "lang_code": "en",
+     "start": "2027-01-07T23:47:00Z",
+     "priority": 10
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=OieIynvKKUs",
+     "publisher": "The Space Devs",
+     "source": "youtube.com",
+     "official": false,
+     "language": "English",
+     "lang_code": "en",
+     "start": null,
+     "priority": 1
+    }
+   ],
    "flags": [
     {
      "code": "us",

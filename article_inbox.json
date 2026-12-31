@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-31T17:04:58Z",
+ "checked": "2026-12-31T17:57:49Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-31T17:04:58Z",
+   "last_ok": "2026-12-31T17:57:49Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-31T17:04:58Z",
+   "last_ok": "2026-12-31T17:57:49Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-31T17:04:58Z",
+   "last_ok": "2026-12-31T17:57:49Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-31T17:04:58Z",
+   "last_ok": "2026-12-31T17:57:49Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-31T17:04:58Z",
+   "last_ok": "2026-12-31T17:57:49Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-31T17:04:58Z",
+   "last_ok": "2026-12-31T17:57:49Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-31T17:04:58Z",
+   "last_ok": "2026-12-31T17:57:49Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-31T17:04:58Z",
+   "last_ok": "2026-12-31T17:57:49Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-31T17:04:58Z",
+   "last_ok": "2026-12-31T17:57:49Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-31T17:04:58Z",
+   "last_ok": "2026-12-31T17:57:49Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "SpaceX Files for 605-Satellite Lunarlink Constellation Around the Moon",
+   "url": "https://www.satellitetoday.com/connectivity/2026/12/31/spacex-files-for-605-satellite-lunarlink-constellation-around-the-moon/",
+   "site": "Via Satellite",
+   "published": "2026-12-31T17:56:57Z",
+   "about": "SpaceX has filed with the FCC for permission to launch a more than 600-satellite constellation for lunar communications called Lunarlink. The Dec. 28 FCC filing details plans for a high-capacity […] The post SpaceX Files for 605-Satellite L",
+   "topic_hint": "SpaceX",
+   "flag": "",
+   "found": "2026-12-31T17:57:49Z"
+  },
   {
    "title": "Japan’s All Nippon Airways to Adopt SES and Starlink IFC",
    "url": "https://www.satellitetoday.com/mobility/2026/12/31/japans-all-nippon-airways-to-adopt-ses-and-starlink-ifc/",
@@ -64,6 +74,16 @@
    "found": "2026-12-31T17:04:58Z"
   },
   {
+   "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "site": "NASA",
+   "published": "2026-12-31T17:00:05Z",
+   "about": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus sh",
+   "topic_hint": "Moon",
+   "flag": "",
+   "found": "2026-12-31T17:57:49Z"
+  },
+  {
    "title": "SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network",
    "url": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/",
    "site": "Data Center Dynamics",
@@ -72,6 +92,16 @@
    "topic_hint": "SpaceX",
    "flag": "",
    "found": "2026-12-31T17:04:58Z"
+  },
+  {
+   "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+   "site": "ScienceDaily",
+   "published": "2026-12-31T15:38:52Z",
+   "about": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers t",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-31T17:57:49Z"
   },
   {
    "title": "Artemis III SLS Short Stack Rolls Out",
@@ -152,6 +182,16 @@
    "topic_hint": "Data centers in space",
    "flag": "",
    "found": "2026-12-31T09:05:08Z"
+  },
+  {
+   "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215238.htm",
+   "site": "ScienceDaily",
+   "published": "2026-12-31T07:19:32Z",
+   "about": "Powerful ultraviolet radiation from young stars may explain why the James Webb Space Telescope has discovered so many unexpectedly bright galaxies in the early universe. The radiation generates explosive winds that sweep away obscuring gas ",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-31T17:57:49Z"
   },
   {
    "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
