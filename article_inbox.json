@@ -1,58 +1,88 @@
 {
- "checked": "2026-12-31T11:57:13Z",
+ "checked": "2026-12-31T13:17:21Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-31T11:57:13Z",
+   "last_ok": "2026-12-31T13:17:21Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-31T11:57:13Z",
+   "last_ok": "2026-12-31T13:17:21Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-31T11:57:13Z",
+   "last_ok": "2026-12-31T13:17:21Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-31T11:57:13Z",
+   "last_ok": "2026-12-31T13:17:21Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-31T11:57:13Z",
+   "last_ok": "2026-12-31T13:17:21Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-31T11:57:13Z",
+   "last_ok": "2026-12-31T13:17:21Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-31T11:57:13Z",
+   "last_ok": "2026-12-31T13:17:21Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-31T11:57:13Z",
+   "last_ok": "2026-12-31T13:17:21Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-31T11:57:13Z",
+   "last_ok": "2026-12-31T13:17:21Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-31T11:57:13Z",
+   "last_ok": "2026-12-31T13:17:21Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
+   "url": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
+   "site": "Universe Today",
+   "published": "2026-12-31T12:35:38Z",
+   "about": "Venus’s surface is notoriously hostile, even to robots. Crushing pressure equivalent to a kilometer underwater on Earth combines with temperatures hot enough to melt lead. But if you read enough about the planet you’ll start to realize the ",
+   "topic_hint": "Planets",
+   "flag": "",
+   "found": "2026-12-31T13:17:21Z"
+  },
+  {
+   "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+   "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+   "site": "Phys.org",
+   "published": "2026-12-31T12:20:01Z",
+   "about": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy'",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-31T13:17:21Z"
+  },
+  {
+   "title": "EarthSky’s top 10 stories of 2026: Mars jellyfish, mini-moon, more!",
+   "url": "https://earthsky.org/space/top-10-stories-of-2026/",
+   "site": "EarthSky",
+   "published": "2026-12-31T11:15:00Z",
+   "about": "Here are our top 10 stories of 2026. Check out a jellyfish on Mars, meet Earth's new mini-moon, watch an elephant calf reunion and more. The post EarthSky’s top 10 stories of 2026: Mars jellyfish, mini-moon, more! first appeared on EarthSky",
+   "topic_hint": "Mars",
+   "flag": "",
+   "found": "2026-12-31T13:17:21Z"
+  },
   {
    "title": "A Puzzling Luminous Red Nova Remnant Is Dimming Once Again",
    "url": "https://www.universetoday.com/articles/a-puzzling-luminous-red-nova-remnant-is-dimming-once-again",
