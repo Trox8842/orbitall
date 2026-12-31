@@ -19,5 +19,13 @@
       "published": "2026-12-28T16:28:00Z"
     }
   ],
-  "added": "2026-12-29T13:40:03Z"
+  "added": "2026-12-29T13:40:03Z",
+  "photo": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261223-ph-csh01-0014.jpg",
+    "page": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
+    "credit": "NASA/Cory S Huston",
+    "license": "Public domain",
+    "alt": "The Artemis III SLS core stage and twin solid rocket boosters standing inside NASA's Vehicle Assembly Building",
+    "caption": "The Artemis III core stage and boosters in the Vehicle Assembly Building, days before rolling to Launch Pad 39B."
+  }
 }

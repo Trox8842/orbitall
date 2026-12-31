@@ -19,5 +19,13 @@
       "published": "2026-12-22T15:56:00Z"
     }
   ],
-  "added": "2026-12-24T19:57:00Z"
+  "added": "2026-12-24T19:57:00Z",
+  "photo": {
+    "url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
+    "page": "https://nasa.gov/missions/odyssey/nasas-odysseys-final-images-of-mars-show-cratered-landscape",
+    "credit": "NASA/JPL-Caltech/ASU",
+    "license": "Public domain",
+    "alt": "Three strips of cratered Martian terrain imaged from orbit by Mars Odyssey, including Gale Crater and Mount Sharp",
+    "caption": "Some of Mars Odyssey's last views of the surface; the center strip shows Mount Sharp and the rim of Gale Crater."
+  }
 }

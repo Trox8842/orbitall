@@ -13,5 +13,13 @@
       "published": "2026-12-14T17:22:00Z"
     }
   ],
-  "added": "2026-12-19T03:05:47Z"
+  "added": "2026-12-19T03:05:47Z",
+  "photo": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26821/PIA26821.png",
+    "page": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+    "credit": "NASA/JPL-Caltech/ASU",
+    "license": "Public domain",
+    "alt": "Two infrared views of Earth from Europa Clipper side by side: a cloud-covered globe and a red, yellow and blue heat map",
+    "caption": "Earth in infrared, imaged by Europa Clipper during its flyby on the way to Jupiter."
+  }
 }
