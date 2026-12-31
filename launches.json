@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:02:06Z",
+ "updated": "2026-12-31T11:57:19Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -117,7 +117,29 @@
     }
    ],
    "landing": [],
-   "news": []
+   "news": [
+    {
+     "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+     "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-29T17:56:06Z",
+     "roundup": false
+    },
+    {
+     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-29T17:03:20Z",
+     "roundup": false
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-22T22:59:33Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb",
@@ -621,7 +643,15 @@
    "why": "Each batch adds satellites to SpaceX's Starlink network, which beams broadband internet to homes, ships and planes worldwide, including rural areas and disaster zones that cables and cell towers don't reach.",
    "briefing_articles": [],
    "landing": [],
-   "news": []
+   "news": [
+    {
+     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-29T17:03:20Z",
+     "roundup": false
+    }
+   ]
   },
   {
    "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
@@ -681,6 +711,13 @@
    "landing": [],
    "news": [
     {
+     "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+     "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+     "site": "NASA",
+     "published": "2026-12-21T19:56:24Z",
+     "roundup": false
+    },
+    {
      "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
      "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
      "site": "Spaceflight Now",
@@ -692,13 +729,6 @@
      "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
      "site": "Spaceflight Now",
      "published": "2026-12-14T03:15:41Z",
-     "roundup": false
-    },
-    {
-     "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-     "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-     "site": "Spaceflight Now",
-     "published": "2026-12-13T12:59:40Z",
      "roundup": false
     }
    ]
@@ -1154,17 +1184,24 @@
    "landing": [],
    "news": [
     {
-     "title": "Next Vega C Launch Edges Closer to Christmas Day as Satellites Arrive Late",
-     "url": "https://europeanspaceflight.com/next-vega-c-launch-edges-closer-to-christmas-day-as-satellites-arrive-late/",
-     "site": "European Spaceflight",
-     "published": "2026-11-14T06:00:41Z",
+     "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-29T17:03:20Z",
      "roundup": false
     },
     {
-     "title": "Arianespace wins Vega contract for Italian imaging satellite constellation",
-     "url": "https://spacenews.com/arianespace-wins-vega-contract-for-italian-imaging-satellite-constellation/",
-     "site": "SpaceNews",
-     "published": "2023-03-17T12:12:34Z",
+     "title": "Avio’s Vega C launches all-Italian radar constellation",
+     "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-28T16:38:40Z",
+     "roundup": false
+    },
+    {
+     "title": "Avio Completes Third and Final Vega C Mission of 2026",
+     "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+     "site": "European Spaceflight",
+     "published": "2026-12-28T15:02:43Z",
      "roundup": false
     }
    ]
@@ -1211,7 +1248,15 @@
     }
    ],
    "landing": [],
-   "news": []
+   "news": [
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-22T22:59:33Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -1266,7 +1311,15 @@
     }
    ],
    "landing": [],
-   "news": []
+   "news": [
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-22T22:59:33Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -1318,6 +1371,20 @@
    "landing": [],
    "news": [
     {
+     "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+     "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+     "site": "Spaceflight Now",
+     "published": "2026-12-26T16:07:23Z",
+     "roundup": false
+    },
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-22T22:59:33Z",
+     "roundup": true
+    },
+    {
      "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
      "site": "NASASpaceflight",
@@ -1368,7 +1435,15 @@
     }
    ],
    "landing": [],
-   "news": []
+   "news": [
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-22T22:59:33Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
@@ -1412,7 +1487,15 @@
     }
    ],
    "landing": [],
-   "news": []
+   "news": [
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-22T22:59:33Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -1456,7 +1539,15 @@
     }
    ],
    "landing": [],
-   "news": []
+   "news": [
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-22T22:59:33Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -1512,6 +1603,13 @@
    ],
    "landing": [],
    "news": [
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-22T22:59:33Z",
+     "roundup": true
+    },
     {
      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
@@ -1597,24 +1695,24 @@
    ],
    "news": [
     {
-     "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+     "title": "Humanity now has its first Fully Recoverable Rocket",
+     "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-23T22:36:15Z",
+     "roundup": false
+    },
+    {
+     "title": "Starship Achieves Primary Goal with First Fully Recovered Flight",
+     "url": "https://www.spacescout.info/2026/12/starship-achieves-primary-goal-with-first-fully-recovered-flight/",
+     "site": "Space Scout",
+     "published": "2026-12-23T19:01:10Z",
+     "roundup": false
+    },
+    {
+     "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+     "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
      "site": "Spaceflight Now",
-     "published": "2026-12-20T14:24:25Z",
-     "roundup": false
-    },
-    {
-     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
-     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-20T04:17:49Z",
-     "roundup": false
-    },
-    {
-     "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
-     "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-19T06:01:22Z",
+     "published": "2026-12-22T23:26:38Z",
      "roundup": false
     }
    ]
@@ -1668,7 +1766,15 @@
     }
    ],
    "landing": [],
-   "news": []
+   "news": [
+    {
+     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+     "site": "NASASpaceflight",
+     "published": "2026-12-22T22:59:33Z",
+     "roundup": true
+    }
+   ]
   },
   {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
