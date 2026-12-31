@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:56:20Z",
+ "updated": "2026-12-31T21:20:46Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -1328,6 +1328,13 @@
      "url": "https://carnewschina.com/2026/12/27/geely-completes-72-satellite-first-phase-of-its-own-starlink-but-not-for-broadband-yet/",
      "site": "CarNewsChina",
      "published": "2026-12-27T00:00:00Z",
+     "impact": true
+    },
+    {
+     "title": "Geespace Completes 72-Satellite Constellation to Enable Global IoT Connectivity",
+     "url": "https://www.equalocean.com/news/2026122822503-geespace-completes-72-satellite-constellation-enable-global-iot-connectivity",
+     "site": "EqualOcean",
+     "published": "2026-12-28T02:38:00Z",
      "impact": true
     }
    ],
