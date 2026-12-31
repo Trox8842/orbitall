@@ -1,58 +1,68 @@
 {
- "checked": "2026-12-31T09:05:08Z",
+ "checked": "2026-12-31T10:04:54Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-31T09:05:08Z",
+   "last_ok": "2026-12-31T10:04:54Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-31T09:05:08Z",
+   "last_ok": "2026-12-31T10:04:54Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-31T09:05:08Z",
+   "last_ok": "2026-12-31T10:04:54Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-31T09:05:08Z",
+   "last_ok": "2026-12-31T10:04:54Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-31T09:05:08Z",
+   "last_ok": "2026-12-31T10:04:54Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-31T09:05:08Z",
+   "last_ok": "2026-12-31T10:04:54Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-31T09:05:08Z",
+   "last_ok": "2026-12-31T10:04:54Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-31T09:05:08Z",
+   "last_ok": "2026-12-31T10:04:54Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-31T09:05:08Z",
+   "last_ok": "2026-12-31T10:04:54Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-31T09:05:08Z",
+   "last_ok": "2026-12-31T10:04:54Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "A Puzzling Luminous Red Nova Remnant Is Dimming Once Again",
+   "url": "https://www.universetoday.com/articles/a-puzzling-luminous-red-nova-remnant-is-dimming-once-again",
+   "site": "Universe Today",
+   "published": "2026-12-31T08:44:00Z",
+   "about": "V838 Mon is the product of two stars coalescing into one unstable star, known as a luminous red nova. Such events are rare in our galaxy. But this red nova star's recent, continual dimming presents astronomers with an even greater stellar p",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2026-12-31T10:04:54Z"
+  },
   {
    "title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
    "url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
