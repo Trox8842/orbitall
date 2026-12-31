@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://orbitallspace.com/deep-space-news/2026-12-31-titan-ice-clouds-organics/</loc>
+    <news:news>
+      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:40:25Z</news:publication_date>
+      <news:title>Lab tests show sunlight could turn Titan&#x27;s icy clouds into complex organic molecules</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://orbitallspace.com/future-of-space/2026-12-30-uk-starshield-no-assurances/</loc>
+    <news:news>
+      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:40:25Z</news:publication_date>
+      <news:title>UK confirms its military Starshield service runs on SpaceX&#x27;s standard terms</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://orbitallspace.com/deep-space-news/2026-12-30-wispit-2b-eccentric-orbit/</loc>
+    <news:news>
+      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:40:25Z</news:publication_date>
+      <news:title>Young planet WISPIT 2b appears to follow an egg-shaped orbit around two stars</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://orbitallspace.com/deep-space-news/2026-12-20-3i-atlas-solar-system-like/</loc>
+    <news:news>
+      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:40:25Z</news:publication_date>
+      <news:title>Study finds interstellar comet 3I/ATLAS resembles icy objects in our solar system</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://orbitallspace.com/deep-space-news/2026-12-08-sr-1-freedom-heat-system/</loc>
+    <news:news>
+      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:40:25Z</news:publication_date>
+      <news:title>Johns Hopkins APL to build cooling system for NASA&#x27;s nuclear-powered Mars spacecraft</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://orbitallspace.com/future-of-space/2026-12-30-us-space-security-strategy/</loc>
     <news:news>
       <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>

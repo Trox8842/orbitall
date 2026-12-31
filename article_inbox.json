@@ -1,58 +1,78 @@
 {
- "checked": "2026-12-31T13:40:13Z",
+ "checked": "2026-12-31T14:40:45Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2026-12-31T13:40:13Z",
+   "last_ok": "2026-12-31T14:40:45Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2026-12-31T13:40:13Z",
+   "last_ok": "2026-12-31T14:40:45Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2026-12-31T13:40:13Z",
+   "last_ok": "2026-12-31T14:40:45Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2026-12-31T13:40:13Z",
+   "last_ok": "2026-12-31T14:40:45Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2026-12-31T13:40:13Z",
+   "last_ok": "2026-12-31T14:40:45Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2026-12-31T13:40:13Z",
+   "last_ok": "2026-12-31T14:40:45Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2026-12-31T13:40:13Z",
+   "last_ok": "2026-12-31T14:40:45Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2026-12-31T13:40:13Z",
+   "last_ok": "2026-12-31T14:40:45Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2026-12-31T13:40:13Z",
+   "last_ok": "2026-12-31T14:40:45Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2026-12-31T13:40:13Z",
+   "last_ok": "2026-12-31T14:40:45Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview",
+   "url": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/",
+   "site": "Breaking Defense",
+   "published": "2026-12-31T14:00:00Z",
+   "about": "Space Force leaders would be wise to buckle up, as next year is going to be a bumpy ride.",
+   "topic_hint": "Space defense",
+   "flag": "",
+   "found": "2026-12-31T14:40:45Z"
+  },
+  {
+   "title": "The Quadrantid Meteors, Earth at Perihelion and Venus at Dawn Kick Off the New Year",
+   "url": "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year",
+   "site": "Universe Today",
+   "published": "2026-12-31T13:59:54Z",
+   "about": "You almost couldn’t ask for a better start for skywatching in 2027. The very first weekend of the year kicks off with multiple astronomical events, including Venus at its finest, Earth at perihelion, and a peak for the Quadrantid meteor sho",
+   "topic_hint": "Asteroids & comets",
+   "flag": "",
+   "found": "2026-12-31T14:40:45Z"
+  },
   {
    "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
    "url": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
