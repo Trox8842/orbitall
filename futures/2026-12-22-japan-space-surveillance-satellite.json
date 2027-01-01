@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-22T12:00:00Z",
+  "category": "Space defense",
+  "project": "Japan",
+  "headline": "Japan sets Feb. 27 launch for its first military space surveillance satellite",
+  "summary": "Japan plans to launch its first military satellite for watching other countries' satellites on Feb. 27, 2027, on an H3 rocket. News reports say it is meant with an eye on China and Russia, which are alleged to be developing satellites that could attack others.",
+  "why": "It would be the first satellite run directly by Japan's Defense Ministry, adding another country that tracks what others do in orbit. A second one is planned for fiscal 2032 or later.",
+  "articles": [
+    {
+      "title": "Japan Sets February Launch for First Military Space Surveillance Satellite",
+      "url": "https://thedefensepost.com/2026/12/22/japan-military-space-surveillance-satellite/",
+      "site": "The Defense Post",
+      "published": "2026-12-22T12:00:00Z"
+    },
+    {
+      "title": "Japan to launch first space surveillance satellite for monitoring other countries' satellites",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/japan-to-launch-first-space-surveillance-satellite-for-monitoring-other-countries-satellites",
+      "site": "The Star",
+      "published": "2026-12-23T12:00:00Z"
+    }
+  ],
+  "added": "2027-01-01T20:50:00Z"
+}

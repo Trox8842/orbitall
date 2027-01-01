@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-17T12:00:00Z",
+  "category": "Space junk and crowded orbits",
+  "project": "ClearSpace-1",
+  "headline": "Europe signs a €102 million contract to remove a retired satellite from orbit",
+  "summary": "On Nov. 17, 2026, the European Space Agency gave Germany's OHB a contract worth more than €102 million to build ClearSpace-1. It aims to launch in 2030, capture the Proba-1 satellite and guide it down into the atmosphere. The first plan had been a 2025 launch.",
+  "why": "It would be Europe's first mission to clear debris from orbit, and its target was never built to be caught. ESA says such missions could support future rules for keeping crowded orbits usable.",
+  "articles": [
+    {
+      "title": "Cleaning up space: OHB awarded EUR 102 million contract by ESA for Europe's first active space debris removal mission",
+      "url": "https://www.ohb.de/en/news/ohb-awarded-eur-102-million-contract-by-esa-for-europes-first-active-space-debris-removal-mission",
+      "site": "OHB",
+      "published": "2026-11-17T12:00:00Z"
+    },
+    {
+      "title": "ESA Awards OHB €102M Contract for ClearSpace-1 Debris Removal Mission",
+      "url": "https://europeanspaceflight.com/esa-awards-ohb-e102m-contract-for-clearspace-1-debris-removal-mission/",
+      "site": "European Spaceflight",
+      "published": "2026-11-19T12:00:00Z"
+    }
+  ],
+  "added": "2027-01-01T20:50:00Z"
+}
