@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-31T19:45:00Z",
+  "category": "Data centers in space",
+  "project": "Starcloud",
+  "headline": "Starcloud gets US approval for up to 88,000 data center satellites",
+  "summary": "US regulators cleared Starcloud to launch up to 88,000 satellites that would run AI computing in orbit, the second such approval after SpaceX's Starmind. Service must begin by Dec. 30, 2033. Starcloud aims to launch the first of its large satellites in 2028 on Starship.",
+  "why": "It could move some AI computing off Earth and onto solar power. Cooling in a vacuum is a hurdle, and large networks could add to debris and collision risks.",
+  "articles": [
+    {
+      "title": "FCC authorizes Starcloud to send 88,000 data center satellites into orbit",
+      "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/",
+      "site": "GeekWire",
+      "published": "2026-12-31T19:45:00Z"
+    },
+    {
+      "title": "FCC grants second approval for an orbital AI data center",
+      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "site": "Engadget",
+      "published": "2027-01-01T03:39:00Z"
+    }
+  ],
+  "added": "2027-01-01T13:50:00Z"
+}
