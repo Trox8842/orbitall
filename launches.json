@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:59:37Z",
+ "updated": "2027-01-01T17:50:32Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -1950,58 +1950,6 @@
      "url": "https://spacenews.com/amazon-buys-10-more-falcon-9-launches/",
      "site": "SpaceNews",
      "published": "2026-02-02T12:39:03Z",
-     "roundup": true
-    }
-   ]
-  },
-  {
-   "id": "71b49ac5-941f-4804-9943-e9346877914a",
-   "slug": "long-march-6a-yaogan-50-05",
-   "name": "Long March 6A | Yaogan 50-05",
-   "net": "2026-12-18T17:12:00Z",
-   "precision": "Minute",
-   "status": "Launch Successful",
-   "status_abbrev": "Success",
-   "rocket": "Long March 6A",
-   "provider": "China Aerospace Science and Technology Corporation",
-   "mission": "Yaogan 50-05",
-   "orbit": "Low Earth Orbit",
-   "description": "The Yaogan 50-05 is a Chinese military “remote sensing” satellite of unknown purposes.",
-   "pad": "Launch Complex 9A",
-   "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-   "webcast_live": false,
-   "streams": [],
-   "flags": [
-    {
-     "code": "cn",
-     "name": "China"
-    }
-   ],
-   "classified": true,
-   "why": "China launched the Yaogan-50 05 satellite on December 19 (Beijing time). Official statements say it will be used for land surveys, crop yield estimates and disaster prevention and relief; other details have not been released.",
-   "briefing_articles": [
-    {
-     "title": "China launches new remote sensing satellite",
-     "url": "https://www.globaltimes.cn/page/202612/1376530.shtml",
-     "site": "Global Times",
-     "published": "2026-12-19T00:57:00Z",
-     "impact": false
-    },
-    {
-     "title": "China Launches Fifth Yaogan-50 Satellite From Taiyuan",
-     "url": "https://thedefensepost.com/2026/12/19/china-launches-fifth-yaogan-50-satellite-from-taiyuan/",
-     "site": "The Defense Post",
-     "published": "2026-12-19T00:00:00Z",
-     "impact": false
-    }
-   ],
-   "landing": [],
-   "news": [
-    {
-     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-     "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-     "site": "NASASpaceflight",
-     "published": "2026-12-14T22:58:33Z",
      "roundup": true
     }
    ]
