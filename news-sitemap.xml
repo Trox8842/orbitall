@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://orbitallspace.com/human-spaceflight/2026-12-31-nasa-authorization-act-signed/</loc>
+    <news:news>
+      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T13:50:00Z</news:publication_date>
+      <news:title>NASA bill signed into law, backing a Moon base and a space station to 2032</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://orbitallspace.com/future-of-space/2026-12-31-starcloud-fcc-approval/</loc>
+    <news:news>
+      <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T13:50:00Z</news:publication_date>
+      <news:title>Starcloud gets US approval for up to 88,000 data center satellites</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://orbitallspace.com/deep-space-news/2026-12-26-slim-lunar-mantle-rock/</loc>
     <news:news>
       <news:publication><news:name>OrbitAll</news:name><news:language>en</news:language></news:publication>
