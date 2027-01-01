@@ -320,6 +320,51 @@ THE BIG PICTURE: <why it matters, one to three sentences.>
 - The question and quick answer follow template 4, and are left out when the event is serious.
 - Say "planned" or "set for". Times slip, so check again just before handing the post over.
 
+## GIFs (suggest a matching one)
+
+Owner's request, Dec 31, 2026: when a GIF below matches a post's subject, suggest it with the post. Most posts won't have a match;
+then the post keeps its usual picture and GIFs aren't mentioned.
+
+- **A real match only.** "Fits" means the same mission, rocket, object or subject. Never one rocket's GIF for another rocket's launch, and
+  never an old event shown as if it were the new one.
+- **How to hand it over:** under the post, "GIF option:" with its name and link. It replaces the picture, because X allows one GIF and
+  nothing else with it. Still name the usual picture, as the fallback.
+- **Credit is required.** Put the credit line, word for word, in the X and Bluesky post and in the Facebook version, and count it in the 280
+  characters. If it doesn't fit without cutting the source, a "may" or the call to action, use the usual picture. Keep "Artist's concept" and "Simulation".
+- **X column:** "computer only" is over or close to the phone app's 5 MB limit, so tell the owner to post it from a computer. "No" means X may
+  refuse it: suggest it for Facebook only. Uploads to Bluesky and Facebook haven't been tested yet.
+- Don't suggest the same GIF twice within 14 days. Check `social_log.json` and add `{"slug": "gif:<short-name>", "date": "<YYYY-MM-DD>"}` in runs
+  that may push.
+- Use only GIFs on this list. Adding one follows the license rules in `PHOTOS.md`.
+- With previews, for the owner: https://claude.ai/artifact/G8vAdXeRMRztHsPMpUNiWu (private to him).
+
+| GIF | Fits | Size, X | Credit line |
+|---|---|---|---|
+| [Apollo 11 ignition, looking down](https://upload.wikimedia.org/wikipedia/commons/0/00/1969-Apollo-11-Saturn-V-Launch-Pad-Camera-4.gif?download) | Apollo 11, Saturn V, Apollo anniversaries | 6.1 MB, no (over 350 frames) | Credit: NASA |
+| [Apollo 11 ignition, pad level](https://upload.wikimedia.org/wikipedia/commons/a/a4/Apollo-11-Saturn-V-Launch_Camera-E8.gif?download) | Apollo 11, Saturn V, Apollo anniversaries | 5.7 MB, no (over 350 frames) | Credit: NASA |
+| [Saturn V stage separation, from a distance](https://upload.wikimedia.org/wikipedia/commons/b/b2/Saturn_StageSepBApollo4_SA501.gif?download) | Apollo 4, Saturn V, stage separation | 1.0 MB, yes | Credit: NASA |
+| [Saturn V stage separation, from on board](https://upload.wikimedia.org/wikipedia/commons/6/6a/Saturn_StageSepA_Apollo4_SA501.gif?download) | Apollo 4, Saturn V, stage separation | 6.0 MB, no (over 350 frames) | Credit: NASA |
+| [F-1 engine test firing](https://upload.wikimedia.org/wikipedia/commons/4/48/F1-Firing-Test.gif?download) | Saturn V, F-1 engines | 6.9 MB, computer only | Credit: NASA |
+| [Artemis II launch, seen from orbit](https://upload.wikimedia.org/wikipedia/commons/e/e8/The_Artemis_II_Launch_%28NESDIS_2026-12-02_20260401223255-20260401224155_g19_abi_meso_dayfire_artemisdayfire_labels%29.gif?download) | Artemis II | 3.1 MB, yes | Credit: NOAA |
+| [Perseverance launch, seen from orbit](https://upload.wikimedia.org/wikipedia/commons/e/e4/NASA%27s_Perseverance_lifts_off_%28CIRA_2020-07-30%29.gif?download) | Perseverance (its launch) | 10.0 MB, computer only | Credit: CSU/CIRA & NOAA |
+| [Vega-C night launch](https://upload.wikimedia.org/wikipedia/commons/1/18/Smile_lifts_off_into_space_%28artist_impression%2C_GIF%29_ESA518225.gif?download) | Smile, Vega-C | 8.1 MB, computer only | Artist's concept. Credit: ESA, CC BY-SA 3.0 IGO |
+| [Black hole, full turn](https://upload.wikimedia.org/wikipedia/commons/7/78/BH_Accretion_Disk_Sim_360_Continuous.gif?download) | Black holes | 7.0 MB, computer only | Simulation. Credit: NASA's Goddard Space Flight Center/Jeremy Schnittman |
+| [Asteroid Bennu rotating](https://upload.wikimedia.org/wikipedia/commons/4/47/Bennu_rotation_PolyCam_2018-12-02.gif?download) | Bennu, OSIRIS-REx | 7.1 MB, computer only | Credit: NASA/Goddard/University of Arizona |
+| [New moon found at Uranus](https://upload.wikimedia.org/wikipedia/commons/4/4a/S2025_U1_discovery_video.gif?download) | Uranus, its moons | 1.3 MB, yes | Credit: NASA, ESA, CSA |
+| [Spokes in Saturn's rings](https://upload.wikimedia.org/wikipedia/commons/6/60/Saturn_ring_spokes_animation.gif?download) | Saturn, its rings, Cassini | 11.1 MB, computer only | Credit: NASA/JPL/Space Science Institute |
+| [X2.5 solar flare in three colors](https://upload.wikimedia.org/wikipedia/commons/b/bc/February_16%2C_2024_X2_5_Solar_Flare_%28SVS14531%29.gif?download) | Solar flares, the Sun | 2.7 MB, yes | Credit: NASA's Scientific Visualization Studio/SDO |
+| [Interstellar comet 3I/ATLAS](https://upload.wikimedia.org/wikipedia/commons/5/5c/NavCam_images_of_Comet_3I-ATLAS_ESA519351.gif?download) | 3I/ATLAS | 2.0 MB, yes | Credit: ESA, CC BY-SA 3.0 IGO |
+| [Ultra-hot planet KELT-9b](https://upload.wikimedia.org/wikipedia/commons/7/73/PIA21472-16-KELT9b-20200124.gif?download) | KELT-9b, or exoplanets in general if the post names KELT-9b | 4.4 MB, yes | Artist's concept. Credit: NASA/JPL-Caltech |
+| [Perseverance, first drive on Mars](https://upload.wikimedia.org/wikipedia/commons/4/48/PIA24490-MarsPerseveranceRover-FirstDrive-GIF-20210305.gif?download) | Perseverance (the rover) | 3.6 MB, yes | Credit: NASA/JPL-Caltech |
+| [Moon crossing in front of Earth](https://upload.wikimedia.org/wikipedia/commons/5/50/Dscovrepicmoontransitfull.gif?download) | Earth, the Moon, DSCOVR | 9.4 MB, computer only | Credit: NASA/EPIC |
+| [Satellites and debris around Earth](https://upload.wikimedia.org/wikipedia/commons/b/bc/Distribution_of_space_debris_around_Earth_ESA292450.gif?download) | Space debris, crowded orbits, satellite numbers | 5.0 MB, computer only | Credit: ESA, CC BY-SA 3.0 IGO |
+| [Earth from the space station](https://upload.wikimedia.org/wikipedia/commons/4/4b/ISS_STREAM_CAM_A1_HD_21080321_002_TIMELAPSE_13S_GIF.gif?download) | Space station, views of Earth | 9.1 MB, computer only | Credit: NASA, timelapse by Alain Van den Hende |
+| [Eclipse shadow crossing Earth](https://upload.wikimedia.org/wikipedia/commons/9/9d/GOES-16_GeoColor_view_of_the_total_solar_eclipse_that_passed_through_the_southern_hemisphere_%28CIRA_2019-07-02%29.gif?download) | Solar eclipses, GOES satellites | 14.3 MB, computer only | Credit: CSU/CIRA & NOAA |
+| [GPS satellite orbits](https://upload.wikimedia.org/wikipedia/commons/4/4b/Animation_of_GPS_satellite_orbits.gif?download) | GPS satellites and launches | 4.5 MB, yes | Credit: Phoenix7777/Wikimedia Commons, CC BY-SA 4.0 |
+| [Satellite opening its solar panels](https://upload.wikimedia.org/wikipedia/commons/f/f2/Smile_deploys_its_solar_panels_%28artist_impression%2C_GIF%29_ESA518227.gif?download) | Smile | 6.6 MB, computer only | Artist's concept. Credit: ESA, CC BY-SA 3.0 IGO |
+| [Crew Dragon docking](https://upload.wikimedia.org/wikipedia/commons/1/10/SpaceX%27s_first_reused_Crew_Dragon_Endeavour%2C_docks_at_International_Space_Station_%28ISS%29_-_25544U.gif?download) | Crew Dragon, dockings | 11.3 MB, computer only | Credit: NASA |
+| [Small satellite released from the station](https://upload.wikimedia.org/wikipedia/commons/2/29/UPSat_deployment_from_ISS.gif?download) | Cubesats, small satellites | 8.0 MB, computer only | Credit: UPSat team, CC BY-SA 4.0 |
+
 ## Rules
 
 - **Never tell readers our writing is simple**: no "plain English", "plain language", "explained simply" or the like
