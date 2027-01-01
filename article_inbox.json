@@ -1,58 +1,88 @@
 {
- "checked": "2027-01-01T05:19:41Z",
+ "checked": "2027-01-01T07:35:11Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2027-01-01T05:19:41Z",
+   "last_ok": "2027-01-01T07:35:11Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2027-01-01T05:19:41Z",
+   "last_ok": "2027-01-01T07:35:11Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2027-01-01T05:19:41Z",
+   "last_ok": "2027-01-01T07:35:11Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2027-01-01T05:19:41Z",
+   "last_ok": "2027-01-01T07:35:11Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2027-01-01T05:19:41Z",
+   "last_ok": "2027-01-01T07:35:11Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2027-01-01T05:19:41Z",
+   "last_ok": "2027-01-01T07:35:11Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2027-01-01T05:19:41Z",
+   "last_ok": "2027-01-01T07:35:11Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2027-01-01T05:19:41Z",
+   "last_ok": "2027-01-01T07:35:11Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2027-01-01T05:19:41Z",
+   "last_ok": "2027-01-01T07:35:11Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2027-01-01T05:19:41Z",
+   "last_ok": "2027-01-01T07:35:11Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
+   "url": "https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/",
+   "site": "European Spaceflight",
+   "published": "2027-01-01T06:00:51Z",
+   "about": "The Italian financial markets regulator CONSOB has resumed its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio following a 15-day suspension. In a 30 December announcement, ICEYE confirm",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2027-01-01T07:35:11Z"
+  },
+  {
+   "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "site": "NASA",
+   "published": "2027-01-01T05:05:00Z",
+   "about": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
+   "topic_hint": "",
+   "flag": "photo page, not an article",
+   "found": "2027-01-01T07:35:11Z"
+  },
+  {
+   "title": "2027 and Still Counting",
+   "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+   "site": "NASA",
+   "published": "2027-01-01T05:00:00Z",
+   "about": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+   "topic_hint": "",
+   "flag": "",
+   "found": "2027-01-01T07:35:11Z"
+  },
   {
    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
    "url": "https://www.nasa.gov/news-release/nasa/",
