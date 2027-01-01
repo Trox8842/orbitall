@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:56:07Z",
+ "updated": "2027-01-01T21:41:52Z",
  "source": "The Space Devs Launch Library 2",
  "launches": [
   {
@@ -233,10 +233,10 @@
      "impact": false
     },
     {
-     "title": "情報収集衛星を搭載する「H3」ロケット11号機の打ち上げ予定日が発表 2027年1月に打ち上げへ",
-     "url": "https://sorae.info/space/20261123-h3f11.html",
-     "site": "sorae (Japanese)",
-     "published": "2026-11-23T00:00:00Z",
+     "title": "H3ロケット11号機、2027年1月11日打ち上げへ｜情報収集衛星を搭載、三菱重工へ運用移管",
+     "url": "https://space-connect.jp/h3-rocket-11/",
+     "site": "SPACE CONNECT (Japanese)",
+     "published": "2026-12-07T00:00:00Z",
      "impact": false
     }
    ],
@@ -1559,10 +1559,10 @@
      "impact": false
     },
     {
-     "title": "Second Yaogan-51 Trio Enters Space From Xichang [Long March 2C]",
-     "url": "https://www.china-in-space.com/p/second-yaogan-51-trio-enters-space",
-     "site": "China in Space",
-     "published": "2026-12-24T00:00:00Z",
+     "title": "China Launches Second Trio of Yaogan-51 Satellites From Xichang",
+     "url": "https://thedefensepost.com/2026/12/25/china-launches-second-trio-of-yaogan-51-satellites-from-xichang/",
+     "site": "The Defense Post",
+     "published": "2026-12-25T00:00:00Z",
      "impact": false
     }
    ],
@@ -1912,21 +1912,21 @@
     }
    ],
    "classified": false,
-   "why": "This launch added 24 satellites to Amazon Leo, Amazon's new satellite internet network meant to bring fast broadband to homes and communities beyond cables and cell towers. Amazon says it now has more than 450 satellites in orbit.",
+   "why": "This launch added 24 satellites to Amazon Leo, Amazon's new satellite internet network meant to bring fast broadband to homes and communities beyond cables and cell towers. It raised the fleet from 432 satellites to more than 450.",
    "briefing_articles": [
     {
-     "title": "Amazon Leo mission updates: More than 450 satellites in orbit after latest mission",
-     "url": "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
-     "site": "Amazon",
-     "published": "2026-12-19T00:00:00Z",
-     "impact": true
-    },
-    {
-     "title": "SpaceX launches 24 Amazon Leo satellites into orbit after weather delays",
-     "url": "https://www.thenews.com.pk/latest/1428308-spacex-launches-24-amazon-leo-satellites-into-orbit-after-weather-delays",
-     "site": "The News International",
+     "title": "SpaceX launches last mission from Florida of the year",
+     "url": "https://spectrumnews1.com/ky/louisville/space/2026/12/18/spacex-amazon-leo-4",
+     "site": "Spectrum News",
      "published": "2026-12-19T00:00:00Z",
      "impact": false
+    },
+    {
+     "title": "Amazon Leo mission updates: Next Leo mission set for January 7",
+     "url": "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+     "site": "Amazon",
+     "published": "2026-12-31T00:00:00Z",
+     "impact": true
     }
    ],
    "landing": [],

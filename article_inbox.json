@@ -1,58 +1,68 @@
 {
- "checked": "2027-01-01T20:56:03Z",
+ "checked": "2027-01-01T21:41:45Z",
  "sources": {
   "Spaceflight News API": {
    "ok": true,
-   "last_ok": "2027-01-01T20:56:03Z",
+   "last_ok": "2027-01-01T21:41:45Z",
    "error": ""
   },
   "Universe Today": {
    "ok": true,
-   "last_ok": "2027-01-01T20:56:03Z",
+   "last_ok": "2027-01-01T21:41:45Z",
    "error": ""
   },
   "Phys.org": {
    "ok": true,
-   "last_ok": "2027-01-01T20:56:03Z",
+   "last_ok": "2027-01-01T21:41:45Z",
    "error": ""
   },
   "ScienceDaily": {
    "ok": true,
-   "last_ok": "2027-01-01T20:56:03Z",
+   "last_ok": "2027-01-01T21:41:45Z",
    "error": ""
   },
   "EarthSky": {
    "ok": true,
-   "last_ok": "2027-01-01T20:56:03Z",
+   "last_ok": "2027-01-01T21:41:45Z",
    "error": ""
   },
   "ESA Space Science": {
    "ok": true,
-   "last_ok": "2027-01-01T20:56:03Z",
+   "last_ok": "2027-01-01T21:41:45Z",
    "error": ""
   },
   "Via Satellite": {
    "ok": true,
-   "last_ok": "2027-01-01T20:56:03Z",
+   "last_ok": "2027-01-01T21:41:45Z",
    "error": ""
   },
   "ESO": {
    "ok": true,
-   "last_ok": "2027-01-01T20:56:03Z",
+   "last_ok": "2027-01-01T21:41:45Z",
    "error": ""
   },
   "Breaking Defense": {
    "ok": true,
-   "last_ok": "2027-01-01T20:56:03Z",
+   "last_ok": "2027-01-01T21:41:45Z",
    "error": ""
   },
   "Data Center Dynamics": {
    "ok": true,
-   "last_ok": "2027-01-01T20:56:03Z",
+   "last_ok": "2027-01-01T21:41:45Z",
    "error": ""
   }
  },
  "articles": [
+  {
+   "title": "A Hot Active Star is Sucking the Gas Away from its Planet",
+   "url": "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
+   "site": "Universe Today",
+   "published": "2027-01-01T21:17:52Z",
+   "about": "Life can be tough for a newborn planet circling close to an active young star. Stellar winds can blow the planet's atmosphere into space, leaving behind a forlorn-looking surface. Radiation can bake the landscape, as well. Now, astronomers ",
+   "topic_hint": "Telescopes",
+   "flag": "",
+   "found": "2027-01-01T21:41:45Z"
+  },
   {
    "title": "Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It",
    "url": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
