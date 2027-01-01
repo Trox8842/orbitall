@@ -186,5 +186,45 @@
  {
   "slug": "fb:rubin-6200-new-objects",
   "date": "2026-12-31"
+ },
+ {
+  "slug": "event:roman-science-start",
+  "date": "2027-01-01"
+ },
+ {
+  "slug": "nasa-authorization-act-signed",
+  "date": "2027-01-01"
+ },
+ {
+  "slug": "starcloud-fcc-approval",
+  "date": "2027-01-01"
+ },
+ {
+  "slug": "private-astronaut-missions-no-ride",
+  "date": "2027-01-01"
+ },
+ {
+  "slug": "why:venus-quasi-moon-2026-lo4",
+  "date": "2027-01-01"
+ },
+ {
+  "slug": "fb:event:roman-science-start",
+  "date": "2027-01-01"
+ },
+ {
+  "slug": "fb:nasa-authorization-act-signed",
+  "date": "2027-01-01"
+ },
+ {
+  "slug": "fb:starcloud-fcc-approval",
+  "date": "2027-01-01"
+ },
+ {
+  "slug": "fb:private-astronaut-missions-no-ride",
+  "date": "2027-01-01"
+ },
+ {
+  "slug": "fb:why:venus-quasi-moon-2026-lo4",
+  "date": "2027-01-01"
  }
 ]
