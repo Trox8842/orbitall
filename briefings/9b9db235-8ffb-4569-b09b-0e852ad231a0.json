@@ -1,23 +1,23 @@
 {
  "launch_id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
  "launch_name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
- "why_it_matters": "This launch added 24 satellites to Amazon Leo, Amazon's new satellite internet network meant to bring fast broadband to homes and communities beyond cables and cell towers. Amazon says it now has more than 450 satellites in orbit.",
+ "why_it_matters": "This launch added 24 satellites to Amazon Leo, Amazon's new satellite internet network meant to bring fast broadband to homes and communities beyond cables and cell towers. It raised the fleet from 432 satellites to more than 450.",
  "classified": false,
  "articles": [
   {
-   "title": "Amazon Leo mission updates: More than 450 satellites in orbit after latest mission",
-   "url": "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
-   "site": "Amazon",
-   "published": "2026-12-19T00:00:00Z",
-   "angle": "impact"
-  },
-  {
-   "title": "SpaceX launches 24 Amazon Leo satellites into orbit after weather delays",
-   "url": "https://www.thenews.com.pk/latest/1428308-spacex-launches-24-amazon-leo-satellites-into-orbit-after-weather-delays",
-   "site": "The News International",
+   "title": "SpaceX launches last mission from Florida of the year",
+   "url": "https://spectrumnews1.com/ky/louisville/space/2026/12/18/spacex-amazon-leo-4",
+   "site": "Spectrum News",
    "published": "2026-12-19T00:00:00Z",
    "angle": "coverage"
+  },
+  {
+   "title": "Amazon Leo mission updates: Next Leo mission set for January 7",
+   "url": "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+   "site": "Amazon",
+   "published": "2026-12-31T00:00:00Z",
+   "angle": "impact"
   }
  ],
- "updated": "2026-12-28T21:26:37Z"
+ "updated": "2027-01-01T21:41:27Z"
 }
