@@ -323,7 +323,10 @@ THE BIG PICTURE: <why it matters, one to three sentences.>
 ## GIFs (suggest a matching one)
 
 Owner's request, Dec 31, 2026: when a GIF below matches a post's subject, suggest it with the post. Most posts won't have a match;
-then the post keeps its usual picture and GIFs aren't mentioned.
+then the post keeps its usual picture.
+
+**Always say which it is** (owner's request, Jan 1, 2027): check every post against the list, and under each one write either
+"GIF option:" or "No GIF match". If a GIF matches but its credit line doesn't fit in 280 characters, still offer it for Facebook.
 
 - **A real match only.** "Fits" means the same mission, rocket, object or subject. Never one rocket's GIF for another rocket's launch, and
   never an old event shown as if it were the new one.
